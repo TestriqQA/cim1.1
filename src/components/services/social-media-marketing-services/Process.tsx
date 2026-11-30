@@ -96,10 +96,18 @@ export default function Process() {
                         const isLast = idx === steps.length - 1;
                         const line = "color-mix(in srgb, var(--brand-teal) 45%, transparent)";
                         return (
+                            /* Hover (user, 30 Nov 2026, "very smooth"): hovering
+                               anywhere on a step fills its number dot solid teal
+                               and warms the card's border and background to teal,
+                               together, over 500ms with a soft ease-out. Only
+                               colours change; nothing moves or glows (lifts and
+                               glows were removed from this page on request).
+                               focus-within gives keyboard users the same effect
+                               when they tab to a link in the card. */
                             <li
                                 key={idx}
                                 id={step.anchor}
-                                className="scroll-mt-20 relative flex gap-4 md:flex-col md:items-center md:gap-5"
+                                className="group scroll-mt-20 relative flex gap-4 md:flex-col md:items-center md:gap-5"
                             >
                                 {/* Phones: vertical line down to the next dot. */}
                                 {!isLast && (
@@ -117,26 +125,19 @@ export default function Process() {
                                 {/* Step number dot: a soft teal ring with teal text,
                                     which keeps AA contrast in both themes (white on the
                                     bright brand teal would not). Opaque, so the line
-                                    stops at its edge. */}
-                                <div
-                                    className="relative z-10 w-12 h-12 rounded-full flex items-center justify-center flex-shrink-0 border-2 text-base font-bold"
-                                    style={{
-                                        backgroundColor: "color-mix(in srgb, var(--brand-teal) 15%, var(--background))",
-                                        borderColor: "var(--brand-teal)",
-                                        color: "var(--accent-teal-text)",
-                                    }}
-                                >
+                                    stops at its edge. On hover it fills solid teal and
+                                    the number turns very dark teal #042f2e (5.8:1 on
+                                    #00b5ca; white would be 2.5:1). Colours are classes,
+                                    not inline styles, so hover can change them. */}
+                                <div className="relative z-10 w-12 h-12 rounded-full flex items-center justify-center flex-shrink-0 border-2 text-base font-bold border-[var(--brand-teal)] bg-[color-mix(in_srgb,var(--brand-teal)_15%,var(--background))] text-[var(--accent-teal-text)] transition-[background-color,color] duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none group-hover:bg-[var(--brand-teal)] group-hover:text-[#042f2e] group-focus-within:bg-[var(--brand-teal)] group-focus-within:text-[#042f2e]">
                                     <span className="sr-only">Step </span>
                                     {step.number}
                                 </div>
 
-                                <div
-                                    className="flex-1 w-full rounded-2xl p-6 md:p-8 border"
-                                    style={{
-                                        backgroundColor: "var(--card-bg)",
-                                        borderColor: "var(--border-color)",
-                                    }}
-                                >
+                                {/* Card: on hover the border warms to teal 45%, the
+                                    same colour as Why Choose Us, and the background
+                                    takes a faint 4% teal tint. */}
+                                <div className="flex-1 w-full rounded-2xl p-6 md:p-8 border border-[var(--border-color)] bg-[var(--card-bg)] transition-[background-color,border-color] duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none group-hover:border-[color-mix(in_srgb,var(--brand-teal)_45%,var(--border-color))] group-hover:bg-[color-mix(in_srgb,var(--brand-teal)_4%,var(--card-bg))] group-focus-within:border-[color-mix(in_srgb,var(--brand-teal)_45%,var(--border-color))] group-focus-within:bg-[color-mix(in_srgb,var(--brand-teal)_4%,var(--card-bg))]">
                                     <div className="flex items-center gap-4 mb-4">
                                         {/* Icon */}
                                         <div

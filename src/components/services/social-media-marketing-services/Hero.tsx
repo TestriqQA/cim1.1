@@ -163,8 +163,14 @@ export default function Hero() {
                                 border: "1px solid var(--border-color)",
                             }}
                         >
+                            {/* All three stats share one size (responsive check,
+                                30 Nov 2026). "Proven" used to be smaller, with a 10px
+                                uppercase label. Numbers are 30px from 1024 to 1279px,
+                                where the hero's left column leaves each stat only
+                                ~114px (36px "Proven" is 123px wide), and 36px from
+                                768px and from 1280px. */}
                             <div className="text-center">
-                                <div className="text-xl md:text-3xl font-bold mb-1"
+                                <div className="text-xl md:text-4xl lg:text-3xl xl:text-4xl font-bold mb-1"
                                     style={{
                                         background: "linear-gradient(90deg, var(--brand-teal), var(--brand-cyan))",
                                         WebkitBackgroundClip: "text",
@@ -173,12 +179,12 @@ export default function Hero() {
                                 >
                                     Proven
                                 </div>
-                                <div className="text-[10px] md:text-xs font-medium uppercase tracking-wider" style={{ color: "var(--secondary-text)" }}>
+                                <div className="text-xs md:text-sm" style={{ color: "var(--secondary-text)" }}>
                                     Campaigns
                                 </div>
                             </div>
                             <div className="text-center">
-                                <div className="text-xl md:text-4xl font-bold mb-1"
+                                <div className="text-xl md:text-4xl lg:text-3xl xl:text-4xl font-bold mb-1"
                                     style={{
                                         background: "linear-gradient(90deg, var(--brand-teal), var(--brand-cyan))",
                                         WebkitBackgroundClip: "text",
@@ -192,7 +198,7 @@ export default function Hero() {
                                 </div>
                             </div>
                             <div className="text-center">
-                                <div className="text-xl md:text-4xl font-bold mb-1"
+                                <div className="text-xl md:text-4xl lg:text-3xl xl:text-4xl font-bold mb-1"
                                     style={{
                                         background: "linear-gradient(90deg, var(--brand-teal), var(--brand-cyan))",
                                         WebkitBackgroundClip: "text",

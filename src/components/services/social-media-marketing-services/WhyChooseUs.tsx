@@ -79,8 +79,10 @@ export default function WhyChooseUs() {
                     </p>
                 </div>
 
-                {/* Benefits Grid */}
-                <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8 max-w-7xl mx-auto">
+                {/* Benefits Grid: the full section width, not capped at 1280px
+                    (user, 30 Nov 2026: wider cards), same as Platforms and
+                    Analytics. */}
+                <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
                     {benefits.map((benefit, idx) => {
                         const Icon = benefit.icon;
                         return (

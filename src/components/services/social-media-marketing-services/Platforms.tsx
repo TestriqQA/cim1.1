@@ -1,15 +1,11 @@
 "use client";
 
 import {
-    Instagram,
-    Facebook,
-    Linkedin,
-    Youtube,
     Pin,
     ArrowRight,
     Share2,
 } from "lucide-react";
-import { TwitterX, Pinterest } from "../../Icons";
+import { TwitterX, Pinterest, FacebookLogo, InstagramLogo, LinkedInLogo, YouTubeLogo } from "../../Icons";
 import Link from "next/link";
 import type { CSSProperties } from "react";
 
@@ -18,16 +14,21 @@ export default function Platforms() {
         {
             name: "Facebook",
             description: "Leveraging the platform's robust advertising tools and community groups for targeted lead generation and building a loyal customer base via expert Facebook and Instagram advertising services.",
-            gradient: "linear-gradient(135deg, #1877F2, #0A66C2)",
-            icon: Facebook,
-            accentColor: "#1877F2",
+            // Logos (user, 30 Nov 2026): the real filled marks from Icons.tsx,
+            // and Facebook's current blue #0866FF (2023 rebrand; #1877F2 was
+            // the old one).
+            gradient: "linear-gradient(135deg, #0866FF, #0654D6)",
+            icon: FacebookLogo,
+            accentColor: "#0866FF",
             link: "/services/social-media-marketing-services/facebook-marketing-services",
         },
         {
             name: "Instagram Marketing",
             description: "Visually-driven strategies focused on high-quality content, Reels, Stories, and effective use of shopping features to drive engagement and sales for ecommerce social media management agency clients.",
-            gradient: "linear-gradient(135deg, #E1306C, #C13584)",
-            icon: Instagram,
+            // Instagram's own icon colours: yellow at the bottom-left through
+            // orange and pink to purple-blue at the top-right.
+            gradient: "radial-gradient(circle at 30% 107%, #fdf497 0%, #fdf497 5%, #fd5949 45%, #d6249f 60%, #285AEB 90%)",
+            icon: InstagramLogo,
             accentColor: "#E1306C",
             link: "/services/social-media-marketing-services/instagram-marketing-services",
         },
@@ -36,7 +37,7 @@ export default function Platforms() {
             name: "LinkedIn",
             description: "Professional LinkedIn marketing services for B2B, thought leadership content, and targeted outreach to key decision-makers and industry professionals.",
             gradient: "linear-gradient(135deg, #0A66C2, #0A63BC)",
-            icon: Linkedin,
+            icon: LinkedInLogo,
             accentColor: "#0A66C2",
             link: "/services/social-media-marketing-services/linkedin-marketing-services",
         },
@@ -44,15 +45,19 @@ export default function Platforms() {
             name: "YouTube",
             description: "Developing high-value video content, optimizing for search, and utilizing YouTube Ads to capture attention and educate potential customers.",
             link: "/services/social-media-marketing-services/video-marketing-agency",
-            gradient: "linear-gradient(135deg, #FF0000, #282828)",
-            icon: Youtube,
+            // All red, like the other tiles (user, 30 Nov 2026: the fade to
+            // #282828 showed as a black patch in the bottom-right corner).
+            gradient: "linear-gradient(135deg, #FF0000, #CC0000)",
+            icon: YouTubeLogo,
             accentColor: "#FF0000",
         },
         {
             name: "Twitter Ads Management",
             description: "Real-time engagement, trend-jacking, and building a strong, authoritative brand voice through concise and impactful messaging.",
             link: "/services/social-media-marketing-services/twitter-ads-management",
-            gradient: "linear-gradient(135deg, #000000, #333333)",
+            // Solid black, X's own brand colour (user, 30 Nov 2026: the fade
+            // to #333333 was a lighter bottom-right corner, like YouTube's).
+            gradient: "#000000",
             icon: TwitterX,
             accentColor: "#000000",
         },
@@ -127,7 +132,8 @@ export default function Platforms() {
                         // top of the 1px border, so nothing inside shifts). No glow.
                         // X's icon is black, which vanishes on the dark page, so it
                         // uses the text colour instead.
-                        const hoverColor = platform.accentColor === "#000000" ? "var(--foreground)" : platform.accentColor;
+                        const isBlack = platform.accentColor === "#000000";
+                        const hoverColor = isBlack ? "var(--foreground)" : platform.accentColor;
                         return (
                             <Link
                                 href={platform.link || "#"}
@@ -142,11 +148,16 @@ export default function Platforms() {
                                 {/* Content */}
                                 <div className="relative z-10">
                                     <div className="relative mb-6 w-fit">
-                                        {/* Icon background (no glow) */}
+                                        {/* Icon background (no glow). The black X tile
+                                            gets a 1px inner edge in the text colour at
+                                            20%: a faint light edge in dark mode so it
+                                            doesn't sink into the dark card, and
+                                            invisible (dark on black) in light mode. */}
                                         <div
                                             className="w-16 h-16 rounded-2xl flex items-center justify-center relative overflow-hidden"
                                             style={{
                                                 background: platform.gradient,
+                                                boxShadow: isBlack ? "inset 0 0 0 1px color-mix(in srgb, var(--foreground) 20%, transparent)" : undefined,
                                             }}
                                         >
                                             <Icon className="w-8 h-8 text-white relative z-10" />
