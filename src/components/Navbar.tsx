@@ -268,55 +268,55 @@ export default function Navbar() {
             <div className="hidden lg:flex flex-1 justify-center items-center space-x-1 2xl:space-x-2">
               <Link
                 href="/"
-                className="px-2 2xl:px-3 py-2 rounded-lg text-sm 2xl:text-base font-medium"
+                className="px-1.5 xl:px-2 2xl:px-3 py-2 rounded-lg text-sm 2xl:text-base font-medium whitespace-nowrap"
               >
                 Home
               </Link>
               <Link
                 href="/our-team"
-                className="px-2 2xl:px-3 py-2 rounded-lg text-sm 2xl:text-base font-medium"
+                className="px-1.5 xl:px-2 2xl:px-3 py-2 rounded-lg text-sm 2xl:text-base font-medium whitespace-nowrap"
               >
                 Our Team
               </Link>
               <Link
                 href="/services"
-                className="px-2 2xl:px-3 py-2 rounded-lg text-sm 2xl:text-base font-medium"
+                className="px-1.5 xl:px-2 2xl:px-3 py-2 rounded-lg text-sm 2xl:text-base font-medium whitespace-nowrap"
               >
                 Services
               </Link>
               <Link
                 href="/portfolio"
-                className="px-2 2xl:px-3 py-2 rounded-lg text-sm 2xl:text-base font-medium"
+                className="px-1.5 xl:px-2 2xl:px-3 py-2 rounded-lg text-sm 2xl:text-base font-medium whitespace-nowrap"
               >
                 Portfolio
               </Link>
               <Link
                 href="/products/chimegenius-ai-pro"
-                className="px-2 2xl:px-3 py-2 rounded-lg text-sm 2xl:text-base font-medium"
+                className="px-1.5 xl:px-2 2xl:px-3 py-2 rounded-lg text-sm 2xl:text-base font-medium whitespace-nowrap"
               >
                 Products
               </Link>
               <Link
                 href="/blog"
-                className="px-2 2xl:px-3 py-2 rounded-lg text-sm 2xl:text-base font-medium"
+                className="px-1.5 xl:px-2 2xl:px-3 py-2 rounded-lg text-sm 2xl:text-base font-medium whitespace-nowrap"
               >
                 Blog
               </Link>
               <Link
                 href="/about"
-                className="px-2 2xl:px-3 py-2 rounded-lg text-sm 2xl:text-base font-medium"
+                className="px-1.5 xl:px-2 2xl:px-3 py-2 rounded-lg text-sm 2xl:text-base font-medium whitespace-nowrap"
               >
                 About
               </Link>
               <Link
                 href="/careers"
-                className="px-2 2xl:px-3 py-2 rounded-lg text-sm 2xl:text-base font-medium"
+                className="px-1.5 xl:px-2 2xl:px-3 py-2 rounded-lg text-sm 2xl:text-base font-medium whitespace-nowrap"
               >
                 Careers
               </Link>
               <Link
                 href="/contact"
-                className="px-2 2xl:px-3 py-2 rounded-lg text-sm 2xl:text-base font-medium"
+                className="px-1.5 xl:px-2 2xl:px-3 py-2 rounded-lg text-sm 2xl:text-base font-medium whitespace-nowrap"
               >
                 Contact
               </Link>
@@ -331,7 +331,7 @@ export default function Navbar() {
               </div>
               <Link
                 href="/contact"
-                className="ml-1 2xl:ml-2 bg-gradient-to-r from-[#008ac1] to-[#00b5ca] text-white px-4 2xl:px-5 py-2 2xl:py-2.5 rounded-full text-sm 2xl:text-base font-medium shadow-lg shadow-[#008ac1]/30"
+                className="ml-1 2xl:ml-2 bg-gradient-to-r from-[#008ac1] to-[#00b5ca] text-white px-3 xl:px-4 2xl:px-5 py-2 2xl:py-2.5 rounded-full text-sm 2xl:text-base font-medium whitespace-nowrap shadow-lg shadow-[#008ac1]/30"
               >
                 Let’s Talk
               </Link>
@@ -403,11 +403,17 @@ export default function Navbar() {
               CTA by `justify-between`. The theme toggle and "Let's Talk" used to
               live in this same container, which is why the links could not
               centre; they are now their own group below. */}
+          {/* No wrapping at small laptop widths (30 Nov 2026): at 1024 the row was
+              full and "Our Team" and "Let's Talk" broke onto two lines. Every link
+              and the Let's Talk button are whitespace-nowrap, and from 1024 to
+              1279 their side padding is 6px (links) and 12px (button) instead
+              of 8px and 16px. From 1280 up nothing changes. The same classes
+              are in the pre-hydration shell above. */}
           <div className="hidden lg:flex flex-1 justify-center">
             <div className="flex items-center space-x-1 2xl:space-x-2">
               <Link
                 href="/"
-                className="px-2 2xl:px-3 py-2 rounded-lg text-sm 2xl:text-base font-medium transition-all"
+                className="px-1.5 xl:px-2 2xl:px-3 py-2 rounded-lg text-sm 2xl:text-base font-medium whitespace-nowrap transition-all"
                 style={getNavLinkStyle("/")}
                 onMouseEnter={(e) =>
                   (e.currentTarget.style.backgroundColor = isActive("/")
@@ -424,7 +430,7 @@ export default function Navbar() {
               </Link>
               <Link
                 href="/our-team"
-                className="px-2 2xl:px-3 py-2 rounded-lg text-sm 2xl:text-base font-medium transition-all"
+                className="px-1.5 xl:px-2 2xl:px-3 py-2 rounded-lg text-sm 2xl:text-base font-medium whitespace-nowrap transition-all"
                 style={getNavLinkStyle("/our-team")}
                 onMouseEnter={(e) =>
                   (e.currentTarget.style.backgroundColor = isActive("/our-team")
@@ -446,7 +452,7 @@ export default function Navbar() {
                 onMouseLeave={handleMouseLeave}
               >
                 <button
-                  className="flex items-center space-x-1 px-2 2xl:px-3 py-2 rounded-lg text-sm 2xl:text-base font-medium transition-all"
+                  className="flex items-center space-x-1 px-1.5 xl:px-2 2xl:px-3 py-2 rounded-lg text-sm 2xl:text-base font-medium whitespace-nowrap transition-all"
                   style={{
                     color: isActive("/services")
                       ? "var(--brand-purple-text)"
@@ -582,7 +588,7 @@ export default function Navbar() {
                   dropdown shape the Services/Products triggers use. */}
               <Link
                 href="/portfolio"
-                className="px-2 2xl:px-3 py-2 rounded-lg text-sm 2xl:text-base font-medium transition-all"
+                className="px-1.5 xl:px-2 2xl:px-3 py-2 rounded-lg text-sm 2xl:text-base font-medium whitespace-nowrap transition-all"
                 style={getNavLinkStyle("/portfolio")}
                 onMouseEnter={(e) =>
                   (e.currentTarget.style.backgroundColor = isActive(
@@ -608,7 +614,7 @@ export default function Navbar() {
                 onMouseLeave={handleProductsMouseLeave}
               >
                 <button
-                  className="flex items-center space-x-1 px-2 2xl:px-3 py-2 rounded-lg text-sm 2xl:text-base font-medium transition-all"
+                  className="flex items-center space-x-1 px-1.5 xl:px-2 2xl:px-3 py-2 rounded-lg text-sm 2xl:text-base font-medium whitespace-nowrap transition-all"
                   style={{
                     color: isActive("/products")
                       ? "var(--brand-purple-text)"
@@ -713,7 +719,7 @@ export default function Navbar() {
               </div>
               <Link
                 href="/blog"
-                className="px-2 2xl:px-3 py-2 rounded-lg text-sm 2xl:text-base font-medium transition-all"
+                className="px-1.5 xl:px-2 2xl:px-3 py-2 rounded-lg text-sm 2xl:text-base font-medium whitespace-nowrap transition-all"
                 style={getNavLinkStyle("/blog")}
                 onMouseEnter={(e) =>
                   (e.currentTarget.style.backgroundColor = isActive("/blog")
@@ -730,7 +736,7 @@ export default function Navbar() {
               </Link>
               <Link
                 href="/about"
-                className="px-2 2xl:px-3 py-2 rounded-lg text-sm 2xl:text-base font-medium transition-all"
+                className="px-1.5 xl:px-2 2xl:px-3 py-2 rounded-lg text-sm 2xl:text-base font-medium whitespace-nowrap transition-all"
                 style={getNavLinkStyle("/about")}
                 onMouseEnter={(e) =>
                   (e.currentTarget.style.backgroundColor = isActive("/about")
@@ -747,7 +753,7 @@ export default function Navbar() {
               </Link>
               <Link
                 href="/careers"
-                className="px-2 2xl:px-3 py-2 rounded-lg text-sm 2xl:text-base font-medium transition-all"
+                className="px-1.5 xl:px-2 2xl:px-3 py-2 rounded-lg text-sm 2xl:text-base font-medium whitespace-nowrap transition-all"
                 style={getNavLinkStyle("/careers")}
                 onMouseEnter={(e) =>
                   (e.currentTarget.style.backgroundColor = isActive("/careers")
@@ -764,7 +770,7 @@ export default function Navbar() {
               </Link>
               <Link
                 href="/contact"
-                className="px-2 2xl:px-3 py-2 rounded-lg text-sm 2xl:text-base font-medium transition-all"
+                className="px-1.5 xl:px-2 2xl:px-3 py-2 rounded-lg text-sm 2xl:text-base font-medium whitespace-nowrap transition-all"
                 style={getNavLinkStyle("/contact")}
                 onMouseEnter={(e) =>
                   (e.currentTarget.style.backgroundColor = isActive("/contact")
@@ -886,7 +892,7 @@ export default function Navbar() {
 
             <Link
               href="/contact"
-              className="ml-1 2xl:ml-2 bg-gradient-to-r from-[#008ac1] to-[#00b5ca] hover:from-[#008ac1] hover:to-[#008ac1] text-white px-4 2xl:px-5 py-2 2xl:py-2.5 rounded-full text-sm 2xl:text-base font-medium transition-all shadow-lg shadow-[#008ac1]/30 hover:shadow-xl hover:shadow-[#008ac1]/40 hover:scale-105"
+              className="ml-1 2xl:ml-2 bg-gradient-to-r from-[#008ac1] to-[#00b5ca] hover:from-[#008ac1] hover:to-[#008ac1] text-white px-3 xl:px-4 2xl:px-5 py-2 2xl:py-2.5 rounded-full text-sm 2xl:text-base font-medium whitespace-nowrap transition-all shadow-lg shadow-[#008ac1]/30 hover:shadow-xl hover:shadow-[#008ac1]/40 hover:scale-105"
             >
               Let’s Talk
             </Link>

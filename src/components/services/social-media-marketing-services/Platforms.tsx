@@ -1,34 +1,34 @@
 "use client";
 
 import {
-    Instagram,
-    Facebook,
-    Linkedin,
-    Youtube,
     Pin,
-    TrendingUp,
     ArrowRight,
-    Zap,
     Share2,
 } from "lucide-react";
-import { TwitterX, Pinterest } from "../../Icons";
+import { TwitterX, Pinterest, FacebookLogo, InstagramLogo, LinkedInLogo, YouTubeLogo } from "../../Icons";
 import Link from "next/link";
+import type { CSSProperties } from "react";
 
 export default function Platforms() {
     const platforms = [
         {
             name: "Facebook",
             description: "Leveraging the platform's robust advertising tools and community groups for targeted lead generation and building a loyal customer base via expert Facebook and Instagram advertising services.",
-            gradient: "linear-gradient(135deg, #1877F2, #0A66C2)",
-            icon: Facebook,
-            accentColor: "#1877F2",
+            // Logos (user, 30 Nov 2026): the real filled marks from Icons.tsx,
+            // and Facebook's current blue #0866FF (2023 rebrand; #1877F2 was
+            // the old one).
+            gradient: "linear-gradient(135deg, #0866FF, #0654D6)",
+            icon: FacebookLogo,
+            accentColor: "#0866FF",
             link: "/services/social-media-marketing-services/facebook-marketing-services",
         },
         {
             name: "Instagram Marketing",
             description: "Visually-driven strategies focused on high-quality content, Reels, Stories, and effective use of shopping features to drive engagement and sales for ecommerce social media management agency clients.",
-            gradient: "linear-gradient(135deg, #E1306C, #C13584)",
-            icon: Instagram,
+            // Instagram's own icon colours: yellow at the bottom-left through
+            // orange and pink to purple-blue at the top-right.
+            gradient: "radial-gradient(circle at 30% 107%, #fdf497 0%, #fdf497 5%, #fd5949 45%, #d6249f 60%, #285AEB 90%)",
+            icon: InstagramLogo,
             accentColor: "#E1306C",
             link: "/services/social-media-marketing-services/instagram-marketing-services",
         },
@@ -37,7 +37,7 @@ export default function Platforms() {
             name: "LinkedIn",
             description: "Professional LinkedIn marketing services for B2B, thought leadership content, and targeted outreach to key decision-makers and industry professionals.",
             gradient: "linear-gradient(135deg, #0A66C2, #0A63BC)",
-            icon: Linkedin,
+            icon: LinkedInLogo,
             accentColor: "#0A66C2",
             link: "/services/social-media-marketing-services/linkedin-marketing-services",
         },
@@ -45,15 +45,19 @@ export default function Platforms() {
             name: "YouTube",
             description: "Developing high-value video content, optimizing for search, and utilizing YouTube Ads to capture attention and educate potential customers.",
             link: "/services/social-media-marketing-services/video-marketing-agency",
-            gradient: "linear-gradient(135deg, #FF0000, #282828)",
-            icon: Youtube,
+            // All red, like the other tiles (user, 30 Nov 2026: the fade to
+            // #282828 showed as a black patch in the bottom-right corner).
+            gradient: "linear-gradient(135deg, #FF0000, #CC0000)",
+            icon: YouTubeLogo,
             accentColor: "#FF0000",
         },
         {
             name: "Twitter Ads Management",
             description: "Real-time engagement, trend-jacking, and building a strong, authoritative brand voice through concise and impactful messaging.",
             link: "/services/social-media-marketing-services/twitter-ads-management",
-            gradient: "linear-gradient(135deg, #000000, #333333)",
+            // Solid black, X's own brand colour (user, 30 Nov 2026: the fade
+            // to #333333 was a lighter bottom-right corner, like YouTube's).
+            gradient: "#000000",
             icon: TwitterX,
             accentColor: "#000000",
         },
@@ -118,107 +122,57 @@ export default function Platforms() {
                     </p>
                 </div>
 
-                {/* Platforms Grid */}
-                <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8 max-w-7xl mx-auto">
+                {/* Platforms Grid: the full section width, not capped at 1280px
+                    (user, 27 Nov 2026: wider cards). */}
+                <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
                     {platforms.map((platform, idx) => {
                         const Icon = platform.icon;
+                        // Hover / keyboard focus: the border turns the platform's
+                        // own icon colour and doubles to 2px (an inset 1px ring on
+                        // top of the 1px border, so nothing inside shifts). No glow.
+                        // X's icon is black, which vanishes on the dark page, so it
+                        // uses the text colour instead.
+                        const isBlack = platform.accentColor === "#000000";
+                        const hoverColor = isBlack ? "var(--foreground)" : platform.accentColor;
                         return (
                             <Link
                                 href={platform.link || "#"}
                                 key={idx}
-                                className="group rounded-2xl p-6 md:p-8 border transition-all duration-500 hover:shadow-2xl overflow-hidden relative cursor-pointer block"
+                                className="rounded-2xl p-6 md:p-8 border overflow-hidden relative cursor-pointer block border-[var(--border-color)] transition-[border-color,box-shadow] duration-300 ease-out motion-reduce:transition-none hover:border-[var(--platform-color)] hover:shadow-[inset_0_0_0_1px_var(--platform-color)] focus-visible:outline-none focus-visible:border-[var(--platform-color)] focus-visible:shadow-[inset_0_0_0_1px_var(--platform-color)]"
                                 style={{
+                                    "--platform-color": hoverColor,
                                     backgroundColor: "var(--card-bg)",
-                                    borderColor: "var(--border-color)",
                                     animation: `slideIn 0.6s ease-out ${idx * 0.1}s both`
-                                }}
+                                } as CSSProperties}
                             >
-                                {/* Animated Background Gradient - Diagonal sweep */}
-                                <div
-                                    className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-all duration-700"
-                                    style={{
-                                        background: platform.gradient,
-                                        clipPath: "circle(0% at 0% 0%)",
-                                        transition: "clip-path 0.7s ease-out, opacity 0.7s ease-out"
-                                    }}
-                                    onMouseEnter={(e) => {
-                                        e.currentTarget.style.clipPath = "circle(150% at 0% 0%)";
-                                    }}
-                                    onMouseLeave={(e) => {
-                                        e.currentTarget.style.clipPath = "circle(0% at 0% 0%)";
-                                    }}
-                                />
-
-                                {/* Static subtle gradient background */}
-                                <div
-                                    className="absolute inset-0 opacity-5"
-                                    style={{
-                                        background: platform.gradient,
-                                    }}
-                                />
-
                                 {/* Content */}
                                 <div className="relative z-10">
-                                    {/* Icon container with multiple animation layers */}
                                     <div className="relative mb-6 w-fit">
-                                        {/* Outer rotating ring */}
+                                        {/* Icon background (no glow). The black X tile
+                                            gets a 1px inner edge in the text colour at
+                                            20%: a faint light edge in dark mode so it
+                                            doesn't sink into the dark card, and
+                                            invisible (dark on black) in light mode. */}
                                         <div
-                                            className="absolute inset-0 -m-2 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-500"
-                                            style={{
-                                                border: `2px solid ${platform.accentColor}`,
-                                                animation: "spin 3s linear infinite"
-                                            }}
-                                        />
-
-                                        {/* Icon background */}
-                                        <div
-                                            className="w-16 h-16 rounded-2xl flex items-center justify-center relative overflow-hidden group-hover:scale-110 transition-all duration-500"
+                                            className="w-16 h-16 rounded-2xl flex items-center justify-center relative overflow-hidden"
                                             style={{
                                                 background: platform.gradient,
-                                                boxShadow: `0 8px 24px ${platform.accentColor}40`
+                                                boxShadow: isBlack ? "inset 0 0 0 1px color-mix(in srgb, var(--foreground) 20%, transparent)" : undefined,
                                             }}
                                         >
-                                            {/* Shimmer effect */}
-                                            <div
-                                                className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-500"
-                                                style={{
-                                                    background: "linear-gradient(45deg, transparent 30%, rgba(255,255,255,0.3) 50%, transparent 70%)",
-                                                    backgroundSize: "200% 200%",
-                                                    animation: "shimmer 2s infinite"
-                                                }}
-                                            />
-
-                                            <Icon className="w-8 h-8 text-white relative z-10 group-hover:scale-110 group-hover:rotate-6 transition-all duration-500" />
-                                        </div>
-
-                                        {/* Trending indicator */}
-                                        <div
-                                            className="absolute -top-1 -right-1 w-6 h-6 rounded-full flex items-center justify-center opacity-0 group-hover:opacity-100 scale-0 group-hover:scale-100 transition-all duration-500 delay-200"
-                                            style={{
-                                                background: "white",
-                                                boxShadow: "0 2px 8px rgba(0,0,0,0.1)"
-                                            }}
-                                        >
-                                            <TrendingUp
-                                                className="w-4 h-4"
-                                                style={{ color: platform.accentColor }}
-                                            />
+                                            <Icon className="w-8 h-8 text-white relative z-10" />
                                         </div>
                                     </div>
 
                                     <h3
-                                        className="text-xl font-bold mb-4 group-hover:text-white transition-colors duration-500 flex items-center gap-2"
+                                        className="text-xl font-bold mb-4 flex items-center gap-2"
                                         style={{ color: "var(--foreground)" }}
                                     >
                                         {platform.name}
-                                        <Zap
-                                            className="w-4 h-4 opacity-0 group-hover:opacity-100 -translate-x-2 group-hover:translate-x-0 transition-all duration-500"
-                                            style={{ color: "white" }}
-                                        />
                                     </h3>
 
                                     <p
-                                        className="mb-6 leading-relaxed group-hover:text-white/95 transition-colors duration-500"
+                                        className="mb-6 leading-relaxed"
                                         style={{ color: "var(--secondary-text)", lineHeight: "1.7" }}
                                     >
                                         {platform.description}
@@ -230,23 +184,6 @@ export default function Platforms() {
                                         <ArrowRight className="w-4 h-4 group-hover:translate-x-2 transition-transform duration-300" />
                                     </div> */}
                                 </div>
-
-
-                                {/* Bottom accent bar */}
-                                <div
-                                    className="absolute bottom-0 left-0 right-0 h-1 opacity-0 group-hover:opacity-100 transition-all duration-500"
-                                    style={{
-                                        background: platform.gradient,
-                                        transform: "scaleX(0)",
-                                        transformOrigin: "left"
-                                    }}
-                                    onMouseEnter={(e) => {
-                                        e.currentTarget.style.transform = "scaleX(1)";
-                                    }}
-                                    onMouseLeave={(e) => {
-                                        e.currentTarget.style.transform = "scaleX(0)";
-                                    }}
-                                />
                             </Link>
                         );
                     })}
@@ -262,25 +199,6 @@ export default function Platforms() {
                     to {
                         opacity: 1;
                         transform: translateY(0) scale(1);
-                    }
-                }
-
-
-                @keyframes spin {
-                    from {
-                        transform: rotate(0deg);
-                    }
-                    to {
-                        transform: rotate(360deg);
-                    }
-                }
-
-                @keyframes shimmer {
-                    0% {
-                        background-position: -200% 0;
-                    }
-                    100% {
-                        background-position: 200% 0;
                     }
                 }
             `}</style>
