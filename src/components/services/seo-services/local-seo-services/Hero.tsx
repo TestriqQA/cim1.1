@@ -1,6 +1,6 @@
 "use client";
 
-import { ArrowRight, ChevronRight, MapPin, Star, Building, Users } from "lucide-react";
+import { ArrowRight, ChevronRight, MapPin, Star, Users, Map, Navigation, Store, ThumbsUp, House } from "lucide-react";
 import Link from "next/link";
 import Image from "next/image";
 
@@ -10,7 +10,7 @@ export default function Hero() {
 
     return (
         <section
-            className="relative min-h-screen pt-14 pb-16 transition-colors duration-300 overflow-hidden"
+            className="relative pt-14 pb-16 transition-colors duration-300 overflow-hidden"
             style={{ backgroundColor: "var(--background)" }}
         >
             {/* Background */}
@@ -114,7 +114,8 @@ export default function Hero() {
                         </p>
 
                         {/* Feature Pills */}
-                        <div className="flex flex-wrap justify-center lg:justify-start gap-3 animate-slideUp delay-200">
+                        {/* Phones: 2 x 2 equal pills; flex row from 640 (Technical SEO set, 30 Nov 2026). */}
+                        <div className="grid grid-cols-2 auto-rows-fr gap-2 sm:flex sm:flex-wrap sm:justify-center lg:justify-start sm:gap-3 animate-slideUp delay-200">
                             {[
                                 "Google Business Profile",
                                 <Link href="/services/seo-services/technical-seo-services" className="hover:text-[var(--accent-amber-text)] transition-colors">Map Pack Rankings</Link>,
@@ -123,14 +124,14 @@ export default function Hero() {
                             ].map((feature, idx) => (
                                 <div
                                     key={idx}
-                                    className="flex items-center gap-2 px-3 py-1.5 rounded-md border backdrop-blur-sm"
+                                    className="flex items-center justify-center gap-2 px-2.5 sm:px-3 py-1.5 rounded-md border backdrop-blur-sm"
                                     style={{
                                         backgroundColor: "var(--card-bg)",
                                         borderColor: `${localAmber}30`
                                     }}
                                 >
-                                    <div className="w-1.5 h-1.5 rounded-full" style={{ backgroundColor: localAmber }} />
-                                    <span className="text-sm font-medium" style={{ color: "var(--foreground)" }}>{feature}</span>
+                                    <div className="w-1.5 h-1.5 rounded-full flex-shrink-0" style={{ backgroundColor: localAmber }} />
+                                    <span className="text-xs sm:text-sm font-medium" style={{ color: "var(--foreground)" }}>{feature}</span>
                                 </div>
                             ))}
                         </div>
@@ -139,7 +140,7 @@ export default function Hero() {
                         <div className="flex flex-wrap items-center justify-center lg:justify-start gap-4 animate-slideUp delay-300">
                             <Link
                                 href="/contact"
-                                className="inline-flex items-center justify-center px-8 py-4 rounded-full font-semibold text-white transition-all transform hover:scale-105 hover:shadow-lg"
+                                className="w-full sm:w-auto inline-flex items-center justify-center px-6 sm:px-8 py-3 sm:py-4 rounded-full font-semibold text-white transition-all transform hover:scale-105 hover:shadow-lg"
                                 style={{ backgroundColor: "#b45309" }}
                             >
                                 Get Your Free Local SEO Audit
@@ -148,7 +149,7 @@ export default function Hero() {
 
                             <Link
                                 href="#process"
-                                className="inline-flex items-center justify-center px-8 py-4 rounded-full font-semibold border transition-all hover:bg-accent"
+                                className="w-full sm:w-auto inline-flex items-center justify-center px-6 sm:px-8 py-3 sm:py-4 rounded-full font-semibold border transition-all hover:bg-accent"
                                 style={{
                                     borderColor: "var(--border-color)",
                                     color: "var(--foreground)"
@@ -158,34 +159,8 @@ export default function Hero() {
                             </Link>
                         </div>
 
-                        {/* Stats */}
-                        <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-4 pt-6 border-t animate-slideUp delay-400" style={{ borderColor: "var(--border-color)" }}>
-                            <div className="text-center lg:text-left">
-                                <p className="text-2xl md:text-3xl font-bold" style={{ color: "var(--accent-amber-text)" }}>Top</p>
-                                <p className="text-xs md:text-sm" style={{ color: "var(--secondary-text)" }}>Map Pack Spot</p>
-                                <p className="text-xs mt-1" style={{ color: "var(--secondary-text)" }}>Most in top 3</p>
-                            </div>
-                            <div className="text-center lg:text-left">
-                                <p className="text-2xl md:text-3xl font-bold" style={{ color: "var(--accent-amber-text)" }}>More</p>
-                                <p className="text-xs md:text-sm" style={{ color: "var(--secondary-text)" }}>Local Calls</p>
-                                <p className="text-xs mt-1" style={{ color: "var(--secondary-text)" }}>Avg increase</p>
-                            </div>
-                            <div className="text-center lg:text-left">
-                                <p className="text-2xl md:text-3xl font-bold" style={{ color: "var(--accent-amber-text)" }}>Growing</p>
-                                <p className="text-xs md:text-sm" style={{ color: "var(--secondary-text)" }}>Businesses</p>
-                                <p className="text-xs mt-1" style={{ color: "var(--secondary-text)" }}>Many industries</p>
-                            </div>
-                            <div className="text-center lg:text-left">
-                                <p className="text-2xl md:text-3xl font-bold" style={{ color: "var(--accent-amber-text)" }}>Strong</p>
-                                <p className="text-xs md:text-sm" style={{ color: "var(--secondary-text)" }}>Review Growth</p>
-                                <p className="text-xs mt-1" style={{ color: "var(--secondary-text)" }}>5-star increase</p>
-                            </div>
-                            <div className="text-center lg:text-left col-span-2 sm:col-span-1">
-                                <p className="text-2xl md:text-3xl font-bold" style={{ color: "var(--accent-amber-text)" }}>High</p>
-                                <p className="text-xs md:text-sm" style={{ color: "var(--secondary-text)" }}>Retention</p>
-                                <p className="text-xs mt-1" style={{ color: "var(--secondary-text)" }}>Community-focused</p>
-                            </div>
-                        </div>
+                        {/* The five vague stats (Top / More / Growing / Strong / High) were
+                            removed (user, 30 Nov 2026); none had a real number. */}
                     </div>
 
                     {/* Right Visual */}
@@ -197,7 +172,6 @@ export default function Hero() {
                                 style={{
                                     borderColor: `${localAmber}30`,
                                     backgroundColor: "var(--card-bg)",
-                                    boxShadow: `0 0 50px ${localAmber}10`
                                 }}
                             >
                                 {/* Hero Image */}
@@ -211,15 +185,8 @@ export default function Hero() {
                                     />
                                 </div>
 
-                                {/* Decorative circles */}
-                                <div
-                                    className="absolute w-72 h-72 rounded-full border opacity-20 border-dashed animate-[spin_20s_linear_infinite]"
-                                    style={{ borderColor: localAmber }}
-                                />
-                                <div
-                                    className="absolute w-96 h-96 rounded-full border opacity-10"
-                                    style={{ borderColor: localAmber }}
-                                />
+                                {/* Glow and the two decorative rings behind the image removed
+                                    (Technical SEO set, 30 Nov 2026). */}
                             </div>
 
                             {/* Floating Info Card - Bottom Left */}
@@ -261,7 +228,7 @@ export default function Hero() {
                                         className="w-12 h-12 rounded-xl flex items-center justify-center"
                                         style={{ backgroundColor: `${localAmber}15` }}
                                     >
-                                        <Building className="w-6 h-6" style={{ color: localAmber }} />
+                                        <Users className="w-6 h-6" style={{ color: localAmber }} />
                                     </div>
                                     <div>
                                         <p className="font-semibold" style={{ color: "var(--foreground)" }}>
@@ -286,18 +253,33 @@ export default function Hero() {
                             <p className="text-sm font-semibold mb-3" style={{ color: "var(--foreground)" }}>
                                 Platforms We Optimize
                             </p>
-                            <div className="flex flex-wrap gap-2">
-                                {["Google Maps", "Apple Maps", "Bing Places", "Yelp", "Facebook", "Nextdoor"].map((format, idx) => (
+                            {/* Equal icon tiles (Technical SEO set, 30 Nov 2026): 3 per row up
+                                to 1535px, all 6 in one row from 1536. Icons by what each
+                                platform is (rechecked, user, 30 Nov 2026): Google Maps = Map (MapPinned
+                                read as a person at 16px; MapPin is the hero pill's icon), Apple Maps = Navigation (the arrow in its app
+                                icon), Bing Places = Store (a business listing, like Google
+                                Business Profile on Our Service), Yelp = Star (reviews),
+                                Facebook = ThumbsUp (like), Nextdoor = House (its house logo). */}
+                            <div className="grid grid-cols-3 2xl:grid-cols-6 gap-1.5 xl:gap-2">
+                                {[
+                                    { label: "Google Maps", icon: Map },
+                                    { label: "Apple Maps", icon: Navigation },
+                                    { label: "Bing Places", icon: Store },
+                                    { label: "Yelp", icon: Star },
+                                    { label: "Facebook", icon: ThumbsUp },
+                                    { label: "Nextdoor", icon: House },
+                                ].map(({ label, icon: Icon }) => (
                                     <span
-                                        key={idx}
-                                        className="px-3 py-1.5 rounded-full text-xs font-medium border"
+                                        key={label}
+                                        className="flex flex-col items-center justify-center gap-1.5 px-1 py-2.5 rounded-xl text-[11px] xl:text-xs font-medium leading-tight text-center border"
                                         style={{
                                             borderColor: `${localAmber}30`,
                                             backgroundColor: "var(--background)",
                                             color: "var(--secondary-text)"
                                         }}
                                     >
-                                        {format}
+                                        <Icon aria-hidden="true" className="w-4 h-4 flex-shrink-0" style={{ color: localAmber }} />
+                                        {label}
                                     </span>
                                 ))}
                             </div>

@@ -2,12 +2,13 @@
 
 import { useState } from "react";
 import {
-    MapPin,
-    MessageSquare,
-    Link as LinkIcon,
+    Store,
+    Contact,
+    Star,
     Layout,
-    Navigation,
+    Map,
     Smartphone,
+    LayoutGrid,
 } from "lucide-react";
 import Link from "next/link";
 
@@ -18,20 +19,24 @@ export default function ServiceOverview() {
     const localAmber = "#F59E0B";
 
     const services = [
+        // Icons by meaning (Technical SEO set, 30 Nov 2026): Google Business
+        // Profile = Store (the business listing; MapPin is the hero pill's icon),
+        // citations / NAP = Contact (name, address, phone card), reviews = Star
+        // (as on the hero's 5-Star card), Map Pack = Map, mobile = Smartphone.
         {
-            icon: MapPin,
+            icon: Store,
             title: <Link href="/services/seo-services" className="hover:underline">Google Business Profile Management</Link>,
             description: "Complete GBP setup, verification & ongoing optimization - We claim and optimize every field in your Google Business Profile (formerly GMB), including Q&As, posts, booking buttons, and product catalogs.",
             color: localAmber,
         },
         {
-            icon: LinkIcon,
+            icon: Contact,
             title: <span><Link href="/services/seo-services/link-building" className="hover:underline">Local Citations</Link> & <Link href="/services/seo-services/technical-seo-services" className="hover:underline">NAP Consistency</Link></span>,
             description: "Building authoritative citations across 50+ high-DA directories - Inconsistent NAP data is the #1 reason local businesses fail to rank. We manually audit and correct your business listings.",
             color: "#3B82F6",
         },
         {
-            icon: MessageSquare,
+            icon: Star,
             title: <Link href="/services/performance-marketing" className="hover:underline">Review Management & Reputation SEO</Link>,
             description: "Generate 5-star reviews & professionally respond to all feedback - Reviews account for 15.4% of Google's local ranking algorithm. We implement automated SMS/email review request workflows.",
             color: "#10B981",
@@ -43,7 +48,7 @@ export default function ServiceOverview() {
             color: "#8B5CF6",
         },
         {
-            icon: Navigation,
+            icon: Map,
             title: <Link href="/services/seo-services" className="hover:underline">Google Map Pack Optimization</Link>,
             description: "Proprietary tactics to secure the Local 3-Pack - The Map Pack appears above organic results for 93% of local searches. We optimize for Google's proximity, relevance, and prominence signals.",
             color: "#EC4899",
@@ -58,7 +63,7 @@ export default function ServiceOverview() {
 
     return (
         <section
-            className="py-24 relative overflow-hidden transition-colors duration-300 border-t"
+            className="py-16 md:py-20 relative overflow-hidden transition-colors duration-300 border-t"
             style={{
                 backgroundColor: "var(--background)",
                 borderColor: "#555555"
@@ -68,21 +73,23 @@ export default function ServiceOverview() {
 
             <div className="mx-auto px-6 md:px-12 xl:px-20 relative z-10">
                 {/* Header */}
-                <div className="text-center mb-16">
-                    <div className="inline-block mb-4">
-                        <span
-                            className="px-4 py-2 rounded-full text-sm font-semibold tracking-wide uppercase border"
-                            style={{
-                                backgroundColor: "var(--card-bg)",
-                                borderColor: `${localAmber}30`,
-                                color: "var(--accent-amber-text)",
-                            }}
-                        >
-                            Our Services
+                <div className="text-center mb-10 md:mb-12">
+                    {/* Section pill (Technical SEO set, 30 Nov 2026): sentence case
+                        with the standard Our Service icon; card-bg background kept. */}
+                    <div
+                        className="inline-flex items-center gap-2 px-4 py-2 rounded-full mb-6 border"
+                        style={{
+                            backgroundColor: "var(--card-bg)",
+                            borderColor: `${localAmber}30`,
+                        }}
+                    >
+                        <LayoutGrid className="w-4 h-4" style={{ color: "var(--accent-amber-text)" }} />
+                        <span className="text-sm font-semibold" style={{ color: "var(--accent-amber-text)" }}>
+                            Our Service
                         </span>
                     </div>
                     <h2
-                        className="text-4xl md:text-5xl font-bold mb-6 leading-tight"
+                        className="text-3xl md:text-5xl font-bold mb-6 leading-tight"
                         style={{ color: "var(--foreground)" }}
                     >
                         Local SEO <span style={{ color: "var(--accent-amber-text)" }}>Solutions</span>
@@ -96,7 +103,9 @@ export default function ServiceOverview() {
                 </div>
 
                 {/* Services Grid */}
-                <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                {/* md:auto-rows-fr: one card size wherever cards sit side by side;
+                    phone cards fit their text (Technical SEO set, 30 Nov 2026). */}
+                <div className="grid md:auto-rows-fr md:grid-cols-2 lg:grid-cols-3 gap-6">
                     {services.map((service, idx) => {
                         const Icon = service.icon;
                         const isHovered = hoveredCard === idx;
@@ -108,9 +117,12 @@ export default function ServiceOverview() {
                                 onMouseEnter={() => setHoveredCard(idx)}
                                 onMouseLeave={() => setHoveredCard(null)}
                             >
+                                {/* Hover (Technical SEO set, 30 Nov 2026): the gradient fade,
+                                    the tile turning round and its coloured shadow are removed.
+                                    The border and tile take the card colour; the lift stays. */}
                                 <div
                                     className={`
-                                        relative p-8 rounded-3xl border transition-all duration-500 overflow-hidden h-full
+                                        relative p-6 md:p-8 rounded-3xl border transition-all duration-500 overflow-hidden h-full
                                         ${isHovered ? "-translate-y-2" : ""}
                                     `}
                                     style={{
@@ -118,28 +130,16 @@ export default function ServiceOverview() {
                                         backgroundColor: "var(--card-bg)"
                                     }}
                                 >
-                                    {/* Hover Gradient BG */}
-                                    <div
-                                        className={`absolute inset-0 opacity-0 transition-opacity duration-500 pointer-events-none ${isHovered ? "opacity-10" : ""}`}
-                                        style={{
-                                            background: `linear-gradient(135deg, ${service.color}, transparent)`,
-                                        }}
-                                    />
-
                                     {/* Icon container */}
                                     <div className="relative mb-6">
                                         <div
-                                            className={`
-                                                w-16 h-16 rounded-2xl flex items-center justify-center transition-all duration-500
-                                                ${isHovered ? "rounded-full" : ""}
-                                            `}
+                                            className="w-16 h-16 rounded-2xl flex items-center justify-center transition-colors duration-500"
                                             style={{
                                                 backgroundColor: isHovered ? service.color : "var(--background)",
-                                                boxShadow: isHovered ? `0 10px 30px ${service.color}30` : "none"
                                             }}
                                         >
                                             <Icon
-                                                className="w-8 h-8 transition-all duration-500"
+                                                className="w-8 h-8 transition-colors duration-500"
                                                 style={{
                                                     color: isHovered ? "white" : "var(--foreground)",
                                                 }}

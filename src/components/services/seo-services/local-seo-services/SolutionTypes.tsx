@@ -7,8 +7,10 @@ import {
     Scale,
     Hammer,
     ShoppingBag,
-    Home,
-    Building2,
+    House,
+    Smile,
+    Car,
+    Umbrella,
     Factory,
 } from "lucide-react";
 import Link from "next/link";
@@ -75,39 +77,45 @@ export default function SolutionTypes() {
             id: "realestate",
             title: <Link href="/services/web-design-development/real-estate-platforms" className="hover:text-[var(--accent-green-text)] transition-colors">Real Estate</Link>,
             description: "Become the go-to expert in your market - Hyperlocal content targeting neighborhood names, MLS integration for property listings. Realtors gain more buyer/seller inquiries.",
-            icon: Home,
+            // House = real estate (site standard).
+            icon: House,
             color: "#059669",
         },
         {
             id: "dental",
             title: <Link href="/services/web-design-development/healthcare-portals" className="hover:text-[var(--accent-cyan-text)] transition-colors">Dental Practices</Link>,
             description: "Top rankings for 'dentist near me' - We optimize appointment booking systems, dental procedure schema, insurance information. Practices achieve more new patient appointments.",
-            icon: Stethoscope,
+            // Smile = dentistry (was a second Stethoscope, same as Medical).
+            icon: Smile,
             color: "#06B6D4",
         },
         {
             id: "automotive",
             title: "Automotive",
             description: "Rank for 'car dealerships near me' - Inventory feed optimization (auto schema markup), service department promotion. Dealerships report more test drive bookings.",
-            icon: Building2,
+            // Car = automotive and Umbrella = insurance (both used Building2).
+            icon: Car,
             color: "#8B5CF6",
         },
         {
             id: "insurance",
             title: <Link href="/services/web-design-development/fintech-solutions" className="hover:text-[var(--accent-orange-text)] transition-colors">Insurance</Link>,
             description: "Top 3 for 'insurance agent near me' - We create location-based landing pages for each insurance type, optimize agent bios with local expertise.",
-            icon: Building2,
+            icon: Umbrella,
             color: "#F97316",
         },
     ];
 
     return (
         <section
-            className="py-24 relative overflow-hidden border-t"
+            className="py-16 md:py-20 relative overflow-hidden border-t"
             style={{ backgroundColor: "var(--background)", borderColor: "#555555" }}
         >
             <div className="mx-auto px-6 md:px-12 xl:px-20 relative z-10">
-                <div className="grid lg:grid-cols-2 gap-16 items-center mb-16">
+                {/* Centred header (user, 30 Nov 2026): the right-hand decorative
+                    gradient line is removed and the pill, heading and intro sit in
+                    the centre, like the page's other section headers. */}
+                <div className="text-center mb-10 md:mb-12">
                     <div>
                         {/* Badge */}
                         <div
@@ -123,20 +131,22 @@ export default function SolutionTypes() {
                             </span>
                         </div>
 
-                        <h2 className="text-4xl md:text-5xl font-bold mb-6" style={{ color: "var(--foreground)" }}>
+                        <h2 className="text-3xl md:text-5xl font-bold mb-6" style={{ color: "var(--foreground)" }}>
                             Industries We <span style={{ color: "var(--accent-amber-text)" }}>Grow</span>
                         </h2>
-                        <p className="text-lg text-[var(--secondary-text)] mb-8">
-                            Hyperlocal strategies tailored to your customer's buying journey. We've delivered top 3 rankings for diverse sectors.
+                        <p className="text-lg max-w-2xl mx-auto text-[var(--secondary-text)]">
+                            Hyperlocal strategies tailored to your customer&apos;s buying journey. We&apos;ve delivered top 3 rankings for diverse sectors.
                         </p>
-                    </div>
-                    <div className="hidden lg:block">
-                        {/* Decorative line or element could go here */}
-                        <div className="h-px w-full bg-gradient-to-r from-transparent via-gray-700 to-transparent"></div>
                     </div>
                 </div>
 
-                <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                {/* Equal cards side by side; phone cards fit their
+                    text (Technical SEO set, 30 Nov 2026). With 9 cards the last one
+                    spans both columns at 768-1023px instead of sitting alone. At
+                    768-1023 each row sizes to its own cards (the two in a row still
+                    match): all-rows-equal stretched that full-width card to 350px
+                    with 105px empty. All rows are equal from 1024. */}
+                <div className="grid lg:auto-rows-fr md:grid-cols-2 lg:grid-cols-3 gap-6">
                     {solutions.map((solution, idx) => {
                         const Icon = solution.icon;
                         const isActive = activeIdx === idx;
@@ -144,22 +154,24 @@ export default function SolutionTypes() {
                         return (
                             <div
                                 key={solution.id}
-                                className="group relative cursor-pointer"
+                                className={`group relative cursor-pointer ${idx === solutions.length - 1 ? "md:col-span-2 lg:col-span-1" : ""}`}
                                 onMouseEnter={() => setActiveIdx(idx)}
                                 onMouseLeave={() => setActiveIdx(null)}
                             >
                                 <div
                                     className={`
-                                        h-full p-8 rounded-3xl border transition-all duration-300
+                                        h-full p-6 md:p-8 rounded-3xl border transition-all duration-300
                                         ${isActive ? "scale-[1.02]" : ""}
                                     `}
                                     style={{
                                         borderColor: isActive ? solution.color : "var(--border-color)",
                                         backgroundColor: "var(--card-bg)",
-                                        boxShadow: isActive ? `0 10px 40px -10px ${solution.color}20` : "none"
                                     }}
                                 >
-                                    <div className="flex items-start justify-between mb-8">
+                                    {/* The "Local" tag beside the icon and the coloured bar that
+                                        slid in at the card's bottom on hover were removed (user,
+                                        30 Nov 2026). */}
+                                    <div className="mb-6">
                                         <div
                                             className="w-14 h-14 rounded-full flex items-center justify-center transition-colors duration-300"
                                             style={{
@@ -167,16 +179,7 @@ export default function SolutionTypes() {
                                                 color: isActive ? "white" : solution.color
                                             }}
                                         >
-                                            <Icon className="w-7 h-7" />
-                                        </div>
-                                        <div
-                                            className="px-3 py-1 rounded-full text-xs font-medium border transition-colors duration-300"
-                                            style={{
-                                                borderColor: isActive ? solution.color : "var(--border-color)",
-                                                color: isActive ? textAccent(solution.color) : "var(--secondary-text)"
-                                            }}
-                                        >
-                                            Local
+                                            <Icon className="w-7 h-7" aria-hidden="true" />
                                         </div>
                                     </div>
 
@@ -189,16 +192,6 @@ export default function SolutionTypes() {
                                     <p className="leading-relaxed" style={{ color: "var(--secondary-text)" }}>
                                         {solution.description}
                                     </p>
-
-                                    {/* Bottom indicator */}
-                                    <div
-                                        className="absolute bottom-0 left-8 right-8 h-1 rounded-t-full transition-all duration-300"
-                                        style={{
-                                            backgroundColor: solution.color,
-                                            opacity: isActive ? 1 : 0,
-                                            transform: isActive ? "translateY(0)" : "translateY(4px)"
-                                        }}
-                                    />
                                 </div>
                             </div>
                         );
