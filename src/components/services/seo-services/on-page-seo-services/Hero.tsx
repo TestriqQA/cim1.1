@@ -1,6 +1,6 @@
 "use client";
 
-import { ArrowRight, ChevronRight, FileText, Search, Code, CheckCircle } from "lucide-react";
+import { ArrowRight, ChevronRight, FileText, Search, Braces, Gauge, Type, Heading, Route, ImageIcon, Link2 } from "lucide-react";
 import Link from "next/link";
 import Image from "next/image";
 
@@ -10,7 +10,7 @@ export default function Hero() {
 
     return (
         <section
-            className="relative min-h-screen pt-14 pb-16 transition-colors duration-300 overflow-hidden"
+            className="relative pt-14 pb-16 transition-colors duration-300 overflow-hidden"
             style={{ backgroundColor: "var(--background)" }}
         >
             {/* Background */}
@@ -40,10 +40,6 @@ export default function Hero() {
                     0%, 100% { transform: translateY(0); }
                     50% { transform: translateY(-10px); }
                 }
-                @keyframes pulse-glow {
-                    0%, 100% { box-shadow: 0 0 20px rgba(34, 197, 94, 0.1); }
-                    50% { box-shadow: 0 0 40px rgba(34, 197, 94, 0.2); }
-                }
                 .animate-slideUp {
                     animation: slideUp 0.6s ease-out forwards;
                 }
@@ -52,9 +48,6 @@ export default function Hero() {
                 }
                 .animate-float-gentle {
                     animation: float-gentle 4s ease-in-out infinite;
-                }
-                .animate-pulse-glow {
-                    animation: pulse-glow 3s ease-in-out infinite;
                 }
                 .delay-100 { animation-delay: 0.1s; }
                 .delay-200 { animation-delay: 0.2s; }
@@ -124,7 +117,7 @@ export default function Hero() {
                         <div className="flex flex-wrap items-center justify-center lg:justify-start gap-4 animate-slideUp delay-300">
                             <Link
                                 href="/contact"
-                                className="inline-flex items-center justify-center px-8 py-4 rounded-full font-semibold text-white transition-all transform hover:scale-105 hover:shadow-lg"
+                                className="w-full sm:w-auto inline-flex items-center justify-center px-6 sm:px-8 py-3 sm:py-4 rounded-full font-semibold text-white transition-all transform hover:scale-105 hover:shadow-lg"
                                 style={{ backgroundColor: "#166534" }}
                             >
                                 Get Free SEO Audit
@@ -133,7 +126,7 @@ export default function Hero() {
 
                             <Link
                                 href="#process"
-                                className="inline-flex items-center justify-center px-8 py-4 rounded-full font-semibold border transition-all hover:bg-accent"
+                                className="w-full sm:w-auto inline-flex items-center justify-center px-6 sm:px-8 py-3 sm:py-4 rounded-full font-semibold border transition-all hover:bg-accent"
                                 style={{
                                     borderColor: "var(--border-color)",
                                     color: "var(--foreground)"
@@ -143,21 +136,14 @@ export default function Hero() {
                             </Link>
                         </div>
 
-                        {/* Stats */}
-                        <div className="flex flex-wrap items-center justify-center lg:justify-start gap-6 sm:gap-8 pt-6 border-t animate-slideUp delay-400" style={{ borderColor: "var(--border-color)" }}>
+                        {/* Stats. The two vague ones ("High / Avg. Core Web Vitals",
+                            "Strong / Traffic Growth") and their dividers were removed
+                            (user, 30 Nov 2026). The one stat left is centred below
+                            1024px and left-aligned beside the visual from 1024. */}
+                        <div className="flex items-center justify-center lg:justify-start pt-6 border-t animate-slideUp delay-400" style={{ borderColor: "var(--border-color)" }}>
                             <div className="text-center lg:text-left">
-                                <p className="text-3xl font-bold" style={{ color: "var(--accent-green-text)" }}>250+</p>
-                                <p className="text-sm" style={{ color: "var(--secondary-text)" }}>SEO Elements</p>
-                            </div>
-                            <div className="w-px h-10 hidden sm:block" style={{ backgroundColor: "var(--border-color)" }} />
-                            <div className="text-center lg:text-left">
-                                <p className="text-3xl font-bold" style={{ color: "var(--accent-green-text)" }}>High</p>
-                                <p className="text-sm" style={{ color: "var(--secondary-text)" }}>Avg. Core Web Vitals</p>
-                            </div>
-                            <div className="w-px h-10 hidden sm:block" style={{ backgroundColor: "var(--border-color)" }} />
-                            <div className="text-center lg:text-left">
-                                <p className="text-3xl font-bold" style={{ color: "var(--accent-green-text)" }}>Strong</p>
-                                <p className="text-sm" style={{ color: "var(--secondary-text)" }}>Traffic Growth</p>
+                                <p className="text-xl sm:text-3xl font-bold" style={{ color: "var(--accent-green-text)" }}>250+</p>
+                                <p className="text-xs sm:text-sm" style={{ color: "var(--secondary-text)" }}>SEO Elements</p>
                             </div>
                         </div>
                     </div>
@@ -171,9 +157,10 @@ export default function Hero() {
                                 style={{
                                     borderColor: `${seoGreen}30`,
                                     backgroundColor: "var(--card-bg)",
-                                    boxShadow: `0 0 50px ${seoGreen}10`
                                 }}
                             >
+                                {/* Glow and the two decorative rings behind the image removed
+                                    (Technical SEO set, 30 Nov 2026). */}
                                 {/* SEO Hero Image */}
                                 <div className="w-[90%] h-[90%] relative flex items-center justify-center">
                                     <Image
@@ -185,20 +172,11 @@ export default function Hero() {
                                     />
                                 </div>
 
-                                {/* Decorative circles */}
-                                <div
-                                    className="absolute w-72 h-72 rounded-full border opacity-20"
-                                    style={{ borderColor: seoGreen }}
-                                />
-                                <div
-                                    className="absolute w-96 h-96 rounded-full border opacity-10"
-                                    style={{ borderColor: seoGreen }}
-                                />
                             </div>
 
                             {/* Floating Info Card - Bottom Left */}
                             <div
-                                className="absolute -bottom-4 -left-4 p-4 rounded-2xl border shadow-xl animate-pulse-glow"
+                                className="absolute -bottom-4 -left-4 p-4 rounded-2xl border shadow-xl"
                                 style={{
                                     borderColor: "var(--border-color)",
                                     backgroundColor: "var(--card-bg)"
@@ -209,7 +187,7 @@ export default function Hero() {
                                         className="w-12 h-12 rounded-xl flex items-center justify-center"
                                         style={{ backgroundColor: `${seoGreen}15` }}
                                     >
-                                        <Code className="w-6 h-6" style={{ color: seoGreen }} />
+                                        <Braces className="w-6 h-6" style={{ color: seoGreen }} />
                                     </div>
                                     <div>
                                         <p className="font-semibold" style={{ color: "var(--foreground)" }}>
@@ -235,7 +213,7 @@ export default function Hero() {
                                         className="w-12 h-12 rounded-xl flex items-center justify-center"
                                         style={{ backgroundColor: `${seoGreen}15` }}
                                     >
-                                        <CheckCircle className="w-6 h-6" style={{ color: seoGreen }} />
+                                        <Gauge className="w-6 h-6" style={{ color: seoGreen }} />
                                     </div>
                                     <div>
                                         <p className="font-semibold" style={{ color: "var(--foreground)" }}>
@@ -260,18 +238,29 @@ export default function Hero() {
                             <p className="text-sm font-semibold mb-3" style={{ color: "var(--foreground)" }}>
                                 On-Page Elements We Optimize
                             </p>
-                            <div className="flex flex-wrap gap-2">
-                                {["Title Tags", "Meta Descriptions", "H1-H6 Tags", "URL Structure", "Image Alt Text", "Internal Links"].map((format, idx) => (
+                            {/* Equal icon tiles (Technical SEO set, 30 Nov 2026). These labels
+                                are longer than Technical's ("Descriptions" alone is ~72px at
+                                11px), so 3 per row up to 1535px and all 6 in one row from 1536. */}
+                            <div className="grid grid-cols-3 2xl:grid-cols-6 gap-1.5 xl:gap-2">
+                                {[
+                                    { label: "Title Tags", icon: Type },
+                                    { label: "Meta Descriptions", icon: FileText },
+                                    { label: "H1-H6 Tags", icon: Heading },
+                                    { label: "URL Structure", icon: Route },
+                                    { label: "Image Alt Text", icon: ImageIcon },
+                                    { label: "Internal Links", icon: Link2 },
+                                ].map(({ label, icon: Icon }) => (
                                     <span
-                                        key={idx}
-                                        className="px-3 py-1.5 rounded-full text-xs font-medium border"
+                                        key={label}
+                                        className="flex flex-col items-center justify-center gap-1.5 px-1 py-2.5 rounded-xl text-[11px] xl:text-xs font-medium leading-tight text-center border"
                                         style={{
                                             borderColor: `${seoGreen}30`,
                                             backgroundColor: "var(--background)",
                                             color: "var(--secondary-text)"
                                         }}
                                     >
-                                        {format}
+                                        <Icon aria-hidden="true" className="w-4 h-4 flex-shrink-0" style={{ color: seoGreen }} />
+                                        {label}
                                     </span>
                                 ))}
                             </div>

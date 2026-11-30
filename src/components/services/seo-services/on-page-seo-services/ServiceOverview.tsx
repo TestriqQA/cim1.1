@@ -7,7 +7,8 @@ import {
     Image as ImageIcon,
     Link2,
     Gauge,
-    Code,
+    Braces,
+    LayoutGrid,
 } from "lucide-react";
 import Link from "next/link";
 
@@ -49,7 +50,8 @@ export default function ServiceOverview() {
             color: "#EC4899",
         },
         {
-            icon: Code,
+            // Braces = structured data / JSON-LD (site-wide icon standard).
+            icon: Braces,
             title: <Link href="/services/seo-services" className="hover:underline">High-E-E-A-T Schema Markup Implementation</Link>,
             description: "Speak Google's language. We implement custom on-page SEO schema markup implementation (JSON-LD) for rich snippets, FAQs, and organization authority.",
             color: "#06B6D4",
@@ -58,7 +60,7 @@ export default function ServiceOverview() {
 
     return (
         <section
-            className="py-24 relative overflow-hidden transition-colors duration-300 border-t"
+            className="py-16 md:py-20 relative overflow-hidden transition-colors duration-300 border-t"
             style={{
                 backgroundColor: "var(--background)",
                 borderColor: "#555555"
@@ -68,21 +70,24 @@ export default function ServiceOverview() {
 
             <div className="mx-auto px-6 md:px-12 xl:px-20 relative z-10">
                 {/* Header */}
-                <div className="text-center mb-16">
+                <div className="text-center mb-10 md:mb-12">
                     <div className="inline-block mb-4">
+                        {/* Section pill (Technical SEO set, 30 Nov 2026): sentence case
+                            with the standard "Our Service" icon, LayoutGrid. */}
                         <span
-                            className="px-4 py-2 rounded-full text-sm font-semibold tracking-wide uppercase border"
+                            className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-semibold border"
                             style={{
                                 backgroundColor: `${seoGreen}10`,
                                 borderColor: `${seoGreen}30`,
                                 color: "var(--accent-green-text)",
                             }}
                         >
-                            Our Services
+                            <LayoutGrid className="w-4 h-4" style={{ color: seoGreen }} />
+                            Our Service
                         </span>
                     </div>
                     <h2
-                        className="text-4xl md:text-5xl font-bold mb-6 leading-tight"
+                        className="text-3xl md:text-5xl font-bold mb-6 leading-tight"
                         style={{ color: "var(--foreground)" }}
                     >
                         Expert On-Page SEO{" "}
@@ -98,8 +103,9 @@ export default function ServiceOverview() {
                     </p>
                 </div>
 
-                {/* Services Grid */}
-                <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                {/* Services Grid: equal rows once cards sit side by side (768px up);
+                    phone cards fit their own text (Technical SEO set, 30 Nov 2026). */}
+                <div className="grid md:auto-rows-fr md:grid-cols-2 lg:grid-cols-3 gap-6">
                     {services.map((service, idx) => {
                         const Icon = service.icon;
                         const isHovered = hoveredCard === idx;
@@ -113,7 +119,7 @@ export default function ServiceOverview() {
                             >
                                 <div
                                     className={`
-                                        relative p-8 rounded-3xl border transition-all duration-500 overflow-hidden h-full
+                                        relative p-6 md:p-8 rounded-3xl border transition-all duration-500 overflow-hidden h-full
                                         ${isHovered ? "-translate-y-2" : ""}
                                     `}
                                     style={{

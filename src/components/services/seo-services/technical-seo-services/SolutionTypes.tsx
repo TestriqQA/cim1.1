@@ -5,9 +5,9 @@ import {
     Store,
     Building2,
     Newspaper,
-    Globe2,
-    Database,
-    Layers,
+    Globe,
+    House,
+    Cloud,
     Puzzle,
 } from "lucide-react";
 import Link from "next/link";
@@ -44,32 +44,38 @@ export default function SolutionTypes() {
             id: "saas",
             title: <Link href="/services/web-design-development/saas-development-services" className="hover:underline">Technical SEO Services for SaaS Companies</Link>,
             description: <>For software platforms, we specialize in <Link href="/services/web-design-development/nextjs-development-services" className="underline underline-offset-2 hover:text-[var(--accent-violet-text)] transition-colors">JavaScript SEO optimization</Link> and server-side rendering for SEO, ensuring your dynamic app content is fully readable by Googlebot.</>,
-            icon: Layers,
+            // Cloud = SaaS (site-wide icon standard); Layers is the Tech
+            // Stack pill's icon, so no card reuses it.
+            icon: Cloud,
             color: "#22C55E",
         },
         {
             id: "international",
             title: <Link href="/services/seo-services/local-seo-services" className="hover:underline">Technical SEO for International Markets</Link>,
             description: "We manage complex multi-language setups with robust hreflang tag implementation and localized server configurations for global performance.",
-            icon: Globe2,
+            // Globe = international, the same icon as Our Service's
+            // "International Websites" card (was Globe2, which shows as Earth).
+            icon: Globe,
             color: "#EC4899",
         },
         {
             id: "database",
             title: <Link href="/services/web-design-development/real-estate-platforms" className="hover:underline">Technical SEO for Marketplace & Real Estate</Link>,
             description: <>Handle millions of dynamic listings. Our <Link href="/services/web-design-development/real-estate-platforms" className="underline underline-offset-2 hover:text-[var(--accent-violet-text)] transition-colors">technical SEO for real estate platforms</Link> and marketplaces ensures efficient crawling of fast-changing data sets.</>,
-            icon: Database,
+            // House = real estate (as on the site's other real-estate cards);
+            // Database was a data-storage symbol, not the card's subject.
+            icon: House,
             color: "#06B6D4",
         },
     ];
 
     return (
         <section
-            className="py-24 relative overflow-hidden border-t"
+            className="py-16 md:py-20 relative overflow-hidden border-t"
             style={{ backgroundColor: "var(--background)", borderColor: "#555555" }}
         >
             <div className="mx-auto px-6 md:px-12 xl:px-20 relative z-10">
-                <div className="text-center mb-16">
+                <div className="text-center mb-10 md:mb-12">
                     {/* Badge */}
                     <div
                         className="inline-flex items-center gap-2 px-4 py-2 rounded-full mb-6 border"
@@ -84,7 +90,7 @@ export default function SolutionTypes() {
                         </span>
                     </div>
 
-                    <h2 className="text-4xl md:text-5xl font-bold mb-6" style={{ color: "var(--foreground)" }}>
+                    <h2 className="text-3xl md:text-5xl font-bold mb-6" style={{ color: "var(--foreground)" }}>
                         Tailored Technical SEO Audit for <span style={{ color: "var(--accent-violet-text)" }}>Global Enterprises</span>
                     </h2>
                     <p className="text-lg max-w-2xl mx-auto" style={{ color: "var(--secondary-text)" }}>
@@ -92,8 +98,10 @@ export default function SolutionTypes() {
                     </p>
                 </div>
 
-                {/* Solutions Grid */}
-                <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                {/* Solutions Grid: md:auto-rows-fr gives all 6 cards one width and
+                    one height wherever they sit side by side (768px up); one-column
+                    phone cards fit their own text (user, 30 Nov 2026). */}
+                <div className="grid md:auto-rows-fr md:grid-cols-2 lg:grid-cols-3 gap-6">
                     {solutions.map((solution, idx) => {
                         const Icon = solution.icon;
                         const isActive = activeCard === idx;
@@ -105,51 +113,36 @@ export default function SolutionTypes() {
                                 onMouseEnter={() => setActiveCard(idx)}
                                 onMouseLeave={() => setActiveCard(null)}
                             >
+                                {/* Hover (user, 30 Nov 2026): the coloured shadow and the
+                                    gradient background fade are removed, and so are the icon
+                                    tile's tilt and the ring that popped out around it. The
+                                    border still takes the card colour and the tile still
+                                    fills with it; the card's small lift is unchanged. */}
                                 <div
                                     className={`
-                                        relative h-full p-8 rounded-3xl border transition-all duration-500 overflow-hidden
+                                        relative h-full p-6 md:p-8 rounded-3xl border transition-all duration-500 overflow-hidden
                                         ${isActive ? "scale-[1.02] -translate-y-1" : ""}
                                     `}
                                     style={{
                                         borderColor: isActive ? solution.color : "var(--border-color)",
                                         backgroundColor: "var(--card-bg)",
-                                        boxShadow: isActive ? `0 20px 40px ${solution.color}20` : "none"
                                     }}
                                 >
-                                    {/* Background gradient on hover */}
-                                    <div
-                                        className={`absolute inset-0 transition-opacity duration-500 ${isActive ? "opacity-5" : "opacity-0"}`}
-                                        style={{
-                                            background: `linear-gradient(135deg, ${solution.color}, transparent)`
-                                        }}
-                                    />
-
-                                    {/* Icon with animated ring */}
+                                    {/* Icon */}
                                     <div className="relative mb-6">
                                         <div
-                                            className={`
-                                                w-16 h-16 rounded-2xl flex items-center justify-center transition-all duration-500
-                                                ${isActive ? "rotate-6" : ""}
-                                            `}
+                                            className="w-16 h-16 rounded-2xl flex items-center justify-center transition-colors duration-500"
                                             style={{
                                                 backgroundColor: isActive ? solution.color : `${solution.color}20`,
                                             }}
                                         >
                                             <Icon
-                                                className="w-8 h-8 transition-all duration-300"
+                                                className="w-8 h-8 transition-colors duration-300"
                                                 style={{
                                                     color: isActive ? "white" : solution.color,
                                                 }}
                                             />
                                         </div>
-                                        {/* Animated ring */}
-                                        <div
-                                            className={`
-                                                absolute inset-0 w-16 h-16 rounded-2xl border-2 transition-all duration-500
-                                                ${isActive ? "scale-125 opacity-50" : "scale-100 opacity-0"}
-                                            `}
-                                            style={{ borderColor: solution.color }}
-                                        />
                                     </div>
 
                                     {/* Content */}

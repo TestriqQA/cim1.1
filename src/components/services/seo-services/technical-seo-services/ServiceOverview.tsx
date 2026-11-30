@@ -4,10 +4,11 @@ import { useState } from "react";
 import {
     Gauge,
     Smartphone,
-    Shield,
-    FileCode,
+    ShieldCheck,
+    ListTree,
     Globe,
     LayoutGrid,
+    Network,
 } from "lucide-react";
 import Link from "next/link";
 
@@ -31,13 +32,17 @@ export default function ServiceOverview() {
             color: "#3B82F6",
         },
         {
-            icon: Shield,
+            // ShieldCheck = security (site-wide icon standard), a verified
+            // trust signal; a plain Shield said less (30 Nov 2026).
+            icon: ShieldCheck,
             title: "HTTPS, SSL & Security for SEO",
             description: <>Security is a core trust signal. We implement advanced <Link href="/services/web-design-development" className="underline underline-offset-2 hover:text-[var(--accent-violet-text)] transition-colors">HTTPS and SSL security for SEO</Link>, including security headers (HSTS) and malware protection, to build ultimate E-E-A-T.</>,
             color: "#22C55E",
         },
         {
-            icon: FileCode,
+            // ListTree = sitemap (same as the hero's "XML Sitemaps" tag): a
+            // tree of page URLs for crawlers; FileCode was a generic code file.
+            icon: ListTree,
             title: "XML Sitemap & Robots.txt Optimization",
             description: <>Guide search engines to your most valuable content. We provide expert <Link href="/services/seo-services" className="underline underline-offset-2 hover:text-[var(--accent-violet-text)] transition-colors">XML sitemap and robots.txt optimization</Link> to prevent crawl waste and ensure your priority pages are indexed instantly.</>,
             color: "#F59E0B",
@@ -49,7 +54,9 @@ export default function ServiceOverview() {
             color: "#EC4899",
         },
         {
-            icon: LayoutGrid,
+            // Network = scalable architecture (site-wide icon standard);
+            // LayoutGrid is this section's pill icon, so no card reuses it.
+            icon: Network,
             title: "Scalable Website Architecture",
             description: <>Structure is everything. We optimize your website structure and <Link href="/services/seo-services/link-building" className="underline underline-offset-2 hover:text-[var(--accent-violet-text)] transition-colors">internal link structure optimization</Link> to distribute authority efficiently, ensuring even the deepest pages find their way to the top of SERPs.</>,
             color: "#06B6D4",
@@ -58,7 +65,7 @@ export default function ServiceOverview() {
 
     return (
         <section
-            className="py-24 relative overflow-hidden transition-colors duration-300 border-t"
+            className="py-16 md:py-20 relative overflow-hidden transition-colors duration-300 border-t"
             style={{
                 backgroundColor: "var(--background)",
                 borderColor: "#555555"
@@ -68,21 +75,24 @@ export default function ServiceOverview() {
 
             <div className="mx-auto px-6 md:px-12 xl:px-20 relative z-10">
                 {/* Header */}
-                <div className="text-center mb-16">
+                <div className="text-center mb-10 md:mb-12">
                     <div className="inline-block mb-4">
+                        {/* Section pill (30 Nov 2026): sentence case with the
+                            standard "Our Service" icon, LayoutGrid. Background kept. */}
                         <span
-                            className="px-4 py-2 rounded-full text-sm font-semibold tracking-wide uppercase border"
+                            className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-semibold border"
                             style={{
                                 backgroundColor: "var(--card-bg)",
                                 borderColor: `${techPurple}30`,
                                 color: "var(--accent-violet-text)",
                             }}
                         >
-                            Our Services
+                            <LayoutGrid className="w-4 h-4" style={{ color: techPurple }} />
+                            Our Service
                         </span>
                     </div>
                     <h2
-                        className="text-4xl md:text-5xl font-bold mb-6 leading-tight"
+                        className="text-3xl md:text-5xl font-bold mb-6 leading-tight"
                         style={{ color: "var(--foreground)" }}
                     >
                         Comprehensive Technical SEO{" "}
@@ -98,8 +108,12 @@ export default function ServiceOverview() {
                     </p>
                 </div>
 
-                {/* Services Grid */}
-                <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                {/* Services Grid: md:auto-rows-fr makes every row as tall as the
+                    tallest card, so from 768px (cards side by side) all 6 share one
+                    width and one height (user, 30 Nov 2026). On one-column phones
+                    each card fits its own text, so no card has empty space at the
+                    bottom (user: "fit on phones"). */}
+                <div className="grid md:auto-rows-fr md:grid-cols-2 lg:grid-cols-3 gap-6">
                     {services.map((service, idx) => {
                         const Icon = service.icon;
                         const isHovered = hoveredCard === idx;
@@ -113,7 +127,7 @@ export default function ServiceOverview() {
                             >
                                 <div
                                     className={`
-                                        relative p-8 rounded-3xl border transition-all duration-500 overflow-hidden h-full
+                                        relative p-6 md:p-8 rounded-3xl border transition-all duration-500 overflow-hidden h-full
                                         ${isHovered ? "-translate-y-2" : ""}
                                     `}
                                     style={{

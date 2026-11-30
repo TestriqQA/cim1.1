@@ -1,6 +1,6 @@
 "use client";
 
-import { ArrowRight, ChevronRight, Code, Settings, Zap, Server } from "lucide-react";
+import { ArrowRight, ChevronRight, Code, Settings, Zap, Server, Gauge, ListTree, Bot, Lock, Braces, Smartphone } from "lucide-react";
 import Link from "next/link";
 import Image from "next/image";
 
@@ -10,7 +10,7 @@ export default function Hero() {
 
     return (
         <section
-            className="relative min-h-screen pt-14 pb-16 transition-colors duration-300 overflow-hidden"
+            className="relative pt-14 pb-16 transition-colors duration-300 overflow-hidden"
             style={{ backgroundColor: "var(--background)" }}
         >
             {/* Background */}
@@ -40,10 +40,6 @@ export default function Hero() {
                     0%, 100% { transform: translateY(0); }
                     50% { transform: translateY(-10px); }
                 }
-                @keyframes pulse-glow {
-                    0%, 100% { box-shadow: 0 0 20px rgba(139, 92, 246, 0.1); }
-                    50% { box-shadow: 0 0 40px rgba(139, 92, 246, 0.2); }
-                }
                 .animate-slideUp {
                     animation: slideUp 0.6s ease-out forwards;
                 }
@@ -52,9 +48,6 @@ export default function Hero() {
                 }
                 .animate-float-gentle {
                     animation: float-gentle 4s ease-in-out infinite;
-                }
-                .animate-pulse-glow {
-                    animation: pulse-glow 3s ease-in-out infinite;
                 }
                 .delay-100 { animation-delay: 0.1s; }
                 .delay-200 { animation-delay: 0.2s; }
@@ -118,7 +111,7 @@ export default function Hero() {
                         </p>
 
                         {/* Feature Pills */}
-                        <div className="flex flex-wrap justify-center lg:justify-start gap-3 animate-slideUp delay-200">
+                        <div className="grid grid-cols-2 auto-rows-fr gap-2 sm:flex sm:flex-wrap sm:justify-center lg:justify-start sm:gap-3 animate-slideUp delay-200">
                             {[
                                 "100% Mobile-First",
                                 "<2s Load Time",
@@ -127,14 +120,14 @@ export default function Hero() {
                             ].map((feature, idx) => (
                                 <div
                                     key={idx}
-                                    className="flex items-center gap-2 px-3 py-1.5 rounded-md border backdrop-blur-sm"
+                                    className="flex items-center justify-center gap-2 px-2.5 sm:px-3 py-1.5 rounded-md border backdrop-blur-sm"
                                     style={{
                                         backgroundColor: "var(--card-bg)",
                                         borderColor: `${techPurple}30`
                                     }}
                                 >
-                                    <div className="w-1.5 h-1.5 rounded-full" style={{ backgroundColor: techPurple }} />
-                                    <span className="text-sm font-medium" style={{ color: "var(--foreground)" }}>{feature}</span>
+                                    <div className="w-1.5 h-1.5 rounded-full flex-shrink-0" style={{ backgroundColor: techPurple }} />
+                                    <span className="text-xs sm:text-sm font-medium" style={{ color: "var(--foreground)" }}>{feature}</span>
                                 </div>
                             ))}
                         </div>
@@ -143,7 +136,7 @@ export default function Hero() {
                         <div className="flex flex-wrap items-center justify-center lg:justify-start gap-4 animate-slideUp delay-300">
                             <Link
                                 href="/contact"
-                                className="inline-flex items-center justify-center px-8 py-4 rounded-full font-semibold text-white transition-all transform hover:scale-105 hover:shadow-lg"
+                                className="w-full sm:w-auto inline-flex items-center justify-center px-6 sm:px-8 py-3 sm:py-4 rounded-full font-semibold text-white transition-all transform hover:scale-105 hover:shadow-lg"
                                 style={{ backgroundColor: "#6d28d9" }}
                             >
                                 Get Technical Audit
@@ -152,7 +145,7 @@ export default function Hero() {
 
                             <Link
                                 href="#process"
-                                className="inline-flex items-center justify-center px-8 py-4 rounded-full font-semibold border transition-all hover:bg-accent"
+                                className="w-full sm:w-auto inline-flex items-center justify-center px-6 sm:px-8 py-3 sm:py-4 rounded-full font-semibold border transition-all hover:bg-accent"
                                 style={{
                                     borderColor: "var(--border-color)",
                                     color: "var(--foreground)"
@@ -163,20 +156,20 @@ export default function Hero() {
                         </div>
 
                         {/* Stats */}
-                        <div className="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-6 sm:gap-8 pt-6 border-t animate-slideUp delay-400" style={{ borderColor: "var(--border-color)" }}>
+                        <div className="grid grid-cols-3 gap-2 sm:flex sm:flex-row sm:items-center sm:justify-center lg:justify-start sm:gap-8 pt-6 border-t animate-slideUp delay-400" style={{ borderColor: "var(--border-color)" }}>
                             <div className="text-center lg:text-left">
-                                <p className="text-3xl font-bold" style={{ color: "var(--accent-violet-text)" }}>100%</p>
-                                <p className="text-sm" style={{ color: "var(--secondary-text)" }}>Mobile-First Compliance</p>
+                                <p className="text-xl sm:text-3xl font-bold" style={{ color: "var(--accent-violet-text)" }}>100%</p>
+                                <p className="text-xs sm:text-sm" style={{ color: "var(--secondary-text)" }}>Mobile-First Compliance</p>
                             </div>
                             <div className="w-px h-10 hidden sm:block" style={{ backgroundColor: "var(--border-color)" }} />
                             <div className="text-center lg:text-left">
-                                <p className="text-3xl font-bold" style={{ color: "var(--accent-violet-text)" }}>&lt;2s</p>
-                                <p className="text-sm" style={{ color: "var(--secondary-text)" }}>Load Time Target</p>
+                                <p className="text-xl sm:text-3xl font-bold" style={{ color: "var(--accent-violet-text)" }}>&lt;2s</p>
+                                <p className="text-xs sm:text-sm" style={{ color: "var(--secondary-text)" }}>Load Time Target</p>
                             </div>
                             <div className="w-px h-10 hidden sm:block" style={{ backgroundColor: "var(--border-color)" }} />
                             <div className="text-center lg:text-left">
-                                <p className="text-3xl font-bold" style={{ color: "var(--accent-violet-text)" }}>High</p>
-                                <p className="text-sm" style={{ color: "var(--secondary-text)" }}>Server Uptime & SSL</p>
+                                <p className="text-xl sm:text-3xl font-bold" style={{ color: "var(--accent-violet-text)" }}>High</p>
+                                <p className="text-xs sm:text-sm" style={{ color: "var(--secondary-text)" }}>Server Uptime & SSL</p>
                             </div>
                         </div>
                     </div>
@@ -190,9 +183,10 @@ export default function Hero() {
                                 style={{
                                     borderColor: `${techPurple}30`,
                                     backgroundColor: "var(--card-bg)",
-                                    boxShadow: `0 0 50px ${techPurple}10`
                                 }}
                             >
+                                {/* Purple glow and the two decorative rings behind the
+                                    image removed (user, 30 Nov 2026). */}
                                 {/* Technical SEO Hero Image */}
                                 <div className="w-[90%] h-[90%] relative flex items-center justify-center">
                                     <Image
@@ -203,21 +197,11 @@ export default function Hero() {
                                         className="object-contain"
                                     />
                                 </div>
-
-                                {/* Decorative circles */}
-                                <div
-                                    className="absolute w-72 h-72 rounded-full border opacity-20"
-                                    style={{ borderColor: techPurple }}
-                                />
-                                <div
-                                    className="absolute w-96 h-96 rounded-full border opacity-10"
-                                    style={{ borderColor: techPurple }}
-                                />
                             </div>
 
                             {/* Floating Info Card - Bottom Left */}
                             <div
-                                className="absolute -bottom-4 -left-4 p-4 rounded-2xl border shadow-xl animate-pulse-glow"
+                                className="absolute -bottom-4 -left-4 p-4 rounded-2xl border shadow-xl"
                                 style={{
                                     borderColor: "var(--border-color)",
                                     backgroundColor: "var(--card-bg)"
@@ -279,18 +263,34 @@ export default function Hero() {
                             <p className="text-sm font-semibold mb-3" style={{ color: "var(--foreground)" }}>
                                 Technical Elements We Optimize
                             </p>
-                            <div className="flex flex-wrap gap-2">
-                                {["Site Speed", "XML Sitemaps", "Robots.txt", "HTTPS", "Structured Data", "Mobile UX"].map((format, idx) => (
+                            {/* All 6 in one row (user, 30 Nov 2026): side-by-side pills need
+                                ~708px but the box has 375px inside at 1024 (472 at 1280),
+                                so each element is an equal tile with its icon above the
+                                label, and long labels break onto two centred lines. */}
+                            <div className="grid grid-cols-6 gap-1.5 xl:gap-2">
+                                {/* Icon for each element (user, 30 Nov 2026): speed =
+                                    Gauge (site-wide performance icon), sitemap = ListTree,
+                                    robots.txt = Bot, HTTPS = Lock, structured data =
+                                    Braces (JSON-LD), mobile = Smartphone. */}
+                                {[
+                                    { label: "Site Speed", icon: Gauge },
+                                    { label: "XML Sitemaps", icon: ListTree },
+                                    { label: "Robots.txt", icon: Bot },
+                                    { label: "HTTPS", icon: Lock },
+                                    { label: "Structured Data", icon: Braces },
+                                    { label: "Mobile UX", icon: Smartphone },
+                                ].map(({ label, icon: Icon }) => (
                                     <span
-                                        key={idx}
-                                        className="px-3 py-1.5 rounded-full text-xs font-medium border"
+                                        key={label}
+                                        className="flex flex-col items-center justify-center gap-1.5 px-1 py-2.5 rounded-xl text-[11px] xl:text-xs font-medium leading-tight text-center border"
                                         style={{
                                             borderColor: `${techPurple}30`,
                                             backgroundColor: "var(--background)",
                                             color: "var(--secondary-text)"
                                         }}
                                     >
-                                        {format}
+                                        <Icon aria-hidden="true" className="w-4 h-4 flex-shrink-0" style={{ color: techPurple }} />
+                                        {label}
                                     </span>
                                 ))}
                             </div>
