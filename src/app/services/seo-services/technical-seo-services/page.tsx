@@ -7,6 +7,7 @@ import Process from "@/components/services/seo-services/technical-seo-services/P
 import WhyChooseUs from "@/components/services/seo-services/technical-seo-services/WhyChooseUs";
 import CTA from "@/components/services/seo-services/technical-seo-services/CTA";
 import Link from "next/link";
+import { ListChecks } from "lucide-react";
 import ServiceGuide from "@/components/services/ServiceGuide";
 import { technicalSeoChecklist } from "@/data/serviceGuides";
 import { generateBreadcrumbSchema } from "@/lib/schema";
@@ -125,7 +126,25 @@ export default function TechnicalSEOPage() {
             <Process />
             <ServiceGuide
                 id="technical-seo-checklist"
+                badge={
+                    // Section pill (30 Nov 2026), same style as this page's
+                    // other pills (#8B5CF6 at 15% / 40%). ListChecks = checklist.
+                    <div
+                        className="inline-flex items-center gap-2 px-4 py-2 rounded-full mb-6 border"
+                        style={{ backgroundColor: "#8B5CF615", borderColor: "#8B5CF640" }}
+                    >
+                        <ListChecks className="w-4 h-4" style={{ color: "#8B5CF6" }} />
+                        <span className="text-sm font-semibold" style={{ color: "var(--accent-violet-text)" }}>
+                            Our Checklist
+                        </span>
+                    </div>
+                }
                 title="Our Technical SEO Checklist"
+                // User, 30 Nov 2026: wider cards, all the same size, and the same
+                // dividing line as Our Process above.
+                fullWidth
+                equalRows
+                divider="#555555"
                 intro="As a technical SEO agency, we check these eight areas on every site before we change anything, then fix the problems in order of impact."
                 items={technicalSeoChecklist}
                 accent="var(--accent-violet-text)"

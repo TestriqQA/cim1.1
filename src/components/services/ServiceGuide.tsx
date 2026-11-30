@@ -15,8 +15,20 @@ export default function ServiceGuide({
     accent,
     footer,
     columns = 4,
+    badge,
+    fullWidth = false,
+    equalRows = false,
+    divider,
 }: {
     id?: string;
+    /** Optional section pill shown above the title, styled by the page. */
+    badge?: ReactNode;
+    /** Drop the 1280px cap so the cards span the section, like the page's other sections. */
+    fullWidth?: boolean;
+    /** Same height for every card once they sit side by side (md and up); one-column phone cards fit their text. */
+    equalRows?: boolean;
+    /** Colour of a top dividing line, matching the page's other sections (e.g. "#555555"). */
+    divider?: string;
     title: string;
     intro?: string;
     items: GuideItem[];
@@ -27,9 +39,14 @@ export default function ServiceGuide({
 }) {
     const grid = columns === 2 ? "md:grid-cols-2" : columns === 3 ? "md:grid-cols-2 lg:grid-cols-3" : "md:grid-cols-2 xl:grid-cols-4";
     return (
-        <section id={id} className="py-12 sm:py-16 md:py-20 scroll-mt-20" style={{ backgroundColor: "var(--background)" }}>
-            <div className="mx-auto max-w-7xl px-4 sm:px-6 md:px-12 xl:px-20">
+        <section
+            id={id}
+            className={`py-12 sm:py-16 md:py-20 scroll-mt-20${divider ? " border-t" : ""}`}
+            style={{ backgroundColor: "var(--background)", ...(divider ? { borderColor: divider } : {}) }}
+        >
+            <div className={`mx-auto px-4 sm:px-6 md:px-12 xl:px-20${fullWidth ? "" : " max-w-7xl"}`}>
                 <div className="mx-auto mb-8 max-w-3xl text-center sm:mb-12">
+                    {badge}
                     <h2 className="text-2xl font-bold sm:text-3xl md:text-4xl" style={{ color: "var(--foreground)" }}>
                         {title}
                     </h2>
@@ -39,7 +56,7 @@ export default function ServiceGuide({
                         </p>
                     )}
                 </div>
-                <div className={`grid grid-cols-1 gap-4 sm:gap-6 ${grid}`}>
+                <div className={`grid grid-cols-1 gap-4 sm:gap-6 ${grid}${equalRows ? " md:auto-rows-fr" : ""}`}>
                     {items.map((item) => (
                         <div
                             key={item.title}
