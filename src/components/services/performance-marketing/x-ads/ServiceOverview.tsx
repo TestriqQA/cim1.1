@@ -1,15 +1,14 @@
 "use client";
 
-import { useState } from "react";
 import Link from "next/link";
-import { Hash, MessageSquare, Video, Zap, Users, BarChart3 } from "lucide-react";
+import { Hash, MessageSquare, Video, Megaphone, Users, BarChart3, CheckCircle2, LayoutGrid } from "lucide-react";
 
 export default function ServiceOverview() {
-    const [hoveredCard, setHoveredCard] = useState<number | null>(null);
 
-    const xBlue = "#1D9BF0";
-    const xBlack = "#000000";
-
+    // Open cards (matches the approved Google Ads Our Service, 1 Dec 2026).
+    // Amplify Sponsorships now uses Megaphone (was Zap, which also marked
+    // "High Velocity" and "Setup & Pixel"); the hero tiles use the same icons.
+    // "Tweet" -> "post": X renamed tweets to posts in 2023.
     const services = [
         {
             icon: Hash,
@@ -26,11 +25,11 @@ export default function ServiceOverview() {
         {
             icon: MessageSquare,
             title: <Link href="/services/social-media-marketing-services" className="hover:text-[var(--primary)] transition-colors">Conversation Ads</Link>,
-            description: "Prompt users to tweet about your brand with customizable hashtags and buttons.",
+            description: "Prompt users to post about your brand with customizable hashtags and buttons.",
             highlight: "Viral Potential",
         },
         {
-            icon: Zap,
+            icon: Megaphone,
             title: "Amplify Sponsorships",
             description: "Align your brand with premium video content from top publishers.",
             highlight: "Brand Safety",
@@ -51,14 +50,28 @@ export default function ServiceOverview() {
 
     return (
         <section
-            className="py-24 relative overflow-hidden border-t border-gray-400 dark:border-gray-800"
+            className="py-16 md:py-20 relative overflow-hidden border-t border-gray-400 dark:border-gray-800"
             style={{
                 backgroundColor: "var(--background)",
             }}
         >
             <div className="mx-auto px-6 md:px-12 xl:px-20 relative z-10">
-                <div className="text-center mb-16">
-                    <h2 className="text-4xl md:text-5xl font-bold mb-6" style={{ color: "var(--foreground)" }}>
+                <div className="text-center mb-10 md:mb-12">
+                    {/* Section pill (every section gets one), the standard Our Service icon. */}
+                    <div
+                        className="inline-flex items-center gap-2 px-4 py-2 rounded-full mb-6 border"
+                        style={{
+                            backgroundColor: "color-mix(in srgb, var(--foreground) 8%, transparent)",
+                            borderColor: "color-mix(in srgb, var(--foreground) 22%, transparent)",
+                        }}
+                    >
+                        <LayoutGrid className="w-4 h-4" style={{ color: "var(--foreground)" }} />
+                        <span className="text-sm font-semibold" style={{ color: "var(--foreground)" }}>
+                            Our Service
+                        </span>
+                    </div>
+
+                    <h2 className="text-balance text-3xl md:text-5xl font-bold mb-6" style={{ color: "var(--foreground)" }}>
                         Formats that Stop the Scroll
                     </h2>
                     <p className="text-lg max-w-2xl mx-auto" style={{ color: "var(--secondary-text)" }}>
@@ -66,56 +79,41 @@ export default function ServiceOverview() {
                     </p>
                 </div>
 
+                {/* Open cards: icon tile, title, description, a divider and the
+                    highlight as a tick. Removed: the lift, shadow and useState hover.
+                    Hover is calm: border and icon tile take the text colour (black/white, X's logo colours). */}
                 <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-                    {services.map((service, idx) => (
-                        <div
-                            key={idx}
-                            className="group relative cursor-pointer"
-                            onMouseEnter={() => setHoveredCard(idx)}
-                            onMouseLeave={() => setHoveredCard(null)}
-                        >
+                    {services.map((service, idx) => {
+                        const Icon = service.icon;
+                        return (
                             <div
-                                className="relative p-8 rounded-2xl border backdrop-blur-sm transition-all duration-300 h-full overflow-hidden hover:shadow-xl"
-                                style={{
-                                    borderColor: hoveredCard === idx ? xBlue : "var(--border-color)",
-                                    backgroundColor: "var(--card-bg)",
-                                    transform: hoveredCard === idx ? "translateY(-5px)" : "translateY(0)",
-                                    boxShadow: hoveredCard === idx ? "0 10px 40px rgba(0,0,0,0.1)" : "none",
-                                }}
+                                key={idx}
+                                className="group h-full flex flex-col p-6 md:p-8 rounded-2xl border border-[var(--border-color)] transition-colors duration-300 motion-reduce:transition-none hover:border-[var(--foreground)]/40"
+                                style={{ backgroundColor: "var(--card-bg)" }}
                             >
-                                {/* Hover Gradient Overlay */}
-
-                                <div className="flex justify-between items-start mb-6">
-                                    <div
-                                        className="w-12 h-12 rounded-xl flex items-center justify-center border transition-colors"
-                                        style={{
-                                            backgroundColor: "var(--background)",
-                                            borderColor: "var(--border-color)"
-                                        }}
-                                    >
-                                        <service.icon className="w-6 h-6" style={{ color: "var(--foreground)" }} />
-                                    </div>
-                                    <span
-                                        className="text-xs font-mono px-2 py-1 rounded transition-colors border"
-                                        style={{
-                                            backgroundColor: "var(--background)",
-                                            color: "var(--secondary-text)",
-                                            borderColor: "var(--border-color)"
-                                        }}
-                                    >
-                                        {service.highlight}
-                                    </span>
+                                <div
+                                    className="w-14 h-14 rounded-2xl flex items-center justify-center mb-5 transition-colors duration-300 motion-reduce:transition-none group-hover:!bg-[var(--foreground)]"
+                                    style={{ backgroundColor: "color-mix(in srgb, var(--foreground) 8%, transparent)" }}
+                                >
+                                    <Icon aria-hidden="true" className="w-7 h-7 transition-colors duration-300 motion-reduce:transition-none group-hover:!text-[var(--background)]" style={{ color: "var(--foreground)" }} />
                                 </div>
 
-                                <h3 className="text-xl font-bold mb-3" style={{ color: "var(--foreground)" }}>
+                                <h3 className="text-xl font-bold mb-2" style={{ color: "var(--foreground)" }}>
                                     {service.title}
                                 </h3>
-                                <p className="text-sm leading-relaxed" style={{ color: "var(--secondary-text)" }}>
+                                <p className="leading-relaxed flex-1" style={{ color: "var(--secondary-text)" }}>
                                     {service.description}
                                 </p>
+
+                                <ul className="mt-5 pt-5 border-t border-[var(--border-color)] space-y-2.5">
+                                    <li className="flex items-start gap-2.5 text-sm font-medium" style={{ color: "var(--foreground)" }}>
+                                        <CheckCircle2 aria-hidden="true" className="w-4 h-4 mt-0.5 flex-shrink-0" style={{ color: "var(--foreground)" }} />
+                                        {service.highlight}
+                                    </li>
+                                </ul>
                             </div>
-                        </div>
-                    ))}
+                        );
+                    })}
                 </div>
             </div>
         </section>
