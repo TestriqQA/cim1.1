@@ -6,7 +6,6 @@ import Link from "next/link";
 export default function Process() {
     // Google Ads brand colors
     const googleBlue = "#4285f4";
-    const googleGreen = "#34a853";
 
     const steps = [
         {
@@ -56,14 +55,12 @@ export default function Process() {
     return (
         <section
             id="process"
-            className="py-24 relative overflow-hidden border-t"
+            className="py-16 md:py-20 relative overflow-hidden border-t"
             style={{ backgroundColor: "var(--card-bg)", borderColor: "#555555" }}
         >
-            {/* Background */}
-
             <div className="mx-auto px-6 md:px-12 xl:px-20 relative z-10">
                 {/* Header */}
-                <div className="text-center mb-16">
+                <div className="text-center mb-10 md:mb-12">
                     <div
                         className="inline-flex items-center gap-2 px-4 py-2 rounded-full border mb-6"
                         style={{
@@ -71,103 +68,73 @@ export default function Process() {
                             borderColor: `${googleBlue}40`,
                         }}
                     >
-                        <Workflow className="w-4 h-4" style={{ color: "var(--brand-blue-text)" }} />
-                        <span className="text-sm font-semibold" style={{ color: "var(--brand-blue-text)" }}>
+                        <Workflow className="w-4 h-4" style={{ color: "var(--accent-google-text)" }} />
+                        <span className="text-sm font-semibold" style={{ color: "var(--accent-google-text)" }}>
                             Our Process
                         </span>
                     </div>
-                    <h2 className="text-4xl md:text-5xl font-bold mb-6" style={{ color: "var(--foreground)" }}>
-                        How We <span style={{ color: "var(--brand-blue-text)" }}>Work</span>
+                    <h2 className="text-balance text-3xl md:text-5xl font-bold mb-6" style={{ color: "var(--foreground)" }}>
+                        How We <span style={{ color: "var(--accent-google-text)" }}>Work</span>
                     </h2>
                     <p className="text-lg max-w-2xl mx-auto" style={{ color: "var(--secondary-text)" }}>
                         A proven 6-step methodology for Google Ads success.
                     </p>
                 </div>
 
-                {/* Timeline */}
-                <div className="relative">
-                    {/* Vertical Line */}
-                    <div
-                        className="hidden lg:block absolute left-1/2 top-0 bottom-0 w-0.5 -translate-x-1/2"
-                        style={{
-                            background: `linear-gradient(to bottom, ${googleBlue}, ${googleGreen})`
-                        }}
-                    />
-
-                    {/* Steps */}
-                    <div className="space-y-12 lg:space-y-0">
-                        {steps.map((step, idx) => (
-                            <div
+                {/* Numbered step grid (user, 1 Dec 2026: "redesign Process, something
+                    simple and good"; chose A). Replaces the zig-zag timeline, where
+                    every desktop card filled one half and left the other half empty.
+                    Each card: step number and icon on one line, title, description
+                    (flex-1) and the 3 details as chips on the bottom line. Hover is
+                    calm, as on Our Service: blue border, icon tile fills. Cards in a
+                    row share its height; phone cards fit their text. */}
+                <ol className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    {steps.map((step) => {
+                        const Icon = step.icon;
+                        return (
+                            <li
                                 key={step.id}
-                                className={`relative lg:flex items-center lg:mb-16 ${idx % 2 === 0 ? "lg:flex-row" : "lg:flex-row-reverse"
-                                    }`}
+                                className="group h-full flex flex-col p-6 md:p-8 rounded-2xl border border-[var(--border-color)] transition-colors duration-300 motion-reduce:transition-none hover:border-[#4285f4]/60"
+                                style={{ backgroundColor: "var(--background)" }}
                             >
-                                {/* Content Card */}
-                                <div className={`lg:w-1/2 ${idx % 2 === 0 ? "lg:pr-16 lg:text-right" : "lg:pl-16"}`}>
+                                <div className="flex items-center justify-between mb-5">
+                                    <span className="text-4xl font-bold leading-none tabular-nums" style={{ color: "var(--accent-google-text)" }}>
+                                        <span className="sr-only">Step </span>
+                                        {String(step.id).padStart(2, "0")}
+                                    </span>
                                     <div
-                                        className="group p-6 rounded-2xl border transition-all duration-300 hover:shadow-lg hover:-translate-y-1"
-                                        style={{
-                                            backgroundColor: "var(--background)",
-                                            borderColor: "var(--border-color)",
-                                        }}
+                                        className="w-12 h-12 rounded-xl flex items-center justify-center transition-colors duration-300 motion-reduce:transition-none group-hover:!bg-[#1a56c4]"
+                                        style={{ backgroundColor: `${googleBlue}15` }}
                                     >
-                                        {/* Mobile Icon */}
-                                        <div
-                                            className="lg:hidden w-12 h-12 rounded-xl flex items-center justify-center mb-4"
-                                            style={{ backgroundColor: `${googleBlue}15` }}
-                                        >
-                                            <step.icon className="w-6 h-6" style={{ color: "var(--brand-blue-text)" }} />
-                                        </div>
-
-                                        <div className="flex items-center gap-2 mb-2" style={{ justifyContent: idx % 2 === 0 ? "flex-end" : "flex-start" }}>
-                                            <span
-                                                className="text-xs font-bold px-2 py-1 rounded-full"
-                                                style={{ backgroundColor: `${googleBlue}0d`, color: "var(--brand-blue-text)" }}
-                                            >
-                                                Step {step.id}
-                                            </span>
-                                        </div>
-                                        <h3 className="text-xl font-bold mb-2" style={{ color: "var(--foreground)" }}>
-                                            {step.title}
-                                        </h3>
-                                        <p className="mb-4" style={{ color: "var(--secondary-text)" }}>
-                                            {step.description}
-                                        </p>
-                                        <div className={`flex flex-wrap gap-2 ${idx % 2 === 0 ? "lg:justify-end" : ""}`}>
-                                            {step.details.map((detail, dIdx) => (
-                                                <span
-                                                    key={dIdx}
-                                                    className="px-3 py-1 rounded-full text-xs font-medium border"
-                                                    style={{
-                                                        borderColor: `${googleBlue}40`,
-                                                        color: "var(--brand-blue-text)",
-                                                        backgroundColor: `${googleBlue}10`,
-                                                    }}
-                                                >
-                                                    {detail}
-                                                </span>
-                                            ))}
-                                        </div>
+                                        <Icon aria-hidden="true" className="w-6 h-6 transition-colors duration-300 motion-reduce:transition-none group-hover:!text-white" style={{ color: "var(--accent-google-text)" }} />
                                     </div>
                                 </div>
 
-                                {/* Timeline Node */}
-                                <div
-                                    className="hidden lg:flex absolute left-1/2 -translate-x-1/2 w-14 h-14 rounded-full items-center justify-center border-4"
-                                    style={{
-                                        backgroundColor: "var(--card-bg)",
-                                        borderColor: googleBlue,
-                                    }}
-                                >
-                                    <step.icon className="w-6 h-6" style={{ color: "var(--brand-blue-text)" }} />
-                                </div>
-
-                                {/* Empty Space */}
-                                <div className="hidden lg:block lg:w-1/2" />
-                            </div>
-                        ))}
-                    </div>
-                </div>
+                                <h3 className="text-xl font-bold mb-2" style={{ color: "var(--foreground)" }}>
+                                    {step.title}
+                                </h3>
+                                <p className="leading-relaxed mb-5 flex-1" style={{ color: "var(--secondary-text)" }}>
+                                    {step.description}
+                                </p>
+                                <ul className="flex flex-wrap gap-2">
+                                    {step.details.map((detail) => (
+                                        <li
+                                            key={detail}
+                                            className="px-3 py-1 rounded-full text-xs font-medium border"
+                                            style={{
+                                                borderColor: `${googleBlue}40`,
+                                                color: "var(--accent-google-text)",
+                                                backgroundColor: `${googleBlue}10`,
+                                            }}
+                                        >
+                                            {detail}
+                                        </li>
+                                    ))}
+                                </ul>
+                            </li>
+                        );
+                    })}
+                </ol>
             </div>
         </section>
     );

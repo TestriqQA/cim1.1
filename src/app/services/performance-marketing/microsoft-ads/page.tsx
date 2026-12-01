@@ -1,6 +1,7 @@
 import dynamic from "next/dynamic";
 import ServiceGuide from "@/components/services/ServiceGuide";
 import Link from "next/link";
+import { ListChecks, BadgeCheck } from "lucide-react";
 import { microsoftAdsIncludes, microsoftAdsFit } from "@/data/serviceGuides";
 import ServiceFaq from "@/components/services/ServiceFaq";
 import { microsoftAdsFaqs } from "@/data/serviceFaqs";
@@ -117,21 +118,47 @@ export default function MicrosoftAdsPage() {
             </div>
             <ServiceGuide
                 id="whats-included"
+                badge={
+                    // Section pill (user, 1 Dec 2026: every section gets one), in this
+                    // page's pill style (#0078D4 at 15% / 40%).
+                    <div
+                        className="inline-flex items-center gap-2 px-4 py-2 rounded-full mb-6 border"
+                        style={{ backgroundColor: "#0078D415", borderColor: "#0078D440" }}
+                    >
+                        <ListChecks className="w-4 h-4" style={{ color: "var(--accent-microsoft-text)" }} />
+                        <span className="text-sm font-semibold" style={{ color: "var(--accent-microsoft-text)" }}>
+                            What&apos;s Included
+                        </span>
+                    </div>
+                }
                 title="What Our Microsoft Advertising (Bing Ads) Management Includes"
                 intro="Every account gets the same core work, whether you are new to Bing or want us to take over an existing account."
                 items={microsoftAdsIncludes}
-                accent="var(--brand-blue-text)"
+                accent="var(--accent-microsoft-text)"
             />
             <ServiceGuide
+                badge={
+                    // Section pill (user, 1 Dec 2026: every section gets one), in this
+                    // page's pill style (#0078D4 at 15% / 40%).
+                    <div
+                        className="inline-flex items-center gap-2 px-4 py-2 rounded-full mb-6 border"
+                        style={{ backgroundColor: "#0078D415", borderColor: "#0078D440" }}
+                    >
+                        <BadgeCheck className="w-4 h-4" style={{ color: "var(--accent-microsoft-text)" }} />
+                        <span className="text-sm font-semibold" style={{ color: "var(--accent-microsoft-text)" }}>
+                            Best Fit
+                        </span>
+                    </div>
+                }
                 title="Who Microsoft Advertising Works Best For"
                 items={microsoftAdsFit}
-                accent="var(--brand-blue-text)"
-                footer={<>Not sure Bing is right for you? Read our comparison of <Link href="/blog/microsoft-ads-vs-google-ads-for-smbs" className="underline underline-offset-2 hover:text-[var(--brand-blue-text)]">Microsoft Ads vs Google Ads for small businesses</Link>.</>}
+                accent="var(--accent-microsoft-text)"
+                footer={<>Not sure Bing is right for you? Read our comparison of <Link href="/blog/microsoft-ads-vs-google-ads-for-smbs" className="underline underline-offset-2 hover:text-[var(--accent-microsoft-text)]">Microsoft Ads vs Google Ads for small businesses</Link>.</>}
             />
             <WhyChooseUs />
             <ServiceFaq
                 faqs={microsoftAdsFaqs}
-                accent="var(--brand-blue-text)"
+                accent="var(--accent-microsoft-text)"
                 pageUrl="https://www.cinuteinfomedia.com/services/performance-marketing/microsoft-ads"
                 subtitle="Common questions about Microsoft Advertising (Bing Ads) management."
             />

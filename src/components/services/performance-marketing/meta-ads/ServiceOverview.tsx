@@ -1,35 +1,36 @@
 "use client";
 
-import { useState } from "react";
 import Link from "next/link";
-import { Facebook, Instagram, MessageCircle, Globe, Smartphone, ShoppingBag } from "lucide-react";
+import { Facebook, Instagram, MessageCircle, Globe, Smartphone, ShoppingBag, CheckCircle2, LayoutGrid } from "lucide-react";
 
 export default function ServiceOverview() {
-    const [activeCard, setActiveCard] = useState<number | null>(null);
-
     // Meta brand colors
     const metaBlue = "#1877f2";
     const metaPurple = "#8b5cf6";
-    const instaGradient = "linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888)";
 
     // Theme-aware token for the brand hue when used as TEXT (backgrounds keep the raw hue)
     const textAccent = (hex: string) => ({
-        "#1877f2": "var(--brand-blue-text)",
-        "#0084ff": "var(--brand-blue-text)",
+        "#1877f2": "var(--accent-meta-text)",
+        "#0084ff": "var(--accent-meta-text)",
         "#e4405f": "var(--accent-pink-text)",
         "#8b5cf6": "var(--accent-violet-text)",
         "#00b894": "var(--accent-teal-text)",
         "#6c5ce7": "var(--accent-violet-text)",
     }[hex.toLowerCase()] ?? hex);
 
+    // Icons match the hero's platform tiles (same platform, same icon).
+    // Highlights renamed to Meta's current names: News Feed Ads -> Feed Ads
+    // (News Feed renamed Feed in 2022), Dynamic Ads -> Advantage+ catalog ads
+    // (renamed 2022). "fill" is the icon tile's hover colour, a darker shade so
+    // the white icon stays >= 5:1.
     const services = [
         {
             icon: Facebook,
             title: <Link href="/services/social-media-marketing-services/facebook-marketing-services" className="hover:text-[var(--primary)] transition-colors">Facebook Ads</Link>,
             description: "Reach 2.9B monthly active users with precision-targeted campaigns.",
-            features: ["News Feed Ads", "Stories", "Marketplace", "Video Ads"],
+            features: ["Feed Ads", "Stories", "Marketplace", "Video Ads"],
             color: metaBlue,
-            bgGradient: `linear-gradient(135deg, ${metaBlue}15, ${metaBlue}05)`,
+            fill: "#1462cc",
         },
         {
             icon: Instagram,
@@ -37,7 +38,7 @@ export default function ServiceOverview() {
             description: "Engage visual-first audiences with stunning creative formats.",
             features: ["Reels Ads", "Stories", "Feed Posts", "Explore Ads"],
             color: "#E4405F",
-            bgGradient: `${instaGradient.replace(")", ", 0.1)")}`,
+            fill: "#be185d",
         },
         {
             icon: MessageCircle,
@@ -45,7 +46,7 @@ export default function ServiceOverview() {
             description: "Start conversations that convert with Click-to-Messenger campaigns.",
             features: ["Sponsored Messages", "Click-to-Chat", "Story Ads", "Inbox Ads"],
             color: "#0084FF",
-            bgGradient: `linear-gradient(135deg, #0084FF15, #0084FF05)`,
+            fill: "#0062cc",
         },
         {
             icon: Globe,
@@ -53,15 +54,15 @@ export default function ServiceOverview() {
             description: "Extend your reach beyond Meta to thousands of partner apps and sites.",
             features: ["Native Ads", "Banner Ads", "Interstitials", "Rewarded Video"],
             color: metaPurple,
-            bgGradient: `linear-gradient(135deg, ${metaPurple}15, ${metaPurple}05)`,
+            fill: "#6d28d9",
         },
         {
             icon: ShoppingBag,
             title: <Link href="/services/seo-services/ecommerce-seo-services" className="hover:text-[var(--primary)] transition-colors">Advantage+ Shopping</Link>,
             description: "AI-powered campaigns that automatically optimize for e-commerce sales.",
-            features: ["Catalog Sales", "Dynamic Ads", "Collection Ads", "Shop Ads"],
+            features: ["Catalog Sales", "Advantage+ catalog ads", "Collection Ads", "Shop Ads"],
             color: "#00B894",
-            bgGradient: `linear-gradient(135deg, #00B89415, #00B89405)`,
+            fill: "#0f766e",
         },
         {
             icon: Smartphone,
@@ -69,112 +70,79 @@ export default function ServiceOverview() {
             description: "Drive quality app installs and in-app conversions at scale.",
             features: ["App Installs", "App Events", "Value Optimization", "Playable Ads"],
             color: "#6C5CE7",
-            bgGradient: `linear-gradient(135deg, #6C5CE715, #6C5CE705)`,
+            fill: "#4c3fc4",
         },
     ];
 
     return (
         <section
-            className="py-24 relative overflow-hidden border-t"
+            className="py-16 md:py-20 relative overflow-hidden border-t"
             style={{ backgroundColor: "var(--background)", borderColor: "#555555" }}
         >
             <div className="mx-auto px-6 md:px-12 xl:px-20 relative z-10">
                 {/* Header */}
-                <div className="text-center mb-16">
-                    <h2 className="text-4xl md:text-5xl font-bold mb-6" style={{ color: "var(--foreground)" }}>
-                        Meta Ads <span style={{ color: "var(--brand-blue-text)" }}>Services</span>
+                <div className="text-center mb-10 md:mb-12">
+                    {/* Section pill (every section gets one), the standard Our Service icon. */}
+                    <div
+                        className="inline-flex items-center gap-2 px-4 py-2 rounded-full mb-6 border"
+                        style={{
+                            backgroundColor: `${metaBlue}15`,
+                            borderColor: `${metaBlue}40`,
+                        }}
+                    >
+                        <LayoutGrid className="w-4 h-4" style={{ color: "var(--accent-meta-text)" }} />
+                        <span className="text-sm font-semibold" style={{ color: "var(--accent-meta-text)" }}>
+                            Our Service
+                        </span>
+                    </div>
+
+                    <h2 className="text-balance text-3xl md:text-5xl font-bold mb-6" style={{ color: "var(--foreground)" }}>
+                        Meta Ads <span style={{ color: "var(--accent-meta-text)" }}>Services</span>
                     </h2>
                     <p className="text-lg max-w-2xl mx-auto" style={{ color: "var(--secondary-text)" }}>
                         Full-funnel advertising across the entire Meta ecosystem.
                     </p>
                 </div>
 
-                {/* Services Grid with Magnetic Hover */}
+                {/* Open cards, as on Google Ads: icon, title, description, a divider
+                    and the 4 features as ticks, all visible. Removed: the lift and
+                    scale, coloured shadow, gradient wash, icon tilt, ping and bottom
+                    bar. Hover is calm: the border takes the card's colour and the
+                    icon tile fills. */}
                 <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-                    {services.map((service, idx) => (
-                        <div
-                            key={idx}
-                            className="group relative cursor-pointer"
-                            onMouseEnter={() => setActiveCard(idx)}
-                            onMouseLeave={() => setActiveCard(null)}
-                        >
+                    {services.map((service, idx) => {
+                        const Icon = service.icon;
+                        return (
                             <div
-                                className="relative p-6 rounded-2xl border transition-all duration-500 h-full overflow-hidden"
-                                style={{
-                                    backgroundColor: "var(--card-bg)",
-                                    borderColor: activeCard === idx ? service.color : "var(--border-color)",
-                                    transform: activeCard === idx
-                                        ? "translateY(-12px) scale(1.02)"
-                                        : "translateY(0) scale(1)",
-                                    boxShadow: activeCard === idx
-                                        ? `0 25px 50px ${service.color}25, 0 0 0 1px ${service.color}`
-                                        : "none",
-                                }}
+                                key={idx}
+                                className="group h-full flex flex-col p-6 md:p-8 rounded-2xl border border-[var(--border-color)] transition-colors duration-300 motion-reduce:transition-none hover:border-[var(--svc-color)]"
+                                style={{ backgroundColor: "var(--card-bg)", ["--svc-color" as string]: `${service.color}99`, ["--svc-fill" as string]: service.fill }}
                             >
-                                {/* Animated background gradient */}
                                 <div
-                                    className="absolute inset-0 opacity-0 transition-opacity duration-500"
-                                    style={{
-                                        background: service.bgGradient,
-                                        opacity: activeCard === idx ? 1 : 0,
-                                    }}
-                                />
-
-
-                                {/* Icon with pulse effect */}
-                                <div
-                                    className="relative w-14 h-14 rounded-2xl flex items-center justify-center mb-4 transition-all duration-300"
-                                    style={{
-                                        backgroundColor: `${service.color}15`,
-                                        transform: activeCard === idx ? "scale(1.15) rotate(5deg)" : "scale(1)",
-                                    }}
+                                    className="w-14 h-14 rounded-2xl flex items-center justify-center mb-5 transition-colors duration-300 motion-reduce:transition-none group-hover:!bg-[var(--svc-fill)]"
+                                    style={{ backgroundColor: `${service.color}15` }}
                                 >
-                                    <service.icon className="w-7 h-7" style={{ color: service.color }} />
-                                    {activeCard === idx && (
-                                        <div
-                                            className="absolute inset-0 rounded-2xl animate-ping"
-                                            style={{ backgroundColor: service.color, opacity: 0.2 }}
-                                        />
-                                    )}
+                                    <Icon aria-hidden="true" className="w-7 h-7 transition-colors duration-300 motion-reduce:transition-none group-hover:!text-white" style={{ color: textAccent(service.color) }} />
                                 </div>
 
-                                {/* Content */}
-                                <h3 className="text-xl font-bold mb-2 relative z-10" style={{ color: "var(--foreground)" }}>
+                                <h3 className="text-xl font-bold mb-2" style={{ color: "var(--foreground)" }}>
                                     {service.title}
                                 </h3>
-                                <p className="text-sm mb-4 relative z-10" style={{ color: "var(--secondary-text)" }}>
+                                <p className="leading-relaxed flex-1" style={{ color: "var(--secondary-text)" }}>
                                     {service.description}
                                 </p>
 
-                                {/* Features - staggered reveal */}
-                                <div className="flex flex-wrap gap-2 relative z-10">
-                                    {service.features.map((feature, fIdx) => (
-                                        <span
-                                            key={fIdx}
-                                            className="px-2 py-1 rounded-full text-xs font-medium transition-all duration-300"
-                                            style={{
-                                                backgroundColor: activeCard === idx ? `${service.color}20` : "var(--background)",
-                                                color: activeCard === idx ? textAccent(service.color) : "var(--secondary-text)",
-                                                transform: activeCard === idx ? `translateY(-${fIdx * 2}px)` : "translateY(0)",
-                                                transitionDelay: `${fIdx * 50}ms`,
-                                            }}
-                                        >
+                                <ul className="mt-5 pt-5 border-t border-[var(--border-color)] space-y-2.5">
+                                    {service.features.map((feature) => (
+                                        <li key={feature} className="flex items-start gap-2.5 text-sm font-medium" style={{ color: "var(--foreground)" }}>
+                                            <CheckCircle2 aria-hidden="true" className="w-4 h-4 mt-0.5 flex-shrink-0" style={{ color: textAccent(service.color) }} />
                                             {feature}
-                                        </span>
+                                        </li>
                                     ))}
-                                </div>
-
-                                {/* Bottom gradient line */}
-                                <div
-                                    className="absolute bottom-0 left-0 h-1 transition-all duration-500 rounded-full"
-                                    style={{
-                                        background: `linear-gradient(90deg, ${service.color}, transparent)`,
-                                        width: activeCard === idx ? "100%" : "0%",
-                                    }}
-                                />
+                                </ul>
                             </div>
-                        </div>
-                    ))}
+                        );
+                    })}
                 </div>
             </div>
         </section>

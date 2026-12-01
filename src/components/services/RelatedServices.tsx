@@ -61,26 +61,32 @@ export default function RelatedServices() {
                 >
                     Related <span style={{ color: ACCENT_TEXT }}>Services</span>
                 </h2>
-                <ul className="grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-6">
+                {/* Phones (user, 1 Dec 2026: "fix this for small screen"): each card is
+                    a compact row, the category and name on the left and the arrow
+                    on the right ("View service" stays for screen readers). From
+                    768px the cards are the original 3-across columns. */}
+                <ul className="grid grid-cols-1 md:grid-cols-3 gap-3 md:gap-6">
                     {related.map((service) => (
                         <li key={service.href}>
                             <Link
                                 href={service.href}
-                                className="group flex h-full flex-col gap-2 rounded-2xl border border-[var(--border-color)] p-6 md:p-8 transition duration-200 ease-out hover:border-[var(--related-accent,var(--border-color))] hover:-translate-y-1 focus-visible:outline-none focus-visible:border-[var(--related-accent,var(--border-color))] focus-visible:-translate-y-1 motion-reduce:transition-colors motion-reduce:hover:translate-y-0 motion-reduce:focus-visible:translate-y-0"
+                                className="group flex h-full flex-row md:flex-col items-center md:items-stretch justify-between md:justify-start gap-3 md:gap-2 rounded-2xl border border-[var(--border-color)] px-4 py-3.5 sm:px-5 sm:py-4 md:p-8 transition duration-200 ease-out hover:border-[var(--related-accent,var(--border-color))] hover:-translate-y-1 focus-visible:outline-none focus-visible:border-[var(--related-accent,var(--border-color))] focus-visible:-translate-y-1 motion-reduce:transition-colors motion-reduce:hover:translate-y-0 motion-reduce:focus-visible:translate-y-0"
                                 style={{ backgroundColor: "var(--card-bg)" }}
                             >
-                                <span className="text-xs font-semibold" style={{ color: "var(--secondary-text)" }}>
-                                    {service.category}
-                                </span>
-                                <span className="text-lg font-semibold text-[var(--foreground)] transition-colors duration-300 group-hover:text-[var(--rs-accent)]">
-                                    {service.name}
+                                <span className="flex min-w-0 flex-col gap-0.5 md:gap-2">
+                                    <span className="text-xs font-semibold" style={{ color: "var(--secondary-text)" }}>
+                                        {service.category}
+                                    </span>
+                                    <span className="text-base sm:text-lg font-semibold text-[var(--foreground)] transition-colors duration-300 group-hover:text-[var(--rs-accent)]">
+                                        {service.name}
+                                    </span>
                                 </span>
                                 <span
-                                    className="mt-auto inline-flex items-center gap-1.5 pt-2 text-sm font-medium"
+                                    className="flex-shrink-0 md:mt-auto inline-flex items-center gap-1.5 md:pt-2 text-sm font-medium"
                                     style={{ color: ACCENT_TEXT }}
                                 >
-                                    View service
-                                    <ArrowRight className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1 motion-reduce:transition-none" aria-hidden="true" />
+                                    <span className="sr-only md:not-sr-only">View service</span>
+                                    <ArrowRight className="w-5 h-5 md:w-4 md:h-4 transition-transform duration-300 group-hover:translate-x-1 motion-reduce:transition-none" aria-hidden="true" />
                                 </span>
                             </Link>
                         </li>

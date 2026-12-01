@@ -3,7 +3,6 @@
 import { Users, TrendingUp, ShieldCheck, Zap, Trophy } from "lucide-react";
 
 export default function WhyChooseUs() {
-    const xBlue = "#1D9BF0";
 
     const reasons = [
         {
@@ -30,119 +29,62 @@ export default function WhyChooseUs() {
 
     return (
         <section
-            className="py-24 relative overflow-hidden border-t border-gray-400 dark:border-gray-800"
+            className="py-16 md:py-20 relative overflow-hidden border-t border-gray-400 dark:border-gray-800"
             style={{
                 backgroundColor: "var(--background)",
             }}
         >
             <div className="mx-auto px-6 md:px-12 xl:px-20 relative z-10">
-                <div className="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
-                    {/* Left Side - Content */}
-                    <div>
-                        {/* Badge */}
-                        <div
-                            className="inline-flex items-center gap-2 px-4 py-2 rounded-full mb-6 border"
-                            style={{
-                                backgroundColor: `${xBlue}15`,
-                                borderColor: `${xBlue}40`,
-                            }}
-                        >
-                            <Trophy className="w-4 h-4" style={{ color: xBlue }} />
-                            <span className="text-sm font-semibold" style={{ color: "var(--brand-blue-text)" }}>
-                                The X Factor
-                            </span>
-                        </div>
-
-                        <h2 className="text-4xl md:text-5xl font-bold mb-8" style={{ color: "var(--foreground)" }}>
+                {/* Header */}
+                <div className="text-center mb-10 md:mb-12">
+                    {/* Badge (wording kept) */}
+                    <div
+                        className="inline-flex items-center gap-2 px-4 py-2 rounded-full mb-6 border"
+                        style={{
+                            backgroundColor: "color-mix(in srgb, var(--foreground) 8%, transparent)",
+                            borderColor: "color-mix(in srgb, var(--foreground) 22%, transparent)",
+                        }}
+                    >
+                        <Trophy className="w-4 h-4" style={{ color: "var(--foreground)" }} />
+                        <span className="text-sm font-semibold" style={{ color: "var(--foreground)" }}>
                             The X Factor
-                        </h2>
-                        <div className="space-y-8">
-                            {reasons.map((reason, idx) => (
-                                <div key={idx} className="flex gap-6 group">
-                                    <div
-                                        className="w-14 h-14 shrink-0 rounded-xl flex items-center justify-center transition-all duration-300 border group-hover:bg-blue-500/10"
-                                        style={{
-                                            backgroundColor: "var(--card-bg)",
-                                            borderColor: "var(--border-color)"
-                                        }}
-                                    >
-                                        <reason.icon className="w-7 h-7" style={{ color: "var(--foreground)" }} />
-                                    </div>
-                                    <div>
-                                        <h3 className="text-xl font-bold mb-2 transition-colors group-hover:text-[var(--brand-blue-text)]" style={{ color: "var(--foreground)" }}>
-                                            {reason.title}
-                                        </h3>
-                                        <p className="text-lg" style={{ color: "var(--secondary-text)" }}>
-                                            {reason.description}
-                                        </p>
-                                    </div>
-                                </div>
-                            ))}
-                        </div>
+                        </span>
                     </div>
 
-                    {/* Right Side - Visual/Stats */}
-                    <div className="relative">
-                        <div
-                            className="relative rounded-3xl overflow-hidden border p-8 md:p-12 backdrop-blur-xl"
-                            style={{
-                                borderColor: "var(--border-color)",
-                                backgroundColor: "var(--card-bg)"
-                            }}
-                        >
-                            <div className="space-y-8">
-                                {/* Stat Block 1 */}
-                                <div>
-                                    <div className="flex justify-between mb-2">
-                                        <span className="font-semibold" style={{ color: "var(--secondary-text)" }}>Brand Follower Growth</span>
-                                        <span className="font-bold" style={{ color: "var(--foreground)" }}>Higher</span>
-                                    </div>
-                                    <div className="h-2 rounded-full overflow-hidden" style={{ backgroundColor: "var(--muted-bg)" }}>
-                                        <div className="h-full rounded-full w-[28%]" style={{ backgroundColor: "var(--foreground)" }} />
-                                    </div>
-                                </div>
+                    <h2 className="text-balance text-3xl md:text-5xl font-bold mb-6" style={{ color: "var(--foreground)" }}>
+                        The X Factor
+                    </h2>
+                </div>
 
-                                {/* Stat Block 2 */}
-                                <div>
-                                    <div className="flex justify-between mb-2">
-                                        <span className="font-semibold" style={{ color: "var(--secondary-text)" }}>Launch Awareness</span>
-                                        <span className="font-bold" style={{ color: "var(--foreground)" }}>Higher</span>
-                                    </div>
-                                    <div className="h-2 rounded-full overflow-hidden" style={{ backgroundColor: "var(--muted-bg)" }}>
-                                        <div className="h-full rounded-full w-[45%] bg-blue-500" />
-                                    </div>
-                                </div>
-
-                                {/* Stat Block 3 */}
-                                <div>
-                                    <div className="flex justify-between mb-2">
-                                        <span className="font-semibold" style={{ color: "var(--secondary-text)" }}>Video Completion Rate</span>
-                                        <span className="font-bold" style={{ color: "var(--foreground)" }}>High</span>
-                                    </div>
-                                    <div className="h-2 rounded-full overflow-hidden" style={{ backgroundColor: "var(--muted-bg)" }}>
-                                        <div className="h-full rounded-full w-[90%] bg-gray-400" />
-                                    </div>
-                                </div>
-                            </div>
-
-                            {/* Trust Badge */}
+                {/* Light feature grid (as on Google Ads Why Choose Us): the items sit
+                    on the section background, split by 1px lines. Removed: the right
+                    panel's three vague bars ("Higher", "Higher", "High") and the
+                    "GARM Safety Standards / Certified Brand Safety Partner" badge
+                    (GARM was discontinued in August 2024; the claim was unverified). */}
+                <div className="grid md:grid-cols-2 xl:grid-cols-4 gap-px bg-[var(--border-color)]">
+                    {reasons.map((reason, idx) => {
+                        const Icon = reason.icon;
+                        return (
                             <div
-                                className="mt-12 p-4 rounded-xl border flex items-center gap-4"
-                                style={{
-                                    backgroundColor: "var(--background)",
-                                    borderColor: "var(--border-color)"
-                                }}
+                                key={idx}
+                                className="group p-6 md:p-8"
+                                style={{ backgroundColor: "var(--background)" }}
                             >
-                                <div className="p-2 rounded-full bg-green-500/20 text-green-500">
-                                    <ShieldCheck className="w-5 h-5" />
+                                <div
+                                    className="w-12 h-12 rounded-xl flex items-center justify-center mb-5 transition-colors duration-300 motion-reduce:transition-none group-hover:!bg-[var(--foreground)]"
+                                    style={{ backgroundColor: "color-mix(in srgb, var(--foreground) 8%, transparent)" }}
+                                >
+                                    <Icon aria-hidden="true" className="w-6 h-6 transition-colors duration-300 motion-reduce:transition-none group-hover:!text-[var(--background)]" style={{ color: "var(--foreground)" }} />
                                 </div>
-                                <div>
-                                    <p className="text-sm font-bold" style={{ color: "var(--foreground)" }}>GARM Safety Standards</p>
-                                    <p className="text-xs" style={{ color: "var(--secondary-text)" }}>Certified Brand Safety Partner</p>
-                                </div>
+                                <h3 className="text-xl font-bold mb-2" style={{ color: "var(--foreground)" }}>
+                                    {reason.title}
+                                </h3>
+                                <p className="leading-relaxed" style={{ color: "var(--secondary-text)" }}>
+                                    {reason.description}
+                                </p>
                             </div>
-                        </div>
-                    </div>
+                        );
+                    })}
                 </div>
             </div>
         </section>

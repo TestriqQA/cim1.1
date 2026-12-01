@@ -1,69 +1,99 @@
 "use client";
 
-import { useState } from "react";
 import Link from "next/link";
-import { Search, Globe, UserCheck, ShoppingBag, PieChart, Laptop } from "lucide-react";
+import { Search, Globe, UserCheck, ShoppingBag, Store, Laptop, LayoutGrid } from "lucide-react";
 
 export default function ServiceOverview() {
-    const [hoveredCard, setHoveredCard] = useState<number | null>(null);
-
     // Microsoft brand colors
     const msBlue = "#0078D4";
     const msGreen = "#107C10";
     const msYellow = "#FFB900";
     const msRed = "#D83B01";
+    const linkedinBlue = "#0077B5";
 
+    // Map brand hue → theme-aware text token (WCAG-safe in light & dark)
+    const textAccent = (c: string) =>
+        c === msBlue ? "var(--accent-microsoft-text)" :
+        c === msGreen ? "var(--accent-green-text)" :
+        c === msYellow ? "var(--accent-amber-text)" :
+        c === msRed ? "var(--accent-orange-text)" :
+        c === linkedinBlue ? "var(--accent-linkedin-text)" : c;
+
+    // "fill" is the icon tile's hover colour, a darker shade of the card's
+    // colour so the white icon stays >= 4.5:1 (#005A9E 7.1:1, #107C10 5.4:1,
+    // #8a5a00 6.0:1, #a52e00 6.9:1, #005e93 6.9:1). Local Inventory uses Store
+    // (was PieChart), the same icon as its hero tile.
     const services = [
         {
             icon: Search,
             title: <Link href="/services/seo-services" className="hover:text-[var(--primary)] transition-colors">Search Ads</Link>,
             description: "Capture high-intent traffic on Bing, Yahoo, and AOL search results.",
             color: msBlue,
+            fill: "#005A9E",
         },
         {
             icon: Globe,
             title: "Audience Network",
             description: "Extend reach to premium sites like MSN, Outlook, and Edge.",
             color: msGreen,
+            fill: "#107C10",
         },
         {
             icon: UserCheck,
             title: <Link href="/services/performance-marketing/linkedin-ads" className="hover:text-[var(--primary)] transition-colors">LinkedIn Profile Targeting</Link>,
             description: "Target users based on LinkedIn profile data (Job Function, Industry).",
-            color: "#0077B5", // LinkedIn Blue
+            color: linkedinBlue, // LinkedIn Blue
+            fill: "#005e93",
         },
         {
             icon: ShoppingBag,
             title: "Shopping Campaigns",
             description: "Showcase products visually with productive listings ads.",
             color: msYellow,
+            fill: "#8a5a00",
         },
         {
             icon: Laptop,
             title: "Multimedia Ads",
             description: "Engage users with rich visual ads on right-hand rails.",
             color: msRed,
+            fill: "#a52e00",
         },
         {
-            icon: PieChart,
+            icon: Store,
             title: "Local Inventory",
             description: "Drive foot traffic by showcasing in-store availability.",
             color: msBlue,
+            fill: "#005A9E",
         },
     ];
 
     return (
         <section
-            className="py-24 relative overflow-hidden border-t"
+            className="py-16 md:py-20 relative overflow-hidden border-t"
             style={{ backgroundColor: "var(--background)", borderColor: "#555555" }}
         >
             <div className="mx-auto px-6 md:px-12 xl:px-20 relative z-10">
                 {/* Header */}
-                <div className="text-center mb-16">
-                    <h2 className="text-4xl md:text-5xl font-bold mb-6" style={{ color: "var(--foreground)" }}>
+                <div className="text-center mb-10 md:mb-12">
+                    {/* Section pill (every section gets one), the standard Our Service icon. */}
+                    <div
+                        className="inline-flex items-center gap-2 px-4 py-2 rounded-full mb-6 border"
+                        style={{
+                            backgroundColor: `${msBlue}15`,
+                            borderColor: `${msBlue}40`,
+                        }}
+                    >
+                        <LayoutGrid className="w-4 h-4" style={{ color: "var(--accent-microsoft-text)" }} />
+                        <span className="text-sm font-semibold" style={{ color: "var(--accent-microsoft-text)" }}>
+                            Our Service
+                        </span>
+                    </div>
+
+                    <h2 className="text-balance text-3xl md:text-5xl font-bold mb-6" style={{ color: "var(--foreground)" }}>
                         More Than Just{" "}
                         <span
-                            style={{ color: "var(--brand-blue-text)" }}
+                            style={{ color: "var(--accent-microsoft-text)" }}
                         >
                             Search
                         </span>
@@ -73,59 +103,37 @@ export default function ServiceOverview() {
                     </p>
                 </div>
 
-                {/* Services Grid with Metro Tile Hover Effect */}
+                {/* Open cards (as the approved Google Ads Our Service). Icon tile,
+                    title, description. These cards have no highlights list, so
+                    there is no divider or ticks. Removed: the lift + scale, the
+                    coloured shadow, the side accent bar and useState. Hover is
+                    calm: the border takes the card's colour and the icon tile
+                    fills with a darker shade. */}
                 <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-                    {services.map((service, idx) => (
-                        <div
-                            key={idx}
-                            className="group relative cursor-pointer perspective-1000"
-                            onMouseEnter={() => setHoveredCard(idx)}
-                            onMouseLeave={() => setHoveredCard(null)}
-                        >
+                    {services.map((service, idx) => {
+                        const Icon = service.icon;
+                        return (
                             <div
-                                className="relative p-8 rounded-xl border transition-all duration-300 h-full overflow-hidden"
-                                style={{
-                                    backgroundColor: "var(--card-bg)",
-                                    borderColor: hoveredCard === idx ? service.color : "var(--border-color)",
-                                    transform: hoveredCard === idx ? "translateY(-5px) scale(1.02)" : "translateY(0) scale(1)",
-                                    boxShadow: hoveredCard === idx ? `0 10px 40px ${service.color}20` : "none",
-                                }}
+                                key={idx}
+                                className="group h-full flex flex-col p-6 md:p-8 rounded-2xl border border-[var(--border-color)] transition-colors duration-300 motion-reduce:transition-none hover:border-[var(--svc-color)]"
+                                style={{ backgroundColor: "var(--card-bg)", ["--svc-color" as string]: `${service.color}99`, ["--svc-fill" as string]: service.fill }}
                             >
-                                {/* Color accent bar (Metro style) */}
                                 <div
-                                    className="absolute top-0 left-0 w-1.5 h-full transition-all duration-300"
-                                    style={{
-                                        backgroundColor: service.color,
-                                        opacity: hoveredCard === idx ? 1 : 0.5
-                                    }}
-                                />
-
-                                {/* Icon */}
-                                <div
-                                    className="w-14 h-14 rounded-lg flex items-center justify-center mb-6 transition-all duration-300 ml-4"
-                                    style={{
-                                        backgroundColor: hoveredCard === idx ? service.color : "transparent",
-                                        border: `1px solid ${hoveredCard === idx ? service.color : "var(--border-color)"}`,
-                                    }}
+                                    className="w-14 h-14 rounded-2xl flex items-center justify-center mb-5 transition-colors duration-300 motion-reduce:transition-none group-hover:!bg-[var(--svc-fill)]"
+                                    style={{ backgroundColor: `${service.color}15` }}
                                 >
-                                    <service.icon
-                                        className="w-7 h-7"
-                                        style={{ color: hoveredCard === idx ? "white" : service.color }}
-                                    />
+                                    <Icon aria-hidden="true" className="w-7 h-7 transition-colors duration-300 motion-reduce:transition-none group-hover:!text-white" style={{ color: textAccent(service.color) }} />
                                 </div>
 
-                                {/* Content */}
-                                <div className="ml-4">
-                                    <h3 className="text-xl font-bold mb-3" style={{ color: "var(--foreground)" }}>
-                                        {service.title}
-                                    </h3>
-                                    <p className="text-sm leading-relaxed" style={{ color: "var(--secondary-text)" }}>
-                                        {service.description}
-                                    </p>
-                                </div>
+                                <h3 className="text-xl font-bold mb-2" style={{ color: "var(--foreground)" }}>
+                                    {service.title}
+                                </h3>
+                                <p className="leading-relaxed flex-1" style={{ color: "var(--secondary-text)" }}>
+                                    {service.description}
+                                </p>
                             </div>
-                        </div>
-                    ))}
+                        );
+                    })}
                 </div>
             </div>
         </section>

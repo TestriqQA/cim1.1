@@ -1,12 +1,9 @@
 "use client";
 
-import { useState } from "react";
 import Link from "next/link";
-import { Search, PenTool, Video, Target, Play, BarChart2 } from "lucide-react";
+import { Search, PenTool, Clapperboard, Target, Play, BarChart2, Workflow } from "lucide-react";
 
 export default function Process() {
-    const [hoveredStep, setHoveredStep] = useState<number | null>(null);
-
     // YouTube brand colors
     const youtubeRed = "#FF0000";
 
@@ -27,7 +24,7 @@ export default function Process() {
         },
         {
             id: 3,
-            icon: Video,
+            icon: Clapperboard,
             title: <Link href="/services/social-media-marketing-services/video-marketing-agency" className="hover:text-[var(--primary)] transition-colors">Production & Editing</Link>,
             description: "Creating high-quality video assets optimized for all devices.",
             deliverables: ["Raw footage", "Motion graphics", "Sound design"],
@@ -58,15 +55,25 @@ export default function Process() {
     return (
         <section
             id="process"
-            className="py-24 relative overflow-hidden border-t"
+            className="py-16 md:py-20 relative overflow-hidden border-t"
             style={{ backgroundColor: "var(--card-bg)", borderColor: "#555555" }}
         >
             <div className="mx-auto px-6 md:px-12 xl:px-20 relative z-10">
-                <div className="text-center mb-16">
-                    <span className="text-sm font-bold tracking-widest uppercase mb-2 block" style={{ color: "var(--accent-red-text)" }}>
-                        Our Workflow
-                    </span>
-                    <h2 className="text-4xl md:text-5xl font-bold mb-6" style={{ color: "var(--foreground)" }}>
+                <div className="text-center mb-10 md:mb-12">
+                    {/* Section pill (was a plain uppercase label; wording kept), the standard Process icon. */}
+                    <div
+                        className="inline-flex items-center gap-2 px-4 py-2 rounded-full border mb-6"
+                        style={{
+                            backgroundColor: `${youtubeRed}15`,
+                            borderColor: `${youtubeRed}40`,
+                        }}
+                    >
+                        <Workflow className="w-4 h-4" style={{ color: "var(--accent-red-text)" }} />
+                        <span className="text-sm font-semibold" style={{ color: "var(--accent-red-text)" }}>
+                            Our Workflow
+                        </span>
+                    </div>
+                    <h2 className="text-balance text-3xl md:text-5xl font-bold mb-6" style={{ color: "var(--foreground)" }}>
                         Video Advertising{" "}
                         <span
                             className="text-transparent bg-clip-text"
@@ -80,97 +87,59 @@ export default function Process() {
                     </p>
                 </div>
 
-                {/* Timeline */}
-                <div className="relative mx-auto max-w-5xl">
-                    {/* Central Line */}
-                    <div
-                        className="hidden lg:block absolute left-1/2 top-0 bottom-0 w-0.5 -translate-x-1/2"
-                        style={{
-                            background: `linear-gradient(to bottom, transparent, ${youtubeRed}, transparent)`,
-                        }}
-                    />
-
-                    <div className="space-y-12">
-                        {steps.map((step, idx) => {
-                            const isLeft = idx % 2 === 0;
-                            const isHovered = hoveredStep === step.id;
-
-                            return (
-                                <div
-                                    key={step.id}
-                                    className={`relative lg:flex items-center gap-12 ${isLeft ? "lg:flex-row" : "lg:flex-row-reverse"}`}
-                                    onMouseEnter={() => setHoveredStep(step.id)}
-                                    onMouseLeave={() => setHoveredStep(null)}
-                                >
-                                    {/* Timeline Node */}
-                                    <div className="hidden lg:flex absolute left-1/2 -translate-x-1/2 w-12 h-12 rounded-full border-4 items-center justify-center bg-background z-10"
-                                        style={{
-                                            borderColor: isHovered ? youtubeRed : "var(--border-color)",
-                                            backgroundColor: "var(--background)",
-                                            transition: "all 0.3s ease"
-                                        }}
+                {/* Numbered step grid (as the approved Google Ads Process).
+                    Replaces the zig-zag timeline, where every desktop card filled
+                    one half and left the other half empty. Each card: step number
+                    and icon on one line, title, description (flex-1) and the 3
+                    deliverables as chips on the bottom line. Hover is calm: red
+                    border, icon tile fills #c5221f. Cards in a row share its height. */}
+                <ol className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    {steps.map((step) => {
+                        const Icon = step.icon;
+                        return (
+                            <li
+                                key={step.id}
+                                className="group h-full flex flex-col p-6 md:p-8 rounded-2xl border border-[var(--border-color)] transition-colors duration-300 motion-reduce:transition-none hover:border-[#FF0000]/60"
+                                style={{ backgroundColor: "var(--background)" }}
+                            >
+                                <div className="flex items-center justify-between mb-5">
+                                    <span className="text-4xl font-bold leading-none tabular-nums" style={{ color: "var(--accent-red-text)" }}>
+                                        <span className="sr-only">Step </span>
+                                        {String(step.id).padStart(2, "0")}
+                                    </span>
+                                    <div
+                                        className="w-12 h-12 rounded-xl flex items-center justify-center transition-colors duration-300 motion-reduce:transition-none group-hover:!bg-[#c5221f]"
+                                        style={{ backgroundColor: `${youtubeRed}15` }}
                                     >
-                                        <div className="w-3 h-3 rounded-full" style={{ backgroundColor: isHovered ? youtubeRed : "var(--secondary-text)" }} />
+                                        <Icon aria-hidden="true" className="w-6 h-6 transition-colors duration-300 motion-reduce:transition-none group-hover:!text-white" style={{ color: "var(--accent-red-text)" }} />
                                     </div>
+                                </div>
 
-                                    {/* Content Card */}
-                                    <div className="lg:w-1/2">
-                                        <div
-                                            className="p-8 rounded-3xl border transition-all duration-300 relative overflow-hidden"
+                                <h3 className="text-xl font-bold mb-2" style={{ color: "var(--foreground)" }}>
+                                    {step.title}
+                                </h3>
+                                <p className="leading-relaxed mb-5 flex-1" style={{ color: "var(--secondary-text)" }}>
+                                    {step.description}
+                                </p>
+                                <ul className="flex flex-wrap gap-2">
+                                    {step.deliverables.map((item) => (
+                                        <li
+                                            key={item}
+                                            className="px-3 py-1 rounded-full text-xs font-medium border"
                                             style={{
-                                                backgroundColor: "var(--background)",
-                                                borderColor: isHovered ? youtubeRed : "var(--border-color)",
-                                                transform: isHovered ? "scale(1.02)" : "scale(1)",
+                                                borderColor: `${youtubeRed}40`,
+                                                color: "var(--accent-red-text)",
+                                                backgroundColor: `${youtubeRed}10`,
                                             }}
                                         >
-                                            {/* Step Number BG */}
-                                            <div
-                                                className="absolute -right-4 -top-4 text-9xl font-bold opacity-5 pointer-events-none"
-                                                style={{ color: youtubeRed }}
-                                            >
-                                                {step.id}
-                                            </div>
-
-                                            <div className="flex flex-col gap-4 relative z-10">
-                                                <div
-                                                    className="w-12 h-12 rounded-xl flex items-center justify-center"
-                                                    style={{ backgroundColor: `${youtubeRed}15` }}
-                                                >
-                                                    <step.icon className="w-6 h-6" style={{ color: "var(--accent-red-text)" }} />
-                                                </div>
-
-                                                <div>
-                                                    <h3 className="text-xl font-bold mb-2" style={{ color: "var(--foreground)" }}>
-                                                        {step.title}
-                                                    </h3>
-                                                    <p className="text-sm mb-4" style={{ color: "var(--secondary-text)" }}>
-                                                        {step.description}
-                                                    </p>
-
-                                                    <div className="flex flex-wrap gap-2">
-                                                        {step.deliverables.map((item, dIdx) => (
-                                                            <span
-                                                                key={dIdx}
-                                                                className="text-xs px-2 py-1 rounded border"
-                                                                style={{
-                                                                    borderColor: "var(--border-color)",
-                                                                    color: "var(--secondary-text)"
-                                                                }}
-                                                            >
-                                                                {item}
-                                                            </span>
-                                                        ))}
-                                                    </div>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <div className="hidden lg:block lg:w-1/2" />
-                                </div>
-                            );
-                        })}
-                    </div>
-                </div>
+                                            {item}
+                                        </li>
+                                    ))}
+                                </ul>
+                            </li>
+                        );
+                    })}
+                </ol>
             </div>
         </section>
     );

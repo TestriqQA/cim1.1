@@ -1,11 +1,13 @@
 "use client";
 
 import Link from "next/link";
-import { Check, Wallet, Users, Zap, Award, Trophy } from "lucide-react";
+import { Wallet, Banknote, Zap, Award, Trophy } from "lucide-react";
 
 export default function WhyChooseUs() {
     const msBlue = "#0078D4";
 
+    // Higher Purchasing Power uses Banknote (was Users, which Our Solutions
+    // uses for Audience Intelligence).
     const reasons = [
         {
             title: "Lower CPCs",
@@ -15,7 +17,7 @@ export default function WhyChooseUs() {
         {
             title: "Higher Purchasing Power",
             description: "Microsoft Search Network users tend to have higher household incomes and spend more online.",
-            icon: Users,
+            icon: Banknote,
         },
         {
             title: "Less Competition",
@@ -31,115 +33,68 @@ export default function WhyChooseUs() {
 
     return (
         <section
-            className="py-24 relative overflow-hidden border-t"
+            className="py-16 md:py-20 relative overflow-hidden border-t"
             style={{ backgroundColor: "var(--background)", borderColor: "#555555" }}
         >
             <div className="mx-auto px-6 md:px-12 xl:px-20 relative z-10">
-                <div className="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
-                    {/* Left Side - Content */}
-                    <div>
-                        {/* Badge */}
-                        <div
-                            className="inline-flex items-center gap-2 px-4 py-2 rounded-full mb-6 border"
-                            style={{
-                                backgroundColor: `${msBlue}15`,
-                                borderColor: `${msBlue}40`,
-                            }}
-                        >
-                            <Trophy className="w-4 h-4" style={{ color: msBlue }} />
-                            <span className="text-sm font-semibold" style={{ color: "var(--brand-blue-text)" }}>
-                                Why Choose Microsoft
-                            </span>
-                        </div>
+                {/* Header */}
+                <div className="text-center mb-10 md:mb-12">
+                    {/* Badge */}
+                    <div
+                        className="inline-flex items-center gap-2 px-4 py-2 rounded-full mb-6 border"
+                        style={{
+                            backgroundColor: `${msBlue}15`,
+                            borderColor: `${msBlue}40`,
+                        }}
+                    >
+                        <Trophy className="w-4 h-4" style={{ color: "var(--accent-microsoft-text)" }} />
+                        <span className="text-sm font-semibold" style={{ color: "var(--accent-microsoft-text)" }}>
+                            Why Choose Microsoft
+                        </span>
+                    </div>
 
-                        <h2 className="text-4xl md:text-5xl font-bold mb-8" style={{ color: "var(--foreground)" }}>
-                            Why Choose{" "}
-                            <span
-                                style={{ color: "var(--brand-blue-text)" }}
+                    <h2 className="text-balance text-3xl md:text-5xl font-bold" style={{ color: "var(--foreground)" }}>
+                        Why Choose{" "}
+                        <span
+                            style={{ color: "var(--accent-microsoft-text)" }}
+                        >
+                            Microsoft?
+                        </span>
+                    </h2>
+                </div>
+
+                {/* Light feature grid (as the approved Google Ads Why Choose Us).
+                    No boxes: the four items sit on the section background, split
+                    by 1px lines (the grid's gap shows the border colour behind
+                    them). Each item: icon tile, title, description. Removed: the
+                    icon grow + glow, and the right-hand stat panel, whose bars
+                    had made-up widths and unverifiable figures ("24%" desktop
+                    share, "60M+" reach, "Lower" CPC at 35%) plus the vague
+                    "Trusted by Global Enterprises" tick. */}
+                <div className="grid md:grid-cols-2 xl:grid-cols-4 gap-px bg-[var(--border-color)]">
+                    {reasons.map((reason, idx) => {
+                        const Icon = reason.icon;
+                        return (
+                            <div
+                                key={idx}
+                                className="group p-6 md:p-8"
+                                style={{ backgroundColor: "var(--background)" }}
                             >
-                                Microsoft?
-                            </span>
-                        </h2>
-                        <div className="space-y-8">
-                            {reasons.map((reason, idx) => (
-                                <div key={idx} className="flex gap-6 group">
-                                    <div
-                                        className="w-14 h-14 shrink-0 rounded-xl flex items-center justify-center transition-all duration-300 group-hover:scale-110"
-                                        style={{
-                                            backgroundColor: "var(--card-bg)",
-                                            border: "1px solid var(--border-color)",
-                                            boxShadow: `0 4px 20px ${msBlue}10`
-                                        }}
-                                    >
-                                        <reason.icon className="w-7 h-7" style={{ color: msBlue }} />
-                                    </div>
-                                    <div>
-                                        <h3 className="text-xl font-bold mb-2" style={{ color: "var(--foreground)" }}>
-                                            {reason.title}
-                                        </h3>
-                                        <p className="text-lg" style={{ color: "var(--secondary-text)" }}>
-                                            {reason.description}
-                                        </p>
-                                    </div>
+                                <div
+                                    className="w-12 h-12 rounded-xl flex items-center justify-center mb-5 transition-colors duration-300 motion-reduce:transition-none group-hover:!bg-[#005A9E]"
+                                    style={{ backgroundColor: `${msBlue}15` }}
+                                >
+                                    <Icon aria-hidden="true" className="w-6 h-6 transition-colors duration-300 motion-reduce:transition-none group-hover:!text-white" style={{ color: "var(--accent-microsoft-text)" }} />
                                 </div>
-                            ))}
-                        </div>
-                    </div>
-
-                    {/* Right Side - Visual/Stats */}
-                    <div className="relative">
-                        <div
-                            className="relative rounded-2xl overflow-hidden border p-8 md:p-12"
-                            style={{
-                                backgroundColor: "var(--card-bg)",
-                                borderColor: "var(--border-color)",
-                                background: `linear-gradient(135deg, ${msBlue}05, transparent)`
-                            }}
-                        >
-                            <div className="space-y-6">
-                                {/* Stat Bar 1 */}
-                                <div>
-                                    <div className="flex justify-between mb-2">
-                                        <span className="font-semibold" style={{ color: "var(--foreground)" }}>Market Share (Desktop)</span>
-                                        <span className="font-bold" style={{ color: "var(--brand-blue-text)" }}>24%</span>
-                                    </div>
-                                    <div className="h-3 rounded-full bg-gray-200 dark:bg-gray-700 overflow-hidden">
-                                        <div className="h-full rounded-full w-[24%]" style={{ backgroundColor: msBlue }} />
-                                    </div>
-                                </div>
-
-                                {/* Stat Bar 2 */}
-                                <div>
-                                    <div className="flex justify-between mb-2">
-                                        <span className="font-semibold" style={{ color: "var(--foreground)" }}>Avg. CPC Savings</span>
-                                        <span className="font-bold" style={{ color: "var(--accent-green-text)" }}>Lower</span>
-                                    </div>
-                                    <div className="h-3 rounded-full bg-gray-200 dark:bg-gray-700 overflow-hidden">
-                                        <div className="h-full rounded-full w-[35%]" style={{ backgroundColor: "#107C10" }} />
-                                    </div>
-                                </div>
-
-                                {/* Stat Bar 3 */}
-                                <div>
-                                    <div className="flex justify-between mb-2">
-                                        <span className="font-semibold" style={{ color: "var(--foreground)" }}>Audience Reach</span>
-                                        <span className="font-bold" style={{ color: "var(--accent-orange-text)" }}>60M+</span>
-                                    </div>
-                                    <div className="h-3 rounded-full bg-gray-200 dark:bg-gray-700 overflow-hidden">
-                                        <div className="h-full rounded-full w-[85%]" style={{ backgroundColor: "#D83B01" }} />
-                                    </div>
-                                </div>
+                                <h3 className="text-xl font-bold mb-2" style={{ color: "var(--foreground)" }}>
+                                    {reason.title}
+                                </h3>
+                                <p className="leading-relaxed" style={{ color: "var(--secondary-text)" }}>
+                                    {reason.description}
+                                </p>
                             </div>
-
-                            {/* Trust Badge */}
-                            <div className="mt-12 flex items-center justify-center gap-2 text-sm font-medium opacity-80" style={{ color: "var(--secondary-text)" }}>
-                                <div className="p-1 rounded-full bg-green-500/20 text-green-500">
-                                    <Check className="w-4 h-4" />
-                                </div>
-                                Trusted by Global Enterprises
-                            </div>
-                        </div>
-                    </div>
+                        );
+                    })}
                 </div>
             </div>
         </section>

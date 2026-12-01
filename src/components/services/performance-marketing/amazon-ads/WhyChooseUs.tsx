@@ -1,62 +1,55 @@
 "use client";
 
-import { useState } from "react";
 import Link from "next/link";
-import { ShieldCheck, TrendingUp, DollarSign, Users, Award, Zap, Handshake } from "lucide-react";
+import { ShieldCheck, TrendingUp, DollarSign, Funnel, Award, Zap, Trophy } from "lucide-react";
 
 export default function WhyChooseUs() {
-    const [hoveredCard, setHoveredCard] = useState<number | null>(null);
-
+    // Amazon brand color
     const amazonOrange = "#FF9900";
-    const amazonBlue = "#232F3E";
 
+    // Full-Funnel Strategy is Funnel (was Users). These items have no highlight
+    // labels, so there is no small label line.
     const reasons = [
         {
             icon: ShieldCheck,
             title: "Amazon Verified Partner",
             description: "Certified experts with access to beta features and dedicated support.",
-            color: amazonBlue,
         },
         {
             icon: TrendingUp,
             title: <Link href="/services/performance-marketing" className="hover:text-[var(--primary)] transition-colors">Profitable Growth</Link>,
             description: "Focus on increasing Net Profit, not just vanity revenue metrics.",
-            color: amazonOrange,
         },
         {
             icon: DollarSign,
             title: "TACOS Optimization",
             description: "Managing Total ACOS to ensure long-term brand health.",
-            color: amazonBlue,
         },
         {
-            icon: Users,
+            icon: Funnel,
             title: "Full-Funnel Strategy",
             description: "From DSP brand awareness to bottom-of-funnel conversion.",
-            color: amazonOrange,
         },
         {
             icon: Award,
             title: "Category Leaders",
             description: "Proven track record of building Best Seller status brands.",
-            color: amazonBlue,
         },
         {
             icon: Zap,
             title: "Tech-Enabled",
             description: "Using proprietary API tools for real-time bid adjustments.",
-            color: amazonOrange,
         },
     ];
 
     return (
         <section
-            className="py-24 relative overflow-hidden border-t"
+            className="py-16 md:py-20 relative overflow-hidden border-t"
             style={{ backgroundColor: "var(--background)", borderColor: "#555555" }}
         >
             <div className="mx-auto px-6 md:px-12 xl:px-20 relative z-10">
-                <div className="text-center mb-16">
-                    {/* Badge */}
+                <div className="text-center mb-10 md:mb-12">
+                    {/* Badge (wording kept; standard Why Choose Us icon, was Handshake) */}
                     <div
                         className="inline-flex items-center gap-2 px-4 py-2 rounded-full mb-6 border"
                         style={{
@@ -64,66 +57,50 @@ export default function WhyChooseUs() {
                             borderColor: `${amazonOrange}40`,
                         }}
                     >
-                        <Handshake className="w-4 h-4" style={{ color: amazonOrange }} />
+                        <Trophy className="w-4 h-4" style={{ color: "var(--accent-orange-text)" }} />
                         <span className="text-sm font-semibold" style={{ color: "var(--accent-orange-text)" }}>
                             Why Partner With Us
                         </span>
                     </div>
 
-                    <h2 className="text-4xl md:text-5xl font-bold mb-6" style={{ color: "var(--foreground)" }}>
+                    <h2 className="text-balance text-3xl md:text-5xl font-bold mb-6" style={{ color: "var(--foreground)" }}>
                         Why Partner{" "}
-                        <span
-                            style={{ color: "var(--accent-orange-text)" }}
-                        >
+                        <span style={{ color: "var(--accent-orange-text)" }}>
                             With Us?
                         </span>
                     </h2>
                 </div>
 
-                <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-                    {reasons.map((reason, idx) => (
-                        <div
-                            key={idx}
-                            className="relative p-6 rounded-2xl border transition-all duration-300"
-                            onMouseEnter={() => setHoveredCard(idx)}
-                            onMouseLeave={() => setHoveredCard(null)}
-                            style={{
-                                backgroundColor: "var(--card-bg)",
-                                borderColor: hoveredCard === idx ? reason.color : "var(--border-color)",
-                                transform: hoveredCard === idx ? "translateY(-5px)" : "translateY(0)",
-                                boxShadow: hoveredCard === idx ? `0 10px 30px ${reason.color}15` : "none",
-                            }}
-                        >
-                            {/* 5-Star Rating Motif */}
-                            <div className="flex gap-0.5 mb-4">
-                                {[...Array(5)].map((_, i) => (
-                                    <svg key={i} className="w-4 h-4 fill-current" viewBox="0 0 20 20" style={{ color: amazonOrange }}>
-                                        <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
-                                    </svg>
-                                ))}
-                            </div>
-
-                            <div className="flex items-start gap-4">
+                {/* Light feature grid (as the approved Google Ads Why Choose Us). No
+                    boxes: the six items sit on the section background, split by 1px
+                    lines (the grid's gap shows the border colour behind them). Each
+                    item: icon tile, title, description. Removed: the lift + shadow
+                    on hover, the hover useState and the 5-star rating row on every
+                    card (decorative; read as a customer rating that isn't one). */}
+                <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-px bg-[var(--border-color)]">
+                    {reasons.map((reason, idx) => {
+                        const Icon = reason.icon;
+                        return (
+                            <div
+                                key={idx}
+                                className="group p-6 md:p-8"
+                                style={{ backgroundColor: "var(--background)" }}
+                            >
                                 <div
-                                    className="w-12 h-12 rounded-xl flex items-center justify-center shrink-0 transition-colors duration-300"
-                                    style={{
-                                        backgroundColor: `${reason.color}15`,
-                                        color: reason.color,
-                                    }}
+                                    className="w-12 h-12 rounded-xl flex items-center justify-center mb-5 transition-colors duration-300 motion-reduce:transition-none group-hover:!bg-[#c2410c]"
+                                    style={{ backgroundColor: `${amazonOrange}15` }}
                                 >
-                                    <reason.icon className="w-6 h-6" />
+                                    <Icon aria-hidden="true" className="w-6 h-6 transition-colors duration-300 motion-reduce:transition-none group-hover:!text-white" style={{ color: "var(--accent-orange-text)" }} />
                                 </div>
-                                <div>
-                                    <h3 className="text-lg font-bold mb-2" style={{ color: "var(--foreground)" }}>
-                                        {reason.title}
-                                    </h3>
-                                    <p className="text-sm" style={{ color: "var(--secondary-text)" }}>
-                                        {reason.description}
-                                    </p>
-                                </div>
+                                <h3 className="text-xl font-bold mb-2" style={{ color: "var(--foreground)" }}>
+                                    {reason.title}
+                                </h3>
+                                <p className="leading-relaxed" style={{ color: "var(--secondary-text)" }}>
+                                    {reason.description}
+                                </p>
                             </div>
-                        </div>
-                    ))}
+                        );
+                    })}
                 </div>
             </div>
         </section>

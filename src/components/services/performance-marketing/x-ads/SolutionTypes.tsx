@@ -1,21 +1,30 @@
 "use client";
 
-import { useState } from "react";
 import Link from "next/link";
-import { ArrowRight, Flame, Globe2, Target, Smartphone, Crosshair } from "lucide-react";
+import { Flame, Globe2, Target, Smartphone, Puzzle } from "lucide-react";
 
 export default function SolutionTypes() {
-    const [activeCard, setActiveCard] = useState<number | null>(null);
 
-    const xBlue = "#1D9BF0";
+    // One colour per row, picked by its heading (as on Google Ads Our Solutions).
+    // color = tile tint and hover border, text = the site's light/dark-safe text
+    // token for the icon, fill = the tile's hover fill (white icon >= 5:1).
+    const palette = {
+        orange: { color: "#f97316", text: "var(--accent-orange-text)", fill: "#c2410c" }, // Launch & Connect: buzz, heat
+        indigo: { color: "#6366f1", text: "var(--accent-indigo-text)", fill: "#4338ca" }, // App Installs: mobile tech
+        teal: { color: "#14b8a6", text: "var(--accent-teal-text)", fill: "#0f766e" }, // Cultural Relevance: global dialogue
+        red: { color: "#ef4444", text: "var(--accent-red-text)", fill: "#b91c1c" }, // Precision Targeting: bullseye
+    };
 
+    // The back-of-card text and stat are now always visible. "+40% Brand Recall"
+    // became "Brand Recall" (unverifiable number in a label).
     const solutions = [
         {
             title: <Link href="/services/web-design-development/branding-services" className="hover:text-[var(--primary)] transition-colors">Launch & Connect</Link>,
             icon: Flame,
             frontDescription: "Create massive buzz for new product launches or major announcements.",
             backDescription: "Use Trend Takeovers and First View metrics to ensure your brand is the first thing users see. Perfect for maximizing Day 1 impact.",
-            stats: "+40% Brand Recall",
+            stats: "Brand Recall",
+            accent: palette.orange,
         },
         {
             title: <Link href="/services/mobile-app-development" className="hover:text-[var(--primary)] transition-colors">App Installs</Link>,
@@ -23,6 +32,7 @@ export default function SolutionTypes() {
             frontDescription: "Drive high-intent downloads with specialized App Cards.",
             backDescription: "Leverage X's mobile-first audience. App Cards feature an 'Install' button and rating preview to drive seamless conversions.",
             stats: "High LTV Users",
+            accent: palette.indigo,
         },
         {
             title: "Cultural Relevance",
@@ -30,6 +40,7 @@ export default function SolutionTypes() {
             frontDescription: "Join the conversation during live events and trending topics.",
             backDescription: "Target keywords related to live TV, sports events, or cultural moments to insert your brand into the global dialogue.",
             stats: "Real-Time Engagement",
+            accent: palette.teal,
         },
         {
             title: <Link href="/services/seo-services" className="hover:text-[var(--primary)] transition-colors">Precision Targeting</Link>,
@@ -37,117 +48,84 @@ export default function SolutionTypes() {
             frontDescription: "Target based on conversations, keywords, and followalike audiences.",
             backDescription: "Reach people who are talking about specific topics or are similar to followers of your competitors.",
             stats: "Keyword Contextual",
+            accent: palette.red,
         },
     ];
 
     return (
         <section
-            className="py-24 relative overflow-hidden border-t border-gray-400 dark:border-gray-800"
+            className="py-16 md:py-20 relative overflow-hidden border-t border-gray-400 dark:border-gray-800"
             style={{
                 backgroundColor: "var(--background)",
             }}
         >
             <div className="mx-auto px-6 md:px-12 xl:px-20 relative z-10">
-                <div className="grid lg:grid-cols-2 gap-16 items-center mb-12">
-                    <div>
-                        {/* Badge */}
-                        <div
-                            className="inline-flex items-center gap-2 px-4 py-2 rounded-full mb-6 border"
-                            style={{
-                                backgroundColor: `${xBlue}15`,
-                                borderColor: `${xBlue}40`,
-                            }}
-                        >
-                            <Crosshair className="w-4 h-4" style={{ color: xBlue }} />
-                            <span className="text-sm font-semibold" style={{ color: "var(--brand-blue-text)" }}>
-                                Targeting Precision
-                            </span>
-                        </div>
-
-                        <h2 className="text-4xl md:text-5xl font-bold mb-6" style={{ color: "var(--foreground)" }}>
+                {/* Header */}
+                <div className="text-center mb-10 md:mb-12">
+                    {/* Badge (wording kept; standard Our Solutions icon) */}
+                    <div
+                        className="inline-flex items-center gap-2 px-4 py-2 rounded-full mb-6 border"
+                        style={{
+                            backgroundColor: "color-mix(in srgb, var(--foreground) 8%, transparent)",
+                            borderColor: "color-mix(in srgb, var(--foreground) 22%, transparent)",
+                        }}
+                    >
+                        <Puzzle className="w-4 h-4" style={{ color: "var(--foreground)" }} />
+                        <span className="text-sm font-semibold" style={{ color: "var(--foreground)" }}>
                             Targeting Precision
-                        </h2>
+                        </span>
                     </div>
-                    <p className="text-lg" style={{ color: "var(--secondary-text)" }}>
+
+                    <h2 className="text-balance text-3xl md:text-5xl font-bold mb-6" style={{ color: "var(--foreground)" }}>
+                        Targeting Precision
+                    </h2>
+                    <p className="text-lg max-w-2xl mx-auto" style={{ color: "var(--secondary-text)" }}>
                         X offers unique targeting signals based on what people are actually talking about right now.
                     </p>
                 </div>
 
-                <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
-                    {solutions.map((solution, idx) => (
-                        <div
-                            key={idx}
-                            className="group relative h-[320px] cursor-pointer"
-                            onMouseEnter={() => setActiveCard(idx)}
-                            onMouseLeave={() => setActiveCard(null)}
-                        >
+                {/* Wide rows (as on Google Ads). Replaces the 3D flip cards, whose
+                    back text showed only when a mouse flipped the card. Icon tile on
+                    the left (on top below 640px); title, both descriptions and the
+                    stat as a chip on the bottom line. 2 columns from 1024. */}
+                <div className="grid lg:grid-cols-2 gap-6">
+                    {solutions.map((solution, idx) => {
+                        const Icon = solution.icon;
+                        return (
                             <div
-                                className="w-full h-full transition-all duration-700 relative"
-                                style={{
-                                    transformStyle: "preserve-3d",
-                                    transform: activeCard === idx ? "rotateY(180deg)" : "rotateY(0deg)",
-                                }}
+                                key={idx}
+                                className="group h-full flex flex-col sm:flex-row gap-4 sm:gap-5 p-6 md:p-8 rounded-2xl border border-[var(--border-color)] transition-colors duration-300 motion-reduce:transition-none hover:border-[var(--sol-color)]"
+                                style={{ backgroundColor: "var(--card-bg)", ["--sol-color" as string]: `${solution.accent.color}99`, ["--sol-fill" as string]: solution.accent.fill }}
                             >
-                                {/* Front Side */}
                                 <div
-                                    className="absolute inset-0 rounded-2xl p-6 border flex flex-col justify-between backdrop-blur-sm"
-                                    style={{
-                                        backfaceVisibility: "hidden",
-                                        WebkitBackfaceVisibility: "hidden",
-                                        borderColor: "var(--border-color)",
-                                        backgroundColor: "var(--card-bg)"
-                                    }}
+                                    className="w-14 h-14 rounded-2xl flex items-center justify-center flex-shrink-0 transition-colors duration-300 motion-reduce:transition-none group-hover:!bg-[var(--sol-fill)]"
+                                    style={{ backgroundColor: `${solution.accent.color}15` }}
                                 >
-                                    <div>
-                                        <div
-                                            className="w-12 h-12 rounded-full flex items-center justify-center mb-6 border"
-                                            style={{
-                                                backgroundColor: "rgba(128,128,128,0.1)",
-                                                borderColor: "var(--border-color)"
-                                            }}
-                                        >
-                                            <solution.icon className="w-6 h-6" style={{ color: "var(--foreground)" }} />
-                                        </div>
-                                        <h3 className="text-xl font-bold mb-2" style={{ color: "var(--foreground)" }}>{solution.title}</h3>
-                                        <p className="text-sm" style={{ color: "var(--secondary-text)" }}>{solution.frontDescription}</p>
-                                    </div>
-                                    <div className="flex items-center text-xs font-bold uppercase tracking-wider" style={{ color: "var(--foreground)" }}>
-                                        Explore <ArrowRight className="w-3 h-3 ml-2" />
-                                    </div>
+                                    <Icon aria-hidden="true" className="w-7 h-7 transition-colors duration-300 motion-reduce:transition-none group-hover:!text-[var(--background)]" style={{ color: solution.accent.text }} />
                                 </div>
 
-                                {/* Back Side */}
-                                <div
-                                    className="absolute inset-0 rounded-2xl p-6 border flex flex-col justify-between"
-                                    style={{
-                                        transform: "rotateY(180deg)",
-                                        backfaceVisibility: "hidden",
-                                        WebkitBackfaceVisibility: "hidden",
-                                        boxShadow: "0 0 30px rgba(0,0,0,0.1)",
-                                        backgroundColor: "var(--foreground)",
-                                        color: "var(--background)",
-                                        borderColor: "var(--foreground)"
-                                    }}
-                                >
-                                    <div>
-                                        <h3 className="text-xl font-bold mb-4">{solution.title}</h3>
-                                        <p className="text-sm leading-relaxed opacity-90">
-                                            {solution.backDescription}
-                                        </p>
-                                        <div
-                                            className="mt-4 inline-block px-3 py-1 rounded text-xs font-bold"
-                                            style={{
-                                                backgroundColor: "var(--background)",
-                                                color: "var(--foreground)"
-                                            }}
+                                <div className="min-w-0 flex-1 flex flex-col">
+                                    <h3 className="text-xl font-bold mb-2" style={{ color: "var(--foreground)" }}>
+                                        {solution.title}
+                                    </h3>
+                                    <p className="leading-relaxed mb-2" style={{ color: "var(--foreground)" }}>
+                                        {solution.frontDescription}
+                                    </p>
+                                    <p className="text-sm leading-relaxed mb-4 flex-1" style={{ color: "var(--secondary-text)" }}>
+                                        {solution.backDescription}
+                                    </p>
+                                    <ul className="flex flex-wrap gap-2">
+                                        <li
+                                            className="px-3 py-1 rounded-full text-xs font-medium border border-[var(--border-color)]"
+                                            style={{ color: "var(--foreground)", backgroundColor: "var(--background)" }}
                                         >
                                             {solution.stats}
-                                        </div>
-                                    </div>
+                                        </li>
+                                    </ul>
                                 </div>
                             </div>
-                        </div>
-                    ))}
+                        );
+                    })}
                 </div>
             </div>
         </section>

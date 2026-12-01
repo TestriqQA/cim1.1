@@ -1,49 +1,80 @@
 "use client";
 
-import React, { useState } from "react";
+import React from "react";
 import Image from "next/image";
 import Link from "next/link";
+import { Layers, Megaphone, Activity, Plug } from "lucide-react";
 
+// Tech Stack redesign (1 Dec 2026, as the approved Google Ads "3 columns, no
+// tabs"). All tools are visible at once: one card per former tab, each listing
+// its tools as rows (logo on a white tile, name, short line). Replaced: the
+// 3 tabs and the cards that lifted with a shadow on hover.
 export default function TechStack() {
-    const [activeTab, setActiveTab] = useState("platform");
-
     const msBlue = "#0078D4";
 
-    const categories = [
-        { id: "platform", label: "Core Platform" },
-        { id: "analytics", label: "Analytics & Data" },
-        { id: "integration", label: "Integrations" },
+    const categories: {
+        id: string;
+        label: string;
+        icon: React.ElementType;
+        tools: { name: string; description: string | React.ReactNode; logo: string }[];
+    }[] = [
+        {
+            id: "platform",
+            label: "Core Platform",
+            icon: Megaphone,
+            tools: [
+                { name: "Microsoft Advertising", description: "Campaign Manager", logo: "/images/techstack_logos/Microsoft-Advertising-logo.webp" },
+                { name: "Editor", description: "Bulk Management", logo: "/images/techstack_logos/Microsoft-Advertising-logo.webp" }, // Microsoft Advertising Editor is its desktop app (was the Teams logo)
+                { name: "Audience Network", description: "Native Ads", logo: "/images/techstack_logos/Microsoft-Advertising-logo.webp" },
+            ],
+        },
+        {
+            id: "analytics",
+            label: "Analytics & Data",
+            icon: Activity,
+            tools: [
+                { name: "UET Tag", description: "Conversion Tracking", logo: "/images/techstack_logos/UET-Tag-logo.png" },
+                { name: "Microsoft Clarity", description: <Link href="/services/seo-services" className="hover:text-[var(--primary)] transition-colors">Heatmaps & Recordings</Link>, logo: "/images/techstack_logos/Microsoft-Clarity-logo.png" },
+                { name: "Google Import", description: "Sync Campaigns", logo: "/images/performance-marketing-logos/google-ads-logo.svg" },
+            ],
+        },
+        {
+            id: "integration",
+            label: "Integrations",
+            icon: Plug,
+            tools: [
+                { name: "LinkedIn", description: <Link href="/services/performance-marketing/linkedin-ads" className="hover:text-[var(--primary)] transition-colors">Profile Targeting</Link>, logo: "/images/performance-marketing-logos/LinkedIn-InBug.png" },
+                { name: "Dynamics 365", description: "CRM Sync", logo: "/images/techstack_logos/Dynamics-365-icon.svg" },
+                { name: "Shopify", description: <Link href="/services/web-design-development/shopify-development-services" className="hover:text-[var(--primary)] transition-colors">E-commerce</Link>, logo: "/images/techstack_logos/shopify-logo.png" },
+            ],
+        },
     ];
-
-    const technologies: Record<string, { name: string; description: string | React.ReactNode; logo: string }[]> = {
-        platform: [
-            { name: "Microsoft Advertising", description: "Campaign Manager", logo: "/images/techstack_logos/Microsoft-Advertising-logo.webp" },
-            { name: "Editor", description: "Bulk Management", logo: "/images/ai_powered_chatbots_logos/Microsoft-Office-Teams-logo.png" }, // Placeholder for Editor
-            { name: "Audience Network", description: "Native Ads", logo: "/images/techstack_logos/Microsoft-365-logo.webp" },
-        ],
-        analytics: [
-            { name: "UET Tag", description: "Conversion Tracking", logo: "/images/techstack_logos/UET-Tag-logo.png" }, // Updated to specific UET logo
-            { name: "Microsoft Clarity", description: <Link href="/services/seo-services" className="hover:text-[var(--primary)] transition-colors">Heatmaps & Recordings</Link>, logo: "/images/techstack_logos/Microsoft-Clarity-logo.png" },
-            { name: "Google Import", description: "Sync Campaigns", logo: "/images/performance-marketing-logos/google-ads-logo.svg" },
-        ],
-        integration: [
-            { name: "LinkedIn", description: <Link href="/services/performance-marketing/linkedin-ads" className="hover:text-[var(--primary)] transition-colors">Profile Targeting</Link>, logo: "/images/performance-marketing-logos/linkedin-ads-logo.svg" },
-            { name: "Dynamics 365", description: "CRM Sync", logo: "/images/techstack_logos/Microsoft-365-logo.webp" },
-            { name: "Shopify", description: <Link href="/services/web-design-development/shopify-development-services" className="hover:text-[var(--primary)] transition-colors">E-commerce</Link>, logo: "/images/techstack_logos/shopify-logo.png" },
-        ],
-    };
 
     return (
         <section
-            className="py-24 relative overflow-hidden border-t"
+            className="py-16 md:py-20 relative overflow-hidden border-t"
             style={{ backgroundColor: "var(--background)", borderColor: "#555555" }}
         >
             <div className="mx-auto px-6 md:px-12 xl:px-20 relative z-10">
-                <div className="text-center mb-12">
-                    <h2 className="text-4xl md:text-5xl font-bold mb-6" style={{ color: "var(--foreground)" }}>
+                <div className="text-center mb-10 md:mb-12">
+                    {/* Section pill (every section gets one), the standard Tech Stack icon. */}
+                    <div
+                        className="inline-flex items-center gap-2 px-4 py-2 rounded-full mb-6 border"
+                        style={{
+                            backgroundColor: `${msBlue}15`,
+                            borderColor: `${msBlue}40`,
+                        }}
+                    >
+                        <Layers className="w-4 h-4" style={{ color: "var(--accent-microsoft-text)" }} />
+                        <span className="text-sm font-semibold" style={{ color: "var(--accent-microsoft-text)" }}>
+                            Our Tech Stack
+                        </span>
+                    </div>
+
+                    <h2 className="text-balance text-3xl md:text-5xl font-bold mb-6" style={{ color: "var(--foreground)" }}>
                         Ecosystem{" "}
                         <span
-                            style={{ color: "var(--brand-blue-text)" }}
+                            style={{ color: "var(--accent-microsoft-text)" }}
                         >
                             Stack
                         </span>
@@ -53,59 +84,55 @@ export default function TechStack() {
                     </p>
                 </div>
 
-                <div className="flex flex-wrap justify-center gap-2 mb-12">
-                    {categories.map((cat) => (
-                        <button
-                            key={cat.id}
-                            onClick={() => setActiveTab(cat.id)}
-                            className="px-4 py-2 md:px-6 md:py-3 rounded-lg text-sm font-bold transition-all duration-300"
-                            style={{
-                                backgroundColor: activeTab === cat.id ? msBlue : "var(--card-bg)",
-                                color: activeTab === cat.id ? "white" : "var(--secondary-text)",
-                                border: `1px solid ${activeTab === cat.id ? msBlue : "var(--border-color)"}`,
-                            }}
-                        >
-                            {cat.label}
-                        </button>
-                    ))}
-                </div>
-
-                <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 justify-center">
-                    {technologies[activeTab].map((tech, idx) => (
-                        <div
-                            key={idx}
-                            className="group p-6 rounded-xl border transition-all duration-300 hover:shadow-xl hover:-translate-y-1"
-                            style={{
-                                borderColor: "var(--border-color)",
-                                backgroundColor: "var(--card-bg)"
-                            }}
-                        >
-                            <div className="flex flex-col items-center text-center gap-4">
-                                <div
-                                    className="w-20 h-20 rounded-xl flex items-center justify-center border bg-white p-3"
-                                    style={{
-                                        borderColor: "var(--border-color)",
-                                    }}
-                                >
-                                    <Image
-                                        src={tech.logo}
-                                        alt={tech.name}
-                                        width={48}
-                                        height={48}
-                                        className="object-contain"
-                                    />
-                                </div>
-                                <div>
-                                    <h3 className="font-bold mb-1 group-hover:text-[var(--brand-blue-text)] transition-colors" style={{ color: "var(--foreground)" }}>
-                                        {tech.name}
+                {/* One card per category, side by side from 1024, stacked below. */}
+                <div className="grid lg:grid-cols-3 gap-6 lg:items-start">
+                    {categories.map((cat) => {
+                        const Icon = cat.icon;
+                        return (
+                            <div
+                                key={cat.id}
+                                className="p-6 md:p-8 rounded-2xl border border-[var(--border-color)]"
+                                style={{ backgroundColor: "var(--card-bg)" }}
+                            >
+                                <div className="flex items-center gap-3 pb-5 mb-5 border-b border-[var(--border-color)]">
+                                    <div
+                                        className="w-12 h-12 rounded-xl flex items-center justify-center flex-shrink-0"
+                                        style={{ backgroundColor: `${msBlue}15` }}
+                                    >
+                                        <Icon aria-hidden="true" className="w-6 h-6" style={{ color: "var(--accent-microsoft-text)" }} />
+                                    </div>
+                                    <h3 className="text-xl font-bold" style={{ color: "var(--foreground)" }}>
+                                        {cat.label}
                                     </h3>
-                                    <p className="text-sm" style={{ color: "var(--secondary-text)" }}>
-                                        {tech.description}
-                                    </p>
                                 </div>
+
+                                <ul className="space-y-4">
+                                    {cat.tools.map((tool) => (
+                                        <li key={tool.name} className="flex items-center gap-4">
+                                            {/* No white tile behind the logo (user, 1 Dec 2026: "remove the white background", then "remove the border from it"); each mark reads on both themes. */}
+                                            <div className="w-12 h-12 rounded-xl flex items-center justify-center flex-shrink-0">
+                                                <Image
+                                                    src={tool.logo}
+                                                    alt={tool.name}
+                                                    width={32}
+                                                    height={32}
+                                                    className="w-8 h-8 object-contain"
+                                                />
+                                            </div>
+                                            <div className="min-w-0">
+                                                <p className="font-semibold leading-snug" style={{ color: "var(--foreground)" }}>
+                                                    {tool.name}
+                                                </p>
+                                                <p className="text-sm" style={{ color: "var(--secondary-text)" }}>
+                                                    {tool.description}
+                                                </p>
+                                            </div>
+                                        </li>
+                                    ))}
+                                </ul>
                             </div>
-                        </div>
-                    ))}
+                        );
+                    })}
                 </div>
             </div>
         </section>

@@ -42,7 +42,7 @@ export default function AdPlatforms() {
         },
         {
             name: "LinkedIn Marketing Solutions",
-            logo: "/images/performance-marketing-logos/linkedin-ads-logo.svg",
+            logo: "/images/performance-marketing-logos/LinkedIn-InBug.png",
             description: "Expert B2B lead generation and Sponsored InMail campaigns.",
             stats: { reach: "900M+ professionals", ctr: "0.5% avg CTR" },
             color: "#0a66c2",

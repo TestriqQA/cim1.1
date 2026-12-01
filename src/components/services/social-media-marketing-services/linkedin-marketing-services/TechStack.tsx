@@ -19,11 +19,11 @@ export default function TechStack() {
 
     const technologies: Record<string, { name: string; description: string; logo: string; link?: string }[]> = {
         ads: [
-            { name: "LinkedIn Campaign Manager", description: "Advanced ad bidding and audience segmentation.", logo: "/images/performance-marketing-logos/linkedin-ads-logo.svg" },
-            { name: "LinkedIn Sales Navigator", description: "Hyper-targeted prospecting & outreach automation.", logo: "/images/performance-marketing-logos/linkedin-ads-logo.svg" },
-            { name: "LinkedIn Insight Tag", description: "Detailed conversion tracking and Matched Audience remarketing.", logo: "/images/performance-marketing-logos/linkedin-ads-logo.svg" },
-            { name: "AI-Audience Modeling", description: "Predictive analytics for 2026 lead forecasting.", logo: "/images/performance-marketing-logos/linkedin-ads-logo.svg" },
-            { name: "Sales Navigator Integration", description: "Seamless CRM syncing for sales-ready leads.", logo: "/images/performance-marketing-logos/linkedin-ads-logo.svg" },
+            { name: "LinkedIn Campaign Manager", description: "Advanced ad bidding and audience segmentation.", logo: "/images/performance-marketing-logos/LinkedIn-InBug.png" },
+            { name: "LinkedIn Sales Navigator", description: "Hyper-targeted prospecting & outreach automation.", logo: "/images/performance-marketing-logos/LinkedIn-InBug.png" },
+            { name: "LinkedIn Insight Tag", description: "Detailed conversion tracking and Matched Audience remarketing.", logo: "/images/performance-marketing-logos/LinkedIn-InBug.png" },
+            { name: "AI-Audience Modeling", description: "Predictive analytics for 2026 lead forecasting.", logo: "/images/performance-marketing-logos/LinkedIn-InBug.png" },
+            { name: "Sales Navigator Integration", description: "Seamless CRM syncing for sales-ready leads.", logo: "/images/performance-marketing-logos/LinkedIn-InBug.png" },
         ],
         crm: [
             { name: "HubSpot", description: "CRM & Marketing", logo: "/images/ai_automation_logos/hubspot-logo.png", link: "/services/ai-workflows-automations-services" },
@@ -34,7 +34,7 @@ export default function TechStack() {
             { name: "Apollo.io", description: "Sales Intelligence", logo: "/images/techstack_logos/Apolloio-logo.png" },
         ],
         analytics: [
-            { name: "LinkedIn Analytics", description: "Native Insights", logo: "/images/performance-marketing-logos/linkedin-ads-logo.svg" },
+            { name: "LinkedIn Analytics", description: "Native Insights", logo: "/images/performance-marketing-logos/LinkedIn-InBug.png" },
             { name: "Google Analytics", description: "Web Traffic", logo: "/images/organic_growth_and_seo/google-analytics-logo.webp", link: "/services/seo-services/technical-seo-services" },
             { name: "Google Looker", description: "Data Studio", logo: "/images/ai_automation_logos/looker-logo.svg" },
             { name: "Tableau", description: "Visualization", logo: "/images/ai_automation_logos/tableau-logo.svg" },

@@ -1,15 +1,11 @@
 "use client";
 
-import { useState } from "react";
 import Link from "next/link";
 import { Search, Target, Palette, Rocket, BarChart, RefreshCw, Workflow } from "lucide-react";
 
 export default function Process() {
-    const [hoveredStep, setHoveredStep] = useState<number | null>(null);
-
     // LinkedIn brand color
     const linkedInBlue = "#0a66c2";
-    const linkedInDark = "#004182";
 
     const steps = [
         {
@@ -59,14 +55,12 @@ export default function Process() {
     return (
         <section
             id="process"
-            className="py-24 relative overflow-hidden border-t"
+            className="py-16 md:py-20 relative overflow-hidden border-t"
             style={{ backgroundColor: "var(--card-bg)", borderColor: "#555555" }}
         >
-            {/* Background */}
-
             <div className="mx-auto px-6 md:px-12 xl:px-20 relative z-10">
                 {/* Header */}
-                <div className="text-center mb-16">
+                <div className="text-center mb-10 md:mb-12">
                     <div
                         className="inline-flex items-center gap-2 px-4 py-2 rounded-full border mb-6"
                         style={{
@@ -74,147 +68,72 @@ export default function Process() {
                             borderColor: `${linkedInBlue}40`,
                         }}
                     >
-                        <Workflow className="w-4 h-4" style={{ color: "var(--brand-blue-text)" }} />
-                        <span className="text-sm font-semibold" style={{ color: "var(--brand-blue-text)" }}>
+                        <Workflow className="w-4 h-4" style={{ color: "var(--accent-linkedin-text)" }} />
+                        <span className="text-sm font-semibold" style={{ color: "var(--accent-linkedin-text)" }}>
                             Our Process
                         </span>
                     </div>
-                    <h2 className="text-4xl md:text-5xl font-bold mb-6" style={{ color: "var(--foreground)" }}>
-                        How We <span style={{ color: "var(--brand-blue-text)" }}>Work</span>
+                    <h2 className="text-balance text-3xl md:text-5xl font-bold mb-6" style={{ color: "var(--foreground)" }}>
+                        How We <span style={{ color: "var(--accent-linkedin-text)" }}>Work</span>
                     </h2>
                     <p className="text-lg max-w-2xl mx-auto" style={{ color: "var(--secondary-text)" }}>
                         A proven methodology for LinkedIn Ads success.
                     </p>
                 </div>
 
-                {/* Vertical Timeline */}
-                <div className="relative mx-auto">
-                    {/* Vertical Line */}
-                    <div
-                        className="hidden lg:block absolute left-1/2 top-0 bottom-0 w-1 -translate-x-1/2 rounded-full"
-                        style={{
-                            background: `linear-gradient(to bottom, ${linkedInBlue}, ${linkedInDark}, ${linkedInBlue})`,
-                        }}
-                    />
-
-                    {/* Steps */}
-                    <div className="space-y-12 lg:space-y-0">
-                        {steps.map((step, idx) => {
-                            const isLeft = idx % 2 === 0;
-                            const isHovered = hoveredStep === step.id;
-
-                            return (
-                                <div
-                                    key={step.id}
-                                    className={`relative lg:flex items-center lg:mb-16 ${isLeft ? "lg:flex-row" : "lg:flex-row-reverse"}`}
-                                    onMouseEnter={() => setHoveredStep(step.id)}
-                                    onMouseLeave={() => setHoveredStep(null)}
-                                >
-                                    {/* Content Card */}
-                                    <div className={`lg:w-1/2 ${isLeft ? "lg:pr-12 lg:text-right" : "lg:pl-12 lg:text-left"}`}>
-                                        <div
-                                            className="group p-6 rounded-2xl border transition-all duration-500"
-                                            style={{
-                                                backgroundColor: "var(--background)",
-                                                borderColor: isHovered ? linkedInBlue : "var(--border-color)",
-                                                transform: isHovered ? "translateY(-8px)" : "translateY(0)",
-                                                boxShadow: isHovered
-                                                    ? `0 20px 40px ${linkedInBlue}20, 0 0 0 1px ${linkedInBlue}`
-                                                    : "none",
-                                            }}
-                                        >
-                                            {/* Mobile Icon */}
-                                            <div className="lg:hidden flex items-center gap-3 mb-4">
-                                                <div
-                                                    className="w-10 h-10 rounded-full flex items-center justify-center text-white font-bold text-sm"
-                                                    style={{ backgroundColor: linkedInBlue }}
-                                                >
-                                                    {step.id}
-                                                </div>
-                                                <div
-                                                    className="w-12 h-12 rounded-xl flex items-center justify-center"
-                                                    style={{ backgroundColor: `${linkedInBlue}15` }}
-                                                >
-                                                    <step.icon className="w-6 h-6" style={{ color: "var(--brand-blue-text)" }} />
-                                                </div>
-                                            </div>
-
-                                            {/* Step Badge */}
-                                            <div className={`hidden lg:flex items-center gap-2 mb-3 ${isLeft ? "justify-end" : "justify-start"}`}>
-                                                <span
-                                                    className="text-xs font-bold px-3 py-1 rounded-full"
-                                                    style={{
-                                                        backgroundColor: `${linkedInBlue}20`,
-                                                        color: "var(--brand-blue-text)",
-                                                    }}
-                                                >
-                                                    Step {step.id}
-                                                </span>
-                                            </div>
-
-                                            <h3
-                                                className="text-xl font-bold mb-2 transition-colors duration-300"
-                                                style={{ color: isHovered ? "var(--brand-blue-text)" : "var(--foreground)" }}
-                                            >
-                                                {step.title}
-                                            </h3>
-                                            <p className="text-sm mb-4" style={{ color: "var(--secondary-text)" }}>
-                                                {step.description}
-                                            </p>
-
-                                            {/* Deliverables */}
-                                            <div className={`flex flex-wrap gap-2 ${isLeft ? "lg:justify-end" : "lg:justify-start"}`}>
-                                                {step.deliverables.map((item, dIdx) => (
-                                                    <span
-                                                        key={dIdx}
-                                                        className="px-3 py-1 rounded-full text-xs font-medium border transition-all duration-300"
-                                                        style={{
-                                                            borderColor: isHovered ? linkedInBlue : `${linkedInBlue}30`,
-                                                            color: isHovered ? "var(--brand-blue-text)" : "var(--secondary-text)",
-                                                            backgroundColor: isHovered ? `${linkedInBlue}10` : "transparent",
-                                                            transitionDelay: `${dIdx * 50}ms`,
-                                                        }}
-                                                    >
-                                                        {item}
-                                                    </span>
-                                                ))}
-                                            </div>
-                                        </div>
+                {/* Numbered step grid (ported from the approved Google Ads Process).
+                    Replaces the zig-zag timeline, where every desktop card filled
+                    one half and left the other half empty, and its pinging nodes.
+                    Each card: step number and icon on one line, title, description
+                    (flex-1) and the 3 deliverables as chips on the bottom line.
+                    Hover is calm: blue border, icon tile fills. */}
+                <ol className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    {steps.map((step) => {
+                        const Icon = step.icon;
+                        return (
+                            <li
+                                key={step.id}
+                                className="group h-full flex flex-col p-6 md:p-8 rounded-2xl border border-[var(--border-color)] transition-colors duration-300 motion-reduce:transition-none hover:border-[#0a66c2]/60"
+                                style={{ backgroundColor: "var(--background)" }}
+                            >
+                                <div className="flex items-center justify-between mb-5">
+                                    <span className="text-4xl font-bold leading-none tabular-nums" style={{ color: "var(--accent-linkedin-text)" }}>
+                                        <span className="sr-only">Step </span>
+                                        {String(step.id).padStart(2, "0")}
+                                    </span>
+                                    <div
+                                        className="w-12 h-12 rounded-xl flex items-center justify-center transition-colors duration-300 motion-reduce:transition-none group-hover:!bg-[#0a66c2]"
+                                        style={{ backgroundColor: `${linkedInBlue}15` }}
+                                    >
+                                        <Icon aria-hidden="true" className="w-6 h-6 transition-colors duration-300 motion-reduce:transition-none group-hover:!text-white" style={{ color: "var(--accent-linkedin-text)" }} />
                                     </div>
-
-                                    {/* Timeline Node */}
-                                    <div className="hidden lg:flex absolute left-1/2 -translate-x-1/2 flex-col items-center">
-                                        <div
-                                            className="relative w-16 h-16 rounded-full flex items-center justify-center border-4 transition-all duration-300"
-                                            style={{
-                                                backgroundColor: "var(--card-bg)",
-                                                borderColor: isHovered ? linkedInBlue : `${linkedInBlue}50`,
-                                                transform: isHovered ? "scale(1.1)" : "scale(1)",
-                                            }}
-                                        >
-                                            {isHovered && (
-                                                <div
-                                                    className="absolute inset-0 rounded-full animate-ping"
-                                                    style={{ backgroundColor: linkedInBlue, opacity: 0.2 }}
-                                                />
-                                            )}
-                                            <step.icon
-                                                className="w-6 h-6 transition-transform duration-300"
-                                                style={{
-                                                    color: "var(--brand-blue-text)",
-                                                    transform: isHovered ? "scale(1.2)" : "scale(1)",
-                                                }}
-                                            />
-                                        </div>
-                                    </div>
-
-                                    {/* Empty Space */}
-                                    <div className="hidden lg:block lg:w-1/2" />
                                 </div>
-                            );
-                        })}
-                    </div>
-                </div>
+
+                                <h3 className="text-xl font-bold mb-2" style={{ color: "var(--foreground)" }}>
+                                    {step.title}
+                                </h3>
+                                <p className="leading-relaxed mb-5 flex-1" style={{ color: "var(--secondary-text)" }}>
+                                    {step.description}
+                                </p>
+                                <ul className="flex flex-wrap gap-2">
+                                    {step.deliverables.map((item) => (
+                                        <li
+                                            key={item}
+                                            className="px-3 py-1 rounded-full text-xs font-medium border"
+                                            style={{
+                                                borderColor: `${linkedInBlue}40`,
+                                                color: "var(--accent-linkedin-text)",
+                                                backgroundColor: `${linkedInBlue}10`,
+                                            }}
+                                        >
+                                            {item}
+                                        </li>
+                                    ))}
+                                </ul>
+                            </li>
+                        );
+                    })}
+                </ol>
             </div>
         </section>
     );

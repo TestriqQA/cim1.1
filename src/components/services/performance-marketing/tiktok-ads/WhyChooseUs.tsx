@@ -1,19 +1,11 @@
 "use client";
 
-import { useState } from "react";
 import Link from "next/link";
-import { Award, Shield, TrendingUp, Users, Zap, BarChart3, CheckCircle, Trophy } from "lucide-react";
+import { Award, TrendingUp, Users, Zap, BarChart3, Trophy, Eye } from "lucide-react";
 
 export default function WhyChooseUs() {
-    const [hoveredCard, setHoveredCard] = useState<number | null>(null);
-
-    // TikTok brand colors
+    // TikTok brand color
     const tiktokPink = "#ff0050";
-    const tiktokCyan = "#00f2ea";
-
-    // Map brand color -> theme-aware text token (contrast-safe in light & dark)
-    const textAccent = (c: string) =>
-        c === tiktokCyan ? "var(--accent-cyan-text)" : "var(--accent-pink-text)";
 
     const benefits = [
         {
@@ -21,59 +13,53 @@ export default function WhyChooseUs() {
             icon: Award,
             title: "TikTok Partner",
             description: "Certified TikTok Marketing Partner with platform expertise.",
-            stat: "Certified",
-            color: tiktokPink,
+            highlight: "Certified",
         },
         {
             id: 2,
             icon: TrendingUp,
             title: "Viral Expertise",
             description: "We know what makes content pop on TikTok's algorithm.",
-            stat: "High View Volume",
-            color: tiktokCyan,
+            highlight: "High View Volume",
         },
         {
             id: 3,
-            icon: Shield,
+            icon: Eye,
             title: "Full Transparency",
             description: "Real-time dashboards with complete visibility into performance.",
-            stat: "24/7 Access",
-            color: tiktokPink,
+            highlight: "24/7 Access",
         },
         {
             id: 4,
             icon: Zap,
             title: "Creative First",
             description: "In-house creative team producing scroll-stopping content.",
-            stat: "High Output",
-            color: tiktokCyan,
+            highlight: "High Output",
         },
         {
             id: 5,
             icon: Users,
             title: "Gen Z Experts",
             description: "We understand the audience that lives on TikTok.",
-            stat: "Native Team",
-            color: tiktokPink,
+            highlight: "Native Team",
         },
         {
             id: 6,
             icon: BarChart3,
             title: <Link href="/blog/data-analytics-insights-action" className="hover:text-[var(--primary)] transition-colors">Data-Driven</Link>,
             description: "Every decision backed by real performance data and trends.",
-            stat: "Weekly Reports",
-            color: tiktokCyan,
+            highlight: "Weekly Reports",
         },
     ];
 
     return (
         <section
-            className="py-24 relative overflow-hidden border-t"
+            className="py-16 md:py-20 relative overflow-hidden border-t"
             style={{ backgroundColor: "var(--background)", borderColor: "#555555" }}
         >
             <div className="mx-auto px-6 md:px-12 xl:px-20 relative z-10">
                 {/* Header */}
-                <div className="text-center mb-16">
+                <div className="text-center mb-10 md:mb-12">
                     {/* Badge */}
                     <div
                         className="inline-flex items-center gap-2 px-4 py-2 rounded-full mb-6 border"
@@ -82,96 +68,54 @@ export default function WhyChooseUs() {
                             borderColor: `${tiktokPink}40`,
                         }}
                     >
-                        <Trophy className="w-4 h-4" style={{ color: tiktokPink }} />
+                        <Trophy className="w-4 h-4" style={{ color: "var(--accent-pink-text)" }} />
                         <span className="text-sm font-semibold" style={{ color: "var(--accent-pink-text)" }}>
                             Why Choose Us
                         </span>
                     </div>
 
-                    <h2 className="text-4xl md:text-5xl font-bold mb-6" style={{ color: "var(--foreground)" }}>
-                        Why Choose{" "}
-                        <span
-                            className="bg-clip-text text-transparent"
-                            style={{ backgroundImage: `linear-gradient(135deg, ${tiktokPink}, ${tiktokCyan})` }}
-                        >
-                            Us
-                        </span>
+                    <h2 className="text-balance text-3xl md:text-5xl font-bold mb-6" style={{ color: "var(--foreground)" }}>
+                        Why Choose <span style={{ color: "var(--accent-pink-text)" }}>Us</span>
                     </h2>
                     <p className="text-lg max-w-2xl mx-auto" style={{ color: "var(--secondary-text)" }}>
                         Partner with TikTok experts who understand viral content.
                     </p>
                 </div>
 
-                {/* Benefits Grid with 3D Tilt */}
-                <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-                    {benefits.map((benefit) => (
-                        <div
-                            key={benefit.id}
-                            className="group relative p-6 rounded-2xl border transition-all duration-500 cursor-pointer overflow-hidden"
-                            style={{
-                                backgroundColor: "var(--card-bg)",
-                                borderColor: hoveredCard === benefit.id ? benefit.color : "var(--border-color)",
-                                transform: hoveredCard === benefit.id
-                                    ? "translateY(-8px) rotateX(5deg) rotateY(-5deg)"
-                                    : "translateY(0) rotateX(0deg) rotateY(0deg)",
-                                boxShadow: hoveredCard === benefit.id
-                                    ? `0 20px 40px ${benefit.color}25, 0 0 0 1px ${benefit.color}`
-                                    : "none",
-                                transformStyle: "preserve-3d",
-                                perspective: "1000px",
-                            }}
-                            onMouseEnter={() => setHoveredCard(benefit.id)}
-                            onMouseLeave={() => setHoveredCard(null)}
-                        >
-                            {/* Stat Badge */}
+                {/* Light feature grid (as on Google Ads). No boxes: the six items
+                    sit on the section background, split by 1px lines (the grid's
+                    gap shows the border colour behind them). Each item: icon tile,
+                    its stat as a small pink label (was a corner badge that filled
+                    on hover), title, description. Removed: the 3D tilt + glow
+                    shadow, the icon bounce, the "Included" tick on every card and
+                    the bottom gradient line. */}
+                <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-px bg-[var(--border-color)]">
+                    {benefits.map((benefit) => {
+                        const Icon = benefit.icon;
+                        return (
                             <div
-                                className="absolute top-4 right-4 px-3 py-1 rounded-full text-xs font-bold transition-all duration-300 z-10"
-                                style={{
-                                    backgroundColor: hoveredCard === benefit.id ? benefit.color : `${benefit.color}20`,
-                                    color: hoveredCard === benefit.id ? "white" : textAccent(benefit.color),
-                                    transform: hoveredCard === benefit.id ? "scale(1.05)" : "scale(1)",
-                                }}
+                                key={benefit.id}
+                                className="group p-6 md:p-8"
+                                style={{ backgroundColor: "var(--background)" }}
                             >
-                                {benefit.stat}
+                                <div
+                                    className="w-12 h-12 rounded-xl flex items-center justify-center mb-5 transition-colors duration-300 motion-reduce:transition-none group-hover:!bg-[#d6004a]"
+                                    style={{ backgroundColor: `${tiktokPink}15` }}
+                                >
+                                    <Icon aria-hidden="true" className="w-6 h-6 transition-colors duration-300 motion-reduce:transition-none group-hover:!text-white" style={{ color: "var(--accent-pink-text)" }} />
+                                </div>
+                                <p className="text-xs font-semibold uppercase tracking-wider mb-2" style={{ color: "var(--accent-pink-text)" }}>
+                                    {benefit.highlight}
+                                </p>
+                                <h3 className="text-xl font-bold mb-2" style={{ color: "var(--foreground)" }}>
+                                    {benefit.title}
+                                </h3>
+                                <p className="leading-relaxed" style={{ color: "var(--secondary-text)" }}>
+                                    {benefit.description}
+                                </p>
                             </div>
-
-                            {/* Icon with bounce */}
-                            <div
-                                className="relative w-14 h-14 rounded-2xl flex items-center justify-center mb-4 transition-all duration-500"
-                                style={{
-                                    backgroundColor: `${benefit.color}15`,
-                                    transform: hoveredCard === benefit.id ? "translateY(-8px) scale(1.1)" : "translateY(0) scale(1)",
-                                }}
-                            >
-                                <benefit.icon className="w-7 h-7" style={{ color: benefit.color }} />
-                            </div>
-
-                            {/* Content */}
-                            <h3 className="text-lg font-bold mb-2 relative z-10" style={{ color: "var(--foreground)" }}>
-                                {benefit.title}
-                            </h3>
-                            <p className="text-sm relative z-10" style={{ color: "var(--secondary-text)" }}>
-                                {benefit.description}
-                            </p>
-
-                            {/* Checkmark */}
-                            <div className="mt-4 flex items-center gap-2 relative z-10">
-                                <CheckCircle className="w-4 h-4" style={{ color: benefit.color }} />
-                                <span className="text-xs font-medium" style={{ color: textAccent(benefit.color) }}>
-                                    Included
-                                </span>
-                            </div>
-
-                            {/* Bottom gradient line */}
-                            <div
-                                className="absolute bottom-0 left-0 right-0 h-1 rounded-b-2xl transition-all duration-500"
-                                style={{
-                                    background: `linear-gradient(90deg, ${tiktokPink}, ${tiktokCyan})`,
-                                    opacity: hoveredCard === benefit.id ? 1 : 0,
-                                }}
-                            />
-                        </div>
-                    ))}
+                        );
+                    })}
                 </div>
             </div>
         </section>

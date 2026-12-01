@@ -63,6 +63,10 @@
     --accent-youtube-text: #ed0000;
     --accent-instagram-text: #e02766;
     --accent-linkedin-text: #0a65c0;
+    /* Logo blues for the paid-ads pages (1 Dec 2026), deepened for text on light (>= 5.6:1 on #f0f0f0). */
+    --accent-google-text: #1a56c4;
+    --accent-meta-text: #0a58ca;
+    --accent-microsoft-text: #005a9e;
     --accent-wordpress-text: #0071a7;
 
     /* Selection highlight color (overridden per page via data-page-theme) */
@@ -108,6 +112,10 @@
     --accent-youtube-text: #ff1c1c;
     --accent-instagram-text: #e4467c;
     --accent-linkedin-text: #0f81f3;
+    /* Logo blues for the paid-ads pages on dark (>= 6:1 on #1a1a1a). */
+    --accent-google-text: #8ab4f8;
+    --accent-meta-text: #4599ff;
+    --accent-microsoft-text: #4cc2ff;
     --accent-wordpress-text: #0089cb;
   }
 

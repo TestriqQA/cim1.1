@@ -1,15 +1,15 @@
 "use client";
 
-import { useState } from "react";
 import Link from "next/link";
-import { FileText, MessageSquare, UserPlus, Sparkles, Video, Image } from "lucide-react";
+import { FileText, MessageSquare, UserPlus, Sparkles, Video, Image, CheckCircle2, LayoutGrid } from "lucide-react";
 
 export default function ServiceOverview() {
-    const [activeCard, setActiveCard] = useState<number | null>(null);
-
-    // LinkedIn brand color
+    // LinkedIn brand color; "fill" is the icon tile's hover colour (white icon 5.7:1)
     const linkedInBlue = "#0a66c2";
+    const fill = "#0a66c2";
 
+    // Message Ads formats: "InMail" dropped. Sponsored InMail is LinkedIn's old
+    // name for Message Ads, which the list already names.
     const services = [
         {
             icon: FileText,
@@ -22,7 +22,7 @@ export default function ServiceOverview() {
             icon: MessageSquare,
             title: "Message Ads",
             description: "Direct messages to prospects' LinkedIn inbox with personalized CTAs.",
-            formats: ["Conversation Ads", "Message Ads", "InMail"],
+            formats: ["Conversation Ads", "Message Ads"],
             bestFor: "Lead generation & event promotion",
         },
         {
@@ -57,110 +57,79 @@ export default function ServiceOverview() {
 
     return (
         <section
-            className="py-24 relative overflow-hidden border-t"
+            className="py-16 md:py-20 relative overflow-hidden border-t"
             style={{ backgroundColor: "var(--background)", borderColor: "#555555" }}
         >
             <div className="mx-auto px-6 md:px-12 xl:px-20 relative z-10">
                 {/* Header */}
-                <div className="text-center mb-16">
-                    <h2 className="text-4xl md:text-5xl font-bold mb-6" style={{ color: "var(--foreground)" }}>
-                        LinkedIn Ads <span style={{ color: "var(--brand-blue-text)" }}>Formats</span>
+                <div className="text-center mb-10 md:mb-12">
+                    {/* Section pill (every section gets one), the standard Our Service icon. */}
+                    <div
+                        className="inline-flex items-center gap-2 px-4 py-2 rounded-full mb-6 border"
+                        style={{
+                            backgroundColor: `${linkedInBlue}15`,
+                            borderColor: `${linkedInBlue}40`,
+                        }}
+                    >
+                        <LayoutGrid className="w-4 h-4" style={{ color: "var(--accent-linkedin-text)" }} />
+                        <span className="text-sm font-semibold" style={{ color: "var(--accent-linkedin-text)" }}>
+                            Our Service
+                        </span>
+                    </div>
+
+                    <h2 className="text-balance text-3xl md:text-5xl font-bold mb-6" style={{ color: "var(--foreground)" }}>
+                        LinkedIn Ads <span style={{ color: "var(--accent-linkedin-text)" }}>Formats</span>
                     </h2>
                     <p className="text-lg max-w-2xl mx-auto" style={{ color: "var(--secondary-text)" }}>
                         Every ad format optimized for B2B lead generation and brand building.
                     </p>
                 </div>
 
-                {/* Services Grid with Sliding Reveal */}
+                {/* Open cards (ported from the approved Google Ads Our Service).
+                    Everything is visible: icon, title, description, the "Best for"
+                    line, a divider and the formats as ticks. Removed: the lift,
+                    shadow, sliding wash, icon bounce, bottom bar and the
+                    hover-only chip colours. Hover is calm: blue border, icon tile
+                    fills. Cards in a row share its height. */}
                 <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-                    {services.map((service, idx) => (
-                        <div
-                            key={idx}
-                            className="group relative cursor-pointer"
-                            onMouseEnter={() => setActiveCard(idx)}
-                            onMouseLeave={() => setActiveCard(null)}
-                        >
+                    {services.map((service, idx) => {
+                        const Icon = service.icon;
+                        return (
                             <div
-                                className="relative p-6 rounded-2xl border transition-all duration-500 h-full overflow-hidden"
-                                style={{
-                                    backgroundColor: "var(--card-bg)",
-                                    borderColor: activeCard === idx ? linkedInBlue : "var(--border-color)",
-                                    transform: activeCard === idx
-                                        ? "translateY(-8px)"
-                                        : "translateY(0)",
-                                    boxShadow: activeCard === idx
-                                        ? `0 20px 40px ${linkedInBlue}20, 0 0 0 1px ${linkedInBlue}`
-                                        : "none",
-                                }}
+                                key={idx}
+                                className="group h-full flex flex-col p-6 md:p-8 rounded-2xl border border-[var(--border-color)] transition-colors duration-300 motion-reduce:transition-none hover:border-[#0a66c2]/60"
+                                style={{ backgroundColor: "var(--card-bg)", ["--svc-fill" as string]: fill }}
                             >
-                                {/* Sliding background panel */}
                                 <div
-                                    className="absolute inset-0 transition-transform duration-500"
-                                    style={{
-                                        background: `linear-gradient(135deg, ${linkedInBlue}08, ${linkedInBlue}03)`,
-                                        transform: activeCard === idx ? "translateX(0)" : "translateX(-100%)",
-                                    }}
-                                />
-
-                                {/* Icon with bouncing effect */}
-                                <div
-                                    className="relative w-14 h-14 rounded-2xl flex items-center justify-center mb-4 transition-all duration-300"
-                                    style={{
-                                        backgroundColor: `${linkedInBlue}15`,
-                                        transform: activeCard === idx ? "translateY(-4px)" : "translateY(0)",
-                                    }}
+                                    className="w-14 h-14 rounded-2xl flex items-center justify-center mb-5 transition-colors duration-300 motion-reduce:transition-none group-hover:!bg-[var(--svc-fill)]"
+                                    style={{ backgroundColor: `${linkedInBlue}15` }}
                                 >
-                                    <service.icon className="w-7 h-7" style={{ color: "var(--brand-blue-text)" }} />
+                                    <Icon aria-hidden="true" className="w-7 h-7 transition-colors duration-300 motion-reduce:transition-none group-hover:!text-white" style={{ color: "var(--accent-linkedin-text)" }} />
                                 </div>
 
-                                {/* Content */}
-                                <h3 className="text-xl font-bold mb-2 relative z-10" style={{ color: "var(--foreground)" }}>
+                                <h3 className="text-xl font-bold mb-2" style={{ color: "var(--foreground)" }}>
                                     {service.title}
                                 </h3>
-                                <p className="text-sm mb-4 relative z-10" style={{ color: "var(--secondary-text)" }}>
-                                    {service.description}
-                                </p>
-
-                                {/* Formats */}
-                                <div className="flex flex-wrap gap-2 mb-4 relative z-10">
-                                    {service.formats.map((format, fIdx) => (
-                                        <span
-                                            key={fIdx}
-                                            className="px-2 py-1 rounded-full text-xs font-medium transition-all duration-300"
-                                            style={{
-                                                backgroundColor: activeCard === idx ? `${linkedInBlue}15` : "var(--background)",
-                                                color: activeCard === idx ? "var(--brand-blue-text)" : "var(--secondary-text)",
-                                                transitionDelay: `${fIdx * 30}ms`,
-                                            }}
-                                        >
-                                            {format}
-                                        </span>
-                                    ))}
-                                </div>
-
-                                {/* Best For badge */}
-                                <div
-                                    className="relative z-10 pt-3 border-t transition-all duration-300"
-                                    style={{
-                                        borderColor: activeCard === idx ? `${linkedInBlue}30` : "var(--border-color)",
-                                    }}
-                                >
-                                    <p className="text-xs" style={{ color: "var(--secondary-text)" }}>
-                                        <span className="font-semibold" style={{ color: "var(--brand-blue-text)" }}>Best for:</span> {service.bestFor}
+                                <div className="flex-1">
+                                    <p className="leading-relaxed" style={{ color: "var(--secondary-text)" }}>
+                                        {service.description}
+                                    </p>
+                                    <p className="text-sm mt-3" style={{ color: "var(--secondary-text)" }}>
+                                        <span className="font-semibold" style={{ color: "var(--accent-linkedin-text)" }}>Best for:</span> {service.bestFor}
                                     </p>
                                 </div>
 
-                                {/* Bottom gradient line */}
-                                <div
-                                    className="absolute bottom-0 left-0 h-1 transition-all duration-500 rounded-full"
-                                    style={{
-                                        background: linkedInBlue,
-                                        width: activeCard === idx ? "100%" : "0%",
-                                    }}
-                                />
+                                <ul className="mt-5 pt-5 border-t border-[var(--border-color)] space-y-2.5">
+                                    {service.formats.map((format) => (
+                                        <li key={format} className="flex items-start gap-2.5 text-sm font-medium" style={{ color: "var(--foreground)" }}>
+                                            <CheckCircle2 aria-hidden="true" className="w-4 h-4 mt-0.5 flex-shrink-0" style={{ color: "var(--accent-linkedin-text)" }} />
+                                            {format}
+                                        </li>
+                                    ))}
+                                </ul>
                             </div>
-                        </div>
-                    ))}
+                        );
+                    })}
                 </div>
             </div>
         </section>

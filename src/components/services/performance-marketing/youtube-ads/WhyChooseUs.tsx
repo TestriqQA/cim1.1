@@ -1,17 +1,17 @@
 "use client";
 
-import { useState } from "react";
 import Link from "next/link";
-import { CheckCircle, Trophy, BarChart, Clock, Target, Users } from "lucide-react";
+import { Award, Trophy, BarChart, Clock, Target, Users, Eye } from "lucide-react";
 
 export default function WhyChooseUs() {
-    const [hoveredCard, setHoveredCard] = useState<number | null>(null);
-
     const youtubeRed = "#FF0000";
 
+    // Icons: Video Experts Award (was Trophy, the section pill's icon);
+    // Transparent Shield (was CheckCircle, read as a tick; Shield is the
+    // transparent-reporting icon on Google Ads).
     const reasons = [
         {
-            icon: Trophy,
+            icon: Award,
             title: "Video Experts",
             description: "Specialized team of video strategists and editors.",
         },
@@ -36,7 +36,7 @@ export default function WhyChooseUs() {
             description: "Quick creative iteration and campaign launches.",
         },
         {
-            icon: CheckCircle,
+            icon: Eye,
             title: "Transparent",
             description: "Clear reporting on where your budget is going.",
         },
@@ -44,11 +44,11 @@ export default function WhyChooseUs() {
 
     return (
         <section
-            className="py-24 relative overflow-hidden border-t"
+            className="py-16 md:py-20 relative overflow-hidden border-t"
             style={{ backgroundColor: "var(--background)", borderColor: "#555555" }}
         >
             <div className="mx-auto px-6 md:px-12 xl:px-20 relative z-10">
-                <div className="text-center mb-16">
+                <div className="text-center mb-10 md:mb-12">
                     {/* Badge */}
                     <div
                         className="inline-flex items-center gap-2 px-4 py-2 rounded-full mb-6 border"
@@ -63,7 +63,7 @@ export default function WhyChooseUs() {
                         </span>
                     </div>
 
-                    <h2 className="text-4xl md:text-5xl font-bold mb-6" style={{ color: "var(--foreground)" }}>
+                    <h2 className="text-balance text-3xl md:text-5xl font-bold mb-6" style={{ color: "var(--foreground)" }}>
                         Why Choose{" "}
                         <span
                             className="text-transparent bg-clip-text"
@@ -74,40 +74,36 @@ export default function WhyChooseUs() {
                     </h2>
                 </div>
 
-                <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-                    {reasons.map((reason, idx) => (
-                        <div
-                            key={idx}
-                            className="relative p-6 rounded-2xl border transition-all duration-300 hover:shadow-lg"
-                            onMouseEnter={() => setHoveredCard(idx)}
-                            onMouseLeave={() => setHoveredCard(null)}
-                            style={{
-                                backgroundColor: "var(--card-bg)",
-                                borderColor: hoveredCard === idx ? youtubeRed : "var(--border-color)",
-                                transform: hoveredCard === idx ? "translateY(-5px)" : "translateY(0)",
-                            }}
-                        >
-                            <div className="flex items-start gap-4">
+                {/* Light feature grid (as the approved Google Ads Why Choose Us).
+                    No boxes: the six items sit on the section background, split by
+                    1px lines (the grid's gap shows the border colour behind them).
+                    Each item: icon tile, title, description. Removed: the lift,
+                    shadow and useState hover. (These items have no highlight, so
+                    there is no small label.) */}
+                <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-px bg-[var(--border-color)]">
+                    {reasons.map((reason, idx) => {
+                        const Icon = reason.icon;
+                        return (
+                            <div
+                                key={idx}
+                                className="group p-6 md:p-8"
+                                style={{ backgroundColor: "var(--background)" }}
+                            >
                                 <div
-                                    className="w-12 h-12 rounded-xl flex items-center justify-center shrink-0 transition-colors duration-300"
-                                    style={{
-                                        backgroundColor: hoveredCard === idx ? youtubeRed : `${youtubeRed}15`,
-                                        color: hoveredCard === idx ? "white" : "var(--accent-red-text)",
-                                    }}
+                                    className="w-12 h-12 rounded-xl flex items-center justify-center mb-5 transition-colors duration-300 motion-reduce:transition-none group-hover:!bg-[#c5221f]"
+                                    style={{ backgroundColor: `${youtubeRed}15` }}
                                 >
-                                    <reason.icon className="w-6 h-6" />
+                                    <Icon aria-hidden="true" className="w-6 h-6 transition-colors duration-300 motion-reduce:transition-none group-hover:!text-white" style={{ color: "var(--accent-red-text)" }} />
                                 </div>
-                                <div>
-                                    <h3 className="text-lg font-bold mb-2" style={{ color: "var(--foreground)" }}>
-                                        {reason.title}
-                                    </h3>
-                                    <p className="text-sm" style={{ color: "var(--secondary-text)" }}>
-                                        {reason.description}
-                                    </p>
-                                </div>
+                                <h3 className="text-xl font-bold mb-2" style={{ color: "var(--foreground)" }}>
+                                    {reason.title}
+                                </h3>
+                                <p className="leading-relaxed" style={{ color: "var(--secondary-text)" }}>
+                                    {reason.description}
+                                </p>
                             </div>
-                        </div>
-                    ))}
+                        );
+                    })}
                 </div>
             </div>
         </section>
