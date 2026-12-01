@@ -1,6 +1,6 @@
 "use client";
 
-import { ArrowRight, ChevronRight, PenTool, BookOpen, MessageSquare, TrendingUp } from "lucide-react";
+import { ArrowRight, ChevronRight, PenTool, BookOpen, MessageSquare, TrendingUp, Newspaper, FileText, Briefcase, PanelsTopLeft, ChartPie } from "lucide-react";
 import Link from "next/link";
 import Image from "next/image";
 
@@ -10,7 +10,7 @@ export default function Hero() {
 
     return (
         <section
-            className="relative min-h-screen pt-14 pb-16 transition-colors duration-300 overflow-hidden"
+            className="relative pt-14 pb-16 transition-colors duration-300 overflow-hidden"
             style={{ backgroundColor: "var(--background)" }}
         >
             {/* Background */}
@@ -110,23 +110,24 @@ export default function Hero() {
                         </p>
 
                         {/* Feature Pills */}
-                        <div className="flex flex-wrap justify-center lg:justify-start gap-3 animate-slideUp delay-200">
+                        {/* Phones: 2 x 2 equal pills; flex row from 640 (Technical SEO set, 30 Nov 2026). */}
+                        <div className="grid grid-cols-2 auto-rows-fr gap-2 sm:flex sm:flex-wrap sm:justify-center lg:justify-start sm:gap-3 animate-slideUp delay-200">
                             {[
-                                <Link href="/services/seo-services" className="hover:text-[var(--accent-green-text)] transition-colors">Keyword Research</Link>,
-                                <Link href="/services/seo-services/on-page-seo-services" className="hover:text-[var(--accent-green-text)] transition-colors">Topic Clusters</Link>,
+                                <Link key="keyword-research" href="/services/seo-services" className="hover:text-[var(--accent-green-text)] transition-colors">Keyword Research</Link>,
+                                <Link key="topic-clusters" href="/services/seo-services/on-page-seo-services" className="hover:text-[var(--accent-green-text)] transition-colors">Topic Clusters</Link>,
                                 "Blog Writing",
-                                <Link href="/blog/digital-marketing-strategy-planning-to-execution" className="hover:text-[var(--accent-green-text)] transition-colors">Content Strategy</Link>,
+                                <Link key="content-strategy" href="/blog/digital-marketing-strategy-planning-to-execution" className="hover:text-[var(--accent-green-text)] transition-colors">Content Strategy</Link>,
                             ].map((feature, idx) => (
                                 <div
                                     key={idx}
-                                    className="flex items-center gap-2 px-3 py-1.5 rounded-md border backdrop-blur-sm"
+                                    className="flex items-center justify-center gap-2 px-2.5 sm:px-3 py-1.5 rounded-md border backdrop-blur-sm"
                                     style={{
                                         backgroundColor: "var(--card-bg)",
                                         borderColor: `${contentEmerald}30`
                                     }}
                                 >
-                                    <div className="w-1.5 h-1.5 rounded-full" style={{ backgroundColor: contentEmerald }} />
-                                    <span className="text-sm font-medium" style={{ color: "var(--foreground)" }}>{feature}</span>
+                                    <div className="w-1.5 h-1.5 rounded-full flex-shrink-0" style={{ backgroundColor: contentEmerald }} />
+                                    <span className="text-xs sm:text-sm font-medium" style={{ color: "var(--foreground)" }}>{feature}</span>
                                 </div>
                             ))}
                         </div>
@@ -135,7 +136,7 @@ export default function Hero() {
                         <div className="flex flex-wrap items-center justify-center lg:justify-start gap-4 animate-slideUp delay-300">
                             <Link
                                 href="/contact"
-                                className="inline-flex items-center justify-center px-8 py-4 rounded-full font-semibold text-white transition-all transform hover:scale-105 hover:shadow-lg"
+                                className="w-full sm:w-auto inline-flex items-center justify-center px-6 sm:px-8 py-3 sm:py-4 rounded-full font-semibold text-white transition-all transform hover:scale-105 hover:shadow-lg"
                                 style={{ backgroundColor: "#15803d" }}
                             >
                                 Get My Free Content Audit Today
@@ -144,7 +145,7 @@ export default function Hero() {
 
                             <Link
                                 href="#process"
-                                className="inline-flex items-center justify-center px-8 py-4 rounded-full font-semibold border transition-all hover:bg-accent"
+                                className="w-full sm:w-auto inline-flex items-center justify-center px-6 sm:px-8 py-3 sm:py-4 rounded-full font-semibold border transition-all hover:bg-accent"
                                 style={{
                                     borderColor: "var(--border-color)",
                                     color: "var(--foreground)"
@@ -153,21 +154,14 @@ export default function Hero() {
                                 Explore Our Writing Framework
                             </Link>
                         </div>
-                        {/* Stats */}
-                        <div className="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-6 sm:gap-8 pt-6 border-t animate-slideUp delay-400" style={{ borderColor: "var(--border-color)" }}>
+                        {/* Stats: the vague "Strong / Content Traffic Growth" and "Higher /
+                            Engagement Rate Lift" were removed with their dividers (Technical
+                            SEO set, 30 Nov 2026: no stat without a real figure). The one
+                            stat with a number stays: centred below 1024, left from 1024. */}
+                        <div className="flex items-center justify-center lg:justify-start pt-6 border-t animate-slideUp delay-400" style={{ borderColor: "var(--border-color)" }}>
                             <div className="text-center lg:text-left">
-                                <p className="text-3xl font-bold" style={{ color: "var(--accent-green-text)" }}>Strong</p>
-                                <p className="text-sm" style={{ color: "var(--secondary-text)" }}>Content Traffic Growth</p>
-                            </div>
-                            <div className="w-px h-10 hidden sm:block" style={{ backgroundColor: "var(--border-color)" }} />
-                            <div className="text-center lg:text-left">
-                                <p className="text-3xl font-bold" style={{ color: "var(--accent-green-text)" }}>Top 3</p>
-                                <p className="text-sm" style={{ color: "var(--secondary-text)" }}>Sustainable Keyword Rankings</p>
-                            </div>
-                            <div className="w-px h-10 hidden sm:block" style={{ backgroundColor: "var(--border-color)" }} />
-                            <div className="text-center lg:text-left">
-                                <p className="text-3xl font-bold" style={{ color: "var(--accent-green-text)" }}>Higher</p>
-                                <p className="text-sm" style={{ color: "var(--secondary-text)" }}>Engagement Rate Lift</p>
+                                <p className="text-xl sm:text-3xl font-bold" style={{ color: "var(--accent-green-text)" }}>Top 3</p>
+                                <p className="text-xs sm:text-sm" style={{ color: "var(--secondary-text)" }}>Sustainable Keyword Rankings</p>
                             </div>
                         </div>
                     </div>
@@ -181,7 +175,6 @@ export default function Hero() {
                                 style={{
                                     borderColor: `${contentEmerald}30`,
                                     backgroundColor: "var(--card-bg)",
-                                    boxShadow: `0 0 50px ${contentEmerald}10`
                                 }}
                             >
                                 {/* Content SEO Hero Image */}
@@ -195,15 +188,8 @@ export default function Hero() {
                                     />
                                 </div>
 
-                                {/* Decorative circles */}
-                                <div
-                                    className="absolute w-72 h-72 rounded-full border opacity-20"
-                                    style={{ borderColor: contentEmerald }}
-                                />
-                                <div
-                                    className="absolute w-96 h-96 rounded-full border opacity-10"
-                                    style={{ borderColor: contentEmerald }}
-                                />
+                                {/* Glow and the two decorative rings behind the image removed
+                                    (Technical SEO set, 30 Nov 2026). */}
                             </div>
 
                             {/* Floating Info Card - Bottom Left */}
@@ -270,18 +256,32 @@ export default function Hero() {
                             <p className="text-sm font-semibold mb-3" style={{ color: "var(--foreground)" }}>
                                 Content Types We Create
                             </p>
-                            <div className="flex flex-wrap gap-2">
-                                {["Blog Posts", "Whitepapers", "Case Studies", "Landing Pages", "Guides", "Infographics"].map((format, idx) => (
+                            {/* Equal icon tiles (Technical SEO set, 30 Nov 2026): 3 per row up
+                                to 1535px, all 6 in one row from 1536. Icons by content type:
+                                blog posts = Newspaper (articles), whitepapers = FileText (a
+                                document), case studies = Briefcase (client work), landing
+                                pages = PanelsTopLeft (a web page layout), guides = BookOpen,
+                                infographics = ChartPie (data shown visually). */}
+                            <div className="grid grid-cols-3 2xl:grid-cols-6 gap-1.5 xl:gap-2">
+                                {[
+                                    { label: "Blog Posts", icon: Newspaper },
+                                    { label: "Whitepapers", icon: FileText },
+                                    { label: "Case Studies", icon: Briefcase },
+                                    { label: "Landing Pages", icon: PanelsTopLeft },
+                                    { label: "Guides", icon: BookOpen },
+                                    { label: "Infographics", icon: ChartPie },
+                                ].map(({ label, icon: Icon }) => (
                                     <span
-                                        key={idx}
-                                        className="px-3 py-1.5 rounded-full text-xs font-medium border"
+                                        key={label}
+                                        className="flex flex-col items-center justify-center gap-1.5 px-1 py-2.5 rounded-xl text-[11px] xl:text-xs font-medium leading-tight text-center border"
                                         style={{
                                             borderColor: `${contentEmerald}30`,
                                             backgroundColor: "var(--background)",
                                             color: "var(--secondary-text)"
                                         }}
                                     >
-                                        {format}
+                                        <Icon aria-hidden="true" className="w-4 h-4 flex-shrink-0" style={{ color: contentEmerald }} />
+                                        {label}
                                     </span>
                                 ))}
                             </div>

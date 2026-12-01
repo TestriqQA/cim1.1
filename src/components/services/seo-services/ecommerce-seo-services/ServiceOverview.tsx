@@ -2,12 +2,13 @@
 
 import { useState } from "react";
 import {
-    ShoppingBag,
-    Tag,
-    Layers,
+    Package,
+    Braces,
+    FolderTree,
     Code,
     Smartphone,
-    TrendingUp,
+    MousePointerClick,
+    LayoutGrid,
 } from "lucide-react";
 import Link from "next/link";
 
@@ -18,14 +19,18 @@ export default function ServiceOverview() {
     const commerceBlue = "#0EA5E9";
 
     const services = [
+        // Icons by meaning (Technical SEO set, 30 Nov 2026): product page =
+        // Package (ShoppingBag is the hero pill's icon), category tree =
+        // FolderTree (Layers is the Tech Stack pill's icon), schema = Braces,
+        // conversion / CRO = MousePointerClick (as in the hero and Why Choose Us).
         {
-            icon: ShoppingBag,
+            icon: Package,
             title: "Product Page Optimization",
             description: <>Transform underperforming product pages into revenue engines. Our ecommerce <Link href="/services/seo-services/on-page-seo-services" className="underline underline-offset-2 hover:underline" style={{ color: "var(--accent-sky-text)" }}>product page SEO</Link> service crafts compelling titles, descriptions, and meta tags optimized for high-intent buyer keywords. We analyze user intent for ecommerce search to match what shoppers actually search for - implementing semantic search optimization that captures long-tail product queries. Each page gets unique, conversion-focused content that ranks and converts.</>,
             color: commerceBlue,
         },
         {
-            icon: Layers,
+            icon: FolderTree,
             title: "Category Architecture & Faceted Navigation SEO",
             description: <>Structuring intuitive category pages that capture broad search intent while solving the faceted navigation SEO challenge. We implement canonical tags, parameter handling, and crawl budget optimization to ensure search engines index the right pages. Our <Link href="/blog/mastering-seo-organic-growth" className="underline underline-offset-2 hover:underline" style={{ color: "var(--accent-sky-text)" }}>internal linking</Link> for ecommerce stores strategy passes authority to your best-selling products while improving user navigation.</>,
             color: "#8B5CF6",
@@ -37,7 +42,7 @@ export default function ServiceOverview() {
             color: "#3B82F6",
         },
         {
-            icon: Tag,
+            icon: Braces,
             title: "Schema Markup for Ecommerce Products",
             description: <>Implementing Product, Review, Offer, and Breadcrumb structured data to get rich snippets in search results - increasing CTR by 30-40%. We add <Link href="/services/seo-services/technical-seo-services" className="underline underline-offset-2 hover:underline" style={{ color: "var(--accent-sky-text)" }}>schema markup</Link> for price, availability, ratings, brand, and SKU to make your products stand out in SERPs with star ratings, pricing info, and stock status visible before users click.</>,
             color: "#F59E0B",
@@ -49,7 +54,7 @@ export default function ServiceOverview() {
             color: "#10B981",
         },
         {
-            icon: TrendingUp,
+            icon: MousePointerClick,
             title: "Ecommerce Conversion Rate Optimization (CRO)",
             description: <>Aligning user experience with SEO to not just get traffic, but drive sales. We A/B test product page layouts, optimize call-to-action buttons, streamline checkout flows, and reduce cart abandonment. Our ecommerce <Link href="/services/performance-marketing" className="underline underline-offset-2 hover:underline" style={{ color: "var(--accent-sky-text)" }}>conversion rate optimization</Link> strategy integrates heat mapping, session recording, and user behavior analysis to maximize revenue per visitor.</>,
             color: "#EF4444",
@@ -58,7 +63,7 @@ export default function ServiceOverview() {
 
     return (
         <section
-            className="py-24 relative overflow-hidden transition-colors duration-300 border-t"
+            className="py-16 md:py-20 relative overflow-hidden transition-colors duration-300 border-t"
             style={{
                 backgroundColor: "var(--background)",
                 borderColor: "#555555"
@@ -68,21 +73,23 @@ export default function ServiceOverview() {
 
             <div className="mx-auto px-6 md:px-12 xl:px-20 relative z-10">
                 {/* Header */}
-                <div className="text-center mb-16">
-                    <div className="inline-block mb-4">
-                        <span
-                            className="px-4 py-2 rounded-full text-sm font-semibold tracking-wide uppercase border"
-                            style={{
-                                backgroundColor: `${commerceBlue}10`,
-                                borderColor: `${commerceBlue}30`,
-                                color: "var(--accent-sky-text)",
-                            }}
-                        >
-                            Our Services
+                <div className="text-center mb-10 md:mb-12">
+                    {/* Section pill (Technical SEO set, 30 Nov 2026): sentence case
+                        with the standard Our Service icon; its own tint kept. */}
+                    <div
+                        className="inline-flex items-center gap-2 px-4 py-2 rounded-full mb-6 border"
+                        style={{
+                            backgroundColor: `${commerceBlue}10`,
+                            borderColor: `${commerceBlue}30`,
+                        }}
+                    >
+                        <LayoutGrid className="w-4 h-4" style={{ color: "var(--accent-sky-text)" }} />
+                        <span className="text-sm font-semibold" style={{ color: "var(--accent-sky-text)" }}>
+                            Our Service
                         </span>
                     </div>
                     <h2
-                        className="text-4xl md:text-5xl font-bold mb-6 leading-tight"
+                        className="text-3xl md:text-5xl font-bold mb-6 leading-tight"
                         style={{ color: "var(--foreground)" }}
                     >
                         Comprehensive Ecommerce SEO <span style={{ color: "var(--accent-sky-text)" }}>Solutions</span>
@@ -96,6 +103,12 @@ export default function ServiceOverview() {
                 </div>
 
                 {/* Services Grid */}
+                {/* Cards side by side match;
+                    phone cards fit their text (Technical SEO set, 30 Nov 2026). */}
+                {/* Rows size to their own cards (user, 1 Dec 2026: remove unwanted space).
+                    Cards side by side still match (grid items stretch to their row);
+                    all-rows-equal (md:auto-rows-fr) stretched short rows to the tallest
+                    card on the page, leaving up to 235px empty at 1024. */}
                 <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
                     {services.map((service, idx) => {
                         const Icon = service.icon;
@@ -108,9 +121,12 @@ export default function ServiceOverview() {
                                 onMouseEnter={() => setHoveredCard(idx)}
                                 onMouseLeave={() => setHoveredCard(null)}
                             >
+                                {/* Hover (Technical SEO set, 30 Nov 2026): the gradient fade,
+                                    the tile turning round and its coloured shadow are removed.
+                                    The border and tile take the card colour; the lift stays. */}
                                 <div
                                     className={`
-                                        relative p-8 rounded-3xl border transition-all duration-500 overflow-hidden h-full
+                                        relative p-6 md:p-8 rounded-3xl border transition-all duration-500 overflow-hidden h-full
                                         ${isHovered ? "-translate-y-2" : ""}
                                     `}
                                     style={{
@@ -118,28 +134,17 @@ export default function ServiceOverview() {
                                         backgroundColor: "var(--card-bg)"
                                     }}
                                 >
-                                    {/* Hover Gradient BG */}
-                                    <div
-                                        className={`absolute inset-0 opacity-0 transition-opacity duration-500 pointer-events-none ${isHovered ? "opacity-10" : ""}`}
-                                        style={{
-                                            background: `linear-gradient(135deg, ${service.color}, transparent)`,
-                                        }}
-                                    />
-
                                     {/* Icon container */}
                                     <div className="relative mb-6">
                                         <div
-                                            className={`
-                                                w-16 h-16 rounded-2xl flex items-center justify-center transition-all duration-500
-                                                ${isHovered ? "rounded-full" : ""}
-                                            `}
+                                            className="w-16 h-16 rounded-2xl flex items-center justify-center transition-colors duration-500"
                                             style={{
                                                 backgroundColor: isHovered ? service.color : "var(--background)",
-                                                boxShadow: isHovered ? `0 10px 30px ${service.color}30` : "none"
                                             }}
                                         >
                                             <Icon
-                                                className="w-8 h-8 transition-all duration-500"
+                                                aria-hidden="true"
+                                                className="w-8 h-8 transition-colors duration-500"
                                                 style={{
                                                     color: isHovered ? "white" : "var(--foreground)",
                                                 }}

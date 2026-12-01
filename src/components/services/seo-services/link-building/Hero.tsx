@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import Image from "next/image";
-import { Link2, ArrowRight, ExternalLink, Globe, Award, TrendingUp, CheckCircle2 } from "lucide-react";
+import { Link2, ArrowRight, ExternalLink, Globe, Award, Crown, CheckCircle2, UserPen, Megaphone, Mail, Newspaper, FilePen, BookMarked } from "lucide-react";
 
 export default function Hero() {
     // Link Building Cyan theme color
@@ -17,7 +17,7 @@ export default function Hero() {
 
     return (
         <section
-            className="relative min-h-screen pt-14 pb-16 transition-colors duration-300 overflow-hidden"
+            className="relative pt-14 pb-16 transition-colors duration-300 overflow-hidden"
             style={{ backgroundColor: "var(--background)" }}
         >
             {/* Animated Background - Connecting Links */}
@@ -95,18 +95,19 @@ export default function Hero() {
                         </p>
 
                         {/* Feature Pills */}
-                        <div className="flex flex-wrap justify-center lg:justify-start gap-3 mb-8">
+                        {/* Phones: 2 x 2 equal pills; flex row from 640 (Technical SEO set, 30 Nov 2026). */}
+                        <div className="grid grid-cols-2 auto-rows-fr gap-2 sm:flex sm:flex-wrap sm:justify-center lg:justify-start sm:gap-3 mb-8">
                             {features.map((feature, idx) => (
                                 <div
                                     key={idx}
-                                    className="flex items-center gap-2 px-4 py-2 rounded-full border"
+                                    className="flex items-center justify-center gap-2 px-2.5 sm:px-4 py-2 rounded-full border"
                                     style={{
                                         borderColor: "var(--border-color)",
                                         backgroundColor: "var(--card-bg)",
                                     }}
                                 >
-                                    <CheckCircle2 className="w-4 h-4" style={{ color: linkCyan }} />
-                                    <span className="text-sm font-medium" style={{ color: "var(--foreground)" }}>
+                                    <CheckCircle2 aria-hidden="true" className="w-4 h-4 flex-shrink-0" style={{ color: linkCyan }} />
+                                    <span className="text-xs sm:text-sm font-medium" style={{ color: "var(--foreground)" }}>
                                         {feature}
                                     </span>
                                 </div>
@@ -115,12 +116,13 @@ export default function Hero() {
 
                         {/* CTA Buttons */}
                         <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+                            {/* Cyan glow (boxShadow 0 4px 20px) removed (Technical SEO set,
+                                30 Nov 2026); phones get full-width buttons. */}
                             <Link
                                 href="/contact"
-                                className="inline-flex items-center justify-center px-6 py-3 md:px-8 md:py-4 rounded-full font-bold text-base md:text-lg text-white transition-all transform hover:scale-105"
+                                className="w-full sm:w-auto inline-flex items-center justify-center px-6 sm:px-8 py-3 sm:py-4 rounded-full font-bold text-base md:text-lg text-white transition-all transform hover:scale-105"
                                 style={{
                                     background: `linear-gradient(135deg, ${linkCyan}, #3b82f6)`,
-                                    boxShadow: `0 4px 20px ${linkCyan}40`,
                                 }}
                             >
                                 Start Link Building
@@ -128,7 +130,7 @@ export default function Hero() {
                             </Link>
                             <Link
                                 href="#process"
-                                className="inline-flex items-center justify-center px-6 py-3 md:px-8 md:py-4 rounded-full font-semibold border transition-all hover:bg-accent"
+                                className="w-full sm:w-auto inline-flex items-center justify-center px-6 sm:px-8 py-3 sm:py-4 rounded-full font-semibold border transition-all hover:bg-accent"
                                 style={{
                                     borderColor: "var(--border-color)",
                                     color: "var(--foreground)",
@@ -148,7 +150,6 @@ export default function Hero() {
                                 style={{
                                     borderColor: `${linkCyan}30`,
                                     backgroundColor: "var(--card-bg)",
-                                    boxShadow: `0 0 50px ${linkCyan}10`
                                 }}
                             >
                                 {/* Hero Image */}
@@ -161,15 +162,8 @@ export default function Hero() {
                                     />
                                 </div>
 
-                                {/* Decorative circles */}
-                                <div
-                                    className="absolute w-72 h-72 rounded-full border opacity-20 border-dashed animate-[spin_20s_linear_infinite]"
-                                    style={{ borderColor: linkCyan }}
-                                />
-                                <div
-                                    className="absolute w-96 h-96 rounded-full border opacity-10"
-                                    style={{ borderColor: linkCyan }}
-                                />
+                                {/* Glow and the two decorative rings behind the image (one a
+                                    spinning dashed ring) removed (Technical SEO set, 30 Nov 2026). */}
                             </div>
 
                             {/* Floating Info Card - Bottom Left */}
@@ -185,7 +179,8 @@ export default function Hero() {
                                         className="w-12 h-12 rounded-xl flex items-center justify-center"
                                         style={{ backgroundColor: `${linkCyan}15` }}
                                     >
-                                        <Award className="w-6 h-6" style={{ color: linkCyan }} />
+                                        {/* Crown = top authority (was Award, the hero pill's icon). */}
+                                        <Crown aria-hidden="true" className="w-6 h-6" style={{ color: linkCyan }} />
                                     </div>
                                     <div>
                                         <p className="font-semibold" style={{ color: "var(--foreground)" }}>
@@ -198,31 +193,9 @@ export default function Hero() {
                                 </div>
                             </div>
 
-                            {/* Floating Stats Card - Top Right */}
-                            <div
-                                className="absolute -top-4 -right-4 p-4 rounded-2xl border shadow-xl"
-                                style={{
-                                    borderColor: "var(--border-color)",
-                                    backgroundColor: "var(--card-bg)"
-                                }}
-                            >
-                                <div className="flex items-center gap-3">
-                                    <div
-                                        className="w-12 h-12 rounded-xl flex items-center justify-center"
-                                        style={{ backgroundColor: `${linkCyan}15` }}
-                                    >
-                                        <TrendingUp className="w-6 h-6" style={{ color: linkCyan }} />
-                                    </div>
-                                    <div>
-                                        <p className="font-semibold" style={{ color: "var(--foreground)" }}>
-                                            More Traffic
-                                        </p>
-                                        <p className="text-sm" style={{ color: "var(--secondary-text)" }}>
-                                            Avg. Growth
-                                        </p>
-                                    </div>
-                                </div>
-                            </div>
+                            {/* The vague "More Traffic / Avg. Growth" stat card (top right)
+                                was removed, as on Technical, On-Page and Local SEO (30 Nov
+                                2026): it had no real number. "DA 50+ Avg" stays. */}
                         </div>
 
                         {/* Strategy Pills */}
@@ -236,18 +209,32 @@ export default function Hero() {
                             <p className="text-sm font-semibold mb-3" style={{ color: "var(--foreground)" }}>
                                 Link Building Strategies
                             </p>
-                            <div className="flex flex-wrap gap-2">
-                                {["Guest Posts", "Digital PR", "Outreach", "HARO", "Niche Edits", "Resource Links"].map((strategy, idx) => (
+                            {/* Equal icon tiles, icon above label (Technical SEO set, 30 Nov
+                                2026), all 6 in one row. Icons match the same strategies
+                                elsewhere on the page: guest posts = UserPen (an author),
+                                Digital PR = Megaphone, outreach = Mail, HARO = Newspaper
+                                (journalist requests), niche edits = FilePen (editing an
+                                existing article), resource links = BookMarked. */}
+                            <div className="grid grid-cols-6 gap-1.5 xl:gap-2">
+                                {[
+                                    { label: "Guest Posts", icon: UserPen },
+                                    { label: "Digital PR", icon: Megaphone },
+                                    { label: "Outreach", icon: Mail },
+                                    { label: "HARO", icon: Newspaper },
+                                    { label: "Niche Edits", icon: FilePen },
+                                    { label: "Resource Links", icon: BookMarked },
+                                ].map(({ label, icon: Icon }) => (
                                     <span
-                                        key={idx}
-                                        className="px-3 py-1.5 rounded-full text-xs font-medium border"
+                                        key={label}
+                                        className="flex flex-col items-center justify-center gap-1.5 px-1 py-2.5 rounded-xl text-[11px] xl:text-xs font-medium leading-tight text-center border"
                                         style={{
                                             borderColor: `${linkCyan}30`,
                                             backgroundColor: "var(--background)",
                                             color: "var(--secondary-text)"
                                         }}
                                     >
-                                        {strategy}
+                                        <Icon aria-hidden="true" className="w-4 h-4 flex-shrink-0" style={{ color: linkCyan }} />
+                                        {label}
                                     </span>
                                 ))}
                             </div>

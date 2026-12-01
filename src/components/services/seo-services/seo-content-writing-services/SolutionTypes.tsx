@@ -2,9 +2,9 @@
 
 import { useState } from "react";
 import {
-    Briefcase,
+    Cloud,
     ShoppingBag,
-    Laptop,
+    House,
     GraduationCap,
     HeartPulse,
     Gavel,
@@ -18,12 +18,14 @@ export default function SolutionTypes() {
     // Content SEO Emerald theme color
     const contentEmerald = "#10b981";
 
+    // Icons by meaning (Technical SEO set, 1 Dec 2026): B2B tech & SaaS = Cloud
+    // (was Briefcase), real estate = House (was Laptop), the site standards.
     const solutions = [
         {
             id: "b2b",
             title: <Link href="/services/web-design-development/saas-development-services" className="hover:underline">B2B Technology & SaaS</Link>,
             description: <>High-convert SEO content for B2B lead generation and technical whitepapers. high accuracy for <Link href="/services/web-design-development/fintech-solutions" className="underline underline-offset-2 hover:text-[var(--accent-green-text)] transition-colors">fintech</Link>.</>,
-            icon: Briefcase,
+            icon: Cloud,
             color: contentEmerald,
         },
         {
@@ -51,7 +53,7 @@ export default function SolutionTypes() {
             id: "realestate",
             title: <Link href="/services/web-design-development/real-estate-platforms" className="hover:underline">Real Estate</Link>,
             description: "Hyper-local SEO content for real estate websites to dominate local property searches.",
-            icon: Laptop,
+            icon: House,
             color: "#EC4899",
         },
         {
@@ -65,11 +67,11 @@ export default function SolutionTypes() {
 
     return (
         <section
-            className="py-24 relative overflow-hidden border-t"
+            className="py-16 md:py-20 relative overflow-hidden border-t"
             style={{ backgroundColor: "var(--background)", borderColor: "#555555" }}
         >
             <div className="mx-auto px-6 md:px-12 xl:px-20 relative z-10">
-                <div className="text-center mb-16">
+                <div className="text-center mb-10 md:mb-12">
                     {/* Badge */}
                     <div
                         className="inline-flex items-center gap-2 px-4 py-2 rounded-full mb-6 border"
@@ -84,7 +86,7 @@ export default function SolutionTypes() {
                         </span>
                     </div>
 
-                    <h2 className="text-4xl md:text-5xl font-bold mb-6" style={{ color: "var(--foreground)" }}>
+                    <h2 className="text-3xl md:text-5xl font-bold mb-6" style={{ color: "var(--foreground)" }}>
                         Industries We <span style={{ color: "var(--accent-green-text)" }}>Master</span>
                     </h2>
                     <p className="text-lg max-w-2xl mx-auto" style={{ color: "var(--secondary-text)" }}>
@@ -92,8 +94,9 @@ export default function SolutionTypes() {
                     </p>
                 </div>
 
-                {/* Solutions Grid */}
-                <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                {/* Solutions Grid: equal cards side by side; phone cards fit their
+                    text (Technical SEO set, 1 Dec 2026). */}
+                <div className="grid md:auto-rows-fr md:grid-cols-2 lg:grid-cols-3 gap-6">
                     {solutions.map((solution, idx) => {
                         const Icon = solution.icon;
                         const isActive = activeCard === idx;
@@ -101,53 +104,45 @@ export default function SolutionTypes() {
                         return (
                             <div
                                 key={solution.id}
-                                className="group cursor-pointer"
+                                className="group"
                                 onMouseEnter={() => setActiveCard(idx)}
                                 onMouseLeave={() => setActiveCard(null)}
                             >
+                                {/* Hover (Technical SEO set, 1 Dec 2026): the shadow, the icon's
+                                    grow, the faint "0n" number that grew beside it, the title's
+                                    slide and the bar that slid in along the bottom are removed.
+                                    The border and tile take the card colour; the lift stays. */}
                                 <div
                                     className={`
-                                        relative h-full p-8 rounded-3xl border transition-all duration-500 overflow-hidden
-                                        ${isActive ? "scale-[1.02] shadow-2xl" : ""}
+                                        relative h-full p-6 md:p-8 rounded-3xl border transition-all duration-300 overflow-hidden
+                                        ${isActive ? "scale-[1.02]" : ""}
                                     `}
                                     style={{
                                         borderColor: isActive ? solution.color : "var(--border-color)",
                                         backgroundColor: "var(--card-bg)",
-                                        transformStyle: "preserve-3d",
                                     }}
                                 >
-                                    {/* Icon with scaling background */}
-                                    <div className="relative mb-6 flex justify-between items-start">
+                                    <div className="mb-6">
                                         <div
-                                            className={`
-                                                w-14 h-14 rounded-2xl flex items-center justify-center transition-all duration-500
-                                                ${isActive ? "scale-110" : ""}
-                                            `}
+                                            className="w-14 h-14 rounded-2xl flex items-center justify-center transition-colors duration-300"
                                             style={{
                                                 backgroundColor: isActive ? solution.color : `${solution.color}15`,
                                             }}
                                         >
                                             <Icon
-                                                className="w-7 h-7 transition-all duration-300"
+                                                aria-hidden="true"
+                                                className="w-7 h-7 transition-colors duration-300"
                                                 style={{
                                                     color: isActive ? "white" : solution.color,
                                                 }}
                                             />
-                                        </div>
-
-                                        {/* Number indicator */}
-                                        <div
-                                            className="text-2xl font-bold opacity-10 transition-all duration-500 group-hover:opacity-30 group-hover:scale-125"
-                                            style={{ color: solution.color }}
-                                        >
-                                            0{idx + 1}
                                         </div>
                                     </div>
 
                                     {/* Content */}
                                     <div className="relative z-10">
                                         <h3
-                                            className="text-xl font-bold mb-3 transition-transform duration-500 group-hover:translate-x-2"
+                                            className="text-xl font-bold mb-3"
                                             style={{ color: "var(--foreground)" }}
                                         >
                                             {solution.title}
@@ -162,15 +157,6 @@ export default function SolutionTypes() {
                                             {solution.description}
                                         </p>
                                     </div>
-
-                                    {/* Bottom border line */}
-                                    <div
-                                        className="absolute bottom-0 left-0 h-1 bg-current transition-all duration-500"
-                                        style={{
-                                            backgroundColor: solution.color,
-                                            width: isActive ? "100%" : "0%"
-                                        }}
-                                    />
                                 </div>
                             </div>
                         );
