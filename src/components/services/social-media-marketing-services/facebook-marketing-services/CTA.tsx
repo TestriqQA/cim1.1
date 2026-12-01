@@ -1,102 +1,98 @@
-"use client";
-
 import Link from "next/link";
-import { ArrowRight, CheckCircle2, Facebook } from "lucide-react";
+import { ArrowRight, CheckCircle2, Facebook, SearchCheck } from "lucide-react";
+
+// Split box. The box is a deep Facebook navy (FILL); Facebook blue #1877F2 is only 4.2:1 with white. Left: pill, heading,
+// text, benefits, button. Right: a see-through panel (white 7% + 15% border; the solid white one was too harsh) listing what the free audit covers (Process step 1's
+// 5 audit points). The 4 stat boxes were removed: 3 repeated the hero, "Proven Campaigns Managed" was vague.
+const FILL = "#073b84"; // darker than #0a58ca at the user's request ("too bright"); white 10.4:1
+
+const benefits = [
+    "Free account audit",
+    "Custom strategy",
+    "No long-term contracts",
+    "Performance-focused",
+];
+
+// Same points as Process step 1 ("Account Audit & Research").
+const auditPoints = [
+    "Technical pixel & CAPI audit",
+    "Competitor ad library research",
+    "Historical data mining",
+    "Conversion gap analysis",
+    "Quick-win optimization roadmap",
+];
 
 export default function CTA() {
-    const benefits = [
-        "Free account audit",
-        "Custom strategy",
-        "No long-term contracts",
-        "Performance-focused",
-    ];
-
-    const fbBlue = "#1877F2";
-
-
     return (
-        <section className="py-12 md:py-24 relative overflow-hidden bg-background">
-            {/* Background */}
-
+        <section className="py-16 md:py-20 relative overflow-hidden" style={{ backgroundColor: "var(--background)" }}>
             <div className="mx-auto px-4 sm:px-6 md:px-12 xl:px-20 relative z-10">
                 <div
-                    className="relative rounded-[2rem] p-6 md:p-12 lg:p-16 overflow-hidden"
-                    style={{
-                        backgroundColor: fbBlue,
-                    }}
+                    className="relative rounded-2xl sm:rounded-3xl px-4 py-6 sm:p-8 md:p-12 overflow-hidden"
+                    style={{ backgroundColor: FILL }}
                 >
-                    {/* Decorative elements */}
-                    <div className="absolute inset-0 overflow-hidden pointer-events-none">
-                        {/* Grid pattern */}
-                        <div
-                            className="absolute inset-0 opacity-10"
-                            style={{
-                                backgroundImage: `linear-gradient(white 1px, transparent 1px), linear-gradient(90deg, white 1px, transparent 1px)`,
-                                backgroundSize: "40px 40px",
-                            }}
-                        />
-                    </div>
+                    {/* Grid pattern, as in the hero */}
+                    <div
+                        className="absolute inset-0 opacity-[0.08] pointer-events-none"
+                        style={{
+                            backgroundImage: "linear-gradient(white 1px, transparent 1px), linear-gradient(90deg, white 1px, transparent 1px)",
+                            backgroundSize: "40px 40px",
+                        }}
+                        aria-hidden="true"
+                    />
 
-                    <div className="relative z-10 grid lg:grid-cols-2 gap-8 md:gap-12 items-center">
-                        {/* Left Content */}
+                    <div className="relative z-10 grid lg:grid-cols-[1.2fr_1fr] gap-6 sm:gap-8 lg:gap-12 items-center">
+                        {/* Left */}
                         <div className="text-center lg:text-left">
-                            <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/10 backdrop-blur-sm mb-6">
-                                <Facebook className="w-4 h-4 text-white" />
-                                <span className="text-sm font-semibold text-white">
-                                    Meta Ads Experts
-                                </span>
+                            <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/15 mb-4 sm:mb-6">
+                                <Facebook className="w-4 h-4 text-white" aria-hidden="true" />
+                                <span className="text-sm font-semibold text-white">Meta Ads Experts</span>
                             </div>
 
-                            <h2 className="text-2xl md:text-4xl lg:text-5xl font-bold text-white mb-6">
-                                Ready to Scale Your ROI with{" "}
-                                <span className="text-white/80">Facebook Ads?</span>
+                            <h2 className="text-balance text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-4 sm:mb-6 leading-tight">
+                                Ready to Scale Your ROI with Facebook Ads?
                             </h2>
 
-                            <p className="text-base md:text-lg text-white/80 mb-8 max-w-xl mx-auto lg:mx-0">
-                                Stop wasting budget on underperforming campaigns. Get a free audit of your current Facebook advertising and partner with the <Link href="/about" className="underline hover:text-white">Facebook marketing experts</Link> who deliver measurable growth.
+                            <p className="text-base sm:text-lg text-white mb-6 max-w-xl mx-auto lg:mx-0">
+                                Stop wasting budget on underperforming campaigns. Get a free audit of your current Facebook advertising and partner with the <Link href="/about" className="underline underline-offset-2 font-semibold hover:no-underline">Facebook marketing experts</Link> who deliver measurable growth.
                             </p>
 
-                            {/* Benefits */}
-                            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8">
-                                {benefits.map((benefit, idx) => (
-                                    <div key={idx} className="flex items-center gap-2">
-                                        <CheckCircle2 className="w-3.5 h-3.5 flex-shrink-0 text-white/80" />
-                                        <span className="text-sm text-white">{benefit}</span>
-                                    </div>
+                            <ul className="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-2.5 sm:gap-y-3 mb-6 sm:mb-8 w-fit mx-auto lg:mx-0 text-left">
+                                {benefits.map((benefit) => (
+                                    <li key={benefit} className="flex items-center gap-2">
+                                        <CheckCircle2 className="w-4 h-4 shrink-0 text-white" aria-hidden="true" />
+                                        <span className="text-sm sm:text-base lg:text-sm xl:text-base text-white">{benefit}</span>
+                                    </li>
                                 ))}
-                            </div>
+                            </ul>
 
-                            {/* CTA Buttons */}
-                            <div className="flex flex-col sm:flex-row justify-center lg:justify-start items-center gap-4">
-                                <Link
-                                    href="/contact"
-                                    className="w-full sm:w-auto inline-flex items-center justify-center px-4 py-4 md:px-10 md:py-5 bg-white rounded-full font-bold text-sm sm:text-base md:text-lg transition-all transform hover:scale-105 hover:shadow-lg"
-                                    style={{ color: "#1d4ed8" }}
-                                >
-                                    Get Free Facebook Audit
-                                    <ArrowRight className="w-5 h-5 md:w-6 md:h-6 ml-2 flex-shrink-0" />
-                                </Link>
-                            </div>
+                            <Link
+                                href="/contact"
+                                className="w-full sm:w-auto inline-flex items-center justify-center px-5 py-3 sm:px-8 sm:py-4 bg-white hover:bg-[#e8f0fe] rounded-full font-bold text-sm min-[375px]:text-base sm:text-lg transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-[#073b84]"
+                                style={{ color: FILL }}
+                            >
+                                Get Free Facebook Audit
+                                <ArrowRight className="w-5 h-5 ml-2 shrink-0" aria-hidden="true" />
+                            </Link>
                         </div>
 
-                        {/* Right Stats */}
-                        <div className="grid grid-cols-2 auto-rows-fr gap-3 sm:gap-6">
-                            <div className="p-4 sm:p-5 rounded-2xl bg-white/10 backdrop-blur-sm text-center flex flex-col items-center justify-center">
-                                <div className="text-2xl sm:text-4xl font-bold text-white mb-1 sm:mb-2">3B+</div>
-                                <div className="text-xs sm:text-sm text-white/70">Meta Users</div>
+                        {/* Right: what the audit covers */}
+                        <div className="rounded-xl sm:rounded-2xl border border-white/15 bg-white/[0.07] p-4 sm:p-6 md:p-8">
+                            <div className="flex items-center gap-3 mb-3 sm:mb-5">
+                                <div className="w-10 h-10 shrink-0 rounded-xl flex items-center justify-center text-white bg-white/15">
+                                    <SearchCheck className="w-5 h-5" aria-hidden="true" />
+                                </div>
+                                <p className="text-base sm:text-lg font-bold text-white">
+                                    What the free audit covers
+                                </p>
                             </div>
-                            <div className="p-4 sm:p-5 rounded-2xl bg-white/10 backdrop-blur-sm text-center flex flex-col items-center justify-center">
-                                <div className="text-2xl sm:text-4xl font-bold text-white mb-1 sm:mb-2">Strong</div>
-                                <div className="text-xs sm:text-sm text-white/70">Avg. ROAS</div>
-                            </div>
-                            <div className="p-4 sm:p-5 rounded-2xl bg-white/10 backdrop-blur-sm text-center flex flex-col items-center justify-center">
-                                <div className="text-2xl sm:text-4xl font-bold text-white mb-1 sm:mb-2">Proven</div>
-                                <div className="text-xs sm:text-sm text-white/70">Campaigns Managed</div>
-                            </div>
-                            <div className="p-4 sm:p-5 rounded-2xl bg-white/10 backdrop-blur-sm text-center flex flex-col items-center justify-center">
-                                <div className="text-2xl sm:text-4xl font-bold text-white mb-1 sm:mb-2">Significant</div>
-                                <div className="text-xs sm:text-sm text-white/70">Lower CPA</div>
-                            </div>
+                            <ul className="space-y-2.5 sm:space-y-4">
+                                {auditPoints.map((point) => (
+                                    <li key={point} className="flex items-start gap-2.5 sm:gap-3">
+                                        <CheckCircle2 className="w-4 h-4 sm:w-5 sm:h-5 mt-0.5 shrink-0" style={{ color: "#8ab8ff" }} aria-hidden="true" />
+                                        <span className="text-sm sm:text-base text-white/90">{point}</span>
+                                    </li>
+                                ))}
+                            </ul>
                         </div>
                     </div>
                 </div>
