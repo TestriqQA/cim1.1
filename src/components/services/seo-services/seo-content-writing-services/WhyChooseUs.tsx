@@ -1,18 +1,23 @@
 "use client";
 
-import { useState } from "react";
-import { CheckCircle, Zap, UserCheck, Search, Database, Globe, Sparkles, Handshake } from "lucide-react";
+import { Award, Globe, CircleDollarSign, Sparkles, UserCheck, ChartColumn, Handshake } from "lucide-react";
 import Link from "next/link";
 
+// Why Choose Us, layout C "centred header + 3x2 cards" (Technical SEO set, 1 Dec 2026).
+// Centred pill, heading and intro, then six equal cards (md:auto-rows-fr; phone
+// cards fit their text) in 3 columns. Hover is calm: the border turns emerald
+// and the icon tile fills in; no lift, shadow or glow.
 export default function WhyChooseUs() {
-    const [hoveredIdx, setHoveredIdx] = useState<number | null>(null);
-
     // Content SEO Emerald theme color
     const contentEmerald = "#10b981";
 
+    // Icons by meaning (they were Sparkles, Globe, Zap, Database, UserCheck and
+    // Search): proven portfolio = Award, international reach = Globe (kept),
+    // ROI = CircleDollarSign, AI Overviews = Sparkles (AI), subject experts =
+    // UserCheck (kept), data-driven = ChartColumn.
     const benefits = [
         {
-            icon: Sparkles,
+            icon: Award,
             title: "Proven EEAT Portfolio",
             description: <>Managed enterprise-scale projects with rigorously tested delivery on <Link href="/services/seo-services/technical-seo-services" className="underline underline-offset-2 hover:text-[var(--accent-green-text)] transition-colors">technical content</Link>.</>,
         },
@@ -22,12 +27,12 @@ export default function WhyChooseUs() {
             description: <>Expertise in SEO content for <Link href="/services/seo-services/local-seo-services" className="underline underline-offset-2 hover:text-[var(--accent-green-text)] transition-colors">local business landing pages</Link> across US, EU, and India.</>,
         },
         {
-            icon: Zap,
+            icon: CircleDollarSign,
             title: "ROI-First Mindset",
             description: <>Clients see an average lift in <Link href="/services/performance-marketing" className="underline underline-offset-2 hover:text-[var(--accent-green-text)] transition-colors">MQLs</Link> within 6 months of execution.</>,
         },
         {
-            icon: Database,
+            icon: Sparkles,
             title: "Future-Proof Content",
             description: <>Optimized for <Link href="/services/ai-chatbots-services" className="underline underline-offset-2 hover:text-[var(--accent-green-text)] transition-colors">AI Overviews</Link> with semantic richness and direct answer formatting.</>,
         },
@@ -37,7 +42,7 @@ export default function WhyChooseUs() {
             description: <>We match you with <Link href="/about" className="underline underline-offset-2 hover:text-[var(--accent-green-text)] transition-colors">industry-specific SMEs</Link> ensuring lasting authority.</>,
         },
         {
-            icon: Search,
+            icon: ChartColumn,
             title: "Data-Driven Strategy",
             description: <>Every word aligns with deep user intent and <Link href="/services/seo-services" className="underline underline-offset-2 hover:text-[var(--accent-green-text)] transition-colors">2026 EEAT guidelines</Link>.</>,
         },
@@ -45,93 +50,60 @@ export default function WhyChooseUs() {
 
     return (
         <section
-            className="py-24 relative overflow-hidden border-t"
+            className="py-16 md:py-20 relative overflow-hidden border-t"
             style={{ backgroundColor: "var(--background)", borderColor: "#555555" }}
         >
             <div className="mx-auto px-6 md:px-12 xl:px-20 relative z-10">
-                <div className="grid lg:grid-cols-2 gap-16 items-center">
-                    {/* Left Content */}
-                    <div>
-                        {/* Badge */}
-                        <div
-                            className="inline-flex items-center gap-2 px-4 py-2 rounded-full mb-6 border"
-                            style={{
-                                backgroundColor: `${contentEmerald}15`,
-                                borderColor: `${contentEmerald}40`,
-                            }}
-                        >
-                            <Handshake className="w-4 h-4" style={{ color: "var(--accent-green-text)" }} />
-                            <span className="text-sm font-semibold" style={{ color: "var(--accent-green-text)" }}>
-                                Why Partner With Us
-                            </span>
-                        </div>
-
-                        <h2 className="text-4xl md:text-5xl font-bold mb-6" style={{ color: "var(--foreground)" }}>
-                            Why Partner with <span style={{ color: "var(--accent-green-text)" }}>Cinute InfoMedia?</span>
-                        </h2>
-                        <p className="text-lg mb-8 leading-relaxed" style={{ color: "var(--secondary-text)" }}>
-                            Transform your content into a non-stop lead engine. We don't just track rankings; we track your bottom line.
-                        </p>
-
-                        {/* Stats */}
-                        <div className="grid grid-cols-2 gap-6">
-                            <div
-                                className="p-6 rounded-2xl border"
-                                style={{ borderColor: "var(--border-color)", backgroundColor: "var(--card-bg)" }}
-                            >
-                                <h3 className="text-3xl font-bold mb-2" style={{ color: "var(--accent-green-text)" }}>High volume</h3>
-                                <p className="text-sm" style={{ color: "var(--secondary-text)" }}>Words Written</p>
-                            </div>
-                            <div
-                                className="p-6 rounded-2xl border"
-                                style={{ borderColor: "var(--border-color)", backgroundColor: "var(--card-bg)" }}
-                            >
-                                <h3 className="text-3xl font-bold mb-2" style={{ color: "var(--accent-green-text)" }}>Significant</h3>
-                                <p className="text-sm" style={{ color: "var(--secondary-text)" }}>Revenue Driven</p>
-                            </div>
-                        </div>
+                {/* Centred header */}
+                <div className="text-center mb-10 md:mb-12">
+                    <div
+                        className="inline-flex items-center gap-2 px-4 py-2 rounded-full mb-6 border"
+                        style={{
+                            backgroundColor: `${contentEmerald}15`,
+                            borderColor: `${contentEmerald}40`,
+                        }}
+                    >
+                        {/* The page's own pill kept: "Why Partner With Us" with Handshake (partnership). */}
+                        <Handshake className="w-4 h-4" style={{ color: "var(--accent-green-text)" }} />
+                        <span className="text-sm font-semibold" style={{ color: "var(--accent-green-text)" }}>
+                            Why Partner With Us
+                        </span>
                     </div>
 
-                    {/* Right Grid */}
-                    <div className="grid sm:grid-cols-2 gap-4">
-                        {benefits.map((benefit, idx) => {
-                            const Icon = benefit.icon;
-                            const isHovered = hoveredIdx === idx;
+                    <h2 className="text-3xl md:text-5xl font-bold mb-6" style={{ color: "var(--foreground)" }}>
+                        Why Partner with <span style={{ color: "var(--accent-green-text)" }}>Cinute InfoMedia?</span>
+                    </h2>
+                    <p className="text-lg max-w-2xl mx-auto leading-relaxed" style={{ color: "var(--secondary-text)" }}>
+                        Transform your content into a non-stop lead engine. We don&apos;t just track rankings; we track your bottom line.
+                    </p>
 
-                            return (
-                                <div
-                                    key={idx}
-                                    className="p-6 rounded-2xl border transition-all duration-300 cursor-pointer"
-                                    style={{
-                                        borderColor: isHovered ? contentEmerald : "var(--border-color)",
-                                        backgroundColor: "var(--card-bg)",
-                                        transform: isHovered ? "translateY(-4px)" : "none",
-                                        boxShadow: isHovered ? `0 10px 30px ${contentEmerald}15` : "none"
-                                    }}
-                                    onMouseEnter={() => setHoveredIdx(idx)}
-                                    onMouseLeave={() => setHoveredIdx(null)}
-                                >
-                                    <div
-                                        className="w-12 h-12 rounded-xl flex items-center justify-center mb-4 transition-all duration-300"
-                                        style={{
-                                            backgroundColor: isHovered ? contentEmerald : `${contentEmerald}15`,
-                                        }}
-                                    >
-                                        <Icon
-                                            className="w-6 h-6 transition-colors duration-300"
-                                            style={{ color: isHovered ? "white" : "var(--accent-green-text)" }}
-                                        />
-                                    </div>
-                                    <h3 className="font-bold mb-2" style={{ color: "var(--foreground)" }}>
-                                        {benefit.title}
-                                    </h3>
-                                    <p className="text-sm leading-relaxed" style={{ color: "var(--secondary-text)" }}>
-                                        {benefit.description}
-                                    </p>
+                    {/* The vague stats "High volume / Words Written" and "Significant /
+                        Revenue Driven" were removed (Technical SEO set, 1 Dec 2026: no
+                        stat without a real figure). */}
+                </div>
+
+                {/* Six equal cards, 3 per row on desktop. */}
+                <div className="grid md:auto-rows-fr md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    {benefits.map((benefit) => {
+                        const Icon = benefit.icon;
+                        return (
+                            <div
+                                key={benefit.title}
+                                className="group h-full p-6 md:p-8 rounded-2xl border border-[var(--border-color)] transition-colors duration-300 motion-reduce:transition-none hover:border-[#10b981]/60"
+                                style={{ backgroundColor: "var(--card-bg)" }}
+                            >
+                                <div className="w-12 h-12 rounded-xl flex items-center justify-center mb-5 bg-[#10b981]/15 text-[var(--accent-green-text)] transition-colors duration-300 motion-reduce:transition-none group-hover:bg-[#15803d] group-hover:text-white">
+                                    <Icon className="w-6 h-6" aria-hidden="true" />
                                 </div>
-                            );
-                        })}
-                    </div>
+                                <h3 className="text-lg md:text-xl font-bold mb-2" style={{ color: "var(--foreground)" }}>
+                                    {benefit.title}
+                                </h3>
+                                <p className="leading-relaxed" style={{ color: "var(--secondary-text)" }}>
+                                    {benefit.description}
+                                </p>
+                            </div>
+                        );
+                    })}
                 </div>
             </div>
         </section>

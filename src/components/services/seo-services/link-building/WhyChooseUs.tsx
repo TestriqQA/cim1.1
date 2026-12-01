@@ -1,19 +1,26 @@
 "use client";
 
-import { useState } from "react";
-import { Shield, Target, BarChart3, Users, CheckCircle, Trophy } from "lucide-react";
+import { ShieldCheck, Target, FileChartColumn, Users, Trophy } from "lucide-react";
 import Link from "next/link";
 
+// Why Choose Us, layout C "centred header + equal cards" (Technical SEO set,
+// 30 Nov 2026). This page has four reasons, so they sit 2 x 2 and then 4 across
+// from 1280 (no card alone on a row); equal sizes wherever cards sit side by
+// side, phone cards fit their text. Hover is calm: the border turns cyan and the
+// icon tile fills in; the 3D tilt, cyan shadow and icon grow are removed.
 export default function WhyChooseUs() {
-    const [hoveredCard, setHoveredCard] = useState<number | null>(null);
-
     // Link Building Cyan theme color
     const linkCyan = "#06b6d4";
 
+    // Icons by meaning: white-hat / no risk = ShieldCheck (was Shield),
+    // niche relevance = Target (kept), reporting = FileChartColumn (was
+    // BarChart3; as on the Process's reporting step), team = Users (kept).
+    // highlight: the card's own short line. It used to appear as a dark chip
+    // only on hover; it now sits under the description at all times.
     const benefits = [
         {
             id: 1,
-            icon: Shield,
+            icon: ShieldCheck,
             title: "100% White-Hat",
             description: "We only use ethical, Google-approved link building tactics. No PBNs, no spam, no risk.",
             highlight: "Zero Penalty Risk",
@@ -27,7 +34,7 @@ export default function WhyChooseUs() {
         },
         {
             id: 3,
-            icon: BarChart3,
+            icon: FileChartColumn,
             title: "Transparent Reporting",
             description: "Monthly reports with every link, its DA/DR, traffic, and placement context.",
             highlight: "Full Visibility",
@@ -43,12 +50,12 @@ export default function WhyChooseUs() {
 
     return (
         <section
-            className="py-24 relative overflow-hidden border-t"
+            className="py-16 md:py-20 relative overflow-hidden border-t"
             style={{ backgroundColor: "var(--background)", borderColor: "#555555" }}
         >
             <div className="mx-auto px-6 md:px-12 xl:px-20 relative z-10">
-                {/* Header */}
-                <div className="text-center mb-16">
+                {/* Centred header */}
+                <div className="text-center mb-10 md:mb-12">
                     {/* Badge */}
                     <div
                         className="inline-flex items-center gap-2 px-4 py-2 rounded-full mb-6 border"
@@ -63,7 +70,7 @@ export default function WhyChooseUs() {
                         </span>
                     </div>
 
-                    <h2 className="text-4xl md:text-5xl font-bold mb-6" style={{ color: "var(--foreground)" }}>
+                    <h2 className="text-3xl md:text-5xl font-bold mb-6" style={{ color: "var(--foreground)" }}>
                         Why Choose <span style={{ color: "var(--accent-cyan-text)" }}>Us</span>
                     </h2>
                     <p className="text-lg max-w-2xl mx-auto" style={{ color: "var(--secondary-text)" }}>
@@ -71,61 +78,32 @@ export default function WhyChooseUs() {
                     </p>
                 </div>
 
-                {/* Benefits Grid with 3D Tilt Effect */}
-                <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
-                    {benefits.map((benefit) => (
-                        <div
-                            key={benefit.id}
-                            className="group relative p-6 rounded-2xl border transition-all duration-300 cursor-pointer"
-                            style={{
-                                backgroundColor: "var(--card-bg)",
-                                borderColor: hoveredCard === benefit.id ? linkCyan : "var(--border-color)",
-                                transform: hoveredCard === benefit.id
-                                    ? "perspective(1000px) rotateX(5deg) rotateY(-5deg) scale(1.02)"
-                                    : "perspective(1000px) rotateX(0) rotateY(0) scale(1)",
-                                boxShadow: hoveredCard === benefit.id
-                                    ? `0 20px 40px ${linkCyan}20, 0 0 0 1px ${linkCyan}`
-                                    : "none",
-                            }}
-                            onMouseEnter={() => setHoveredCard(benefit.id)}
-                            onMouseLeave={() => setHoveredCard(null)}
-                        >
-                            {/* Highlight Badge */}
+                {/* Four equal cards. The decorative "Included" tick row under each card
+                    was removed (like the "Local" tags on Local SEO, 30 Nov 2026). */}
+                <div className="grid md:auto-rows-fr md:grid-cols-2 xl:grid-cols-4 gap-6">
+                    {benefits.map((benefit) => {
+                        const Icon = benefit.icon;
+                        return (
                             <div
-                                className="absolute -top-3 left-1/2 -translate-x-1/2 px-3 py-1 rounded-full text-xs font-bold opacity-0 group-hover:opacity-100 transition-all duration-300"
-                                style={{
-                                    backgroundColor: "#155e75",
-                                    color: "white",
-                                }}
+                                key={benefit.id}
+                                className="group h-full flex flex-col p-6 md:p-8 rounded-2xl border border-[var(--border-color)] transition-colors duration-300 motion-reduce:transition-none hover:border-[#06b6d4]/60"
+                                style={{ backgroundColor: "var(--card-bg)" }}
                             >
-                                {benefit.highlight}
+                                <div className="w-12 h-12 rounded-xl flex items-center justify-center mb-5 bg-[#06b6d4]/15 text-[#06b6d4] transition-colors duration-300 motion-reduce:transition-none group-hover:bg-[#155e75] group-hover:text-white">
+                                    <Icon className="w-6 h-6" aria-hidden="true" />
+                                </div>
+                                <h3 className="text-lg md:text-xl font-bold mb-2" style={{ color: "var(--foreground)" }}>
+                                    {benefit.title}
+                                </h3>
+                                <p className="leading-relaxed flex-1" style={{ color: "var(--secondary-text)" }}>
+                                    {benefit.description}
+                                </p>
+                                <p className="mt-4 text-sm font-semibold" style={{ color: "var(--accent-cyan-text)" }}>
+                                    {benefit.highlight}
+                                </p>
                             </div>
-
-                            {/* Icon */}
-                            <div
-                                className="w-14 h-14 rounded-2xl flex items-center justify-center mb-4 transition-transform duration-300 group-hover:scale-110"
-                                style={{ backgroundColor: `${linkCyan}15` }}
-                            >
-                                <benefit.icon className="w-7 h-7" style={{ color: linkCyan }} />
-                            </div>
-
-                            {/* Content */}
-                            <h3 className="text-lg font-bold mb-2" style={{ color: "var(--foreground)" }}>
-                                {benefit.title}
-                            </h3>
-                            <p className="text-sm" style={{ color: "var(--secondary-text)" }}>
-                                {benefit.description}
-                            </p>
-
-                            {/* Checkmark */}
-                            <div className="mt-4 flex items-center gap-2">
-                                <CheckCircle className="w-4 h-4" style={{ color: linkCyan }} />
-                                <span className="text-xs font-medium" style={{ color: "var(--accent-cyan-text)" }}>
-                                    Included
-                                </span>
-                            </div>
-                        </div>
-                    ))}
+                        );
+                    })}
                 </div>
             </div>
         </section>

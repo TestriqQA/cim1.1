@@ -1,6 +1,6 @@
 "use client";
 
-import { ArrowRight, ChevronRight, ShoppingBag, TrendingUp, Search, BarChart } from "lucide-react";
+import { ArrowRight, ChevronRight, ShoppingBag, MousePointerClick, Tags, ShoppingBasket, Boxes, Blocks, Store, Cloud, Wrench } from "lucide-react";
 import Link from "next/link";
 import Image from "next/image";
 
@@ -10,7 +10,7 @@ export default function Hero() {
 
     return (
         <section
-            className="relative min-h-screen pt-14 pb-16 transition-colors duration-300 overflow-hidden"
+            className="relative pt-14 pb-16 transition-colors duration-300 overflow-hidden"
             style={{ backgroundColor: "var(--background)" }}
         >
             {/* Background */}
@@ -115,7 +115,8 @@ export default function Hero() {
 
 
                         {/* Feature Pills */}
-                        <div className="flex flex-wrap justify-center lg:justify-start gap-3 animate-slideUp delay-200">
+                        {/* Phones: 2 x 2 equal pills; flex row from 640 (Technical SEO set, 30 Nov 2026). */}
+                        <div className="grid grid-cols-2 auto-rows-fr gap-2 sm:flex sm:flex-wrap sm:justify-center lg:justify-start sm:gap-3 animate-slideUp delay-200">
                             {[
                                 { name: "Product Page SEO", link: "/services/seo-services/on-page-seo-services" },
                                 { name: "Shopify SEO", link: "/services/web-design-development/shopify-development-services" },
@@ -125,14 +126,14 @@ export default function Hero() {
                                 <Link
                                     key={idx}
                                     href={feature.link}
-                                    className="flex items-center gap-2 px-3 py-1.5 rounded-md border backdrop-blur-sm transition-all hover:bg-accent/10"
+                                    className="flex items-center justify-center gap-2 px-2.5 sm:px-3 py-1.5 rounded-md border backdrop-blur-sm transition-all hover:bg-accent/10"
                                     style={{
                                         backgroundColor: "var(--card-bg)",
                                         borderColor: `${commerceBlue}30`
                                     }}
                                 >
-                                    <div className="w-1.5 h-1.5 rounded-full" style={{ backgroundColor: commerceBlue }} />
-                                    <span className="text-sm font-medium" style={{ color: "var(--foreground)" }}>{feature.name}</span>
+                                    <div className="w-1.5 h-1.5 rounded-full flex-shrink-0" style={{ backgroundColor: commerceBlue }} />
+                                    <span className="text-xs sm:text-sm font-medium" style={{ color: "var(--foreground)" }}>{feature.name}</span>
                                 </Link>
                             ))}
                         </div>
@@ -141,7 +142,7 @@ export default function Hero() {
                         <div className="flex flex-wrap items-center justify-center lg:justify-start gap-4 animate-slideUp delay-300">
                             <Link
                                 href="/contact"
-                                className="inline-flex items-center justify-center px-8 py-4 rounded-full font-semibold text-white transition-all transform hover:scale-105 hover:shadow-lg"
+                                className="w-full sm:w-auto inline-flex items-center justify-center px-6 sm:px-8 py-3 sm:py-4 rounded-full font-semibold text-white transition-all transform hover:scale-105 hover:shadow-lg"
                                 style={{ backgroundColor: "#0369a1" }}
                             >
                                 Get Free Store Audit
@@ -150,7 +151,7 @@ export default function Hero() {
 
                             <Link
                                 href="#process"
-                                className="inline-flex items-center justify-center px-8 py-4 rounded-full font-semibold border transition-all hover:bg-accent"
+                                className="w-full sm:w-auto inline-flex items-center justify-center px-6 sm:px-8 py-3 sm:py-4 rounded-full font-semibold border transition-all hover:bg-accent"
                                 style={{
                                     borderColor: "var(--border-color)",
                                     color: "var(--foreground)"
@@ -160,21 +161,14 @@ export default function Hero() {
                             </Link>
                         </div>
 
-                        {/* Stats */}
-                        <div className="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-6 sm:gap-8 pt-6 border-t animate-slideUp delay-400" style={{ borderColor: "var(--border-color)" }}>
+                        {/* Stats: the vague "Strong / Avg. ROI" and "Significant / Revenue
+                            Driven" were removed with their dividers (Technical SEO set,
+                            30 Nov 2026: no non-numeric stats). The one concrete figure stays,
+                            centred below 1024px and left-aligned beside the visual from 1024. */}
+                        <div className="flex items-center justify-center lg:justify-start pt-6 border-t animate-slideUp delay-400" style={{ borderColor: "var(--border-color)" }}>
                             <div className="text-center lg:text-left">
-                                <p className="text-3xl font-bold" style={{ color: "var(--accent-sky-text)" }}>Strong</p>
-                                <p className="text-sm" style={{ color: "var(--secondary-text)" }}>Avg. ROI</p>
-                            </div>
-                            <div className="w-px h-10 hidden sm:block" style={{ backgroundColor: "var(--border-color)" }} />
-                            <div className="text-center lg:text-left">
-                                <p className="text-3xl font-bold" style={{ color: "var(--accent-sky-text)" }}>Significant</p>
-                                <p className="text-sm" style={{ color: "var(--secondary-text)" }}>Revenue Driven</p>
-                            </div>
-                            <div className="w-px h-10 hidden sm:block" style={{ backgroundColor: "var(--border-color)" }} />
-                            <div className="text-center lg:text-left">
-                                <p className="text-3xl font-bold" style={{ color: "var(--accent-sky-text)" }}>10k+</p>
-                                <p className="text-sm" style={{ color: "var(--secondary-text)" }}>Top Rankings</p>
+                                <p className="text-xl sm:text-3xl font-bold" style={{ color: "var(--accent-sky-text)" }}>10k+</p>
+                                <p className="text-xs sm:text-sm" style={{ color: "var(--secondary-text)" }}>Top Rankings</p>
                             </div>
                         </div>
                     </div>
@@ -188,7 +182,6 @@ export default function Hero() {
                                 style={{
                                     borderColor: `${commerceBlue}30`,
                                     backgroundColor: "var(--card-bg)",
-                                    boxShadow: `0 0 50px ${commerceBlue}10`
                                 }}
                             >
                                 {/* Hero Image */}
@@ -202,15 +195,8 @@ export default function Hero() {
                                     />
                                 </div>
 
-                                {/* Decorative circles */}
-                                <div
-                                    className="absolute w-72 h-72 rounded-full border opacity-20 border-dashed animate-[spin_20s_linear_infinite]"
-                                    style={{ borderColor: commerceBlue }}
-                                />
-                                <div
-                                    className="absolute w-96 h-96 rounded-full border opacity-10"
-                                    style={{ borderColor: commerceBlue }}
-                                />
+                                {/* Glow and the two decorative rings behind the image (one a
+                                    spinning dashed ring) removed (Technical SEO set, 30 Nov 2026). */}
                             </div>
 
                             {/* Floating Info Card - Bottom Left */}
@@ -226,7 +212,9 @@ export default function Hero() {
                                         className="w-12 h-12 rounded-xl flex items-center justify-center"
                                         style={{ backgroundColor: `${commerceBlue}15` }}
                                     >
-                                        <TrendingUp className="w-6 h-6" style={{ color: "var(--accent-sky-text)" }} />
+                                        {/* Conversion / CRO = MousePointerClick, as on Our Service
+                                            and Why Choose Us (was TrendingUp). */}
+                                        <MousePointerClick className="w-6 h-6" style={{ color: "var(--accent-sky-text)" }} />
                                     </div>
                                     <div>
                                         <p className="font-semibold" style={{ color: "var(--foreground)" }}>
@@ -252,7 +240,8 @@ export default function Hero() {
                                         className="w-12 h-12 rounded-xl flex items-center justify-center"
                                         style={{ backgroundColor: `${commerceBlue}15` }}
                                     >
-                                        <Search className="w-6 h-6" style={{ color: "var(--accent-sky-text)" }} />
+                                        {/* Keywords = Tags, as on the Process keyword step (was Search). */}
+                                        <Tags className="w-6 h-6" style={{ color: "var(--accent-sky-text)" }} />
                                     </div>
                                     <div>
                                         <p className="font-semibold" style={{ color: "var(--foreground)" }}>
@@ -277,18 +266,33 @@ export default function Hero() {
                             <p className="text-sm font-semibold mb-3" style={{ color: "var(--foreground)" }}>
                                 Platforms We Optimize
                             </p>
-                            <div className="flex flex-wrap gap-2">
-                                {["Shopify", "Magento", "WooCommerce", "BigCommerce", "Salesforce", "Custom"].map((format, idx) => (
+                            {/* Equal icon tiles (Technical SEO set, 30 Nov 2026): 3 per row up
+                                to 1535px, all 6 in one row from 1536. Generic icons by what
+                                each platform is, the same as on Platform Expertise: Shopify =
+                                ShoppingBasket (its logo is a bag; ShoppingBag is the hero
+                                pill's icon), Magento = Boxes (large catalogues), WooCommerce =
+                                Blocks (a WordPress plugin), BigCommerce = Store, Salesforce
+                                (Commerce Cloud) = Cloud, Custom = Wrench (custom-built). */}
+                            <div className="grid grid-cols-3 2xl:grid-cols-6 gap-1.5 xl:gap-2">
+                                {[
+                                    { label: "Shopify", icon: ShoppingBasket },
+                                    { label: "Magento", icon: Boxes },
+                                    { label: "WooCommerce", icon: Blocks },
+                                    { label: "BigCommerce", icon: Store },
+                                    { label: "Salesforce", icon: Cloud },
+                                    { label: "Custom", icon: Wrench },
+                                ].map(({ label, icon: Icon }) => (
                                     <span
-                                        key={idx}
-                                        className="px-3 py-1.5 rounded-full text-xs font-medium border"
+                                        key={label}
+                                        className="flex flex-col items-center justify-center gap-1.5 px-1 py-2.5 rounded-xl text-[11px] xl:text-xs font-medium leading-tight text-center border"
                                         style={{
                                             borderColor: `${commerceBlue}30`,
                                             backgroundColor: "var(--background)",
                                             color: "var(--secondary-text)"
                                         }}
                                     >
-                                        {format}
+                                        <Icon aria-hidden="true" className="w-4 h-4 flex-shrink-0" style={{ color: "var(--accent-sky-text)" }} />
+                                        {label}
                                     </span>
                                 ))}
                             </div>
