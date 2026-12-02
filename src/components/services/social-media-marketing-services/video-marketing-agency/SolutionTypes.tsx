@@ -1,206 +1,165 @@
-"use client";
-
-import { useState } from "react";
+import type { ReactNode } from "react";
 import {
     ShoppingBag,
     Monitor,
-    GraduationCap,
     HeartPulse,
     Home,
     Briefcase,
-    CheckCircle2,
     Sparkles,
-    Puzzle,
+    Factory,
 } from "lucide-react";
+import type { LucideIcon } from "lucide-react";
 import Link from "next/link";
 
+// Colour cards. The old cards alternated two YouTube reds, so each sector now gets its own colour by meaning
+// (finance green, property orange, startups violet, SaaS indigo, retail sky, health teal). `color` is decorative
+// only (top line, tints, hover border); text uses the theme token (`text`), and the hover icon fill is a darker
+// shade so white stays >= 4.5:1: green #047857 5.5:1, orange #c2410c 5.2:1, violet #7e22ce 7.0:1,
+// indigo #4338ca 7.9:1, sky #0369a1 5.9:1, teal #0f766e 5.5:1.
+type Solution = {
+    icon: LucideIcon;
+    key: string;
+    title: ReactNode;
+    description: ReactNode;
+    features: string[];
+    color: string;
+    text: string;
+    hoverBorder: string;
+    hoverFill: string;
+};
+
+const solutions: Solution[] = [
+    {
+        icon: Briefcase,
+        key: "financial",
+        title: <Link href="/services/web-design-development/fintech-solutions" className="hover:underline text-inherit">Financial Services</Link>,
+        description: "High-trust content for fintech & banking. We build authoritativeness through expert interviews.",
+        // was "40% lead volume boost" (unverified number)
+        features: ["Compliance-ready video", "Expert interviews", "Educational series", "Lead volume boost"],
+        color: "#10B981",
+        text: "var(--accent-green-text)",
+        hoverBorder: "hover:!border-[#10B981]",
+        hoverFill: "group-hover:!bg-[#047857]",
+    },
+    {
+        icon: Home,
+        key: "real-estate",
+        title: <Link href="/services/web-design-development/real-estate-platforms" className="hover:underline text-inherit">Real Estate Agents</Link>,
+        description: "Immersive property tours and neighborhood spotlights optimized for local search dominance.",
+        features: ["Immersive tours", "Local SEO optimization", "Neighborhood spotlights", "Lead-gen funnels"],
+        color: "#F97316",
+        text: "var(--accent-orange-text)",
+        hoverBorder: "hover:!border-[#F97316]",
+        hoverFill: "group-hover:!bg-[#c2410c]",
+    },
+    {
+        icon: Sparkles,
+        key: "startups",
+        title: "Growth for Startups",
+        description: "Agile, cost-effective models allowing startups to compete with giants through creative disruption.",
+        features: ["2026 pricing models", "Rapid scaling tactics", "Creative disruption", "Brand voice design"],
+        color: "#A855F7",
+        text: "var(--accent-violet-text)",
+        hoverBorder: "hover:!border-[#A855F7]",
+        hoverFill: "group-hover:!bg-[#7e22ce]",
+    },
+    {
+        icon: Monitor,
+        key: "saas",
+        title: <Link href="/services/web-design-development/saas-development-services" className="hover:underline text-inherit">B2B Tech & SaaS</Link>,
+        description: "Deep-dive demos and founder-led thought leadership. Teams that understand technical product-market fit.",
+        features: ["Software demos", "Founder-led content", "Technical SEO", "Trial-to-paid funnels"],
+        color: "#6366F1",
+        text: "var(--accent-indigo-text)",
+        hoverBorder: "hover:!border-[#6366F1]",
+        hoverFill: "group-hover:!bg-[#4338ca]",
+    },
+    {
+        icon: ShoppingBag,
+        key: "ecommerce",
+        title: <Link href="/services/web-design-development/ecommerce-development-company" className="hover:underline text-inherit">Ecommerce & Retail</Link>,
+        description: "Drive direct sales with shoppable ads and high-intent audience targeting.",
+        features: ["Shoppable integrations", "Product feed ads", "High-intent targeting", "ROAS optimization"],
+        color: "#0EA5E9",
+        text: "var(--accent-sky-text)",
+        hoverBorder: "hover:!border-[#0EA5E9]",
+        hoverFill: "group-hover:!bg-[#0369a1]",
+    },
+    {
+        icon: HeartPulse,
+        key: "health",
+        title: <Link href="/services/web-design-development/healthcare-portals" className="hover:underline text-inherit">Health & Wellness</Link>,
+        description: "Build trust with informative videos, client transformations, and expert advice.",
+        features: ["Patient stories", "Expert AMAs", "Trust-building content", "Community growth"],
+        color: "#14B8A6",
+        text: "var(--accent-teal-text)",
+        hoverBorder: "hover:!border-[#14B8A6]",
+        hoverFill: "group-hover:!bg-[#0f766e]",
+    },
+];
+
 export default function SolutionTypes() {
-    const [hoveredCard, setHoveredCard] = useState<number | null>(null);
-
-    const youtubeRed = "#FF0000";
-
-    const textAccent = (c: string): string => {
-        const map: Record<string, string> = {
-            "#ff0000": "var(--accent-red-text)",
-            "#cc0000": "var(--accent-red-text)",
-        };
-        return map[c.toLowerCase()] ?? c;
-    };
-
-    const solutions = [
-        {
-            icon: Briefcase,
-            title: <Link href="/services/web-design-development/fintech-solutions" className="hover:underline">Financial Services</Link>,
-            description: "High-trust content for fintech & banking. We build authoritativeness through expert interviews.",
-            features: [
-                "Compliance-ready video",
-                "Expert interviews",
-                "Educational series",
-                "40% lead volume boost",
-            ],
-            color: "#FF0000",
-        },
-        {
-            icon: Home,
-            title: <Link href="/services/web-design-development/real-estate-platforms" className="hover:underline">Real Estate Agents</Link>,
-            description: "Immersive property tours and neighborhood spotlights optimized for local search dominance.",
-            features: [
-                "Immersive tours",
-                "Local SEO optimization",
-                "Neighborhood spotlights",
-                "Lead-gen funnels",
-            ],
-            color: "#CC0000",
-        },
-        {
-            icon: Sparkles,
-            title: "Growth for Startups",
-            description: "Agile, cost-effective models allowing startups to compete with giants through creative disruption.",
-            features: [
-                "2026 pricing models",
-                "Rapid scaling tactics",
-                "Creative disruption",
-                "Brand voice design",
-            ],
-            color: "#FF0000",
-        },
-        {
-            icon: Monitor,
-            title: <Link href="/services/web-design-development/saas-development-services" className="hover:underline">B2B Tech & SaaS</Link>,
-            description: "Deep-dive demos and founder-led thought leadership. Teams that understand technical product-market fit.",
-            features: [
-                "Software demos",
-                "Founder-led content",
-                "Technical SEO",
-                "Trial-to-paid funnels",
-            ],
-            color: "#CC0000",
-        },
-        {
-            icon: ShoppingBag,
-            title: <Link href="/services/web-design-development/ecommerce-development-company" className="hover:underline">Ecommerce & Retail</Link>,
-            description: "Drive direct sales with shoppable ads and high-intent audience targeting.",
-            features: [
-                "Shoppable integrations",
-                "Product feed ads",
-                "High-intent targeting",
-                "ROAS optimization",
-            ],
-            color: "#FF0000",
-        },
-        {
-            icon: HeartPulse,
-            title: <Link href="/services/web-design-development/healthcare-portals" className="hover:underline">Health & Wellness</Link>,
-            description: "Build trust with informative videos, client transformations, and expert advice.",
-            features: [
-                "Patient stories",
-                "Expert AMAs",
-                "Trust-building content",
-                "Community growth",
-            ],
-            color: "#CC0000",
-        },
-    ];
-
     return (
-        <section className="py-12 md:py-24 bg-background relative overflow-hidden">
+        <section className="py-16 md:py-20 relative overflow-hidden" style={{ backgroundColor: "var(--background)" }}>
             <div className="mx-auto px-4 sm:px-6 md:px-12 xl:px-20 relative z-10">
-                <div className="text-center mb-10 md:mb-16">
-                    <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full mb-6" style={{ backgroundColor: "var(--card-bg)", border: `1px solid ${youtubeRed}30` }}>
-                        <Puzzle className="w-4 h-4" style={{ color: "var(--accent-red-text)" }} />
-                        <span className="text-sm font-semibold" style={{ color: "var(--accent-red-text)" }}>Tailored Expertise</span>
+                <div className="text-center mb-10 md:mb-12">
+                    <div
+                        className="inline-flex items-center gap-2 px-4 py-2 rounded-full border mb-6"
+                        style={{ backgroundColor: "rgba(255, 0, 0, 0.1)", borderColor: "rgba(255, 0, 0, 0.3)" }}
+                    >
+                        <Factory className="w-4 h-4" style={{ color: "var(--accent-youtube-text)" }} aria-hidden="true" />
+                        <span className="text-sm font-semibold" style={{ color: "var(--accent-youtube-text)" }}>Tailored Expertise</span>
                     </div>
-                    <h2 className="text-4xl md:text-5xl font-bold mb-6">
+                    <h2 className="text-balance text-3xl md:text-5xl font-bold mb-6" style={{ color: "var(--foreground)" }}>
                         Sector-Specific{" "}
-                        <span style={{ color: "var(--accent-red-text)" }}>
-                            YouTube Strategies
-                        </span>
+                        <span style={{ color: "var(--accent-youtube-text)" }}>YouTube Strategies</span>
                     </h2>
-                    <p className="text-lg max-w-2xl mx-auto" style={{ color: "var(--secondary-text)" }}>
+                    <p className="text-base sm:text-lg max-w-2xl mx-auto" style={{ color: "var(--secondary-text)" }}>
                         Scalable ROI through specialized video marketing frameworks for your specific business sector.
                     </p>
                 </div>
 
-                <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-                    {solutions.map((solution, idx) => {
-                        const Icon = solution.icon;
-                        const isHovered = hoveredCard === idx;
-
-                        return (
-                            <div
-                                key={idx}
-                                className="relative group"
-                                onMouseEnter={() => setHoveredCard(idx)}
-                                onMouseLeave={() => setHoveredCard(null)}
+                <ul className="grid md:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6">
+                    {solutions.map(({ icon: Icon, key, title, description, features, color, text, hoverBorder, hoverFill }) => (
+                        <li key={key}>
+                            <article
+                                className={`group relative h-full flex flex-col p-5 sm:p-6 md:p-8 rounded-3xl border overflow-hidden transition-colors duration-200 ${hoverBorder}`}
+                                style={{ backgroundColor: "var(--card-bg)", borderColor: "var(--border-color)" }}
                             >
-                                <div
-                                    className={`relative p-6 md:p-8 rounded-3xl border backdrop-blur-sm overflow-hidden transition-all duration-500 h-full ${isHovered ? "shadow-2xl -translate-y-2 scale-[1.02]" : "shadow-lg"}`}
-                                    style={{
-                                        backgroundColor: "var(--card-bg)",
-                                        borderColor: isHovered ? solution.color : "var(--border-color)",
-                                    }}
-                                >
-                                    {/* Gradient background */}
+                                {/* Colour line on top */}
+                                <span className="absolute inset-x-0 top-0 h-1" style={{ backgroundColor: color }} aria-hidden="true" />
+
+                                <div className="flex items-center gap-3 mb-4">
                                     <div
-                                        className={`absolute inset-0 rounded-3xl opacity-0 transition-opacity duration-500 ${isHovered ? "opacity-5" : ""}`}
-                                        style={{ background: `linear-gradient(135deg, ${solution.color}, transparent)` }}
-                                    />
-
-                                    {/* Top line */}
-                                    <div
-                                        className={`absolute top-0 left-0 right-0 h-1 rounded-t-3xl transition-all duration-500 origin-left ${isHovered ? "scale-x-100" : "scale-x-0"}`}
-                                        style={{ backgroundColor: solution.color }}
-                                    />
-
-                                    <div className="relative z-10">
-                                        {/* Icon */}
-                                        <div className="relative mb-6">
-                                            <div
-                                                className={`w-16 h-16 rounded-2xl flex items-center justify-center transition-all duration-500 ${isHovered ? "rotate-6 scale-110" : "rotate-0 scale-100"}`}
-                                                style={{
-                                                    backgroundColor: isHovered ? solution.color : `${solution.color}15`,
-                                                }}
-                                            >
-                                                <Icon
-                                                    className={`w-8 h-8 transition-all duration-500 ${isHovered ? "text-white scale-110" : ""}`}
-                                                    style={{ color: isHovered ? "white" : solution.color }}
-                                                />
-                                            </div>
-                                        </div>
-
-                                        {/* Title */}
-                                        <h3 className="text-xl font-bold mb-3 transition-colors duration-500" style={{ color: isHovered ? textAccent(solution.color) : "var(--foreground)" }}>
-                                            {solution.title}
-                                        </h3>
-
-                                        <p className="text-sm mb-6 leading-relaxed" style={{ color: "var(--secondary-text)" }}>
-                                            {solution.description}
-                                        </p>
-
-                                        {/* Features */}
-                                        <div className="space-y-3">
-                                            {solution.features.map((feature, fIdx) => (
-                                                <div
-                                                    key={fIdx}
-                                                    className={`flex items-center gap-3 text-sm transition-all duration-300 ${isHovered ? "translate-x-2" : "translate-x-0"}`}
-                                                    style={{ color: "var(--secondary-text)", transitionDelay: isHovered ? `${fIdx * 50}ms` : "0ms" }}
-                                                >
-                                                    <div
-                                                        className={`w-5 h-5 rounded-full flex items-center justify-center flex-shrink-0 transition-all duration-300 ${isHovered ? "scale-110" : "scale-100"}`}
-                                                        style={{ backgroundColor: `${solution.color}15` }}
-                                                    >
-                                                        <CheckCircle2 className="w-3 h-3" style={{ color: solution.color }} />
-                                                    </div>
-                                                    <span className={isHovered ? "font-medium" : ""}>{feature}</span>
-                                                </div>
-                                            ))}
-                                        </div>
+                                        className={`w-12 h-12 shrink-0 rounded-2xl flex items-center justify-center transition-colors duration-200 group-hover:!text-white ${hoverFill}`}
+                                        style={{ backgroundColor: `${color}1F`, color: text }}
+                                    >
+                                        <Icon className="w-6 h-6" aria-hidden="true" />
                                     </div>
+                                    <h3 className="text-lg md:text-xl font-bold leading-snug" style={{ color: "var(--foreground)" }}>
+                                        {title}
+                                    </h3>
                                 </div>
-                            </div>
-                        );
-                    })}
-                </div>
+
+                                <p className="flex-1 text-sm sm:text-base leading-relaxed" style={{ color: "var(--secondary-text)" }}>
+                                    {description}
+                                </p>
+
+                                <ul className="mt-5 pt-5 border-t flex flex-wrap gap-2" style={{ borderColor: "var(--border-color)" }}>
+                                    {features.map((feature) => (
+                                        <li
+                                            key={feature}
+                                            className="px-3 py-1 rounded-full text-xs sm:text-sm font-medium"
+                                            style={{ backgroundColor: `${color}14`, color: text }}
+                                        >
+                                            {feature}
+                                        </li>
+                                    ))}
+                                </ul>
+                            </article>
+                        </li>
+                    ))}
+                </ul>
             </div>
         </section>
     );

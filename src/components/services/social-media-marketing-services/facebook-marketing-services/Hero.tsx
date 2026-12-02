@@ -212,7 +212,7 @@ export default function Hero() {
                             {/* Platforms. From sm the whole ring turns clockwise (one turn per 60s, linear) and each
                                 card turns back at the same speed so its text stays upright. A click on the logo or a
                                 card toggles a sticky stop, and the ring also pauses while the pointer is on the logo or a card; reduced-motion users get no movement. Below sm: a 2x3 grid. */}
-                            <ul className={`mt-4 grid grid-cols-2 auto-rows-fr gap-2 sm:mt-0 sm:block sm:absolute sm:inset-0 sm:pointer-events-none sm:animate-[spin_60s_linear_infinite] motion-reduce:!animate-none`}
+                            <ul className={`mt-4 grid grid-cols-2 gap-2 sm:mt-0 sm:block sm:absolute sm:inset-0 sm:pointer-events-none sm:animate-[spin_60s_linear_infinite] motion-reduce:!animate-none`}
                                 style={{ animationPlayState: stopped ? "paused" : "running" }}
                             >
                                 {platforms.map(({ icon: Icon, name, pos }) => (

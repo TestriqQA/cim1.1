@@ -60,8 +60,8 @@
        These keep each brand's hue and saturation and move only lightness. */
     --accent-android-text: #188649;
     --accent-shopify-text: #627f2c;
-    --accent-youtube-text: #ed0000;
-    --accent-instagram-text: #e02766;
+    --accent-youtube-text: #cc0000; /* was #ed0000 (4.0:1 on #f0f0f0); 5.2:1 */
+    --accent-instagram-text: #c2185b; /* was #e02766 (4.0:1 on #f0f0f0); 5.2:1 */
     --accent-linkedin-text: #0a65c0;
     /* Logo blues for the paid-ads pages (1 Dec 2026), deepened for text on light (>= 5.6:1 on #f0f0f0). */
     --accent-google-text: #1a56c4;
@@ -69,6 +69,7 @@
     --accent-microsoft-text: #005a9e;
     --accent-wordpress-text: #0071a7;
     --accent-facebook-text: #0b5cd5; /* Facebook blue #1877F2 darkened: 5.3:1 on #f0f0f0, 6.0:1 on #fff */
+    --accent-pinterest-text: #c8001e; /* Pinterest red #E60023 darkened: 5.3:1 on #f0f0f0 */
 
     /* Selection highlight color (overridden per page via data-page-theme) */
     --page-selection-bg: var(--brand-purple);
@@ -110,7 +111,7 @@
     /* Platform-brand accents, lightened for the dark card */
     --accent-android-text: #3fdc85;
     --accent-shopify-text: #97c04a;
-    --accent-youtube-text: #ff1c1c;
+    --accent-youtube-text: #ff4d4d; /* was #ff1c1c (4.50:1 on #1a1a1a); 5.3:1 */
     --accent-instagram-text: #e4467c;
     --accent-linkedin-text: #0f81f3;
     /* Logo blues for the paid-ads pages on dark (>= 6:1 on #1a1a1a). */
@@ -119,6 +120,7 @@
     --accent-microsoft-text: #4cc2ff;
     --accent-wordpress-text: #0089cb;
     --accent-facebook-text: #4599ff; /* Facebook blue lightened: 6.0:1 on #1a1a1a, 6.8:1 on #0a0a0a */
+    --accent-pinterest-text: #ff4d5e; /* Pinterest red lightened: 5.4:1 on #1a1a1a */
   }
 
   body {

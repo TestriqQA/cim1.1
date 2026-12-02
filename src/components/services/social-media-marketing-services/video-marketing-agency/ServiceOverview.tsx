@@ -1,171 +1,129 @@
-"use client";
-
-import { useState } from "react";
+import type { ReactNode } from "react";
 import {
     PlayCircle,
     Search,
     Users,
-    BarChart2,
+    ShoppingBag,
     MonitorPlay,
-    Clapperboard,
-    Funnel,
+    Smartphone,
+    LayoutGrid,
 } from "lucide-react";
+import type { LucideIcon } from "lucide-react";
 import Link from "next/link";
 
+// Numbered list: 2 columns from lg, rows split by thin lines, no boxes. Phones: the number sits in the
+// title row and the description takes the full width.
+// Icon tiles use #cc0000 (white 5.9:1; YouTube red #FF0000 is only 4.0:1), hover #a30000.
+const services: { key: string; icon: LucideIcon; title: ReactNode; description: ReactNode }[] = [
+    {
+        key: "ads",
+        icon: PlayCircle,
+        title: <Link href="/services/performance-marketing" className="hover:underline">YouTube Ads & PPC</Link>,
+        description: "Expertly managed TrueView, Bumper, and In-stream ads. Rigorous A/B creative testing to maximize your ROAS.",
+    },
+    {
+        // Search = SEO, same as the "SEO & Growth" Tech Stack row.
+        key: "seo",
+        icon: Search,
+        title: <Link href="/services/seo-services" className="hover:underline">YouTube SEO Services</Link>,
+        description: "Advanced video SEO beyond tags. Optimizing titles, descriptions, and transcripts for 2026 AI Overviews.",
+    },
+    {
+        key: "b2b",
+        icon: Users,
+        title: "B2B Lead Generation",
+        description: "Authority-building content and remarketing ads designed to nurture prospects through the buying cycle.",
+    },
+    {
+        // ShoppingBag = ecommerce, same as the "Ecommerce & Retail" solution (was Clapperboard).
+        key: "ecommerce",
+        icon: ShoppingBag,
+        title: <Link href="/services/web-design-development/ecommerce-development-company" className="hover:underline">Ecommerce Ads</Link>,
+        description: "Direct-to-consumer shoppable ads leveraging YouTube bumper and TrueView for action formats.",
+    },
+    {
+        key: "influencer",
+        icon: MonitorPlay,
+        title: <Link href="/services/social-media-marketing-services" className="hover:underline">Influencer Marketing</Link>,
+        description: "Access our verified creator network. Talent identification, contract management, and ROI tracking.",
+    },
+    {
+        // Smartphone = Shorts (vertical video), same as the "Shorts Ads" hero chip (was BarChart2).
+        key: "shorts",
+        icon: Smartphone,
+        title: "Shorts Strategy",
+        description: "High-retention frameworks for YouTube Shorts to drive viral growth and channel subscriptions.",
+    },
+];
+
 export default function ServiceOverview() {
-    const [hoveredCard, setHoveredCard] = useState<number | null>(null);
-
-    const youtubeRed = "#FF0000";
-
-    const textAccent = (c: string): string => {
-        const map: Record<string, string> = {
-            "#ff0000": "var(--accent-red-text)",
-            "#cc0000": "var(--accent-red-text)",
-        };
-        return map[c.toLowerCase()] ?? c;
-    };
-
-    const services = [
-        {
-            icon: PlayCircle,
-            title: <Link href="/services/performance-marketing" className="hover:underline">YouTube Ads & PPC</Link>,
-            description: "Expertly managed TrueView, Bumper, and In-stream ads. Rigorous A/B creative testing to maximize your ROAS.",
-            color: "#FF0000",
-        },
-        {
-            icon: Search,
-            title: <Link href="/services/seo-services" className="hover:underline">YouTube SEO Services</Link>,
-            description: "Advanced video SEO beyond tags. Optimizing titles, descriptions, and transcripts for 2026 AI Overviews.",
-            color: "#CC0000",
-        },
-        {
-            icon: Users,
-            title: "B2B Lead Generation",
-            description: "Authority-building content and remarketing ads designed to nurture prospects through the buying cycle.",
-            color: "#FF0000",
-        },
-        {
-            icon: Clapperboard,
-            title: <Link href="/services/web-design-development/ecommerce-development-company" className="hover:underline">Ecommerce Ads</Link>,
-            description: "Direct-to-consumer shoppable ads leveraging YouTube bumper and TrueView for action formats.",
-            color: "#CC0000",
-        },
-        {
-            icon: MonitorPlay,
-            title: <Link href="/services/social-media-marketing-services" className="hover:underline">Influencer Marketing</Link>,
-            description: "Access our verified creator network. Talent identification, contract management, and ROI tracking.",
-            color: "#FF0000",
-        },
-        {
-            icon: BarChart2,
-            title: "Shorts Strategy",
-            description: "High-retention frameworks for YouTube Shorts to drive viral growth and channel subscriptions.",
-            color: "#CC0000",
-        },
-    ];
-
     return (
         <section
-            className="py-12 md:py-24 relative overflow-hidden transition-colors duration-300"
-            style={{
-                backgroundColor: "var(--card-bg)",
-                borderColor: "var(--border-color)",
-            }}
+            className="py-16 md:py-20 relative overflow-hidden transition-colors duration-300"
+            style={{ backgroundColor: "var(--card-bg)" }}
         >
             <div className="mx-auto px-4 sm:px-6 md:px-12 xl:px-20 relative z-10">
-                <div className="text-center mb-10 md:mb-16">
-                    <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full mb-6 border" style={{ backgroundColor: "var(--card-bg)", borderColor: `${youtubeRed}30` }}>
-                        <Funnel className="w-4 h-4" style={{ color: "var(--accent-red-text)" }} />
-                        <span className="text-sm font-semibold" style={{ color: "var(--accent-red-text)" }}>Full-Funnel Excellence</span>
+                <div className="text-center mb-10 md:mb-12">
+                    <div
+                        className="inline-flex items-center gap-2 px-4 py-2 rounded-full border mb-6"
+                        style={{ backgroundColor: "rgba(255, 0, 0, 0.1)", borderColor: "rgba(255, 0, 0, 0.3)" }}
+                    >
+                        <LayoutGrid className="w-4 h-4" style={{ color: "var(--accent-youtube-text)" }} aria-hidden="true" />
+                        <span className="text-sm font-semibold" style={{ color: "var(--accent-youtube-text)" }}>Full-Funnel Excellence</span>
                     </div>
                     <h2
-                        className="text-4xl md:text-5xl font-bold mb-6 leading-tight"
+                        className="text-balance text-3xl md:text-5xl font-bold mb-6 leading-tight"
                         style={{ color: "var(--foreground)" }}
                     >
                         Comprehensive YouTube{" "}
-                        <span style={{ color: "var(--accent-red-text)" }}>
+                        <span style={{ color: "var(--accent-youtube-text)" }}>
                             Marketing Solutions
                         </span>
                     </h2>
                     <p
-                        className="text-lg md:text-xl max-w-3xl mx-auto leading-relaxed"
+                        className="text-base sm:text-lg md:text-xl max-w-3xl mx-auto leading-relaxed"
                         style={{ color: "var(--secondary-text)" }}
                     >
                         End-to-end suite of YouTube video SEO and optimization services designed to maximize visibility and audience retention.
                     </p>
                 </div>
 
-                <div className="grid md:grid-cols-2 lg:grid-cols-3 auto-rows-fr gap-6 md:gap-8">
-                    {services.map((service, idx) => {
-                        const Icon = service.icon;
-                        const isHovered = hoveredCard === idx;
-
-                        return (
-                            <div
-                                key={idx}
-                                className="group relative cursor-pointer"
-                                onMouseEnter={() => setHoveredCard(idx)}
-                                onMouseLeave={() => setHoveredCard(null)}
+                <ol className="grid lg:grid-cols-2 lg:gap-x-16 border-b lg:border-b-0" style={{ borderColor: "var(--border-color)" }}>
+                    {services.map(({ key, icon: Icon, title, description }, idx) => (
+                        <li
+                            key={key}
+                            className={`group grid grid-cols-[auto_1fr] items-center gap-x-3 gap-y-3 sm:flex sm:items-start sm:gap-6 py-6 md:py-8 border-t ${idx >= services.length - 2 ? "lg:border-b" : ""}`}
+                            style={{ borderColor: "var(--border-color)" }}
+                        >
+                            <span
+                                className="sm:w-14 shrink-0 text-2xl sm:text-4xl md:text-5xl font-bold leading-none tabular-nums transition-colors duration-200 group-hover:!text-[var(--accent-youtube-text)]"
+                                style={{ color: "rgba(255, 0, 0, 0.35)" }}
+                                aria-hidden="true"
                             >
-                                {/* Main card */}
-                                <div
-                                    className={`
-                                        relative p-6 md:p-8 h-full rounded-3xl border transition-all duration-500 bg-card overflow-hidden
-                                        ${isHovered ? "shadow-2xl -translate-y-2 scale-[1.02]" : "shadow-lg"}
-                                    `}
-                                    style={{
-                                        backgroundColor: "var(--background)",
-                                        borderColor: isHovered ? service.color : "var(--border-color)",
-                                    }}
-                                >
-                                    {/* Icon container */}
-                                    <div className="relative mb-6">
-                                        <div
-                                            className={`
-                                                w-16 h-16 rounded-2xl flex items-center justify-center transition-all duration-500
-                                                ${isHovered ? "rotate-6 scale-110" : "rotate-0 scale-100"}
-                                            `}
-                                            style={{
-                                                backgroundColor: isHovered ? service.color : `${service.color}15`,
-                                            }}
-                                        >
-                                            <Icon
-                                                className={`w-8 h-8 transition-all duration-500 ${isHovered ? "scale-110" : "scale-100"}`}
-                                                style={{
-                                                    color: isHovered ? "white" : service.color,
-                                                }}
-                                            />
-                                        </div>
-
-                                    </div>
-
-                                    {/* Content */}
-                                    <h3
-                                        className="text-xl font-bold mb-3 transition-colors duration-300"
-                                        style={{ color: isHovered ? textAccent(service.color) : "var(--foreground)" }}
-                                    >
-                                        {service.title}
-                                    </h3>
-                                    <p
-                                        className="leading-relaxed"
-                                        style={{ color: "var(--secondary-text)" }}
-                                    >
-                                        {service.description}
-                                    </p>
-
-                                    {/* Animated bottom border */}
+                                {String(idx + 1).padStart(2, "0")}
+                            </span>
+                            <div className="contents sm:flex sm:flex-col sm:gap-3 sm:min-w-0">
+                                <div className="flex items-center gap-3 min-w-0">
                                     <div
-                                        className="absolute bottom-0 left-0 h-1 transition-all duration-500"
-                                        style={{
-                                            width: isHovered ? "100%" : "0%",
-                                            backgroundColor: service.color,
-                                        }}
-                                    />
+                                        className="w-10 h-10 shrink-0 rounded-xl flex items-center justify-center text-white transition-colors duration-200 group-hover:!bg-[#a30000]"
+                                        style={{ backgroundColor: "#cc0000" }}
+                                    >
+                                        <Icon className="w-5 h-5" aria-hidden="true" />
+                                    </div>
+                                    <h3
+                                        className="text-balance text-lg md:text-xl font-bold leading-snug"
+                                        style={{ color: "var(--foreground)" }}
+                                    >
+                                        {title}
+                                    </h3>
                                 </div>
+                                <p className="col-span-2 text-sm sm:text-base leading-relaxed" style={{ color: "var(--secondary-text)" }}>
+                                    {description}
+                                </p>
                             </div>
-                        );
-                    })}
-                </div>
+                        </li>
+                    ))}
+                </ol>
             </div>
         </section>
     );

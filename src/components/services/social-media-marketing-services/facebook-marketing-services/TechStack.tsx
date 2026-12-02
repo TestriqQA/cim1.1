@@ -129,7 +129,7 @@ export default function TechStack() {
                                 </h3>
                             </div>
 
-                            <ul className="grid grid-cols-2 sm:grid-cols-3 auto-rows-fr gap-2 sm:gap-3">
+                            <ul className="grid grid-cols-2 sm:grid-cols-3 gap-2 sm:gap-3">
                                 {tools.map((tool) => (
                                     <li
                                         key={tool.name}

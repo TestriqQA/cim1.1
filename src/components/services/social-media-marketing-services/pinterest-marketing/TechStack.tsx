@@ -1,132 +1,129 @@
-"use client";
-
-import { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
+import { CalendarClock, ChartLine, Palette, Layers } from "lucide-react";
+import type { LucideIcon } from "lucide-react";
 
-export default function TechStack() {
-    const [activeTab, setActiveTab] = useState("management");
+// Category rows: every tool is visible (the old tabs hid 10 of 16). Tools with a logo file show it bare;
+// `lightTile` logos are dark and nearly vanish on the dark theme, so they sit on a small white tile:
+// Buffer (black disc) and Later (dark navy wordmark).
+// Tailwind (the Pinterest scheduler) had the Tailwind CSS logo, a different product; no Tailwind app logo exists, so it shows an icon.
+type Tool = { name: string; description: string; logo?: string; icon?: LucideIcon; link?: string; lightTile?: boolean };
 
-    // Pinterest brand color
-    const pinterestRed = "#E60023";
-
-    const categories = [
-        { id: "management", label: "Management" },
-        { id: "analytics", label: "Analytics" },
-        { id: "design", label: "Design Tools" },
-    ];
-
-    const technologies: Record<string, { name: string; description: string; logo: string; link?: string }[]> = {
-        management: [
+const categories: { label: string; icon: LucideIcon; tools: Tool[] }[] = [
+    {
+        label: "Management",
+        icon: CalendarClock,
+        tools: [
             { name: "Pinterest Business", description: "Native Platform", logo: "/images/techstack_logos/Pinterest-logo.png" },
-            { name: "Tailwind", description: "Smart Scheduler", logo: "/images/techstack_logos/tailwindcss-logo.svg" },
+            { name: "Tailwind", description: "Smart Scheduler", icon: CalendarClock },
             { name: "Hootsuite", description: "Multi-Platform", logo: "/images/techstack_logos/Hootsuite-logo.png" },
-            { name: "Buffer", description: "Publishing", logo: "/images/techstack_logos/Buffer-logo.webp" },
+            { name: "Buffer", description: "Publishing", logo: "/images/techstack_logos/Buffer-logo.webp", lightTile: true },
             { name: "Sprout Social", description: "Enterprise Suite", logo: "/images/techstack_logos/Sprout-Social-logo.png" },
-            { name: "Later", description: "Visual Planning", logo: "/images/techstack_logos/Later-logo.png" },
+            { name: "Later", description: "Visual Planning", logo: "/images/techstack_logos/Later-logo.png", lightTile: true },
         ],
-        analytics: [
+    },
+    {
+        label: "Analytics",
+        icon: ChartLine,
+        tools: [
             { name: "Pinterest Analytics", description: "Native Insights", logo: "/images/techstack_logos/Pinterest-logo.png" },
             { name: "Google Analytics 4", description: "Traffic Tracking", logo: "/images/organic_growth_and_seo/google-analytics-logo.webp", link: "/services/seo-services/technical-seo-services" },
             { name: "Iconosquare", description: "Advanced Metrics", logo: "/images/techstack_logos/Iconosquare-logo.webp" },
             { name: "Pinterest Trends", description: "Trend Research", logo: "/images/techstack_logos/Pinterest-logo.png" },
         ],
-        design: [
+    },
+    {
+        label: "Design Tools",
+        icon: Palette,
+        tools: [
             { name: "Canva Pro", description: "Pin Design", logo: "/images/brand-identity-design-logos/canva-logo.png", link: "/services/web-design-development/branding-services" },
-            { name: "Adobe Creative Suite", description: "Pro Design", logo: "/images/ai_automation_logos/adobe-logo.png" },
+            // Adobe replaced Creative Suite with Creative Cloud in 2013.
+            { name: "Adobe Creative Cloud", description: "Pro Design", logo: "/images/ai_automation_logos/adobe-logo.png" },
             { name: "Figma", description: "Templates", logo: "/images/techstack_logos/figma-logo.svg" },
-            { name: "Vista Create", description: "Quick Graphics", logo: "/images/techstack_logos/Vista-Create-logo.png" },
+            // The product is written as one word.
+            { name: "VistaCreate", description: "Quick Graphics", logo: "/images/techstack_logos/Vista-Create-logo.png" },
         ],
-    };
+    },
+];
 
+export default function TechStack() {
     return (
-        <section
-            className="py-12 md:py-24 relative overflow-hidden border-t"
-            style={{ backgroundColor: "var(--background)", borderColor: "#555555" }}
-        >
+        <section className="py-16 md:py-20 relative overflow-hidden" style={{ backgroundColor: "var(--card-bg)" }}>
             <div className="mx-auto px-4 sm:px-6 md:px-12 xl:px-20 relative z-10">
                 {/* Header */}
-                <div className="text-center mb-8 md:mb-12">
-                    <h2 className="text-4xl md:text-5xl font-bold mb-6" style={{ color: "var(--foreground)" }}>
-                        Our Pinterest <span style={{ color: "var(--accent-red-text)" }}>Tech Stack</span>
+                <div className="text-center mb-10 md:mb-12">
+                    <div
+                        className="inline-flex items-center gap-2 px-4 py-2 rounded-full border mb-6"
+                        style={{ backgroundColor: "rgba(230, 0, 35, 0.1)", borderColor: "rgba(230, 0, 35, 0.3)" }}
+                    >
+                        <Layers className="w-4 h-4" style={{ color: "var(--accent-pinterest-text)" }} aria-hidden="true" />
+                        <span className="text-sm font-semibold" style={{ color: "var(--accent-pinterest-text)" }}>Our Tech Stack</span>
+                    </div>
+                    <h2 className="text-balance text-3xl md:text-5xl font-bold mb-6">
+                        <span style={{ color: "var(--foreground)" }}>Our Pinterest</span>{" "}
+                        <span style={{ color: "var(--accent-pinterest-text)" }}>Tech Stack</span>
                     </h2>
-                    <p className="text-lg max-w-2xl mx-auto" style={{ color: "var(--secondary-text)" }}>
+                    <p className="text-base sm:text-lg max-w-2xl mx-auto" style={{ color: "var(--secondary-text)" }}>
                         Industry-leading tools for scheduling, analytics, and pin creation.
                     </p>
                 </div>
 
-                {/* Tabs */}
-                <div className="flex flex-wrap justify-center gap-2 mb-8 md:mb-12">
-                    {categories.map((cat) => (
-                        <button
-                            key={cat.id}
-                            onClick={() => setActiveTab(cat.id)}
-                            className={`px-5 py-2.5 rounded-full text-sm font-medium transition-all duration-300 ${activeTab === cat.id
-                                ? "shadow-lg"
-                                : ""
-                                }`}
-                            style={{
-                                backgroundColor: activeTab === cat.id ? pinterestRed : "var(--card-bg)",
-                                color: activeTab === cat.id ? "white" : "var(--secondary-text)",
-                                boxShadow: activeTab === cat.id ? `0 4px 20px ${pinterestRed}40` : "none"
-                            }}
-                        >
-                            {cat.label}
-                        </button>
-                    ))}
-                </div>
-
-                {/* Technology Grid */}
-                <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-                    {technologies[activeTab].map((tech, idx) => (
+                {/* Category rows */}
+                <div className="border-t" style={{ borderColor: "var(--border-color)" }}>
+                    {categories.map(({ label, icon: CatIcon, tools }) => (
                         <div
-                            key={idx}
-                            className="group p-4 sm:p-6 rounded-2xl border transition-all duration-300 hover:-translate-y-1 hover:shadow-lg"
-                            style={{
-                                borderColor: "var(--border-color)",
-                                backgroundColor: "var(--card-bg)"
-                            }}
+                            key={label}
+                            className="grid lg:grid-cols-[13rem_1fr] gap-4 lg:gap-10 py-6 md:py-8 border-b"
+                            style={{ borderColor: "var(--border-color)" }}
                         >
-                            <div className="flex items-center gap-4">
-                                {/* Logo */}
+                            <div className="flex items-center lg:items-start gap-3">
                                 <div
-                                    className="w-14 h-14 rounded-xl flex items-center justify-center border transition-transform duration-300 group-hover:scale-110"
-                                    style={{
-                                        borderColor: "var(--border-color)",
-                                        backgroundColor: "var(--background)"
-                                    }}
+                                    className="w-10 h-10 shrink-0 rounded-xl flex items-center justify-center text-white"
+                                    style={{ backgroundColor: "#c8001e" }}
                                 >
-                                    {tech.logo ? (
-                                        <Image
-                                            src={tech.logo}
-                                            alt={tech.name}
-                                            width={32}
-                                            height={32}
-                                            className="object-contain"
-                                        />
-                                    ) : (
-                                        <svg viewBox="0 0 24 24" fill="currentColor" className="w-8 h-8" style={{ color: pinterestRed }}>
-                                            <path d="M12 0C5.373 0 0 5.372 0 12c0 5.084 3.163 9.426 7.627 11.174-.105-.949-.2-2.405.042-3.441.218-.937 1.407-5.965 1.407-5.965s-.359-.719-.359-1.782c0-1.668.967-2.914 2.171-2.914 1.023 0 1.518.769 1.518 1.69 0 1.029-.655 2.568-.994 3.995-.283 1.194.599 2.169 1.777 2.169 2.133 0 3.772-2.249 3.772-5.495 0-2.873-2.064-4.882-5.012-4.882-3.414 0-5.418 2.561-5.418 5.207 0 1.031.397 2.138.893 2.738a.36.36 0 01.083.345l-.333 1.36c-.053.22-.174.267-.402.161-1.499-.698-2.436-2.889-2.436-4.649 0-3.785 2.75-7.262 7.929-7.262 4.163 0 7.398 2.967 7.398 6.931 0 4.136-2.607 7.464-6.227 7.464-1.216 0-2.359-.632-2.75-1.378l-.748 2.853c-.271 1.043-1.002 2.35-1.492 3.146C9.57 23.812 10.763 24 12 24c6.627 0 12-5.373 12-12 0-6.628-5.373-12-12-12z" />
-                                        </svg>
-                                    )}
+                                    <CatIcon className="w-5 h-5" aria-hidden="true" />
                                 </div>
-
-                                {/* Info */}
-                                <div>
-                                    <h3 className="font-semibold" style={{ color: "var(--foreground)" }}>
-                                        {tech.link ? (
-                                            <Link href={tech.link} className="hover:underline hover:text-[var(--brand-blue-text)] transition-colors">
-                                                {tech.name}
-                                            </Link>
-                                        ) : (
-                                            tech.name
-                                        )}
-                                    </h3>
-                                    <p className="text-sm" style={{ color: "var(--secondary-text)" }}>
-                                        {tech.description}
-                                    </p>
-                                </div>
+                                <h3 className="text-lg md:text-xl font-bold leading-snug lg:pt-1.5" style={{ color: "var(--foreground)" }}>
+                                    {label}
+                                </h3>
                             </div>
+
+                            <ul className="grid grid-cols-2 sm:grid-cols-3 gap-2 sm:gap-3">
+                                {tools.map((tool) => (
+                                    <li
+                                        key={tool.name}
+                                        className="group flex flex-col items-start sm:flex-row sm:items-center gap-2 sm:gap-3 p-3 rounded-2xl"
+                                        style={{ backgroundColor: "var(--background)" }}
+                                    >
+                                        {tool.logo ? (
+                                            <div className={`w-10 h-10 shrink-0 rounded-xl flex items-center justify-center ${tool.lightTile ? "bg-white p-1.5" : ""}`}>
+                                                <Image src={tool.logo} alt={tool.name} width={32} height={32} className="w-8 h-8 object-contain" />
+                                            </div>
+                                        ) : tool.icon ? (
+                                            <div
+                                                className="w-10 h-10 shrink-0 rounded-xl flex items-center justify-center transition-colors duration-200 group-hover:!bg-[#c8001e] group-hover:!text-white"
+                                                style={{ backgroundColor: "rgba(230, 0, 35, 0.12)", color: "var(--accent-pinterest-text)" }}
+                                            >
+                                                <tool.icon className="w-5 h-5" aria-hidden="true" />
+                                            </div>
+                                        ) : null}
+                                        <div className="min-w-0">
+                                            <p className="text-sm font-semibold leading-snug" style={{ color: "var(--foreground)" }}>
+                                                {tool.link ? (
+                                                    <Link href={tool.link} className="hover:underline hover:text-[var(--accent-pinterest-text)] transition-colors">
+                                                        {tool.name}
+                                                    </Link>
+                                                ) : (
+                                                    tool.name
+                                                )}
+                                            </p>
+                                            <p className="text-xs" style={{ color: "var(--secondary-text)" }}>
+                                                {tool.description}
+                                            </p>
+                                        </div>
+                                    </li>
+                                ))}
+                            </ul>
                         </div>
                     ))}
                 </div>
