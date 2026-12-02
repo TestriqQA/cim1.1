@@ -1,6 +1,7 @@
 import dynamic from "next/dynamic";
 import ServiceGuide from "@/components/services/ServiceGuide";
 import Link from "next/link";
+import { Wallet, Gauge } from "lucide-react";
 import { xAdsCost, xAdsMeasure } from "@/data/serviceGuides";
 import React from "react";
 import Hero from "@/components/services/social-media-marketing-services/twitter-ads-management/Hero";
@@ -183,11 +184,37 @@ export default function XMarketingPage() {
                 intro="X ads are sold in an auction, so there is no fixed price per click or view. These are the factors that move the cost most."
                 items={xAdsCost}
                 accent="var(--foreground)"
+                badge={
+                    // Section pill (every section gets one), in this page's black-and-white pill style
+                    // (var(--foreground) at 8% / 22%).
+                    <div
+                        className="inline-flex items-center gap-2 px-4 py-2 rounded-full mb-6 border"
+                        style={{ backgroundColor: "color-mix(in srgb, var(--foreground) 8%, transparent)", borderColor: "color-mix(in srgb, var(--foreground) 22%, transparent)" }}
+                    >
+                        <Wallet className="w-4 h-4" style={{ color: "var(--foreground)" }} aria-hidden="true" />
+                        <span className="text-sm font-semibold" style={{ color: "var(--foreground)" }}>
+                            Ad Costs
+                        </span>
+                    </div>
+                }
             />
             <ServiceGuide
                 title="How We Measure X (Twitter) Ads Results"
                 items={xAdsMeasure}
                 accent="var(--foreground)"
+                badge={
+                    // Section pill (every section gets one), in this page's black-and-white pill style
+                    // (var(--foreground) at 8% / 22%).
+                    <div
+                        className="inline-flex items-center gap-2 px-4 py-2 rounded-full mb-6 border"
+                        style={{ backgroundColor: "color-mix(in srgb, var(--foreground) 8%, transparent)", borderColor: "color-mix(in srgb, var(--foreground) 22%, transparent)" }}
+                    >
+                        <Gauge className="w-4 h-4" style={{ color: "var(--foreground)" }} aria-hidden="true" />
+                        <span className="text-sm font-semibold" style={{ color: "var(--foreground)" }}>
+                            Measuring Results
+                        </span>
+                    </div>
+                }
                 columns={3}
                 footer={<>Planning a wider social campaign? See our <Link href="/services/social-media-marketing-services" className="underline underline-offset-2">social media marketing services</Link>.</>}
             />

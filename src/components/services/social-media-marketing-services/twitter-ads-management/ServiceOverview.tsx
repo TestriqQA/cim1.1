@@ -1,6 +1,4 @@
-"use client";
-
-import { useState } from "react";
+import type { ReactNode } from "react";
 import {
     MessageSquare,
     Hash,
@@ -10,151 +8,118 @@ import {
     ShieldAlert,
     LayoutGrid,
 } from "lucide-react";
+import type { LucideIcon } from "lucide-react";
 import Link from "next/link";
 
+// Numbered list (as on the approved Facebook page): 2 columns from lg, rows split by thin lines, no boxes.
+// Phones: the number sits in the title row and the description takes the full width.
+// Black and white page (X logo): icon tiles are var(--foreground) with var(--background) icons, hover 85%.
+const linkClass = "text-[var(--foreground)] hover:underline underline underline-offset-2";
+
+const services: { icon: LucideIcon; key: string; title: ReactNode; description: ReactNode }[] = [
+    {
+        icon: Megaphone,
+        key: "ads",
+        title: "X Advertising & Twitter Ads Management",
+        description: <>ROI-driven <Link href="/services/performance-marketing" className={linkClass}>Twitter ads management</Link> including promoted tweets, <Link href="/services/social-media-marketing-services/video-marketing-agency" className={linkClass}>X video ads</Link>, and <Link href="/services/seo-services/technical-seo-services" className={linkClass}>Twitter conversion tracking</Link> setup.</>,
+    },
+    {
+        icon: MessageSquare,
+        key: "account",
+        title: "Professional X Account Management",
+        description: <>Comprehensive <Link href="/services/social-media-marketing-services" className={linkClass}>X channel audit</Link> and strategy with technical X profile optimization for maximum business authority.</>,
+    },
+    {
+        icon: Users,
+        key: "influencer",
+        title: <Link href="/services/social-media-marketing-services" className="hover:underline text-inherit">Influencer Marketing & Community</Link>,
+        description: "Connecting brands with niche leaders for X algorithm visibility optimization and active community management.",
+    },
+    {
+        icon: TrendingUp,
+        key: "trends",
+        title: "Real-Time Trend Jacking",
+        description: "24/7 monitoring to insert your brand into viral moments through strategic X trend hijacking marketing.",
+    },
+    {
+        icon: Hash,
+        key: "viral",
+        title: "Viral Marketing Strategy",
+        description: "Engineering strategic threads and hashtag optimization to gain massive reach without the premium price tag.",
+    },
+    {
+        icon: ShieldAlert,
+        key: "pr",
+        title: "PR & Crisis Management",
+        description: "Protecting brand integrity with proactive crisis management and authoritative real-time engagement services.",
+    },
+];
+
 export default function ServiceOverview() {
-    const [hoveredCard, setHoveredCard] = useState<number | null>(null);
-
-    const services = [
-        {
-            icon: Megaphone,
-            title: "X Advertising & Twitter Ads Management",
-            description: <>ROI-driven <Link href="/services/performance-marketing" className="hover:underline underline underline-offset-2">Twitter ads management</Link> including promoted tweets, <Link href="/services/social-media-marketing-services/video-marketing-agency" className="hover:underline underline underline-offset-2">X video ads</Link>, and <Link href="/services/seo-services/technical-seo-services" className="hover:underline underline underline-offset-2">Twitter conversion tracking</Link> setup.</>,
-            color: "var(--secondary-text)",
-        },
-        {
-            icon: MessageSquare,
-            title: "Professional X Account Management",
-            description: <>Comprehensive <Link href="/services/social-media-marketing-services" className="hover:underline underline underline-offset-2">X channel audit</Link> and strategy with technical X profile optimization for maximum business authority.</>,
-            color: "#1D9BF0", // Twitter Blue accent
-        },
-        {
-            icon: Users,
-            title: <Link href="/services/social-media-marketing-services" className="hover:underline">Influencer Marketing & Community</Link>,
-            description: "Connecting brands with niche leaders for X algorithm visibility optimization and active community management.",
-            color: "var(--secondary-text)",
-        },
-        {
-            icon: TrendingUp,
-            title: "Real-Time Trend Jacking",
-            description: "24/7 monitoring to insert your brand into viral moments through strategic X trend hijacking marketing.",
-            color: "#1D9BF0",
-        },
-        {
-            icon: Hash,
-            title: "Viral Marketing Strategy",
-            description: "Engineering strategic threads and hashtag optimization to gain massive reach without the premium price tag.",
-            color: "var(--secondary-text)",
-        },
-        {
-            icon: ShieldAlert,
-            title: "PR & Crisis Management",
-            description: "Protecting brand integrity with proactive crisis management and authoritative real-time engagement services.",
-            color: "#1D9BF0",
-        },
-    ];
-
     return (
         <section
-            className="py-12 md:py-24 relative overflow-hidden transition-colors duration-300 border-t"
-            style={{
-                backgroundColor: "var(--background)",
-                borderColor: "#555555"
-            }}
+            className="py-16 md:py-20 relative overflow-hidden transition-colors duration-300"
+            style={{ backgroundColor: "var(--card-bg)" }}
         >
             <div className="mx-auto px-4 sm:px-6 md:px-12 xl:px-20 relative z-10">
-                <div className="text-center mb-10 md:mb-16">
-                    <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full mb-6 border" style={{ backgroundColor: "var(--card-bg)", borderColor: "var(--border-color)" }}>
-                        <LayoutGrid className="w-4 h-4" style={{ color: "var(--foreground)" }} />
+                <div className="text-center mb-10 md:mb-12">
+                    <div
+                        className="inline-flex items-center gap-2 px-4 py-2 rounded-full border mb-6"
+                        style={{
+                            backgroundColor: "color-mix(in srgb, var(--foreground) 8%, transparent)",
+                            borderColor: "color-mix(in srgb, var(--foreground) 22%, transparent)",
+                        }}
+                    >
+                        <LayoutGrid className="w-4 h-4" style={{ color: "var(--foreground)" }} aria-hidden="true" />
                         <span className="text-sm font-semibold" style={{ color: "var(--foreground)" }}>Our Services</span>
                     </div>
                     <h2
-                        className="text-4xl md:text-5xl font-bold mb-6 leading-tight"
+                        className="text-balance text-3xl md:text-5xl font-bold mb-6 leading-tight"
                         style={{ color: "var(--foreground)" }}
                     >
-                        X (Twitter){" "}
-                        <span style={{ color: "var(--secondary-text)" }}>
-                            Marketing Services
-                        </span>
+                        X (Twitter) Marketing Services
                     </h2>
                     <p
-                        className="text-lg md:text-xl max-w-3xl mx-auto leading-relaxed"
+                        className="text-base sm:text-lg md:text-xl max-w-3xl mx-auto leading-relaxed"
                         style={{ color: "var(--secondary-text)" }}
                     >
                         Comprehensive strategies to build authority, drive conversations, and convert followers on X.
                     </p>
                 </div>
 
-                <div className="grid md:grid-cols-2 lg:grid-cols-3 auto-rows-fr gap-6 md:gap-8">
-                    {services.map((service, idx) => {
-                        const Icon = service.icon;
-                        const isHovered = hoveredCard === idx;
-
-                        return (
-                            <div
-                                key={idx}
-                                className="group relative cursor-pointer"
-                                onMouseEnter={() => setHoveredCard(idx)}
-                                onMouseLeave={() => setHoveredCard(null)}
+                <ol className="grid lg:grid-cols-2 lg:gap-x-16 border-b lg:border-b-0" style={{ borderColor: "var(--border-color)" }}>
+                    {services.map(({ icon: Icon, key, title, description }, idx) => (
+                        <li
+                            key={key}
+                            className={`group grid grid-cols-[auto_1fr] items-center gap-x-3 gap-y-3 sm:flex sm:items-start sm:gap-6 py-6 md:py-8 border-t ${idx >= services.length - 2 ? "lg:border-b" : ""}`}
+                            style={{ borderColor: "var(--border-color)" }}
+                        >
+                            <span
+                                className="sm:w-14 shrink-0 text-2xl sm:text-4xl md:text-5xl font-bold leading-none tabular-nums transition-colors duration-200 group-hover:!text-[var(--foreground)]"
+                                style={{ color: "color-mix(in srgb, var(--foreground) 35%, transparent)" }}
+                                aria-hidden="true"
                             >
-                                {/* Main card */}
-                                <div
-                                    className={`
-                                        relative p-6 md:p-8 rounded-3xl border transition-all duration-500 overflow-hidden h-full
-                                        ${isHovered ? "bg-accent -translate-y-2" : "bg-card"}
-                                    `}
-                                    style={{
-                                        borderColor: isHovered ? service.color : "var(--border-color)",
-                                        backgroundColor: "var(--card-bg)"
-                                    }}
-                                >
-                                    {/* Icon container */}
-                                    <div className="relative mb-6">
-                                        <div
-                                            className={`
-                                                w-16 h-16 rounded-2xl flex items-center justify-center transition-all duration-500
-                                                ${isHovered ? "scale-110" : "scale-100"}
-                                            `}
-                                            style={{
-                                                backgroundColor: isHovered ? service.color : "var(--background)",
-                                            }}
-                                        >
-                                            <Icon
-                                                className={`w-8 h-8 transition-all duration-500`}
-                                                style={{
-                                                    color: isHovered ? (service.color === "#FFFFFF" ? "black" : "white") : "var(--foreground)",
-                                                }}
-                                            />
-                                        </div>
+                                {String(idx + 1).padStart(2, "0")}
+                            </span>
+                            <div className="contents sm:flex sm:flex-col sm:gap-3 sm:min-w-0">
+                                <div className="flex items-center gap-3 min-w-0">
+                                    <div className="w-10 h-10 shrink-0 rounded-xl flex items-center justify-center transition-colors duration-200 bg-[var(--foreground)] text-[var(--background)] group-hover:bg-[color-mix(in_srgb,var(--foreground)_85%,var(--background))]">
+                                        <Icon className="w-5 h-5" aria-hidden="true" />
                                     </div>
-
-                                    {/* Content */}
                                     <h3
-                                        className="text-xl font-bold mb-3 transition-colors duration-300"
+                                        className="text-balance text-lg md:text-xl font-bold leading-snug"
                                         style={{ color: "var(--foreground)" }}
                                     >
-                                        {service.title}
+                                        {title}
                                     </h3>
-                                    <p
-                                        className="leading-relaxed"
-                                        style={{ color: "var(--secondary-text)" }}
-                                    >
-                                        {service.description}
-                                    </p>
-
-                                    {/* Animated bottom border */}
-                                    <div
-                                        className="absolute bottom-0 left-0 h-1 transition-all duration-500"
-                                        style={{
-                                            width: isHovered ? "100%" : "0%",
-                                            backgroundColor: service.color,
-                                        }}
-                                    />
                                 </div>
+                                <p className="col-span-2 text-sm sm:text-base leading-relaxed" style={{ color: "var(--secondary-text)" }}>
+                                    {description}
+                                </p>
                             </div>
-                        );
-                    })}
-                </div>
+                        </li>
+                    ))}
+                </ol>
             </div>
         </section>
     );

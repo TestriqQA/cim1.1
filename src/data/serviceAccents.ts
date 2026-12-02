@@ -38,12 +38,12 @@ const ACCENTS: Record<string, string> = {
     "/services/seo-services/technical-seo-services": "--accent-violet-text",
 
     "/services/social-media-marketing-services": "--accent-teal-text",
-    "/services/social-media-marketing-services/facebook-marketing-services": "--brand-blue-text",
-    "/services/social-media-marketing-services/instagram-marketing-services": "--accent-pink-text",
-    "/services/social-media-marketing-services/linkedin-marketing-services": "--brand-blue-text",
-    "/services/social-media-marketing-services/pinterest-marketing": "--accent-red-text",
-    "/services/social-media-marketing-services/twitter-ads-management": "--brand-blue-text",
-    "/services/social-media-marketing-services/video-marketing-agency": "--accent-red-text",
+    "/services/social-media-marketing-services/facebook-marketing-services": "--accent-facebook-text",
+    "/services/social-media-marketing-services/instagram-marketing-services": "--accent-instagram-text",
+    "/services/social-media-marketing-services/linkedin-marketing-services": "--accent-linkedin-text",
+    "/services/social-media-marketing-services/pinterest-marketing": "--accent-pinterest-text",
+    "/services/social-media-marketing-services/twitter-ads-management": "--foreground",
+    "/services/social-media-marketing-services/video-marketing-agency": "--accent-youtube-text",
 
     "/services/web-design-development": "--brand-blue-text",
     "/services/web-design-development/astro-framework-services": "--accent-orange-text",

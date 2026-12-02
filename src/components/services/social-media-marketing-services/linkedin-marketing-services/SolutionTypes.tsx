@@ -1,185 +1,152 @@
-"use client";
-
-import { useState } from "react";
+import type { ReactNode } from "react";
 import {
     Building2,
     Cpu,
     Stethoscope,
-    GraduationCap,
     Briefcase,
     Landmark,
-    CheckCircle2,
     Factory,
 } from "lucide-react";
+import type { LucideIcon } from "lucide-react";
 import Link from "next/link";
 
+// Colour cards. The old cards were three shades of LinkedIn blue with no text tokens, so each industry now
+// gets its own colour by meaning: tech = sky, professional services = indigo, healthcare = red,
+// finance = green, recruiting & HR = violet. `color` is decorative only (top line, tints, hover border);
+// text uses the theme token (`text`), and the hover icon fill is a darker shade so white stays >= 4.5:1:
+// sky #0369a1 5.9:1, indigo #4338ca 7.9:1, red #b91c1c 6.5:1, green #047857 5.5:1, violet #7e22ce 7.0:1.
+type Solution = {
+    icon: LucideIcon;
+    key: string;
+    title: ReactNode;
+    description: ReactNode;
+    features: string[];
+    color: string;
+    text: string;
+    hoverBorder: string;
+    hoverFill: string;
+};
+
+const solutions: Solution[] = [
+    {
+        icon: Cpu,
+        key: "saas",
+        title: <Link href="/services/web-design-development/saas-development-services" className="hover:underline text-inherit">Technology & SaaS</Link>,
+        description: "LinkedIn ads management for SaaS tailored to reach CTOs and IT decision-makers.",
+        features: ["IT decision-maker targeting", "Product demo campaigns", "Webinar promotion", "Case study distribution"],
+        color: "#0EA5E9",
+        text: "var(--accent-sky-text)",
+        hoverBorder: "hover:!border-[#0EA5E9]",
+        hoverFill: "group-hover:!bg-[#0369a1]",
+    },
+    {
+        icon: Building2,
+        key: "professional",
+        title: "Professional Services",
+        description: "Targeted LinkedIn lead generation services for consulting, legal, and accounting firms.",
+        features: ["Thought leadership", "Service awareness", "Partner recruitment", "Industry networking"],
+        color: "#6366F1",
+        text: "var(--accent-indigo-text)",
+        hoverBorder: "hover:!border-[#6366F1]",
+        hoverFill: "group-hover:!bg-[#4338ca]",
+    },
+    {
+        icon: Stethoscope,
+        key: "healthcare",
+        title: <Link href="/services/web-design-development/healthcare-portals" className="hover:underline text-inherit">Healthcare & Pharma</Link>,
+        description: "Compliance-focused messaging for medical professionals and hospital administrators.",
+        features: ["HCP targeting", "Medical conference promo", "Research distribution", "Compliance-friendly ads"],
+        color: "#EF4444",
+        text: "var(--accent-red-text)",
+        hoverBorder: "hover:!border-[#EF4444]",
+        hoverFill: "group-hover:!bg-[#b91c1c]",
+    },
+    {
+        icon: Landmark,
+        key: "finance",
+        title: <Link href="/services/web-design-development/fintech-solutions" className="hover:underline text-inherit">Financial Services</Link>,
+        description: "LinkedIn marketing for financial services designed to build high-level trust and authority.",
+        features: ["Wealth advisors", "Corporate finance", "Investment products", "Fintech solutions"],
+        color: "#10B981",
+        text: "var(--accent-green-text)",
+        hoverBorder: "hover:!border-[#10B981]",
+        hoverFill: "group-hover:!bg-[#047857]",
+    },
+    {
+        icon: Briefcase,
+        key: "recruiting",
+        title: <Link href="/services/web-design-development/blog-design-services" className="hover:underline text-inherit">Recruiting & HR</Link>,
+        description: "Dominate LinkedIn recruitment advertising services to attract top global talent.",
+        features: ["Employer branding", "Job promotion", "Talent acquisition", "Company culture"],
+        color: "#A855F7",
+        text: "var(--accent-violet-text)",
+        hoverBorder: "hover:!border-[#A855F7]",
+        hoverFill: "group-hover:!bg-[#7e22ce]",
+    },
+];
+
 export default function SolutionTypes() {
-    const [hoveredCard, setHoveredCard] = useState<number | null>(null);
-
-    const linkedinBlue = "#0A66C2";
-
-    const solutions = [
-        {
-            icon: Cpu,
-            title: <Link href="/services/web-design-development/saas-development-services" className="hover:underline">Technology & SaaS</Link>,
-            description: "LinkedIn ads management for SaaS tailored to reach CTOs and IT decision-makers.",
-            features: [
-                "IT decision-maker targeting",
-                "Product demo campaigns",
-                "Webinar promotion",
-                "Case study distribution",
-            ],
-            color: "#0A66C2",
-        },
-        {
-            icon: Building2,
-            title: "Professional Services",
-            description: "Targeted LinkedIn lead generation services for consulting, legal, and accounting firms.",
-            features: [
-                "Thought leadership",
-                "Service awareness",
-                "Partner recruitment",
-                "Industry networking",
-            ],
-            color: "#0077B5",
-        },
-        {
-            icon: Stethoscope,
-            title: <Link href="/services/web-design-development/healthcare-portals" className="hover:underline">Healthcare & Pharma</Link>,
-            description: "Compliance-focused messaging for medical professionals and hospital administrators.",
-            features: [
-                "HCP targeting",
-                "Medical conference promo",
-                "Research distribution",
-                "Compliance-friendly ads",
-            ],
-            color: "#004182",
-        },
-        {
-            icon: Landmark,
-            title: <Link href="/services/web-design-development/fintech-solutions" className="hover:underline">Financial Services</Link>,
-            description: "LinkedIn marketing for financial services designed to build high-level trust and authority.",
-            features: [
-                "Wealth advisors",
-                "Corporate finance",
-                "Investment products",
-                "Fintech solutions",
-            ],
-            color: "#0A66C2",
-        },
-        {
-            icon: Briefcase,
-            title: <Link href="/services/web-design-development/blog-design-services" className="hover:underline">Recruiting & HR</Link>,
-            description: "Dominate LinkedIn recruitment advertising services to attract top global talent.",
-            features: [
-                "Employer branding",
-                "Job promotion",
-                "Talent acquisition",
-                "Company culture",
-            ],
-            color: "#004182",
-        },
-    ];
-
     return (
-        <section className="py-12 md:py-24 bg-background relative overflow-hidden">
+        <section className="py-16 md:py-20 relative overflow-hidden" style={{ backgroundColor: "var(--background)" }}>
             <div className="mx-auto px-4 sm:px-6 md:px-12 xl:px-20 relative z-10">
-                <div className="text-center mb-10 md:mb-16">
-                    <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full mb-6" style={{ backgroundColor: "var(--card-bg)", border: `1px solid ${linkedinBlue}30` }}>
-                        <Factory className="w-4 h-4" style={{ color: "var(--brand-blue-text)" }} />
-                        <span className="text-sm font-semibold" style={{ color: "var(--brand-blue-text)" }}>Industry Solutions</span>
+                <div className="text-center mb-10 md:mb-12">
+                    <div
+                        className="inline-flex items-center gap-2 px-4 py-2 rounded-full border mb-6"
+                        style={{ backgroundColor: "rgba(10, 102, 194, 0.1)", borderColor: "rgba(10, 102, 194, 0.3)" }}
+                    >
+                        <Factory className="w-4 h-4" style={{ color: "var(--accent-linkedin-text)" }} aria-hidden="true" />
+                        <span className="text-sm font-semibold" style={{ color: "var(--accent-linkedin-text)" }}>Industry Solutions</span>
                     </div>
-                    <h2 className="text-4xl md:text-5xl font-bold mb-6">
-                        <span style={{ color: "var(--foreground)" }}>LinkedIn for</span>{" "}
-                        <span style={{ color: "var(--brand-blue-text)" }}>
-                            Your Industry
-                        </span>
+                    <h2 className="text-balance text-3xl md:text-5xl font-bold mb-6" style={{ color: "var(--foreground)" }}>
+                        LinkedIn for{" "}
+                        <span style={{ color: "var(--accent-linkedin-text)" }}>Your Industry</span>
                     </h2>
-                    <p className="text-lg max-w-2xl mx-auto" style={{ color: "var(--secondary-text)" }}>
+                    <p className="text-base sm:text-lg max-w-2xl mx-auto" style={{ color: "var(--secondary-text)" }}>
                         Customized B2B marketing strategies tailored for high-growth sectors.
                     </p>
                 </div>
 
-                <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-                    {solutions.map((solution, idx) => {
-                        const Icon = solution.icon;
-                        const isHovered = hoveredCard === idx;
-
-                        return (
-                            <div
-                                key={idx}
-                                className="relative group"
-                                onMouseEnter={() => setHoveredCard(idx)}
-                                onMouseLeave={() => setHoveredCard(null)}
+                <ul className="grid md:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6">
+                    {solutions.map(({ icon: Icon, key, title, description, features, color, text, hoverBorder, hoverFill }) => (
+                        <li key={key}>
+                            <article
+                                className={`group relative h-full flex flex-col p-5 sm:p-6 md:p-8 rounded-3xl border overflow-hidden transition-colors duration-200 ${hoverBorder}`}
+                                style={{ backgroundColor: "var(--card-bg)", borderColor: "var(--border-color)" }}
                             >
-                                <div
-                                    className={`relative p-6 md:p-8 rounded-3xl border backdrop-blur-sm overflow-hidden transition-all duration-500 h-full ${isHovered ? "shadow-2xl -translate-y-2 scale-[1.02]" : "shadow-lg"}`}
-                                    style={{
-                                        backgroundColor: "var(--card-bg)",
-                                        borderColor: isHovered ? solution.color : "var(--border-color)",
-                                    }}
-                                >
-                                    {/* Gradient background */}
+                                {/* Colour line on top */}
+                                <span className="absolute inset-x-0 top-0 h-1" style={{ backgroundColor: color }} aria-hidden="true" />
+
+                                <div className="flex items-center gap-3 mb-4">
                                     <div
-                                        className={`absolute inset-0 rounded-3xl opacity-0 transition-opacity duration-500 ${isHovered ? "opacity-5" : ""}`}
-                                        style={{ background: `linear-gradient(135deg, ${solution.color}, transparent)` }}
-                                    />
-
-                                    {/* Top line */}
-                                    <div
-                                        className={`absolute top-0 left-0 right-0 h-1 rounded-t-3xl transition-all duration-500 origin-left ${isHovered ? "scale-x-100" : "scale-x-0"}`}
-                                        style={{ backgroundColor: solution.color }}
-                                    />
-
-                                    <div className="relative z-10">
-                                        {/* Icon */}
-                                        <div className="relative mb-6">
-                                            <div
-                                                className={`w-16 h-16 rounded-2xl flex items-center justify-center transition-all duration-500 ${isHovered ? "rotate-6 scale-110" : "rotate-0 scale-100"}`}
-                                                style={{
-                                                    backgroundColor: isHovered ? solution.color : `${solution.color}15`,
-                                                }}
-                                            >
-                                                <Icon
-                                                    className={`w-8 h-8 transition-all duration-500 ${isHovered ? "text-white scale-110" : ""}`}
-                                                    style={{ color: isHovered ? "white" : "var(--brand-blue-text)" }}
-                                                />
-                                            </div>
-                                        </div>
-
-                                        {/* Title */}
-                                        <h3 className="text-xl font-bold mb-3 transition-colors duration-500" style={{ color: isHovered ? "var(--brand-blue-text)" : "var(--foreground)" }}>
-                                            {solution.title}
-                                        </h3>
-
-                                        <p className="text-sm mb-6 leading-relaxed" style={{ color: "var(--secondary-text)" }}>
-                                            {solution.description}
-                                        </p>
-
-                                        {/* Features */}
-                                        <div className="space-y-3">
-                                            {solution.features.map((feature, fIdx) => (
-                                                <div
-                                                    key={fIdx}
-                                                    className={`flex items-center gap-3 text-sm transition-all duration-300 ${isHovered ? "translate-x-2" : "translate-x-0"}`}
-                                                    style={{ color: "var(--secondary-text)", transitionDelay: isHovered ? `${fIdx * 50}ms` : "0ms" }}
-                                                >
-                                                    <div
-                                                        className={`w-5 h-5 rounded-full flex items-center justify-center flex-shrink-0 transition-all duration-300 ${isHovered ? "scale-110" : "scale-100"}`}
-                                                        style={{ backgroundColor: `${solution.color}15` }}
-                                                    >
-                                                        <CheckCircle2 className="w-3 h-3" style={{ color: "var(--brand-blue-text)" }} />
-                                                    </div>
-                                                    <span className={isHovered ? "font-medium" : ""}>{feature}</span>
-                                                </div>
-                                            ))}
-                                        </div>
+                                        className={`w-12 h-12 shrink-0 rounded-2xl flex items-center justify-center transition-colors duration-200 group-hover:!text-white ${hoverFill}`}
+                                        style={{ backgroundColor: `${color}1F`, color: text }}
+                                    >
+                                        <Icon className="w-6 h-6" aria-hidden="true" />
                                     </div>
+                                    <h3 className="text-lg md:text-xl font-bold leading-snug" style={{ color: "var(--foreground)" }}>
+                                        {title}
+                                    </h3>
                                 </div>
-                            </div>
-                        );
-                    })}
-                </div>
+
+                                <p className="flex-1 text-sm sm:text-base leading-relaxed" style={{ color: "var(--secondary-text)" }}>
+                                    {description}
+                                </p>
+
+                                <ul className="mt-5 pt-5 border-t flex flex-wrap gap-2" style={{ borderColor: "var(--border-color)" }}>
+                                    {features.map((feature) => (
+                                        <li
+                                            key={feature}
+                                            className="px-3 py-1 rounded-full text-xs sm:text-sm font-medium"
+                                            style={{ backgroundColor: `${color}14`, color: text }}
+                                        >
+                                            {feature}
+                                        </li>
+                                    ))}
+                                </ul>
+                            </article>
+                        </li>
+                    ))}
+                </ul>
             </div>
         </section>
     );
