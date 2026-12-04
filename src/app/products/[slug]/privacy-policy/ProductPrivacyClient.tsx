@@ -18,7 +18,7 @@ const CIM_OPERATOR: PrivacyOperator = {
     name: "Cinute InfoMedia",
     addressLines: [
         "Office #3, 2nd Floor, Ashley Tower, Kanakia Road, Vagad Nagar, Beverly Park",
-        "Mira Road, Mira Bhayandar, Mumbai, Maharashtra 401107",
+        "Mira Road, Mira Bhayandar, Mumbai, Maharashtra 401105",
         "India",
     ],
     email: "contact@cinuteinfomedia.com",

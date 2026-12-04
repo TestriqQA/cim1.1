@@ -20,8 +20,8 @@ export default function ContactInfo() {
         {
             icon: MapPin,
             title: 'Visit Us',
-            content: 'Office #3, 2nd Floor, Ashley Tower, Kanakia Road, Vagad Nagar, Beverly Park, Mira Road, Mira Bhayandar, Mumbai, Maharashtra 401107',
-            link: 'https://maps.google.com/?q=Office+3+2nd+Floor+Ashley+Tower+Kanakia+Road+Mira+Road+Mumbai+Maharashtra+401107',
+            content: 'Office #3, 2nd Floor, Ashley Tower, Kanakia Road, Vagad Nagar, Beverly Park, Mira Road, Mira Bhayandar, Mumbai, Maharashtra 401105',
+            link: 'https://maps.google.com/?q=Office+3+2nd+Floor+Ashley+Tower+Kanakia+Road+Mira+Road+Mumbai+Maharashtra+401105',
             color: 'from-[#00efd6] to-[#00b5ca]'
         },
         {
