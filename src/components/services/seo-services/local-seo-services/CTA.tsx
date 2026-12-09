@@ -50,7 +50,7 @@ export default function CTA() {
                     </h2>
 
                     <p className="text-base md:text-xl max-w-2xl mx-auto mb-8 md:mb-10" style={{ color: "var(--secondary-text)" }}>
-                        Stop losing customers to <Link href="/services/seo-services/technical-seo-services" className="underline underline-offset-2 hover:text-[var(--accent-amber-text)] transition-colors">competitors</Link> who rank higher. 83% of local searches lead to in-store visits within 24 hours. If you&apos;re not in the top 3 Google Map Pack results, you&apos;re handing high-intent customers to competitors on a silver platter.
+                        Stop losing customers to competitors who rank higher. 83% of local searches lead to in-store visits within 24 hours. If you&apos;re not in the top 3 Google Map Pack results, you&apos;re handing high-intent customers to competitors on a silver platter.
                     </p>
 
                     <div className="flex flex-col sm:flex-row justify-center items-center gap-4">

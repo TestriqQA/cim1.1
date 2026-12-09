@@ -17,7 +17,7 @@ const hero: HeroData = {
     ),
     tagline: (
         <>
-            Build powerful streaming platforms, <Link href="/services/web-design-development" className="underline underline-offset-2 hover:underline" style={{ color: "var(--accent-violet-text)" }}>content management systems</Link>, and engaging entertainment experiences that captivate audiences and drive subscriber growth.
+            Build powerful streaming platforms, <Link href="/services/web-design-development/headless-traditional-cms" className="underline underline-offset-2 hover:underline" style={{ color: "var(--accent-violet-text)" }}>content management systems</Link>, and engaging entertainment experiences that captivate audiences and drive subscriber growth.
         </>
     ),
     taglineClass: "text-lg md:text-xl leading-relaxed",

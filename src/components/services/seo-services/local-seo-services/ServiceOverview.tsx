@@ -37,7 +37,7 @@ export default function ServiceOverview() {
         },
         {
             icon: Star,
-            title: <Link href="/services/performance-marketing" className="hover:underline">Review Management & Reputation SEO</Link>,
+            title: <>Review Management & Reputation SEO</>,
             description: "Generate 5-star reviews & professionally respond to all feedback - Reviews account for 15.4% of Google's local ranking algorithm. We implement automated SMS/email review request workflows.",
             color: "#10B981",
         },
@@ -55,7 +55,7 @@ export default function ServiceOverview() {
         },
         {
             icon: Smartphone,
-            title: <span><Link href="/services/web-design-development" className="hover:underline">Mobile</Link> & 'Near Me' Search Optimization</span>,
+            title: <span>Mobile & 'Near Me' Search Optimization</span>,
             description: 'Flawless mobile experience for on-the-go searchers - 76% of local searches happen on mobile devices, with 28% converting within 24 hours. We ensure your site has 2-second load times on 4G.',
             color: "#06B6D4",
         },

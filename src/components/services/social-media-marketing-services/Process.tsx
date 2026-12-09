@@ -45,7 +45,7 @@ export default function Process() {
             number: "06",
             icon: TrendingUp,
             title: "Optimization & Reporting",
-            description: <>Analyzing data, identifying areas for improvement, and providing monthly <Link href="/services/performance-marketing" className="underline underline-offset-2 hover:text-[var(--accent-teal-text)] hover:underline transition-colors">social media audit and analysis services</Link> reports with clear insights.</>,
+            description: <>Analyzing data, identifying areas for improvement, and providing monthly social media audit and analysis services reports with clear insights.</>,
         },
     ];
 

@@ -34,7 +34,7 @@ export default function WhyChooseUs() {
         {
             icon: Sparkles,
             title: "Future-Proof Content",
-            description: <>Optimized for <Link href="/services/ai-chatbots-services" className="underline underline-offset-2 hover:text-[var(--accent-green-text)] transition-colors">AI Overviews</Link> with semantic richness and direct answer formatting.</>,
+            description: <>Optimized for <Link href="/blog/ai-citations-guide-2026" className="underline underline-offset-2 hover:text-[var(--accent-green-text)] transition-colors">AI Overviews</Link> with semantic richness and direct answer formatting.</>,
         },
         {
             icon: UserCheck,

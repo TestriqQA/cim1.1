@@ -45,7 +45,7 @@ const steps: Step[] = [
         anchor: "step-qa",
         number: "04",
         icon: TestTube,
-        title: <Link href="/services/seo-services/technical-seo-services" className="hover:underline">Quality Assurance &amp; Testing</Link>,
+        title: <>Quality Assurance &amp; Testing</>,
         description: "Comprehensive testing including unit tests (Jest, Pytest), integration tests, end-to-end tests (Playwright, Cypress), and security audits ensure production-ready quality. Automated testing coverage >80%.",
         details: ["Unit & integration testing", "E2E browser automation", "Load testing", "Security penetration testing"],
     },

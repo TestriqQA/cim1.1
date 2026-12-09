@@ -21,7 +21,7 @@ const steps: { icon: LucideIcon; title: string; description: ReactNode }[] = [
     {
         icon: PenTool,
         title: "Audience & Voice Development",
-        description: <>Crafting a unique, authentic brand voice while setting up <Link href="/services/seo-services/technical-seo-services" className={linkClass}>Twitter conversion tracking</Link> to ensure every interaction is measurable.</>,
+        description: <>Crafting a unique, authentic brand voice while setting up <Link href="/services/performance-marketing/x-ads" className={linkClass}>Twitter conversion tracking</Link> to ensure every interaction is measurable.</>,
     },
     {
         icon: Calendar,
@@ -36,7 +36,7 @@ const steps: { icon: LucideIcon; title: string; description: ReactNode }[] = [
     {
         icon: Rocket,
         title: "Growth Acceleration & X Ads",
-        description: <>Scaling reach through targeted <Link href="/services/performance-marketing" className={linkClass}>Twitter ads management</Link>, from promoted tweets to <Link href="/services/social-media-marketing-services/video-marketing-agency" className={linkClass}>X video ads</Link> using data-driven tactics.</>,
+        description: <>Scaling reach through targeted <Link href="/services/performance-marketing/x-ads" className={linkClass}>Twitter ads management</Link>, from promoted tweets to <Link href="/services/social-media-marketing-services/video-marketing-agency" className={linkClass}>X video ads</Link> using data-driven tactics.</>,
     },
     {
         icon: ChartColumn,

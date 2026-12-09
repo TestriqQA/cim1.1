@@ -43,7 +43,7 @@ export default function SolutionTypes() {
             accent: palette.teal,
         },
         {
-            title: <Link href="/services/seo-services" className="hover:text-[var(--primary)] transition-colors">Precision Targeting</Link>,
+            title: <Link href="/services/performance-marketing" className="hover:text-[var(--primary)] transition-colors">Precision Targeting</Link>,
             icon: Target,
             frontDescription: "Target based on conversations, keywords, and followalike audiences.",
             backDescription: "Reach people who are talking about specific topics or are similar to followers of your competitors.",

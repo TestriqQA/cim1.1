@@ -40,7 +40,7 @@ export default function WhyChooseUs() {
             icon: Search,
             decorIcon: Award,
             title: "SEO-First Design",
-            description: <span>We integrate <Link href="/services/web-design-development" className="underline underline-offset-2 hover:text-[var(--brand-purple-text)]">Graphic Design Principles</Link> with <Link href="/services/seo-services" className="underline underline-offset-2 hover:text-[var(--brand-purple-text)]">SEO visibility</Link>. Our assets are optimized for Core Web Vitals, aiding your organic ranking efforts.</span>,
+            description: <span>We integrate Graphic Design Principles with <Link href="/services/seo-services" className="underline underline-offset-2 hover:text-[var(--brand-purple-text)]">SEO visibility</Link>. Our assets are optimized for Core Web Vitals, aiding your organic ranking efforts.</span>,
             highlight: "SEO-Optimized",
             color: "#bc3feb",
         },

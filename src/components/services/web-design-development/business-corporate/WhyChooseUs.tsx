@@ -16,7 +16,7 @@ const reasons: Reason[] = [
     {
         icon: ShieldCheck,
         title: "Enterprise Security Standards",
-        href: "/services/seo-services/technical-seo-services",
+        href: "/blog/cybersecurity-small-businesses",
         description: "SOC 2-aligned development practices with enterprise-grade security protocols protecting your corporate data and reputation.",
         color: "from-[#008ac1] to-[#00b5ca]",
         iconColor: "#008ac1",
@@ -58,7 +58,6 @@ const reasons: Reason[] = [
     {
         icon: ClipboardCheck,
         title: "Regulatory Compliance",
-        href: "/services/seo-services/technical-seo-services",
         description: "WCAG 2.1 accessibility, GDPR data handling, and industry-specific compliance built into every corporate website we deliver.",
         color: "from-[#ea580c] to-[#f97316]",
         iconColor: "#ea580c",

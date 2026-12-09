@@ -34,7 +34,7 @@ export default function SolutionTypes() {
             accent: palette.linkedin,
         },
         {
-            title: <Link href="/services/seo-services" className="hover:text-[var(--primary)] transition-colors">Audience Intelligence</Link>,
+            title: <Link href="/services/performance-marketing" className="hover:text-[var(--primary)] transition-colors">Audience Intelligence</Link>,
             icon: Users,
             frontDescription: "Connect with users across the Microsoft Audience Network.",
             backDescription: "Leverage Microsoft's graph to reach users on Outlook, Edge, and MSN with high accuracy intent signals.",

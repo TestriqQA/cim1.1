@@ -50,7 +50,7 @@ export default function Process() {
         {
             short: "Schema",
             icon: Braces,
-            title: <Link href="/services/web-design-development" className="hover:underline">Schema & Rich Snippet Deployment</Link>,
+            title: <Link href="/services/seo-services/technical-seo-services" className="hover:underline">Schema & Rich Snippet Deployment</Link>,
             description: "Adding structured data to capture Featured Snippets and AI Overviews.",
         },
         {

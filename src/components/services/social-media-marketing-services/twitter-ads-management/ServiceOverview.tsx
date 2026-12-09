@@ -21,7 +21,7 @@ const services: { icon: LucideIcon; key: string; title: ReactNode; description: 
         icon: Megaphone,
         key: "ads",
         title: "X Advertising & Twitter Ads Management",
-        description: <>ROI-driven <Link href="/services/performance-marketing" className={linkClass}>Twitter ads management</Link> including promoted tweets, <Link href="/services/social-media-marketing-services/video-marketing-agency" className={linkClass}>X video ads</Link>, and <Link href="/services/seo-services/technical-seo-services" className={linkClass}>Twitter conversion tracking</Link> setup.</>,
+        description: <>ROI-driven <Link href="/services/performance-marketing/x-ads" className={linkClass}>Twitter ads management</Link> including promoted tweets, <Link href="/services/social-media-marketing-services/video-marketing-agency" className={linkClass}>X video ads</Link>, and <Link href="/services/performance-marketing/x-ads" className={linkClass}>Twitter conversion tracking</Link> setup.</>,
     },
     {
         icon: MessageSquare,

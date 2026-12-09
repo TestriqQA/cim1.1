@@ -27,7 +27,7 @@ export default function CTA() {
                         </div>
 
                         <h2 className="text-2xl md:text-4xl lg:text-5xl font-extrabold mb-4">
-                            Ready to See Your <Link href="/services/performance-marketing" className="hover:text-[var(--accent-green-text)] transition-colors"><span style={{ color: "var(--accent-green-text)" }}>Organic Traffic Grow</span></Link>?
+                            Ready to See Your <span style={{ color: "var(--accent-green-text)" }}>Organic Traffic Grow</span>?
                         </h2>
                         <p className="text-base md:text-xl mb-8 max-w-2xl mx-auto" style={{ color: "var(--secondary-text)" }}>
                             Stop relying on expensive ads. Book an SEO audit today and discover the untapped potential of your website. Let's build a sustainable growth engine together.

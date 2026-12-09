@@ -56,7 +56,7 @@ export default function SolutionTypes() {
             icon: Newspaper,
             title: "HARO & Press",
             frontDesc: "Media coverage and journalist requests",
-            backDesc: <>Responding to journalist queries and getting featured in <Link href="/services/performance-marketing" className="underline underline-offset-2 hover:text-[var(--accent-cyan-text)] transition-colors">news articles</Link>, earning high-authority editorial links.</>,
+            backDesc: <>Responding to journalist queries and getting featured in news articles, earning high-authority editorial links.</>,
             examples: ["News articles", "Expert roundups", "Industry reports"],
         },
     ];

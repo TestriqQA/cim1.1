@@ -40,7 +40,7 @@ export default function SolutionTypes() {
     const solutions = [
         {
             id: "hospitality",
-            title: <Link href="/services/web-design-development/business-corporate" className="hover:underline">Hospitality</Link>,
+            title: <Link href="/services/web-design-development/travel-and-hospitality-services" className="hover:underline">Hospitality</Link>,
             description: "Rank for 'best restaurants near me' - We optimize menus, hours, and booking integrations. Implemented reservation schema drives more table bookings.",
             icon: Utensils,
             color: localAmber,

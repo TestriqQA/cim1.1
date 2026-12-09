@@ -20,7 +20,7 @@ export default function ServiceOverview() {
         },
         {
             icon: Zap,
-            title: <Link href="/services/mobile-app-development" className="hover:text-[#339933] transition-colors">Real-time Systems</Link>,
+            title: <>Real-time Systems</>,
             description: "WebSockets, Server-Sent Events, and pub/sub patterns for live data and notifications.",
         },
         {

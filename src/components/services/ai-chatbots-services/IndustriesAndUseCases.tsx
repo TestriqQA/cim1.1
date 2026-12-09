@@ -67,7 +67,7 @@ export default function IndustriesAndUseCases() {
         {
             icon: Plane,
             title: "Travel",
-            description: <span>Instant changes & multilingual support. Automate <Link href="/services/web-design-development" className="underline underline-offset-2 hover:text-[var(--accent-green-text)] transition-colors">booking</Link> and itinerary management.</span>,
+            description: <span>Instant changes & multilingual support. Automate <Link href="/services/web-design-development/travel-and-hospitality-services" className="underline underline-offset-2 hover:text-[var(--accent-green-text)] transition-colors">booking</Link> and itinerary management.</span>,
             benefits: ["Instant changes", "Booking management", "24/7 Support"],
             accentColor: "#10B981",
             secondaryIcon: Globe,

@@ -34,7 +34,7 @@ export default function TechStack() {
             icon: Activity,
             tools: [
                 { name: "UET Tag", description: "Conversion Tracking", logo: "/images/techstack_logos/UET-Tag-logo.png" },
-                { name: "Microsoft Clarity", description: <Link href="/services/seo-services" className="hover:text-[var(--primary)] transition-colors">Heatmaps & Recordings</Link>, logo: "/images/techstack_logos/Microsoft-Clarity-logo.png" },
+                { name: "Microsoft Clarity", description: <Link href="/services/web-design-development/landing-pages" className="hover:text-[var(--primary)] transition-colors">Heatmaps & Recordings</Link>, logo: "/images/techstack_logos/Microsoft-Clarity-logo.png" },
                 { name: "Google Import", description: "Sync Campaigns", logo: "/images/performance-marketing-logos/google-ads-logo.svg" },
             ],
         },

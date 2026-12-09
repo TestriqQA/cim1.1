@@ -50,7 +50,7 @@ const services: { icon: LucideIcon; title: string; description: ReactNode }[] = 
         // BarChart3 = analytics, same as the Tech Stack "Analytics" row.
         icon: BarChart3,
         title: "ROI Tracking & Analytics",
-        description: <>Navigate your growth with <Link href="/services/performance-marketing" className="text-[var(--accent-linkedin-text)] hover:underline underline underline-offset-2">LinkedIn ads reporting</Link> and ROI tracking. We set up LinkedIn Insight Tags and Matched Audiences to provide 100% transparency on every dollar spent.</>,
+        description: <>Navigate your growth with <Link href="/services/performance-marketing/linkedin-ads" className="text-[var(--accent-linkedin-text)] hover:underline underline underline-offset-2">LinkedIn ads reporting</Link> and ROI tracking. We set up LinkedIn Insight Tags and Matched Audiences to provide 100% transparency on every dollar spent.</>,
     },
 ];
 

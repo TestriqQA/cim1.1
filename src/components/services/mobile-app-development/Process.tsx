@@ -24,7 +24,7 @@ export default function Process() {
             anchor: "step-development",
             icon: Code,
             title: "Development & Coding (Week 6-16)",
-            description: <span>2-week agile sprints with backend API development, frontend implementation, third-party integrations, and DevOps CI/CD pipelines. 80%+ unit test coverage with <Link href="/services/web-design-development/nodejs-backend" className="underline underline-offset-2 hover:text-[var(--brand-purple-text)] transition-colors">code review for every PR</Link>.</span>,
+            description: <span>2-week agile sprints with <Link href="/services/web-design-development/nodejs-backend" className="underline underline-offset-2 hover:text-[var(--brand-purple-text)] transition-colors">backend API development</Link>, frontend implementation, third-party integrations, and DevOps CI/CD pipelines. 80%+ unit test coverage with code review for every PR.</span>,
             details: ["Sprint Planning", "Backend (Node.js/Python/.NET)", "Frontend (Swift/Kotlin/Flutter)", "API Integration", "Git Workflow (Gitflow)"]
         },
         {
