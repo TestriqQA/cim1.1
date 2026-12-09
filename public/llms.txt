@@ -27,3 +27,6 @@
 - [SEO Guides & Strategies](https://www.cinuteinfomedia.com/blog/category/seo): Provide comprehensive SEO guides and strategies to improve website visibility and drive organic traffic.
 - [Organic Growth & SEO](https://www.cinuteinfomedia.com/services/seo-services): Promote sustainable organic traffic growth through comprehensive, data-driven SEO services and strategies.
 - [Social Media Marketing Services](https://www.cinuteinfomedia.com/services/social-media-marketing-services): Provide strategic social media marketing services to enhance brand growth, engagement, and measurable ROI.
+- [Strapi vs Contentful vs Sanity](https://www.cinuteinfomedia.com/blog/strapi-vs-contentful-vs-sanity): Compare the three headless CMS platforms on pricing, hosting, editing and developer experience to help teams choose one.
+- [X (Twitter) Ads Guide](https://www.cinuteinfomedia.com/blog/x-twitter-ads-guide): Explain how to plan, launch, target and measure X (Twitter) ad campaigns, with costs and common mistakes.
+- [Enterprise Application Development Guide](https://www.cinuteinfomedia.com/blog/enterprise-application-development-guide): Explain enterprise application types, the development process, tech stack, security, timelines and cost.

@@ -16,8 +16,13 @@ export const revalidate = 60; // T2: a new post reaches the sitemap within a min
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const baseUrl = "https://www.cinuteinfomedia.com";
 
-  // Build-time constant — only update when static content actually changes
+  // Floor date for pages without a better one (blog index before any post,
+  // categories with no post). Real pages carry their own date below.
   const staticLastModified = "2026-09-27T00:00:00.000Z";
+  // lastmod = the page's last real content change, from git history (SEO check,
+  // 9 Dec 2026: every core page still said 27 Sep). Footer-only edits don't count.
+  // Update the date when you change that page's own content.
+  const d = (day: string) => `${day}T00:00:00.000Z`;
 
   // Service routes used to take lastmod from page.tsx mtime. Git does not store
   // mtimes and Vercel normalises them to a fixed build constant (epoch 1540000000
@@ -25,42 +30,48 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   // Bump this when service page content actually changes.
   // 2026-11-18: every service page gained the Related services block, plus new
   // titles/H1s on the priority pages (SEO 4-week plan, P1).
-  const servicesLastModified = "2026-11-18T00:00:00.000Z";
+  // 2026-12-09: redesigns of 26 Nov-2 Dec, and every service page gained the
+  // Related articles block (src/data/serviceBlogLinks.ts).
+  const servicesLastModified = "2026-12-09T00:00:00.000Z";
 
   // 1. Static Routes (with realistic, stable lastModified dates)
   const staticRoutes: MetadataRoute.Sitemap = [
-    { route: "", priority: 1, changeFrequency: "weekly" as const },
-    { route: "/about", priority: 0.8, changeFrequency: "monthly" as const },
-    { route: "/our-team", priority: 0.7, changeFrequency: "monthly" as const },
-    { route: "/contact", priority: 0.8, changeFrequency: "monthly" as const },
+    { route: "", priority: 1, changeFrequency: "weekly" as const, lastModified: d("2026-11-27") },
+    { route: "/about", priority: 0.8, changeFrequency: "monthly" as const, lastModified: d("2026-11-27") },
+    { route: "/our-team", priority: 0.7, changeFrequency: "monthly" as const, lastModified: d("2026-12-04") },
+    { route: "/contact", priority: 0.8, changeFrequency: "monthly" as const, lastModified: d("2026-12-04") },
     {
       route: "/get-in-touch",
       priority: 0.7,
       changeFrequency: "monthly" as const,
+      lastModified: d("2026-11-20"),
     },
-    { route: "/blog", priority: 0.9, changeFrequency: "daily" as const },
+    { route: "/blog", priority: 0.9, changeFrequency: "daily" as const, lastModified: staticLastModified }, // set to the newest post below
     // /blog/categories is noindex, follow (thin listing page), so not listed.
-    { route: "/services", priority: 0.9, changeFrequency: "monthly" as const },
-    { route: "/portfolio", priority: 0.8, changeFrequency: "monthly" as const },
-    { route: "/careers", priority: 0.7, changeFrequency: "weekly" as const },
+    { route: "/services", priority: 0.9, changeFrequency: "monthly" as const, lastModified: d("2026-11-27") },
+    { route: "/portfolio", priority: 0.8, changeFrequency: "monthly" as const, lastModified: d("2026-11-18") },
+    { route: "/careers", priority: 0.7, changeFrequency: "weekly" as const, lastModified: d("2026-11-17") },
     {
       route: "/privacy-policy",
       priority: 0.3,
       changeFrequency: "yearly" as const,
+      lastModified: d("2026-12-04"),
     },
     {
       route: "/terms-of-service",
       priority: 0.3,
       changeFrequency: "yearly" as const,
+      lastModified: d("2026-12-04"),
     },
     {
       route: "/cookies-policy",
       priority: 0.3,
       changeFrequency: "yearly" as const,
+      lastModified: d("2026-12-04"),
     },
   ].map((item) => ({
     url: `${baseUrl}${item.route}`,
-    lastModified: staticLastModified,
+    lastModified: item.lastModified,
     changeFrequency: item.changeFrequency,
     priority: item.priority,
   }));
@@ -166,7 +177,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   // link pointing at them, which is the definition of an orphan URL.
   const productRoutes: MetadataRoute.Sitemap = listedProducts.map((product) => ({
     url: `${baseUrl}/products/${product.slug}`,
-    lastModified: staticLastModified,
+    lastModified: d("2026-11-27"),
     changeFrequency: "monthly" as const,
     priority: 0.7,
   }));
@@ -178,7 +189,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     .filter((policy) => isProductListed(policy.slug))
     .map((policy) => ({
       url: `${baseUrl}/products/${policy.slug}/privacy-policy`,
-      lastModified: staticLastModified,
+      lastModified: d("2026-12-04"),
       changeFrequency: "yearly" as const,
       priority: 0.3,
     }));
@@ -188,7 +199,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     .filter((support) => isProductListed(support.slug))
     .map((support) => ({
       url: `${baseUrl}/products/${support.slug}/support`,
-      lastModified: staticLastModified,
+      lastModified: d("2026-11-19"),
       changeFrequency: "monthly" as const,
       priority: 0.5,
     }));
@@ -197,7 +208,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const portfolioRoutes: MetadataRoute.Sitemap = clientProjects.map(
     (project) => ({
       url: `${baseUrl}/portfolio/${project.slug}`,
-      lastModified: staticLastModified,
+      lastModified: d("2026-11-18"),
       changeFrequency: "monthly" as const,
       priority: 0.7,
     }),
