@@ -14,8 +14,37 @@ import { useEffect, useState } from "react";
  */
 const FALLBACK_MS = 15000;
 
+/**
+ * Sends a GA4 event once gtag exists. A tap on a phone link can be the visit's
+ * first interaction, which only starts loading gtag, so wait briefly (max 5 s).
+ */
+function sendWhenReady(name: string, params: Record<string, string>, tries = 0) {
+  const gtag = (window as unknown as { gtag?: (...args: unknown[]) => void }).gtag;
+  if (typeof gtag === "function") {
+    try { gtag("event", name, params); } catch { /* analytics best-effort */ }
+    return;
+  }
+  if (tries < 25) window.setTimeout(() => sendWhenReady(name, params, tries + 1), 200);
+}
+
 export default function DeferredGoogleAnalytics({ gaId }: { gaId: string }) {
   const [shouldLoad, setShouldLoad] = useState(false);
+
+  // Count taps on phone numbers and email addresses anywhere on the site
+  // (9 Dec 2026): many buyers call instead of using a form, and those leads were
+  // invisible. Events: phone_click / email_click, with the number or address.
+  useEffect(() => {
+    const onClick = (e: MouseEvent) => {
+      const link = (e.target as Element | null)?.closest?.('a[href^="tel:"], a[href^="mailto:"]');
+      if (!link) return;
+      const href = link.getAttribute("href") ?? "";
+      const isPhone = href.startsWith("tel:");
+      const target = href.replace(/^(tel|mailto):/, "").split("?")[0];
+      sendWhenReady(isPhone ? "phone_click" : "email_click", { link_url: target });
+    };
+    document.addEventListener("click", onClick, { capture: true });
+    return () => document.removeEventListener("click", onClick, { capture: true });
+  }, []);
 
   useEffect(() => {
     if (shouldLoad) return;
