@@ -47,7 +47,7 @@ export default function Process() {
             id: 6,
             icon: TrendingUp,
             title: "Scale & Grow",
-            description: "Expanding into new categories and ad formats like DSP and Video.",
+            description: "Expanding into new categories and ad formats like display, video, and audio.",
         },
     ];
 
