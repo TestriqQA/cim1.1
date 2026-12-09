@@ -178,7 +178,7 @@ export default function CTA() {
                       style={{ color: "var(--foreground)" }}
                     >
                       Office #3, 2nd Floor, Ashley Tower, Kanakia Road, Vagad Nagar,
-                      Beverly Park, Mira Road, Mira Bhayandar, Mumbai, Maharashtra 401107
+                      Beverly Park, Mira Road, Mira Bhayandar, Mumbai, Maharashtra 401105
                     </address>
                   </span>
                 </li>

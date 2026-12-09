@@ -275,6 +275,19 @@ const nextConfig = {
                 destination: '/blog/ecommerce-seo-for-high-conversion',
                 permanent: true,
             },
+            // Twin posts merged on 9 Dec 2026 (Search Console showed each pair
+            // competing for the same searches). The older post redirects to the one
+            // that stays; its Sanity document is unpublished once this is live.
+            {
+                source: '/blog/instagram-reels-algorithm-2026-guide',
+                destination: '/blog/instagram-reels-algorithm-2026',
+                permanent: true,
+            },
+            {
+                source: '/blog/microsoft-ads-small-businesses',
+                destination: '/blog/microsoft-ads-vs-google-ads-for-smbs',
+                permanent: true,
+            },
         ];
     },
     async headers() {

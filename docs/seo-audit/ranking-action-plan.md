@@ -20,7 +20,7 @@ Copy-paste identical across every profile/directory. Inconsistent NAP kills loca
 ```
 Name:     Cinute InfoMedia
 Address:  Office #3, 2nd Floor, Ashley Tower, Kanakia Road, Vagad Nagar,
-          Beverly Park, Mira Road, Mira Bhayandar, Mumbai, Maharashtra 401107, India
+          Beverly Park, Mira Road, Mira Bhayandar, Mumbai, Maharashtra 401105, India
 Phone:    +91 90049 88859
 Email:    contact@cinuteinfomedia.com
 Website:  https://www.cinuteinfomedia.com

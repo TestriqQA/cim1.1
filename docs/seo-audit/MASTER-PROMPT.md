@@ -11,7 +11,7 @@ STACK:  Next.js 16, React 19, Sanity 5 (next-sanity), TypeScript 5, Tailwind 4,
         (CDPL ke identical.)
 BIZ:    Digital agency — web/mobile dev, SEO, performance marketing, social,
         AI chatbots/automation, brand identity. B2B, global. CDPL ki sister brand.
-NAP:    Office #3, Ashley Tower, Mira Road, Mumbai 401107 | +91 900 498 8859 |
+NAP:    Office #3, Ashley Tower, Mira Road, Mumbai 401105 | +91 900 498 8859 |
         contact@cinuteinfomedia.com
 ```
 

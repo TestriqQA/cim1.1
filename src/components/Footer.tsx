@@ -295,7 +295,7 @@ export default function Footer() {
                                 <li className="flex items-start gap-3">
                                     <MapPin className="h-5 w-5 mt-0.5 flex-shrink-0" style={{ color: "var(--brand-purple)" }} />
                                     <span className="text-sm leading-relaxed" style={styles.text}>
-                                        Office #3, 2nd Floor, Ashley Tower, Kanakia Road, Vagad Nagar, Beverly Park, Mira Road, Mira Bhayandar, Mumbai, Maharashtra 401107
+                                        Office #3, 2nd Floor, Ashley Tower, Kanakia Road, Vagad Nagar, Beverly Park, Mira Road, Mira Bhayandar, Mumbai, Maharashtra 401105
                                     </span>
                                 </li>
                             </ul>
