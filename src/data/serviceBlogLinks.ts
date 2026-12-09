@@ -9,7 +9,7 @@ export type RelatedArticle = { href: string; title: string };
 
 // [slug, title]
 const POSTS: Array<[string, string]> = [
-    ["future-web-development-nextjs", "Why Next.js is Revolutionizing Web Development in 2026: A Complete Guide"],
+    ["future-web-development-nextjs", "Why Next.js Is Leading Web Development in 2026: A Practical Guide"],
     ["sdlc-software-development-life-cycle", "SDLC Explained: A Simple Guide to the Software Development Life Cycle"],
     ["web-performance-optimization-speed", "Web Performance Optimization: Speed Up Your Website"],
     ["wordpress-hosting-migration", "WordPress Hosting Migration"],
@@ -19,7 +19,7 @@ const POSTS: Array<[string, string]> = [
     ["ecommerce-ux-designing-conversion", "E-commerce UX: Designing for Conversion"],
     ["ecommerce-seo-for-high-conversion", "E-commerce SEO for High Conversion"],
     ["nextjs-performance-optimization-2026-guide", "Next.js Performance Optimization 2026: Mastering the Speed of the Modern Web"],
-    ["react-best-practices-2026", "React Best Practices for 2026"],
+    ["react-best-practices-2026", "React Best Practices for 2026: 10 Rules for Fast, Secure Apps"],
     ["enterprise-app-security-audit", "How to Run an Enterprise App Security Audit Without Downtime"],
     ["java-spring-boot-microservices", "Java Spring Boot Microservices: A Simple Guide for Tech Teams"],
     ["connect-website-with-crm-automate-lead-management", "How to Connect Your Website with CRM and Automate Lead Management"],
@@ -97,6 +97,7 @@ const POSTS: Array<[string, string]> = [
     ["voice-ai-for-business", "Voice AI Assistants Like Alexa Save Businesses 200+ Hours Monthly"],
     ["logo-design-trends-2026-tech-brands", "Logo Design Trends 2026: 8 Ways Tech Brands Are Rethinking Their Identity"],
     ["rebranding-case-studies", "Rebranding Case Studies: 6 Real Lessons for Tech Teams"],
+    ["amazon-ads-guide-2026", "Amazon Ads in 2026: A Practical Guide for Brands and Sellers"],
 ];
 
 // Service path (after /services/) -> indexes into POSTS.
@@ -144,7 +145,7 @@ const BY_SERVICE: Record<string, [number, number, number]> = {
     "performance-marketing/google-ads": [67, 68, 33],
     "performance-marketing/meta-ads": [69, 70, 71],
     "performance-marketing/linkedin-ads": [65, 68, 48],
-    "performance-marketing/amazon-ads": [8, 65, 72],
+    "performance-marketing/amazon-ads": [88, 8, 65],
     "performance-marketing/tiktok-ads": [71, 73, 74],
     "performance-marketing/microsoft-ads": [68, 67, 65],
     "performance-marketing/x-ads": [75, 76, 77],
