@@ -28,7 +28,8 @@ export default function TechStack() {
             tools: [
                 { name: "Advertising Console", description: "Campaign Management", logo: "/images/performance-marketing-logos/Amazon-ads-logo.svg", lightTile: true },
                 { name: "Seller Central", description: "Inventory & Sales", logo: "/images/performance-marketing-logos/Amazon-ads-logo.svg", lightTile: true },
-                { name: "Amazon DSP", description: "Programmatic", logo: "/images/performance-marketing-logos/Amazon-ads-logo.svg", lightTile: true },
+                // Was "Amazon DSP" / "Programmatic": Amazon now runs DSP, display and video from Amazon Ads Agent (9 Dec 2026).
+                { name: "Amazon Ads Agent", description: "AI Campaign Platform", logo: "/images/performance-marketing-logos/Amazon-ads-logo.svg", lightTile: true },
             ],
         },
         {

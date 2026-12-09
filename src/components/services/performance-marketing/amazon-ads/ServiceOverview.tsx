@@ -42,10 +42,13 @@ export default function ServiceOverview() {
             description: "Showcase your brand and product portfolio with custom headlines.",
             tone: tones.navy,
         },
+        // 9 Dec 2026 (user: "update all"): Amazon merged Sponsored Display, Amazon DSP
+        // and Sponsored TV into Display, Video and Audio, and added Full-Funnel
+        // Campaigns. Old names kept in the text so buyers who know them see the link.
         {
             icon: Monitor,
-            title: "Sponsored Display",
-            description: "Reach audiences on and off Amazon with auto-generated ads.",
+            title: "Display Ads",
+            description: "Reach shoppers on and off Amazon (formerly Sponsored Display and Amazon DSP).",
             tone: tones.orange,
         },
         {
@@ -62,8 +65,8 @@ export default function ServiceOverview() {
         },
         {
             icon: Target,
-            title: "Amazon DSP",
-            description: "Programmatically buy display, video, and audio ads at scale.",
+            title: "Full-Funnel Campaigns",
+            description: "One AI-run campaign across search, display, video, and streaming TV.",
             tone: tones.navy,
         },
     ];

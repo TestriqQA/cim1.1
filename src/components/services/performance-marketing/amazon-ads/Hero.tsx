@@ -24,11 +24,16 @@ export default function Hero() {
     // Amazon brand color
     const amazonOrange = "#FF9900";
 
+    // 9 Dec 2026 (user: "Fix the Amazon Ads service page hero"): Amazon merged
+    // Sponsored Display, Amazon DSP and Sponsored TV into "Display, Video and Audio"
+    // (DVA+) and added Full-Funnel Campaigns (advertising.amazon.com). Short labels
+    // keep the pills in 2 rows from 1024px ("...(formerly Amazon DSP)" made 3), and
+    // the Oct 2026 Search Console data had no searches for "Amazon DSP".
     const features = [
         "Sponsored Products",
         "Sponsored Brands",
-        "Sponsored Display",
-        "Amazon DSP",
+        "Display & Video Ads",
+        "Full-Funnel Campaigns",
     ];
 
     // The old "Campaign Types" box's six items, with the same icons as their
@@ -36,7 +41,7 @@ export default function Hero() {
     const campaignTypes = [
         { icon: ShoppingBag, label: "Sponsored Products" },
         { icon: Megaphone, label: "Sponsored Brands" },
-        { icon: Monitor, label: "Sponsored Display" },
+        { icon: Monitor, label: "Display Ads" }, // was "Sponsored Display" (renamed by Amazon, 2026)
         { icon: Video, label: "Video Ads" },
         { icon: Store, label: "Stores" },
         { icon: Headphones, label: "Audio Ads" },

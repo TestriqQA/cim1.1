@@ -28,7 +28,7 @@ export default function WhyChooseUs() {
         {
             icon: Funnel,
             title: "Full-Funnel Strategy",
-            description: "From DSP brand awareness to bottom-of-funnel conversion.",
+            description: "From video and streaming TV awareness to bottom-of-funnel conversion.",
         },
         {
             icon: Award,
