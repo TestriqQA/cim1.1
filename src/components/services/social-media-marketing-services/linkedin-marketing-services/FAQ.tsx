@@ -19,7 +19,7 @@ const faqs: { q: string; a: ReactNode }[] = [
     },
     {
         q: "How do I generate B2B leads on LinkedIn?",
-        a: <>We utilize a mix of <Link href="/services/performance-marketing" className="hover:underline underline underline-offset-2 text-[var(--accent-linkedin-text)]">LinkedIn lead generation services</Link>, including Lead Gen Forms, LinkedIn ABM (Account Based Marketing), and high-value lead magnet creation services to capture high-intent data.</>,
+        a: <>We utilize a mix of <Link href="/services/performance-marketing/linkedin-ads" className="hover:underline underline underline-offset-2 text-[var(--accent-linkedin-text)]">LinkedIn lead generation services</Link>, including Lead Gen Forms, LinkedIn ABM (Account Based Marketing), and high-value lead magnet creation services to capture high-intent data.</>,
     },
     {
         q: "What is included in LinkedIn ads management services?",

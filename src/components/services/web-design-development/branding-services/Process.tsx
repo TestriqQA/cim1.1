@@ -44,7 +44,7 @@ const steps: Step[] = [
         number: "04",
         icon: FilePen,
         title: "Content Setup",
-        description: <>Content is king. We assist with <Link href="/services/performance-marketing" className="underline underline-offset-2 hover:underline" style={{ color: "var(--accent-cyan-text)" }}>LinkedIn profile optimization</Link> ensuring cohesive cross-channel narrative.</>,
+        description: <>Content is king. We assist with <Link href="/services/social-media-marketing-services/linkedin-marketing-services" className="underline underline-offset-2 hover:underline" style={{ color: "var(--accent-cyan-text)" }}>LinkedIn profile optimization</Link> ensuring cohesive cross-channel narrative.</>,
         details: ["Content assistance", "LinkedIn optimization", "Cohesive narrative", "Cross-channel sync"],
     },
     {

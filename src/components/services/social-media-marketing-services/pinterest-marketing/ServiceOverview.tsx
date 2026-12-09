@@ -50,7 +50,7 @@ const services: { icon: LucideIcon; key: string; title: ReactNode; description: 
         // ChartLine = analytics, same as the Analytics row in the Tech Stack (was BarChart).
         icon: ChartLine,
         key: "analytics",
-        title: <Link href="/services/seo-services/technical-seo-services" className="hover:underline">Analytics & Insights</Link>,
+        title: <Link href="/blog/data-analytics-insights-action" className="hover:underline">Analytics & Insights</Link>,
         description: "Comprehensive reporting on pin performance, audience insights, and conversion tracking.",
     },
 ];

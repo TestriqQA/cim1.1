@@ -59,7 +59,7 @@ export default function Process() {
             number: "06",
             anchor: "step-deployment",
             title: "Deployment & Monitoring",
-            description: <span>Go live with confidence. We provide <Link href="/services/web-design-development" className="hover:text-[var(--accent-red-text)] underline decoration-dotted transition-colors">ROI-driven AI automation consulting</Link> post-launch to continuously improve efficiency.</span>,
+            description: <span>Go live with confidence. We provide ROI-driven AI automation consulting post-launch to continuously improve efficiency.</span>,
             icon: Activity,
             color: "from-rose-500 to-red-500",
             iconBg: "bg-rose-500/10",

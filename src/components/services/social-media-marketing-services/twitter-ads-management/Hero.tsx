@@ -110,7 +110,7 @@ export default function Hero() {
 
                         <p className="text-base sm:text-lg md:text-xl leading-relaxed max-w-xl mx-auto lg:mx-0" style={{ color: "var(--secondary-text)" }}>
                             Drive real-time engagement and build 100% brand authority with strategic X (Twitter) campaigns.
-                            From viral trend hijacking to high-conversion <Link href="/services/performance-marketing" className="text-[var(--foreground)] hover:underline underline underline-offset-2">Twitter ads management</Link>, we amplify your voice in the global town square.
+                            From viral trend hijacking to high-conversion <Link href="/services/performance-marketing/x-ads" className="text-[var(--foreground)] hover:underline underline underline-offset-2">Twitter ads management</Link>, we amplify your voice in the global town square.
                         </p>
 
                         {/* Feature Pills: 2x2 on phones, a wrapping row from sm */}

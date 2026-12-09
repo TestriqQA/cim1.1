@@ -28,7 +28,7 @@ export default function Process() {
         {
             short: "Intent",
             icon: UserSearch,
-            title: <Link href="/services/performance-marketing" className="hover:underline">Phase 1: Deep Search Intent Analysis</Link>,
+            title: <>Phase 1: Deep Search Intent Analysis</>,
             description: "We analyze the \"why\" behind the search, identifying keyword research for content opportunities that competitors miss.",
         },
         {

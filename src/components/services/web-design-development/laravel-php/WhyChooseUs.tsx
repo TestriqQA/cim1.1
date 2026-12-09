@@ -32,7 +32,7 @@ export default function WhyChooseUs() {
         {
             icon: Zap,
             title: "Performance Optimized",
-            description: <>We fine-tune database queries, caching strategies, and server configs for <Link href="/services/performance-marketing" className="underline underline-offset-2 hover:underline text-[var(--accent-red-text)]">maximum speed</Link>.</>,
+            description: <>We fine-tune database queries, caching strategies, and server configs for <Link href="/blog/web-performance-optimization-speed" className="underline underline-offset-2 hover:underline text-[var(--accent-red-text)]">maximum speed</Link>.</>,
             gradient: "from-[#FF2D20] to-[#C92218]",
         },
         {

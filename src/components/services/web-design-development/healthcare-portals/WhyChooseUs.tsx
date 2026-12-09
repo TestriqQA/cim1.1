@@ -27,7 +27,7 @@ const reasons: Reason[] = [
         icon: Zap,
         title: "Fast Implementation",
         description: "Proven methodologies to deliver compliant solutions quickly without compromising quality or security standards.",
-        features: ["Rapid deployment", "Quality assured", <Link key="agile" href="/services/web-design-development/saas-development-services" className="underline underline-offset-2 hover:underline">Agile process</Link>],
+        features: ["Rapid deployment", "Quality assured", "Agile process"],
         color: "from-[#6366f1] to-[#4f46e5]",
         iconColor: "#6366f1",
     },

@@ -48,7 +48,7 @@ const reasons: Reason[] = [
     {
         icon: ShieldCheck,
         title: "Future-Proof",
-        description: <>We build with modern frameworks like Next.js allowing easy updates and features like <Link href="/blog/future-web-development-nextjs" className="underline underline-offset-2 hover:underline" style={{ color: "var(--accent-cyan-text)" }}>Video portfolio development</Link> as the web evolves.</>,
+        description: <>We build with modern frameworks like <Link href="/blog/future-web-development-nextjs" className="underline underline-offset-2 hover:underline" style={{ color: "var(--accent-cyan-text)" }}>Next.js</Link> allowing easy updates and features like Video portfolio development as the web evolves.</>,
         color: "from-[#0d9488] to-[#0f766e]",
         iconColor: "#14b8a6",
     },

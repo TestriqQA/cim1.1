@@ -85,7 +85,7 @@ export default function SolutionTypes() {
         {
             icon: Layers,
             title: "API-First Backends",
-            description: <>Headless architectures and <Link href="/services/mobile-app-development" className="text-[var(--brand-blue-text)] underline underline-offset-2 hover:underline">microservices</Link> with robust API layers.</>,
+            description: <>Headless architectures and <Link href="/services/web-design-development/nodejs-backend" className="text-[var(--brand-blue-text)] underline underline-offset-2 hover:underline">microservices</Link> with robust API layers.</>,
             features: [
                 "RESTful APIs",
                 "GraphQL support",

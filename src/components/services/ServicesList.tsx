@@ -95,7 +95,7 @@ const services = [
     features: [
       <span>
         <Link
-          href="/services/web-design-development/business-corporate"
+          href="/services/ai-workflows-automations-services"
           className="hover:text-[var(--brand-purple-text)] transition-colors"
         >
           Process Automation

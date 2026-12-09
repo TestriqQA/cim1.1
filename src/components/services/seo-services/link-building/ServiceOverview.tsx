@@ -34,7 +34,7 @@ export default function ServiceOverview() {
             icon: Megaphone,
             title: "Digital PR",
             description: "Earn links through newsworthy content, press releases, and media coverage in your industry.",
-            details: ["Press releases", "Data studies", "Expert quotes", <Link key="pitching" href="/services/performance-marketing" className="hover:underline" style={{ color: "var(--secondary-text)" }}>Media pitching</Link>],
+            details: ["Press releases", "Data studies", "Expert quotes", "Media pitching"],
         },
         {
             id: 4,

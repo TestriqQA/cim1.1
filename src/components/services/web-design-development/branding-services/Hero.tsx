@@ -24,7 +24,7 @@ const hero: HeroData = {
     taglineClass: "text-lg md:text-xl leading-relaxed",
     taglineExtra: (
         <>
-            As an expert <Link href="/services/seo-services" className="underline underline-offset-2 hover:underline" style={{ color: "var(--accent-cyan-text)" }}>online reputation management</Link> agency and <Link href="/services/web-design-development" className="underline underline-offset-2 hover:underline" style={{ color: "var(--accent-cyan-text)" }}>website design services</Link> provider, we specialize in crafting <Link href="/blog/future-web-development-nextjs" className="underline underline-offset-2 hover:underline" style={{ color: "var(--accent-cyan-text)" }}>high-impact digital narratives</Link> for global leaders. We don&apos;t just build websites; we engineer Personal Branding Services that position you as an undisputed authority in your niche.
+            As an expert <Link href="/services/seo-services" className="underline underline-offset-2 hover:underline" style={{ color: "var(--accent-cyan-text)" }}>online reputation management</Link> agency and <Link href="/services/web-design-development" className="underline underline-offset-2 hover:underline" style={{ color: "var(--accent-cyan-text)" }}>website design services</Link> provider, we specialize in crafting high-impact digital narratives for global leaders. We don&apos;t just build websites; we engineer Personal Branding Services that position you as an undisputed authority in your niche.
         </>
     ),
     cta: { href: "/contact", label: "Control Your Narrative" },

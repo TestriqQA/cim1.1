@@ -20,7 +20,7 @@ export default function Process() {
             number: "01",
             icon: Search,
             title: "Discovery & Strategy",
-            description: <><span className="text-inherit">Understanding your </span><Link href="/services/brand-identity-design" className="underline underline-offset-2 text-[var(--accent-sky-text)] hover:underline">content strategy</Link>, channel requirements, and integration landscape.</>,
+            description: <><span className="text-inherit">Understanding your </span><Link href="/services/seo-services/seo-content-writing-services" className="underline underline-offset-2 text-[var(--accent-sky-text)] hover:underline">content strategy</Link>, channel requirements, and integration landscape.</>,
             details: [
                 "Content audit & strategy",
                 "Channel mapping",

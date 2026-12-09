@@ -26,7 +26,7 @@ const reasons: Reason[] = [
     {
         icon: Video,
         title: "Video Streaming Mastery",
-        description: <>HD video delivery with adaptive bitrate streaming, DRM protection, and seamless playback across <Link href="/services/web-design-development/entertainment-media" className="underline underline-offset-2 hover:underline" style={{ color: "var(--brand-purple-text)" }}>devices</Link>.</>,
+        description: <>HD video delivery with adaptive bitrate streaming, DRM protection, and seamless playback across devices.</>,
         features: ["4K streaming", "DRM protection", "Fast loading"],
         color: "from-[#ec4899] to-[#db2777]",
         iconColor: "#ec4899",

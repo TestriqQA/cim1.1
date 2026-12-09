@@ -85,7 +85,7 @@ export default function TechStack() {
                 // 2026): Surfer SEO is now "Surfer" (surfer.ai), and Hotjar is now
                 // part of Contentsquare. The old logo files stay; other pages use them.
                 { name: "Surfer", description: "Real-time content relevance and quality optimization.", logo: "/images/techstack_logos/Surfer-logo.png", link: "/services/seo-services/seo-content-writing-services" },
-                { name: "Google Search Console", description: "Monitoring Core Web Vitals optimization and indexing.", logo: "/images/organic_growth_and_seo/google-search-console-logo.webp", link: "/services/performance-marketing" },
+                { name: "Google Search Console", description: "Monitoring Core Web Vitals optimization and indexing.", logo: "/images/organic_growth_and_seo/google-search-console-logo.webp", link: "/services/seo-services/technical-seo-services" },
                 { name: "Clearscope", description: "Ensuring semantic search optimization for AI-era rankings.", logo: "/images/techstack_logos/Clearscope-logo.jpg" },
                 { name: "Contentsquare (formerly Hotjar)", description: "Analyzing User experience SEO and page interaction.", logo: "/images/techstack_logos/Contentsquare-logo.png" },
             ],
@@ -111,7 +111,7 @@ export default function TechStack() {
             description: "Rankings, traffic and page speed over time",
             icon: Activity,
             technologies: [
-                { name: "Google Search Console", description: "Performance Tracking", logo: "/images/organic_growth_and_seo/google-search-console-logo.webp", link: "/services/performance-marketing" },
+                { name: "Google Search Console", description: "Performance Tracking", logo: "/images/organic_growth_and_seo/google-search-console-logo.webp", link: "/services/seo-services/technical-seo-services" },
                 { name: "Google Analytics 4", description: "Traffic Analysis", logo: "/images/organic_growth_and_seo/google-analytics-logo.webp", link: "/services/performance-marketing" },
                 { name: "PageSpeed Insights", description: "Speed Testing", logo: "/images/techstack_logos/PageSpeed-Insights-logo.svg" },
                 { name: "GTmetrix", description: "Performance", logo: "/images/techstack_logos/Gtmetrix-logo.webp" },

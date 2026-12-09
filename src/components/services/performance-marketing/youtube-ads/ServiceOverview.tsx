@@ -21,7 +21,7 @@ export default function ServiceOverview() {
         },
         {
             icon: ListVideo,
-            title: <Link href="/services/seo-services" className="hover:text-[var(--primary)] transition-colors">In-Feed Video Ads</Link>,
+            title: <Link href="/services/social-media-marketing-services/video-marketing-agency" className="hover:text-[var(--primary)] transition-colors">In-Feed Video Ads</Link>,
             description: "Promote your videos in search results and next to related videos.",
             features: ["High intent", "Subscriber growth", "Content promotion", "Native look"],
         },

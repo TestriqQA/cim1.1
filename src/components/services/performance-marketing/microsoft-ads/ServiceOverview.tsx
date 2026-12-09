@@ -26,7 +26,7 @@ export default function ServiceOverview() {
     const services = [
         {
             icon: Search,
-            title: <Link href="/services/seo-services" className="hover:text-[var(--primary)] transition-colors">Search Ads</Link>,
+            title: <Link href="/services/performance-marketing" className="hover:text-[var(--primary)] transition-colors">Search Ads</Link>,
             description: "Capture high-intent traffic on Bing, Yahoo, and AOL search results.",
             color: msBlue,
             fill: "#005A9E",

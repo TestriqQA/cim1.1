@@ -46,7 +46,7 @@ export default function TechStack() {
             label: "Analytics & Data",
             icon: Activity,
             tools: [
-                { name: "Google Analytics 4", description: <Link href="/services/seo-services" className="hover:text-[var(--primary)] transition-colors">Web Tracking</Link>, logo: "/images/organic_growth_and_seo/google-analytics-logo.webp" },
+                { name: "Google Analytics 4", description: <Link href="/blog/data-analytics-insights-action" className="hover:text-[var(--primary)] transition-colors">Web Tracking</Link>, logo: "/images/organic_growth_and_seo/google-analytics-logo.webp" },
                 { name: "Google Tag Manager", description: "Tag Implementation", logo: "/images/techstack_logos/google-tag-manager-logo.svg" },
                 { name: "Looker Studio", description: "Reporting", logo: "/images/techstack_logos/Google-Looker-Studio-logo.svg" },
             ],

@@ -18,7 +18,7 @@ const steps = [
         number: "02",
         icon: Lightbulb,
         title: "Strategy & Planning",
-        description: <span>Our team develops a comprehensive <Link href="/services/brand-identity-design" className="hover:text-[var(--accent-teal-text)] transition-colors">strategy</Link> and roadmap tailored to your specific needs.</span>,
+        description: <span>Our team develops a comprehensive strategy and roadmap tailored to your specific needs.</span>,
         gradient: "linear-gradient(135deg, var(--brand-cyan), var(--brand-teal))",
     },
     {

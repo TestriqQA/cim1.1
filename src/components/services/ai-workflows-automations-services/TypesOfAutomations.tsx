@@ -7,7 +7,7 @@ export default function TypesOfAutomations() {
     const automationTypes = [
         {
             icon: Workflow,
-            title: <Link href="/services/web-design-development/business-corporate" className="hover:text-[var(--accent-orange-text)] transition-colors">Business Process Automation (BPA)</Link>,
+            title: <Link href="/blog/ai-workflows-automating-business-processes" className="hover:text-[var(--accent-orange-text)] transition-colors">Business Process Automation (BPA)</Link>,
             description: "Revolutionize your back office. We automate end-to-end cycles - from procurement to payroll - reducing cycle times by up to 70%.",
             features: ["Workflow Orchestration", "Multi-step Automation", "Conditional Logic", "Error Handling"],
             gradient: "from-blue-600 to-cyan-500",

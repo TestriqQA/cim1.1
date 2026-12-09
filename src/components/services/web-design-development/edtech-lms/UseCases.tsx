@@ -44,7 +44,7 @@ const industries: Industry[] = [
     {
         icon: Globe,
         title: "Non-Profits & NGOs",
-        description: <><Link href="/services/web-design-development/landing-pages" className="underline underline-offset-2 hover:underline" style={{ color: "var(--brand-purple-text)" }}>Global education initiatives</Link> and community learning platforms.</>,
+        description: <>Global education initiatives and community learning platforms.</>,
         color: "from-[#ec4899] to-[#db2777]",
         iconColor: "#ec4899",
     },

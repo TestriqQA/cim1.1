@@ -55,7 +55,7 @@ const technologies: TechCategory[] = [
         description: "Fast, reliable hosting for global reach",
         icon: Cloud,
         items: [
-            { name: "Vercel", url: "/services/web-design-development/saas-development-services", logos: ["/images/techstack_logos/vercel-logo.webp"] },
+            { name: "Vercel", url: "/services/web-design-development/nextjs-development-services", logos: ["/images/techstack_logos/vercel-logo.webp"] },
             { name: "Netlify", logos: ["/images/techstack_logos/netlify-logo.svg"] },
             { name: "Cloudflare", logos: ["/images/techstack_logos/Cloudflare-logo.webp"] },
         ],

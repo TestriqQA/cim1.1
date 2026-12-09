@@ -25,7 +25,7 @@ export default function TechStack() {
             icon: Palette,
             tools: [
                 { name: "X Ad Composer", description: "Native Ad Creation", logo: "/images/techstack_logos/X-logo-hero-image.png" },
-                { name: "Creative Studio", description: <Link href="/services/web-design-development" className="hover:text-[var(--primary)] transition-colors">Visual Design</Link>, logo: "/images/techstack_logos/X-logo-hero-image.png" },
+                { name: "Creative Studio", description: <Link href="/services/brand-identity-design" className="hover:text-[var(--primary)] transition-colors">Visual Design</Link>, logo: "/images/techstack_logos/X-logo-hero-image.png" },
                 { name: "Adobe Premiere", description: <Link href="/services/social-media-marketing-services/video-marketing-agency" className="hover:text-[var(--primary)] transition-colors">Video Editing</Link>, logo: "/images/techstack_logos/Adobe-Premiere-logo.png" },
             ],
         },
@@ -44,8 +44,8 @@ export default function TechStack() {
             label: "Measurement",
             icon: Activity,
             tools: [
-                { name: "X Pixel", description: <Link href="/services/seo-services" className="hover:text-[var(--primary)] transition-colors">Conversion Tracking</Link>, logo: "/images/techstack_logos/X-logo-hero-image.png" },
-                { name: "Google Analytics 4", description: <Link href="/services/seo-services" className="hover:text-[var(--primary)] transition-colors">Cross-Channel</Link>, logo: "/images/organic_growth_and_seo/google-analytics-logo.webp" },
+                { name: "X Pixel", description: <Link href="/services/performance-marketing" className="hover:text-[var(--primary)] transition-colors">Conversion Tracking</Link>, logo: "/images/techstack_logos/X-logo-hero-image.png" },
+                { name: "Google Analytics 4", description: <Link href="/blog/data-analytics-insights-action" className="hover:text-[var(--primary)] transition-colors">Cross-Channel</Link>, logo: "/images/organic_growth_and_seo/google-analytics-logo.webp" },
             ],
         },
     ];

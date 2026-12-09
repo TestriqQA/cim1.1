@@ -35,7 +35,7 @@ export default function Hero() {
     // The six Our Service cards (same icons and links as there), with short
     // labels so they fit a 3-across tile at 375px.
     const formats = [
-        { icon: Search, label: "Search Ads", href: "/services/seo-services" },
+        { icon: Search, label: "Search Ads", href: "/services/performance-marketing" },
         { icon: Globe, label: "Audience Network" },
         { icon: UserCheck, label: "LinkedIn Targeting", href: "/services/performance-marketing/linkedin-ads" },
         { icon: ShoppingBag, label: "Shopping" },

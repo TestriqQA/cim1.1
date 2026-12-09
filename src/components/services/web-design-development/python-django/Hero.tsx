@@ -99,7 +99,7 @@ export default function Hero() {
                         </h1>
 
                         <p className="text-lg md:text-xl leading-relaxed max-w-xl mx-auto lg:mx-0 animate-slideUp delay-100" style={{ color: "var(--secondary-text)" }}>
-                            From <Link href="/services/web-design-development/business-corporate" className="text-[var(--brand-blue-text)] underline underline-offset-2 hover:underline">enterprise web applications</Link> to <Link href="/services/mobile-app-development" className="text-[var(--brand-blue-text)] underline underline-offset-2 hover:underline">powerful APIs</Link>, we leverage Python&apos;s versatility and Django&apos;s rapid development to build secure, scalable solutions.
+                            From <Link href="/services/web-design-development/business-corporate" className="text-[var(--brand-blue-text)] underline underline-offset-2 hover:underline">enterprise web applications</Link> to <Link href="/services/web-design-development/nodejs-backend" className="text-[var(--brand-blue-text)] underline underline-offset-2 hover:underline">powerful APIs</Link>, we leverage Python&apos;s versatility and Django&apos;s rapid development to build secure, scalable solutions.
                         </p>
 
                         {/* Feature Pills */}

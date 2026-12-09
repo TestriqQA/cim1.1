@@ -14,7 +14,7 @@ export default function ServiceOverview() {
         {
             icon: Cpu,
             title: "Operational Efficiency",
-            description: <span>Reduce operational costs by automating complex business processes and improving resource allocation with <Link href="/blog/web-performance-optimization-speed" className="hover:text-[var(--accent-violet-text)] underline underline-offset-2">Operational Efficiency</Link>.</span>,
+            description: <span>Reduce operational costs by automating complex business processes and improving resource allocation with Operational Efficiency.</span>,
             gradient: "from-purple-500 to-pink-500",
             iconBg: "bg-purple-500/10",
             iconColor: "text-purple-500",
@@ -22,7 +22,7 @@ export default function ServiceOverview() {
         {
             icon: TrendingUp,
             title: "Cost Reduction",
-            description: <span>Achieve significant savings through reduced <Link href="/services/additional-support-services" className="hover:text-[var(--accent-green-text)] underline underline-offset-2">labor costs</Link>, fewer errors, and optimized resource utilization.</span>,
+            description: <span>Achieve significant savings through reduced labor costs, fewer errors, and optimized resource utilization.</span>,
             gradient: "from-green-500 to-emerald-500",
             iconBg: "bg-green-500/10",
             iconColor: "text-green-500",

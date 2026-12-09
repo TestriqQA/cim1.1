@@ -101,7 +101,7 @@ const steps: Step[] = [
     {
         icon: Zap,
         title: "Ad Deployment & Scaling",
-        description: <>Launching high-converting <Link href="/services/performance-marketing" className="text-[var(--accent-indigo-text)] hover:underline underline underline-offset-2">Instagram Advertising Services</Link> using Meta Pixel and CAPI for measurable ROI.</>,
+        description: <>Launching high-converting <Link href="/services/performance-marketing/meta-ads" className="text-[var(--accent-indigo-text)] hover:underline underline underline-offset-2">Instagram Advertising Services</Link> using Meta Pixel and CAPI for measurable ROI.</>,
         details: [
             "Full-funnel ad setup",
             "Retargeting loop build",

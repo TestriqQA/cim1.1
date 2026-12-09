@@ -25,7 +25,7 @@ export default function WhyChooseUs() {
         },
         {
             icon: Layers,
-            title: <Link href="/services/web-design-development/nextjs-development-services" className="hover:text-[var(--accent-violet-text)] transition-colors">Scalable Workflows</Link>,
+            title: <>Scalable Workflows</>,
             description: "Grow without the growing pains. Our architectures are designed for infinite scale, handling everything from AI-powered email triage and response automation for startups to complex ERP synchronizations for large enterprises.",
             gradient: "from-purple-500 to-indigo-500",
             iconBg: "bg-purple-500/10",

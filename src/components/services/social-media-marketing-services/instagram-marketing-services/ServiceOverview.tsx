@@ -31,7 +31,7 @@ const services: { icon: LucideIcon; title: string; description: ReactNode }[] = 
     {
         icon: Megaphone,
         title: "Instagram Advertising Services & Ad Management",
-        description: <>Go beyond &apos;Boost Post.&apos; Our <Link href="/services/performance-marketing" className={linkClass}>Instagram ad campaign management</Link> for ecommerce utilizes advanced Meta Pixel tracking and CAPI integration.</>,
+        description: <>Go beyond &apos;Boost Post.&apos; Our <Link href="/services/performance-marketing/meta-ads" className={linkClass}>Instagram ad campaign management</Link> for ecommerce utilizes advanced Meta Pixel tracking and CAPI integration.</>,
     },
     {
         icon: Users,

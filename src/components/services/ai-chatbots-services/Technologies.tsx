@@ -27,7 +27,7 @@ export default function Technologies() {
         {
             icon: BarChart3,
             title: "Predictive Analytics Dashboard",
-            description: <span>Go beyond basic metrics. Track <Link href="/services/performance-marketing" className="underline underline-offset-2 hover:text-[var(--accent-pink-text)] transition-colors">user sentiment</Link>, intent trends, and conversation drop-off points.</span>,
+            description: <span>Go beyond basic metrics. Track user sentiment, intent trends, and conversation drop-off points.</span>,
             details: ["Sentiment tracking", "Intent heatmaps", "Conversion attribution", "Custom reports"],
         },
     ];

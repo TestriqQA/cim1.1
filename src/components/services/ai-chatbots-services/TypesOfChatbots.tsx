@@ -33,7 +33,7 @@ export default function TypesOfChatbots() {
         {
             icon: Stethoscope,
             title: "AI Chatbot for Healthcare Patient Engagement",
-            description: <span>HIPAA-compliant assistants that handle <Link href="/services/additional-support-services" className="underline underline-offset-2 hover:text-[var(--accent-green-text)] transition-colors">Automated appointment booking</Link> and symptom triage, freeing up your medical staff to focus on care.</span>,
+            description: <span>HIPAA-compliant assistants that handle <Link href="/services/web-design-development/healthcare-portals" className="underline underline-offset-2 hover:text-[var(--accent-green-text)] transition-colors">Automated appointment booking</Link> and symptom triage, freeing up your medical staff to focus on care.</span>,
             features: ["Secure patient intake", "Medical terminology NLU", "Appointment booking", "Symptom triage"],
             gradient: "from-emerald-600 to-teal-500",
             iconBg: "bg-emerald-500/10",

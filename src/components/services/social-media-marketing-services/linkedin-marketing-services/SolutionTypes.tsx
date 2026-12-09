@@ -75,7 +75,7 @@ const solutions: Solution[] = [
     {
         icon: Briefcase,
         key: "recruiting",
-        title: <Link href="/services/web-design-development/blog-design-services" className="hover:underline text-inherit">Recruiting & HR</Link>,
+        title: <Link href="/services/web-design-development/business-corporate" className="hover:underline text-inherit">Recruiting & HR</Link>,
         description: "Dominate LinkedIn recruitment advertising services to attract top global talent.",
         features: ["Employer branding", "Job promotion", "Talent acquisition", "Company culture"],
         color: "#A855F7",
