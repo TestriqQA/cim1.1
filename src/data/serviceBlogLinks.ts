@@ -107,6 +107,7 @@ const BY_SERVICE: Record<string, [number, number, number]> = {
     "web-design-development/shopify-development-services": [6, 7, 8],
     "web-design-development/nextjs-development-services": [9, 0, 10],
     "web-design-development/react-development-services": [10, 9, 20],
+    "web-design-development/typescript-development-services": [22, 10, 1],
     "web-design-development/laravel-php": [1, 11, 2],
     "web-design-development/nodejs-backend": [12, 13, 14],
     "web-design-development/python-django": [15, 16, 17],

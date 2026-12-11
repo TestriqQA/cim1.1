@@ -67,6 +67,7 @@ const ACCENTS: Record<string, string> = {
     "/services/web-design-development/react-development-services": "--accent-sky-text",
     "/services/web-design-development/real-estate-platforms": "--accent-teal-text",
     "/services/web-design-development/saas-development-services": "--brand-blue-text",
+    "/services/web-design-development/typescript-development-services": "--brand-blue-text",
     "/services/web-design-development/shopify-development-services": "--accent-lime-text",
     "/services/web-design-development/strapi-headless-cms": "--accent-indigo-text",
     "/services/web-design-development/travel-and-hospitality-services": "--accent-teal-text",
