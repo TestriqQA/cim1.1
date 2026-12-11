@@ -95,7 +95,7 @@ export const teamMembers: TeamMember[] = [
       "Software Testing",
       "Business Development",
     ],
-    linkedin: "https://www.linkedin.com/in/goutam-mishra-96194117/",
+    linkedin: "https://www.linkedin.com/in/goutam-mishra-96194117",
     highlights: [
       "Scoping and estimation for new engagements",
       "Delivery governance against the agreed brief",
@@ -119,7 +119,7 @@ export const teamMembers: TeamMember[] = [
       "Data & Analytics",
       "Talent Acquisition",
     ],
-    linkedin: "https://www.linkedin.com/in/rohan-maske/",
+    linkedin: "https://www.linkedin.com/in/rohan-maske",
     highlights: [
       "Day-to-day Operations & Resource Planning",
       "Team Management, Hiring & Talent Acquisition",
@@ -148,7 +148,7 @@ export const teamMembers: TeamMember[] = [
     bio: "Prakash leads engineering on client builds: architecture decisions, code review, and the performance and accessibility work that decides whether a site is genuinely fast for real people on real devices. Most of our Next.js and headless-CMS work ships through his review.",
     image: "/images/team/prakash-mishra.webp",
     expertise: ["Next.js & React", "System Architecture", "Web Performance"],
-    linkedin: "https://www.linkedin.com/in/prakashmmishra/",
+    linkedin: "https://www.linkedin.com/in/prakashmmishra",
     highlights: [
       "Architecture and tech-stack decisions for client builds",
       "Code review and engineering quality standards",
@@ -166,7 +166,7 @@ export const teamMembers: TeamMember[] = [
     bio: "Aakash brings 8+ years of QA experience to connecting business needs with practical technology solutions. He leads quality initiatives, supports digital growth planning, and develops client and partner relationships across Testriq QA Lab and Cinute InfoMedia. His work includes exploring AI and automation, identifying collaboration opportunities, and helping shape solutions that support clients' business goals.",
     image: "/images/team/aakash-yadav.webp",
     expertise: ["Quality Engineering", "Business Strategy", "Partnerships"],
-    linkedin: "https://www.linkedin.com/in/aakashyadav9890/",
+    linkedin: "https://www.linkedin.com/in/aakashyadav9890",
   },
   {
     id: "jayesh-mistry",
@@ -189,7 +189,7 @@ export const teamMembers: TeamMember[] = [
     // No photo on file yet — see the note on Ratnesh above.
     image: "/images/team/sushma-pal.jpeg",
     expertise: ["Technical SEO", "Content Strategy", "Organic Growth"],
-    linkedin: "https://www.linkedin.com/in/sushma-pal131/",
+    linkedin: "https://www.linkedin.com/in/sushma-pal131",
   },
   {
     id: "ved-patil",
@@ -200,7 +200,7 @@ export const teamMembers: TeamMember[] = [
     bio: "Ved plans and executes the on-page, technical and content SEO that grows organic traffic and conversions. Their specialism is keyword strategy and SERP analysis — turning search data into rankings rather than into a report nobody acts on.",
     image: "/images/team/ved-patil.jpeg",
     expertise: ["Keyword Strategy", "SERP Analysis", "On-page SEO"],
-    linkedin: "https://www.linkedin.com/in/ved-patil-07511b2b4/",
+    linkedin: "https://www.linkedin.com/in/ved-patil-07511b2b4",
   },
   {
     id: "ratnesh-waghare",
@@ -217,7 +217,7 @@ export const teamMembers: TeamMember[] = [
       "UI Engineering",
       "Responsive Interfaces",
     ],
-    linkedin: "https://www.linkedin.com/in/ratnesh-waghare-63782a293/",
+    linkedin: "https://www.linkedin.com/in/ratnesh-waghare-63782a293",
   },
   {
     id: "priya-choudhary",
@@ -228,7 +228,7 @@ export const teamMembers: TeamMember[] = [
     bio: "Priya builds native and cross-platform apps in Flutter and React Native for startups and SMEs across India, with a focus on clean architecture and budget-smart MVPs. She writes about app development cost, tech stacks and shipping faster.",
     image: "/images/team/priya-choudhary.webp",
     expertise: ["Flutter", "React Native", "Mobile Architecture"],
-    linkedin: "https://www.linkedin.com/in/choudharypriya/",
+    linkedin: "https://www.linkedin.com/in/choudharypriya",
   },
 ];
 
