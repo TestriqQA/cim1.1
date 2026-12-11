@@ -18,7 +18,11 @@ export default function Technologies() {
     },
     { name: "Vue.js", logo: "/images/techstack_logos/vuejs-logo.svg" },
     { name: "Angular", logo: "/images/techstack_logos/angularjs-logo.svg" },
-    { name: "TypeScript", logo: "/images/techstack_logos/typescript-logo.svg" },
+    {
+      name: "TypeScript",
+      logo: "/images/techstack_logos/typescript-logo.svg",
+      href: "/services/web-design-development/typescript-development-services",
+    },
     { name: "JavaScript", logo: "/images/techstack_logos/javascript-logo.svg" },
     { name: "HTML5", logo: "/images/techstack_logos/html5-logo.svg" },
     { name: "CSS3", logo: "/images/techstack_logos/css3-logo.svg" },

@@ -27,6 +27,7 @@ const groups: Array<Group & { base: string }> = [
             ["shopify-development-services", "Shopify Development Services"],
             ["nextjs-development-services", "Next.js Development Services"],
             ["react-development-services", "React Development Services"],
+            ["typescript-development-services", "TypeScript Development Services"],
             ["laravel-php", "Laravel & PHP Development"],
             ["nodejs-backend", "Node.js & Backend Development"],
             ["python-django", "Python & Django Development"],
