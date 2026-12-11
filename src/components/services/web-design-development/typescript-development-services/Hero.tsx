@@ -58,8 +58,8 @@ export default function Hero() {
                                 className="relative w-full max-w-lg aspect-square rounded-3xl overflow-hidden border flex items-center justify-center"
                                 style={{ borderColor: "rgba(49, 120, 198, 0.2)", background: "linear-gradient(135deg, rgba(49, 120, 198, 0.06), var(--card-bg))" }}
                             >
-                                <div className="w-44 h-44 md:w-56 md:h-56 relative">
-                                    <Image src="/images/techstack_logos/typescript-logo.svg" alt="TypeScript logo" fill className="object-contain" priority />
+                                <div className="w-40 h-40 md:w-48 md:h-48 relative drop-shadow-xl">
+                                    <Image src="/images/techstack_logos/typescript-logo-hero.svg" alt="TypeScript logo" fill className="object-contain" priority />
                                 </div>
                                 <div className="absolute w-72 h-72 rounded-full border opacity-20" style={{ borderColor: "#3178C6" }} />
                                 <div className="absolute w-96 h-96 rounded-full border opacity-10" style={{ borderColor: "#235A97" }} />
