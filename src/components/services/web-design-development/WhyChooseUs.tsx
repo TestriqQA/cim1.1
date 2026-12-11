@@ -26,7 +26,7 @@ export default function WhyChooseUs() {
         {
             icon: Lock,
             title: "Enterprise-Grade Security",
-            description: <>Advanced protocols and AWS-secured architecture. <Link href="/services/web-design-development/fintech-solutions" className="underline underline-offset-2 hover:text-[var(--brand-blue-text)] hover:underline transition-colors">Enterprise-Grade Security</Link> ensuring rigorously tested delivery on first deployment for peace of mind.</>,
+            description: <>Advanced protocols and AWS-secured architecture. <Link href="/blog/enterprise-app-security-audit" className="underline underline-offset-2 hover:text-[var(--brand-blue-text)] hover:underline transition-colors">Enterprise-Grade Security</Link> ensuring rigorously tested delivery on first deployment for peace of mind.</>,
             color: "from-[#bc3feb] to-[#fab900]",
         },
         {

@@ -9,7 +9,7 @@ export default function Technologies() {
     {
       name: "React",
       logo: "/images/techstack_logos/react-logo.svg",
-      href: "/services/web-design-development/nextjs-development-services",
+      href: "/services/web-design-development/react-development-services",
     },
     {
       name: "Next.js",

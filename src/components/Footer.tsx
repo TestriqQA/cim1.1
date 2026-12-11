@@ -45,7 +45,8 @@ export default function Footer() {
             items: [
                 { name: "WordPress", href: "/services/web-design-development/wordpress-development-services" },
                 { name: "Shopify", href: "/services/web-design-development/shopify-development-services" },
-                { name: "Next.js & React", href: "/services/web-design-development/nextjs-development-services" },
+                { name: "Next.js", href: "/services/web-design-development/nextjs-development-services" },
+                { name: "React", href: "/services/web-design-development/react-development-services" },
                 { name: "Laravel & PHP", href: "/services/web-design-development/laravel-php" },
                 { name: "Node.js", href: "/services/web-design-development/nodejs-backend" },
                 { name: "Python & Django", href: "/services/web-design-development/python-django" },
