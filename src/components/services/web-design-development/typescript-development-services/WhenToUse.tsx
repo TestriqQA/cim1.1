@@ -89,7 +89,7 @@ export default function WhenToUse() {
                             </p>
                             <p className="leading-relaxed" style={{ color: "var(--secondary-text)" }}>
                                 Node.js can now run TypeScript files directly, but the{" "}
-                                <ExtLink href="https://nodejs.org/en/learn/typescript/run-natively">Node.js guide to running TypeScript</ExtLink> notes that it does not report type errors. A separate type-check in CI is still needed.
+                                <ExtLink href="https://nodejs.org/learn/typescript/run-natively">Node.js guide to running TypeScript</ExtLink> notes that it does not report type errors. A separate type-check in CI is still needed.
                             </p>
                         </div>
                     </div>
