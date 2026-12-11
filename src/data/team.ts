@@ -31,7 +31,7 @@
 // headshots would be picked up automatically — nothing in the components needs
 // to change.
 //
-// The later portraits (Jayesh, Ved, Priya) were pulled from their Sanity blog
+// The later portraits (Jayesh, Priya) were pulled from their Sanity blog
 // author records and squared with a saliency-weighted crop, so they are framed
 // on the face but not to the same hand-tuned 14%/45% rule as the six above.
 // `placeholder-avatar.webp` is a neutral stand-in at the same 576px, used where
@@ -190,17 +190,6 @@ export const teamMembers: TeamMember[] = [
     image: "/images/team/sushma-pal.jpeg",
     expertise: ["Technical SEO", "Content Strategy", "Organic Growth"],
     linkedin: "https://www.linkedin.com/in/sushma-pal131",
-  },
-  {
-    id: "ved-patil",
-    tier: "featured",
-    name: "Ved Patil",
-    role: "Lead SEO Executive",
-    focus: "On-page & Technical SEO",
-    bio: "Ved plans and executes the on-page, technical and content SEO that grows organic traffic and conversions. Their specialism is keyword strategy and SERP analysis — turning search data into rankings rather than into a report nobody acts on.",
-    image: "/images/team/ved-patil.jpeg",
-    expertise: ["Keyword Strategy", "SERP Analysis", "On-page SEO"],
-    linkedin: "https://www.linkedin.com/in/ved-patil-07511b2b4",
   },
   {
     id: "ratnesh-waghare",
