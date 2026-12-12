@@ -14,47 +14,17 @@ const avatarUrl = (source: any) =>
     urlFor(source).width(400).fit('max').auto('format').quality(75).url();
 
 /**
- * Reading time in whole minutes, counted from the post body at 200 wpm.
+ * Reading time in whole minutes, from the post's word count at 200 wpm.
  *
- * T14: `readTime` is a hand-entered number in the CMS, so nearly every post
- * reported "5 min read" (the old fallback) regardless of length, and at least
- * one shipped "-1m". Counting words removes both failure modes. Walks Portable
- * Text first and falls back to the legacy markdown field; the stored value is
- * only used when a post has no body text at all.
+ * T14: `readTime` is a hand-entered number in the CMS, and most posts leave it
+ * empty, so it can't be trusted. The words are counted in the query (see
+ * `postWordCount` in queries.ts) because list views don't fetch the body:
+ * counting here gave every card "1 min read". Cards and article pages share
+ * that one number, so they always agree. The legacy markdown field comes next,
+ * and the stored value is only used when a post has no body text at all.
  */
-type TextNode = {
-    text?: string;
-    children?: TextNode[];
-    rows?: { cells?: string[] }[];
-};
-
-function readingMinutes(blocks: unknown, markdown?: string, stored?: number): number {
-    let words = 0;
-
-    if (Array.isArray(blocks)) {
-        // narrowed by the guard above; Sanity hands us loosely-shaped nodes
-        const walk = (nodes: TextNode[]) => {
-            for (const node of nodes) {
-                if (!node) continue;
-                if (typeof node.text === 'string') {
-                    words += node.text.split(/\s+/).filter(Boolean).length;
-                }
-                if (Array.isArray(node.children)) walk(node.children);
-                // table blocks keep their text in rows[].cells[]
-                if (Array.isArray(node.rows)) {
-                    for (const row of node.rows) {
-                        if (!Array.isArray(row?.cells)) continue;
-                        for (const cell of row.cells) {
-                            if (typeof cell === 'string') {
-                                words += cell.split(/\s+/).filter(Boolean).length;
-                            }
-                        }
-                    }
-                }
-            }
-        };
-        walk(blocks as TextNode[]);
-    }
+function readingMinutes(wordCount?: number | null, markdown?: string, stored?: number): number {
+    let words = wordCount ?? 0;
 
     if (!words && typeof markdown === 'string') {
         words = markdown
@@ -134,7 +104,7 @@ export function mapSanityPostToBlogPost(sanityPost: any): BlogPost {
         image: sanityPost.mainImage ? postImageUrl(sanityPost.mainImage) : '',
         publishedAt: sanityPost.publishedAt,
         updatedAt: sanityPost._updatedAt,
-        readTime: readingMinutes(sanityPost.content, sanityPost.markdownContent, sanityPost.readTime),
+        readTime: readingMinutes(sanityPost.wordCount, sanityPost.markdownContent, sanityPost.readTime),
         featured: sanityPost.featured || false,
         seo: sanityPost.seo,
         schema: sanityPost.schema,
