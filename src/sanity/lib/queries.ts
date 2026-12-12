@@ -7,6 +7,16 @@ export const settingsQuery = defineQuery(`*[_type == "settings"][0]`);
 // when the document was created.
 const postDate = /* groq */ `coalesce(publishedAt, _createdAt)`;
 
+// Words in the post body, counted here so the list views can show a reading
+// time without fetching every article's text. Paragraphs, then button labels,
+// then table cells. pt::text joins paragraphs with line breaks, not spaces, so
+// each break glues two words together; the block count adds those back.
+const postWordCount = /* groq */ `
+  coalesce(count(string::split(pt::text(content), " ")[@ != ""]) + count(content[_type == "block" && pt::text(@) != ""]) - 1, 0)
+  + coalesce(count(string::split(array::join(content[defined(text)].text, " "), " ")[@ != ""]), 0)
+  + coalesce(count(string::split(array::join(content[defined(rows)].rows[].cells[], " "), " ")[@ != ""]), 0)
+`;
+
 const postFields = /* groq */ `
   _id,
   "status": select(_originalId in path("drafts.**") => "draft", "published"),
@@ -19,6 +29,7 @@ const postFields = /* groq */ `
   "publishedAt": ${postDate},
   _updatedAt,
   readTime,
+  "wordCount": ${postWordCount},
   featured,
   tags,
   seo,
