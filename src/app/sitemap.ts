@@ -177,7 +177,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   // link pointing at them, which is the definition of an orphan URL.
   const productRoutes: MetadataRoute.Sitemap = listedProducts.map((product) => ({
     url: `${baseUrl}/products/${product.slug}`,
-    lastModified: d("2026-11-27"),
+    lastModified: d("2026-12-16"),
     changeFrequency: "monthly" as const,
     priority: 0.7,
   }));

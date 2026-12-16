@@ -229,7 +229,7 @@ const PrivacyPolicyClient: React.FC = () => {
                 {
                     subtitle: "",
                     text:
-                        "Privacy Team - Cinute InfoMedia\nEmail: contact@cinuteinfomedia.com\nPhone: +91 9004988859 / +91 7700995410\nAddress: Office #3, 2nd Floor, Ashley Tower, Kanakia Road, Vagad Nagar, Beverly Park, Mira Road, Mira Bhayandar, Mumbai, Maharashtra 401105, India.",
+                        "Privacy Team - Cinute InfoMedia\nEmail: contact@cinuteinfomedia.com\nPhone: +91 9004988859 / +91 7700995410\nRegistered address: Shop No. 3, 2nd Floor, Ashley Tower, St Jalaram Bapa Marg, Near HDFC Bank, Mira Road East, Mira Bhayandar, Thane, Maharashtra 401107, India",
                 },
             ],
         },
@@ -360,14 +360,8 @@ const PrivacyPolicyClient: React.FC = () => {
                             <p className="font-semibold mb-2" style={{ color: "var(--foreground)" }}>
                                 Cinute InfoMedia
                             </p>
-                            <p className="text-sm mb-1" style={{ color: "var(--secondary-text)" }}>
-                                Office #3, 2nd Floor, Ashley Tower, Kanakia Road, Vagad Nagar, Beverly Park
-                            </p>
-                            <p className="text-sm mb-1" style={{ color: "var(--secondary-text)" }}>
-                                Mira Road, Mira Bhayandar, Mumbai, Maharashtra 401105
-                            </p>
                             <p className="text-sm" style={{ color: "var(--secondary-text)" }}>
-                                India
+                                Registered address: Shop No. 3, 2nd Floor, Ashley Tower, St Jalaram Bapa Marg, Near HDFC Bank, Mira Road East, Mira Bhayandar, Thane, Maharashtra 401107, India
                             </p>
                         </div>
 

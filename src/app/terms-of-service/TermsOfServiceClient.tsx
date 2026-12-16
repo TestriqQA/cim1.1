@@ -258,7 +258,7 @@ const TermsOfServiceClient: React.FC = () => {
                 {
                     subtitle: "",
                     text:
-                        "Cinute InfoMedia\nEmail: contact@cinuteinfomedia.com\nPhone: +91 9004988859 / +91 7700995410\nAddress: Office #3, 2nd Floor, Ashley Tower, Kanakia Road, Vagad Nagar, Beverly Park, Mira Road, Mira Bhayandar, Mumbai, Maharashtra 401105, India.",
+                        "Cinute InfoMedia\nEmail: contact@cinuteinfomedia.com\nPhone: +91 9004988859 / +91 7700995410\nRegistered address: Shop No. 3, 2nd Floor, Ashley Tower, St Jalaram Bapa Marg, Near HDFC Bank, Mira Road East, Mira Bhayandar, Thane, Maharashtra 401107, India",
                 },
             ],
         },

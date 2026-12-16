@@ -114,6 +114,12 @@ const products = [
     slug: "chimegenius-ai-pro",
     logo: "/images/chimegenius-ai-pro-logo.svg",
   },
+  {
+    title: "Massthread",
+    description: "AI social media planning & publishing",
+    slug: "massthread",
+    logo: "/images/massthread-logo.svg",
+  },
   // {
   //   title: "Kruti.io",
   //   description: "AI LinkedIn content platform",
