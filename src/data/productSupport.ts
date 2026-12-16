@@ -159,6 +159,30 @@ export const productSupportData: ProductSupport[] = [
             { question: "How much does it cost to post a job?", answer: "TopCareerLive does not currently publish pricing for job postings. Email support@cinuteinfomedia.com and we will put you in touch with the right person." },
         ],
     },
+    // ==========================================================================
+    // Massthread — operated by Cinute InfoMedia, with its own support address.
+    // The three-business-day reply time is from Massthread's terms (section 19).
+    // No phone number is published for it, so none is shown.
+    // ==========================================================================
+    {
+        slug: "massthread",
+        productName: "Massthread",
+        supportEmail: "tech@massthread.com",
+        responseTime: "Within 3 business days",
+        intro: "Questions about Massthread, its launch, or the accounts and data it handles? Email tech@massthread.com and the team will help.",
+        channels: [
+            { icon: "Mail", title: "Email Support", description: "Email tech@massthread.com about the product, launch updates, billing or your personal data.", action: "Email tech@massthread.com", href: "mailto:tech@massthread.com" },
+            { icon: "HelpCircle", title: "Massthread Website", description: "See how it works, the full list of publishing destinations and answers to common questions.", action: "Visit Massthread", href: "https://massthread.com/" },
+            { icon: "BookOpen", title: "Terms of Service", description: "Plans, cancellation, refunds, acceptable use and how connected accounts are handled.", action: "Read the terms", href: "https://massthread.com/terms/" },
+            { icon: "MessageSquare", title: "Work With Us", description: "Want Cinute InfoMedia to plan and run your social media for you? Start a conversation.", action: "Contact us", href: "/contact" },
+        ],
+        commonIssues: [
+            { question: "Can I sign up for Massthread now?", answer: "Not yet. Massthread is not open to the public. Use the launch updates link on massthread.com, or email tech@massthread.com, and you will be told the day it opens." },
+            { question: "How do I disconnect a social account?", answer: "Press Disconnect inside Massthread. That deletes the connection and its encrypted access token immediately. If you revoked access on the platform instead, press Disconnect as well or email tech@massthread.com to have the stored credentials erased." },
+            { question: "How do cancellation and refunds work?", answer: "You can cancel at any time from your account settings, and your plan stays active until the end of the period you have paid for. If you are not satisfied, email tech@massthread.com within 30 days of the first payment on a new paid subscription for a full refund of that payment." },
+            { question: "How do I delete my account or export my data?", answer: "Workspace owners can export their workspace data from inside the product. To close an account, email tech@massthread.com. Account closure is handled by the team within seven days of your request." },
+        ],
+    },
 ];
 
 export function getProductSupportBySlug(slug: string): ProductSupport | undefined {

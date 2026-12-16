@@ -23,6 +23,12 @@ const techLogos: Record<string, { src: string; invert?: boolean }> = {
     "Claude AI": { src: "/images/techstack_logos/anthropic-logo.svg" },
     "Redis": { src: "/images/techstack_logos/redis-logo.svg" },
     "PostgreSQL": { src: "/images/techstack_logos/postgresql-logo.svg" },
+    "LinkedIn": { src: "/images/performance-marketing-logos/LinkedIn-InBug.png" },
+    "Instagram": { src: "/images/techstack_logos/Instagram-logo-hero-image.png" },
+    "Facebook": { src: "/images/techstack_logos/facebook-hero-img.png" },
+    "X": { src: "/images/techstack_logos/X-logo-hero-image.png" },
+    "YouTube": { src: "/images/techstack_logos/Youtube-logo-hero-image.png" },
+    "Pinterest": { src: "/images/techstack_logos/Pinterest-logo.png" },
     "TailwindCSS": { src: "/images/techstack_logos/tailwindcss-logo.svg" },
 };
 
@@ -256,7 +262,7 @@ export default function ProductHero({ product }: { product: Product }) {
                                     alt={product.name}
                                     width={144}
                                     height={144}
-                                    className="relative w-28 h-28 xl:w-36 xl:h-36 rounded-[28px] xl:rounded-[32px] shadow-xl"
+                                    className={`relative w-28 h-28 xl:w-36 xl:h-36 ${product.logoTransparent ? "" : "rounded-[28px] xl:rounded-[32px] shadow-xl"}`}
                                 />
                             </div>
                         </div>
@@ -266,7 +272,7 @@ export default function ProductHero({ product }: { product: Product }) {
                             <p className="text-sm" style={{ color: "var(--secondary-text)" }}>{product.tagline}</p>
                         </div>
 
-                        <ul className="sr-only" aria-label="Technologies used">
+                        <ul className="sr-only" aria-label={product.techStackLabel ?? "Technologies used"}>
                             {orbitTech.map((tech) => (
                                 <li key={tech}>{tech}</li>
                             ))}

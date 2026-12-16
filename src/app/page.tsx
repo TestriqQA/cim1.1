@@ -1,9 +1,11 @@
 import dynamic from "next/dynamic";
 import { Metadata } from "next";
 import { getHeroCaseStudies } from "@/data/portfolio";
+import { listedProducts } from "@/data/products";
 import Hero from "@/components/home/Hero";
 import Stats from "@/components/home/Stats";
 import CoreValues from "@/components/home/CoreValues";
+import Products from "@/components/home/Products";
 import Process from "@/components/home/Process";
 import CaseStudies from "@/components/home/CaseStudies";
 import Industries from "@/components/home/Industries";
@@ -141,6 +143,16 @@ export default async function Home() {
       ],
     }),
 
+    generateItemListSchema({
+      id: "/#products-list",
+      name: "Products by Cinute InfoMedia",
+      description: "Software products built and run by Cinute InfoMedia.",
+      items: listedProducts.map((product) => ({
+        name: product.name,
+        url: `/products/${product.slug}`,
+      })),
+    }),
+
     generateHowToSchema({
       name: "Your 4-Step Digital Audit & Growth Roadmap",
       description:
@@ -237,6 +249,7 @@ export default async function Home() {
         <Stats />
         <div className="cv-auto"><CoreValues /></div>
         <div className="cv-auto"><Services /></div>
+        <div className="cv-auto"><Products /></div>
         <div className="cv-auto"><Process /></div>
         <div className="cv-auto"><CaseStudies /></div>
         <div className="cv-auto"><Industries /></div>

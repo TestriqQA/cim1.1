@@ -35,14 +35,23 @@ export interface Product {
   name: string;
   slug: string;
   tagline: string;
+  // One or two plain sentences for the homepage products list. Falls back to
+  // `description` when omitted.
+  shortDescription?: string;
   description: string;
   longDescription: string;
   icon: string; // lucide icon name
   logo: string,
+  // Set when `logo` has no background of its own. The hero then drops the tile
+  // shadow, which would otherwise outline an empty square behind the mark.
+  logoTransparent?: boolean;
   color: string; // gradient CSS
   accentColor: string; // single brand color
   features: ProductFeature[];
   techStack: string[];
+  // Screen-reader label for the hero's logo orbit, which shows `techStack`.
+  // Defaults to "Technologies used"; set it when the logos are something else.
+  techStackLabel?: string;
   process: ProductStep[];
   faqs: ProductFAQ[];
   stats: { label: string; value: string }[];
@@ -112,6 +121,8 @@ export const products: Product[] = [
     slug: "chimegenius-ai-pro",
     tagline: "Smart Comment & Reply Generator",
     logo: "/images/chimegenius-ai-pro-logo.svg",
+    shortDescription:
+      "ChimeGenius AI Pro is an AI Chrome extension that writes context-aware comments and replies on LinkedIn, Instagram, Facebook, X, YouTube and Reddit, ready for you to edit and post.",
     description:
       "Generate smart, context-aware comments & replies on LinkedIn, Instagram, Facebook, X and YouTube instantly. Free AI Chrome extension — try it now.",
     longDescription:
@@ -199,6 +210,101 @@ export const products: Product[] = [
         url: "https://www.cinuteinfomedia.com/contact",
       },
     ],
+  },
+  // ==========================================================================
+  // Massthread — AI social media planning and publishing, at massthread.com.
+  //
+  // Operated by Cinute InfoMedia (stated in Massthread's footer, privacy policy
+  // and terms). All copy comes from those pages as read on 16 Dec 2026.
+  //
+  // It is PRE-LAUNCH: the site says "Launching 2026", its call to action is a
+  // launch-updates email, and pricing is "announced when we open". So there are
+  // no `offers`, nothing here says "sign up" or "free", and the copy says it is
+  // not open yet. Update the FAQs, CTA copy and offers when it launches.
+  //
+  // `privacyUrl` points at Massthread's own policy rather than a copy here, so
+  // the two can never disagree.
+  // ==========================================================================
+  {
+    id: "massthread",
+    name: "Massthread",
+    slug: "massthread",
+    tagline: "AI Social Media Planning & Publishing",
+    logo: "/images/massthread-logo.svg",
+    logoTransparent: true,
+    shortDescription:
+      "Massthread is an AI social media planning and publishing product by Cinute InfoMedia.",
+    description:
+      "Massthread is an AI social media planning and publishing product by Cinute InfoMedia. Set one goal and it plans your week, writes each post for its platform and publishes what you schedule.",
+    longDescription:
+      "Massthread is an AI social media planning and publishing product by Cinute InfoMedia. You describe your brand once and set one goal. Massthread plans a week of content around that goal, writes each post for the platform it is going to, checks the drafts against your brand voice, and publishes the ones you schedule across 28 supported destinations.",
+
+    // --- SEO / page copy ----------------------------------------------------
+    seoTitle: "Massthread: AI Social Media Planner & Publishing Tool",
+    seoDescription:
+      "Massthread by Cinute InfoMedia plans your social media week with AI, writes each post for its platform, and publishes only what you approve. Launching soon.",
+    heroHeadline: "AI Social Media Planning and Publishing Tool",
+    heroSubheadline:
+      "Massthread: one goal, one narrative, every platform",
+    heroBody: [
+      "Massthread is an AI social media planning and publishing product by Cinute InfoMedia. Tell it what your brand is and what you want this quarter to achieve. It plans the week, writes every post for the platform it is going to, and checks its own drafts before you see them.",
+      "You approve everything first. Nothing is published until a person schedules it. Massthread is not open to the public yet, and you can ask for launch updates on its website.",
+    ],
+    ctaPrimaryLabel: "Visit Massthread",
+    ctaSecondaryLabel: "Talk to Us",
+    featuresHeading: "AI Social Media Management Features",
+    featuresIntro:
+      "The parts that take the time when you do them by hand: planning, rewriting for each platform, images, scheduling and collecting the numbers.",
+    howItWorksHeading: "How Massthread Plans and Publishes Your Week",
+    faqHeading: "Massthread FAQs",
+    closingCtaHeading: "One Goal, Carried Everywhere You Publish",
+    closingCtaBody:
+      "Massthread is getting ready to launch. Visit the website to see how it works and ask for an email on the day it opens.",
+    closingCtaLabel: "Visit Massthread",
+
+    icon: "Share2",
+    color: "bg-gradient-to-br from-[#6d28d9] to-[#f97316]",
+    accentColor: "#4e51d2",
+    features: [
+      { icon: "Sparkles", title: "A Brand Voice It Keeps", description: "Set your tone, vocabulary, colours, logo and the phrases you never use. Every draft is written from that brand kit." },
+      { icon: "GitBranch", title: "Posts Written per Platform", description: "One idea becomes a different post on LinkedIn than on X or Instagram, with its own length, structure, hashtags and call to action." },
+      { icon: "CalendarDays", title: "A Content Calendar You Control", description: "See the whole week at once. Move a post to another day, duplicate one you like, or regenerate a single slot without touching the rest." },
+      { icon: "Wand2", title: "AI Images and Carousels", description: "Visuals are generated to match the copy and your brand colours, including multi-slide carousels." },
+      { icon: "UserCheck", title: "Human Approval on Every Post", description: "Every generated post waits as a draft and is published only after a person schedules it. There is no mode that posts without you." },
+      { icon: "BarChart3", title: "Results in One Place", description: "Views, likes, comments, shares and clicks are collected from each connected platform, so you can see what worked without opening every app." },
+    ],
+    // The six best-known of the 28 destinations, shown as logos in the hero.
+    // These are where Massthread publishes, not what it is built with.
+    techStack: ["LinkedIn", "Instagram", "Facebook", "X", "YouTube", "Pinterest"],
+    techStackLabel: "Publishes to platforms including",
+    process: [
+      { step: 1, title: "Describe Your Brand Once", description: "Add your name, industry, website, audience and how you sound. This brand kit shapes every later post." },
+      { step: 2, title: "Set One Goal", description: "Choose the one thing this quarter is for. Every idea Massthread generates has to serve that goal." },
+      { step: 3, title: "Review, Schedule, Publish", description: "A full week arrives as drafts. Edit what you want, drop what you don't and schedule the rest. Massthread publishes on time and brings the numbers back." },
+    ],
+    faqs: [
+      { question: "What is Massthread?", answer: "Massthread is an AI social media planning and publishing product by Cinute InfoMedia. You set one goal for your brand, and it plans the week, writes each post for the platform it is going to, and publishes the posts you schedule." },
+      { question: "Which platforms can Massthread publish to?", answer: "Massthread lists 28 destinations. They include LinkedIn profiles and Pages, Facebook Pages, Instagram Business, X, Threads, Reddit, YouTube, TikTok, Pinterest, Telegram, Discord, WordPress and Google Business Profile. Each one depends on that platform's own rules and approvals, so availability can change." },
+      { question: "Will it post anything without my approval?", answer: "No. Everything the AI produces is saved as a draft. A post is published only after a person schedules it." },
+      { question: "Does it put the same post on every platform?", answer: "No. One idea is rewritten for each destination. Length, structure, hashtags, links and call to action change to suit the platform, while the message stays the same." },
+      { question: "Does Massthread see my social media passwords?", answer: "No. You connect accounts through each platform's official sign-in, which gives Massthread a limited access token instead of a password. Tokens are encrypted and are deleted when you disconnect the account. See the Privacy Policy for details." },
+      { question: "Is my content used to train AI models?", answer: "No. Massthread uses a paid AI tier whose terms exclude submitted data from model training. Your brand information, drafts and performance numbers are not used to improve any model." },
+      { question: "When does Massthread launch, and what will it cost?", answer: "Massthread is not open to the public yet. Three plans are planned (Solo, Creator and Agency), and pricing will be announced at launch. You can ask for launch updates on massthread.com." },
+    ],
+    stats: [
+      { label: "Publishing destinations", value: "28" },
+      { label: "Goal to set", value: "1" },
+      { label: "Posts sent without approval", value: "0" },
+    ],
+    relatedService: {
+      lead: "Want experts to run your social media for you? See our",
+      label: "social media marketing services",
+      href: "/services/social-media-marketing-services",
+    },
+    supportUrl: "/products/massthread/support",
+    privacyUrl: "https://massthread.com/privacy-policy/",
+    externalUrl: "https://massthread.com/",
+    applicationCategory: "BusinessApplication",
   },
   // ==========================================================================
   // Kruti.io — ATTRIBUTION IS LOAD-BEARING HERE.
