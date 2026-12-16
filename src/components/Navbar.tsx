@@ -113,12 +113,14 @@ const products = [
     description: "Smart comment & reply generator",
     slug: "chimegenius-ai-pro",
     logo: "/images/chimegenius-ai-pro-logo.svg",
+    logoTransparent: false,
   },
   {
     title: "Massthread",
     description: "AI social media planning & publishing",
     slug: "massthread",
     logo: "/images/massthread-logo.svg",
+    logoTransparent: true, // no tile behind it, so no tile shadow
   },
   // {
   //   title: "Kruti.io",
@@ -692,7 +694,7 @@ export default function Navbar() {
                             }}
                             onClick={() => setIsProductsOpen(false)}
                           >
-                            <div className="flex-shrink-0 w-12 h-12 rounded-lg overflow-hidden group-hover:scale-110 transition-transform shadow-lg">
+                            <div className={`flex-shrink-0 w-12 h-12 rounded-lg overflow-hidden group-hover:scale-110 transition-transform ${product.logoTransparent ? "" : "shadow-lg"}`}>
                               <Image
                                 src={product.logo}
                                 alt=""
@@ -1206,7 +1208,7 @@ export default function Navbar() {
                             "transparent")
                         }
                       >
-                        <div className="flex-shrink-0 w-10 h-10 rounded-lg overflow-hidden shadow-md">
+                        <div className={`flex-shrink-0 w-10 h-10 rounded-lg overflow-hidden ${product.logoTransparent ? "" : "shadow-md"}`}>
                           <Image
                             src={product.logo}
                             alt=""

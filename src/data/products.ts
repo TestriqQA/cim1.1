@@ -42,6 +42,9 @@ export interface Product {
   longDescription: string;
   icon: string; // lucide icon name
   logo: string,
+  // Set when `logo` has no background of its own. The hero then drops the tile
+  // shadow, which would otherwise outline an empty square behind the mark.
+  logoTransparent?: boolean;
   color: string; // gradient CSS
   accentColor: string; // single brand color
   features: ProductFeature[];
@@ -228,6 +231,7 @@ export const products: Product[] = [
     slug: "massthread",
     tagline: "AI Social Media Planning & Publishing",
     logo: "/images/massthread-logo.svg",
+    logoTransparent: true,
     shortDescription:
       "Massthread is an AI social media planning and publishing product by Cinute InfoMedia.",
     description:
