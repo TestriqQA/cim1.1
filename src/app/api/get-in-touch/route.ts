@@ -47,7 +47,6 @@ const timelineLabels: Record<string, string> = {
 export async function POST(request: Request) {
     try {
         const body: GetInTouchFormData = await request.json();
-        if ((body as { hp_field?: string }).hp_field) return NextResponse.json({ success: true }); // honeypot
         const GetInTouchSchema = z.object({
             name: z.string().trim().min(1).max(100),
             email: z.string().trim().email().max(150),

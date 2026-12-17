@@ -29,6 +29,11 @@ export function validateFullName(name: string): string | null {
     return null;
 }
 
+// The form routes check with zod's z.string().email().max(150). This is zod's own
+// pattern, so the page never accepts an address that the server then refuses.
+const EMAIL_PATTERN = /^(?!\.)(?!.*\.\.)([A-Za-z0-9_'+\-\.]*)[A-Za-z0-9_+-]@([A-Za-z0-9][A-Za-z0-9\-]*\.)+[A-Za-z]{2,}$/;
+const EMAIL_MAX = 150;
+
 /**
  * Validates an email address
  */
@@ -37,8 +42,9 @@ export function validateEmail(email: string): string | null {
         return 'Email address is required.';
     }
 
-    // Standard email regex
-    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.trim())) {
+    const trimmedEmail = email.trim();
+
+    if (trimmedEmail.length > EMAIL_MAX || !EMAIL_PATTERN.test(trimmedEmail)) {
         return 'Please enter a valid email address.';
     }
 
