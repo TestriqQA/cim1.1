@@ -16,8 +16,16 @@ export default function Technologies() {
       logo: "/images/techstack_logos/nextjs-logo.svg",
       href: "/services/web-design-development/nextjs-development-services",
     },
-    { name: "Vue.js", logo: "/images/techstack_logos/vuejs-logo.svg" },
-    { name: "Angular", logo: "/images/techstack_logos/angularjs-logo.svg" },
+    {
+      name: "Vue.js",
+      logo: "/images/techstack_logos/vuejs-logo.svg",
+      href: "/services/web-design-development/vuejs-development-services",
+    },
+    {
+      name: "Angular",
+      logo: "/images/techstack_logos/angularjs-logo.svg",
+      href: "/services/web-design-development/angular-development-services",
+    },
     {
       name: "TypeScript",
       logo: "/images/techstack_logos/typescript-logo.svg",

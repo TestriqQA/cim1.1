@@ -46,6 +46,7 @@ const ACCENTS: Record<string, string> = {
     "/services/social-media-marketing-services/video-marketing-agency": "--accent-youtube-text",
 
     "/services/web-design-development": "--brand-blue-text",
+    "/services/web-design-development/angular-development-services": "--accent-pink-text",
     "/services/web-design-development/astro-framework-services": "--accent-orange-text",
     "/services/web-design-development/blog-design-services": "--brand-purple-text",
     "/services/web-design-development/branding-services": "--accent-cyan-text",
@@ -71,6 +72,7 @@ const ACCENTS: Record<string, string> = {
     "/services/web-design-development/shopify-development-services": "--accent-lime-text",
     "/services/web-design-development/strapi-headless-cms": "--accent-indigo-text",
     "/services/web-design-development/travel-and-hospitality-services": "--accent-teal-text",
+    "/services/web-design-development/vuejs-development-services": "--accent-green-text",
     "/services/web-design-development/wordpress-development-services": "--brand-blue-text",
 };
 
