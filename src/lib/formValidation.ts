@@ -1,10 +1,18 @@
 import { isValidPhoneNumber, isPossiblePhoneNumber, parsePhoneNumber, getCountryCallingCode } from 'react-phone-number-input';
 import type { Country } from 'react-phone-number-input';
 
+// The form routes accept names up to this length.
+export const NAME_MAX = 100;
+
+// Letters of every language with their accents and vowel signs, plus spaces, dots,
+// commas, hyphens and both apostrophes (phones type the curly one). U+200C and
+// U+200D are invisible joiners that Hindi, Persian and other scripts need.
+const NAME_PATTERN = /^[\p{L}\p{M}\s.,'\u2019\-\u200C\u200D]+$/u;
+
 /**
  * Validates a full name
- * - Must be 2-35 characters
- * - Only letters, spaces, and common name characters allowed
+ * - Must be 2-100 characters
+ * - Only letters (any language), spaces, and common name characters allowed
  */
 export function validateFullName(name: string): string | null {
     if (!name || !name.trim()) {
@@ -13,16 +21,16 @@ export function validateFullName(name: string): string | null {
 
     const trimmedName = name.trim();
 
-    if (trimmedName.length < 3) {
-        return 'Name must be at least 3 characters.';
+    if (trimmedName.length < 2) {
+        return 'Name must be at least 2 characters.';
     }
 
-    if (trimmedName.length >= 35) {
-        return 'Name must be less than 35 characters.';
+    if (trimmedName.length > NAME_MAX) {
+        return `Name must be ${NAME_MAX} characters or less.`;
     }
 
-    // Allow letters, spaces, hyphens, and apostrophes
-    if (!/^[a-zA-Z\s\-'\.]+$/.test(trimmedName)) {
+    // The second check refuses input that is only dots or dashes
+    if (!NAME_PATTERN.test(trimmedName) || !/\p{L}/u.test(trimmedName)) {
         return 'Name should only contain letters.';
     }
 
@@ -191,13 +199,18 @@ export function validatePhoneOptional(phone: string | undefined, country?: Count
 /**
  * Validates a message field
  */
-export function validateMessage(message: string, minLength: number = 20): string | null {
+export function validateMessage(message: string, minLength: number = 20, maxLength: number = Infinity): string | null {
     if (!message || !message.trim()) {
         return 'Message is required.';
     }
 
     if (message.trim().length < minLength) {
         return `Message must be at least ${minLength} characters.`;
+    }
+
+    const length = message.trim().length;
+    if (length > maxLength) {
+        return `Please shorten this to ${maxLength.toLocaleString('en-IN')} characters. It has ${length.toLocaleString('en-IN')} now.`;
     }
 
     return null;

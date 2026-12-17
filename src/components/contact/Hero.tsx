@@ -35,6 +35,7 @@ import Link from "next/link";
 
 // Validation utilities
 import {
+  NAME_MAX,
   validateFullName,
   validateEmail,
   validatePhoneOptional,
@@ -42,6 +43,10 @@ import {
   validateRequired,
 } from "@/lib/formValidation";
 import { useFormErrorReset } from "@/hooks/useFormErrorReset";
+
+// The server's own limit (src/app/api/contact/route.ts). A longer message has to be
+// explained here: the server only answers "Invalid input".
+const MESSAGE_MAX = 5000;
 
 export default function Hero() {
   // small helpers & state used by hero animations
@@ -201,7 +206,7 @@ export default function Hero() {
   };
 
   const validateMessageField = (value: string): boolean => {
-    const error = validateMessage(value, 20);
+    const error = validateMessage(value, 20, MESSAGE_MAX);
     setMessageError(error);
     return error === null;
   };
@@ -232,7 +237,7 @@ export default function Hero() {
     if (k === "email") validateEmailField(v);
     if (k === "subject") validateSubjectField(v);
     if (k === "message") {
-      setCharCount(String(v ?? "").length);
+      setCharCount(String(v ?? "").trim().length);
       validateMessageField(v);
     }
     if (k === "consent" && v) setConsentError(null);
@@ -307,7 +312,16 @@ export default function Hero() {
 
   const submitForm = async (e: React.FormEvent) => {
     e.preventDefault();
-    if (!validate()) return;
+    if (!validate()) {
+      // On a phone the first fields are far above the button, so without this the
+      // press seems to do nothing. Next frame: the messages are on the page by then.
+      requestAnimationFrame(() => {
+        formRef.current
+          ?.querySelector('[id$="-error"]')
+          ?.scrollIntoView({ block: "center", behavior: "smooth" });
+      });
+      return;
+    }
     setIsSubmitting(true);
 
     try {
@@ -729,7 +743,7 @@ export default function Hero() {
                               handleChange("name", e.target.value)
                             }
                             type="text"
-                            maxLength={35}
+                            maxLength={NAME_MAX}
                             required
                             aria-invalid={!!nameError}
                             aria-describedby={
@@ -834,6 +848,7 @@ export default function Hero() {
                           </div>
                           {phoneError && (
                             <p
+                              id="phone-error"
                               className="text-sm mt-2"
                               style={{ color: "var(--brand-orange)" }}
                             >
@@ -908,6 +923,7 @@ export default function Hero() {
                           </div>
                           {subjectError && (
                             <p
+                              id="subject-error"
                               className="text-sm mt-2"
                               style={{ color: "var(--brand-orange)" }}
                             >
@@ -1038,7 +1054,9 @@ export default function Hero() {
                               Try to include target audience & outcome.
                             </span>
                           </div>
-                          <div>{charCount}/1000</div>
+                          <div>
+                            {charCount}/{MESSAGE_MAX}
+                          </div>
                         </div>
                         {messageError && (
                           <p

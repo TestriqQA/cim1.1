@@ -34,8 +34,8 @@ export async function POST(req: NextRequest) {
                 { status: 400 }
             );
         }
-        if (resumeFile && resumeFile.size > 5 * 1024 * 1024) {
-            return NextResponse.json({ error: 'Resume exceeds 5MB limit' }, { status: 400 });
+        if (resumeFile && resumeFile.size > 4 * 1024 * 1024) {
+            return NextResponse.json({ error: 'Resume exceeds 4MB limit' }, { status: 400 });
         }
 
         // 1. Google Sheets & Drive Authentication
