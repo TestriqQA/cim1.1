@@ -46,8 +46,13 @@ const BRAND_TEXT = {
     accent: "var(--accent-amber-text)",
 };
 
+// The server's own limits (src/app/api/get-in-touch/route.ts). Text it refuses has
+// to be explained here: its answer only says "Invalid input".
+const WEBSITE_MAX = 200;
+const GOAL_MAX = 2000;
+
 export default function GetInTouchClient() {
-    const hpRef = useRef<HTMLInputElement>(null);
+    const step2Ref = useRef<HTMLDivElement>(null);
     const [currentStep, setCurrentStep] = useState<number>(1);
     const [formData, setFormData] = useState<FormData>({
         name: "",
@@ -68,6 +73,18 @@ export default function GetInTouchClient() {
     const [countdown, setCountdown] = useState<number>(8);
     const [isSubmitting, setIsSubmitting] = useState<boolean>(false);
     const [submitError, setSubmitError] = useState<string | null>(null);
+    const [isSent, setIsSent] = useState<boolean>(false);
+    // Closed before the request leaves and reopened only if sending fails, so no
+    // second press or re-render can send the same enquiry twice. State alone is
+    // not enough: two presses can arrive before React re-renders.
+    const sendLock = useRef<boolean>(false);
+
+    // Worked out on every render, so the number follows the visitor's typing.
+    const goalLength = formData.goal.trim().length;
+    const goalTooLong = goalLength > GOAL_MAX
+        ? `Please shorten this to ${GOAL_MAX.toLocaleString("en-IN")} characters. It has ${goalLength.toLocaleString("en-IN")} now.`
+        : "";
+    const goalError = goalTooLong || errors.goal;
 
     const services = [
         { value: "web-design", label: "Web Design & Development", icon: "🌐" },
@@ -108,6 +125,8 @@ export default function GetInTouchClient() {
             newErrors.website = "Please enter your website";
         } else if (!isValidURL(formData.website)) {
             newErrors.website = "Please enter a valid URL";
+        } else if (formData.website.trim().length > WEBSITE_MAX) {
+            newErrors.website = "This link is too long. Your homepage link is enough.";
         }
 
         // Email validation
@@ -134,7 +153,7 @@ export default function GetInTouchClient() {
         if (!formData.timeline) newErrors.timeline = "Please select a timeline";
 
         setErrors(newErrors);
-        return Object.keys(newErrors).length === 0;
+        return Object.keys(newErrors).length === 0 && !goalTooLong;
     };
 
     const isValidURL = (url: string): boolean => {
@@ -153,13 +172,24 @@ export default function GetInTouchClient() {
 
     const handleNext = (step: number) => {
         if (step === 2 && !validateStep1()) return;
-        if (step === 3 && !validateStep2()) return;
+        if (step === 3 && !validateStep2()) {
+            // The button is far below the first fields, so without this the press
+            // seems to do nothing. Next frame: the messages are on the page by then.
+            requestAnimationFrame(() => {
+                step2Ref.current?.querySelector(".text-red-500")?.scrollIntoView({ block: "center", behavior: "smooth" });
+            });
+            return;
+        }
         setCurrentStep(step);
         window.scrollTo({ top: 0, behavior: "smooth" });
+        // Send now, not after the thank-you countdown: a visitor who closed the
+        // page during the countdown used to be lost without anyone knowing.
+        if (step === 3) handleSubmit();
     };
 
     const handleSubmit = async () => {
-        if (isSubmitting) return;
+        if (sendLock.current) return;
+        sendLock.current = true;
         setIsSubmitting(true);
         setSubmitError(null);
 
@@ -169,41 +199,45 @@ export default function GetInTouchClient() {
                 headers: {
                     'Content-Type': 'application/json',
                 },
-                body: JSON.stringify({ ...formData, hp_field: hpRef.current?.value || "" }),
+                body: JSON.stringify(formData),
+                // Lets the request finish even if the page is closed while sending.
+                keepalive: true,
             });
 
             if (!response.ok) {
-                const data = await response.json();
-                throw new Error(data.error || 'Failed to submit form');
+                // A timeout page from the host is HTML, not JSON.
+                const data = await response.json().catch(() => null);
+                throw new Error(data?.error || 'Failed to submit form');
             }
 
-            setShowSuccess(true);
+            setIsSent(true);
             try { (window as any).gtag?.("event", "generate_lead", { form_id: "get-in-touch" }); } catch { /* analytics best-effort */ }
-            setTimeout(() => {
-                window.location.href = "https://www.cinuteinfomedia.com/";
-            }, 2000);
         } catch (error: any) {
             console.error('Error submitting form:', error);
+            sendLock.current = false;
             setSubmitError(error.message || 'Something went wrong. Please try again.');
         } finally {
             setIsSubmitting(false);
         }
     };
 
+    // The enquiry is already sent here: the countdown and "Done" only decide when
+    // to go to the homepage.
+    const isLeaving = showSuccess || countdown <= 0;
+
     useEffect(() => {
-        if (currentStep !== 3) return;
+        if (!isSent) return;
 
-        if (countdown <= 0) {
-            handleSubmit();
-            return;
-        }
-
-        const timer = setTimeout(() => {
-            setCountdown(prev => prev - 1);
-        }, 1000);
+        const timer = isLeaving
+            ? setTimeout(() => {
+                window.location.href = "https://www.cinuteinfomedia.com/";
+            }, 2000)
+            : setTimeout(() => {
+                setCountdown(prev => prev - 1);
+            }, 1000);
 
         return () => clearTimeout(timer);
-    }, [currentStep, countdown]);
+    }, [isSent, isLeaving, countdown]);
 
     const gradient = `linear-gradient(135deg, ${BRAND.primary}, ${BRAND.secondary})`;
 
@@ -284,7 +318,6 @@ export default function GetInTouchClient() {
                             </div>
 
                             <div className="space-y-6">
-                                <input ref={hpRef} type="text" name="hp_field" tabIndex={-1} autoComplete="off" aria-hidden="true" style={{ position: "absolute", left: "-9999px", width: 1, height: 1, opacity: 0 }} />
                                 <div>
                                     <label className="block text-sm font-semibold mb-2" style={{ color: "var(--foreground)" }}>
                                         We love knowing who we&apos;re speaking to! <span style={{ color: BRAND_TEXT.accent }}>*</span>
@@ -419,7 +452,7 @@ export default function GetInTouchClient() {
                     )}
 
                     {currentStep === 2 && (
-                        <div className="animate-fade-in">
+                        <div ref={step2Ref} className="animate-fade-in">
                             <div className="space-y-8">
                                 <div>
                                     <label className="block text-lg font-semibold mb-2" style={{ color: "var(--foreground)" }}>
@@ -477,11 +510,11 @@ export default function GetInTouchClient() {
                                         className="w-full px-4 py-3 rounded-xl border-2 outline-none transition-all min-h-[120px] resize-y focus:ring-4"
                                         style={{
                                             background: "var(--hover-bg)",
-                                            borderColor: errors.goal ? "#ef4444" : "var(--border-color)",
+                                            borderColor: goalError ? "#ef4444" : "var(--border-color)",
                                             color: "var(--foreground)",
                                         }}
                                     />
-                                    {errors.goal && <p className="text-red-500 text-sm mt-1">{errors.goal}</p>}
+                                    {goalError && <p className="text-red-500 text-sm mt-1">{goalError}</p>}
                                 </div>
 
                                 <div>
@@ -594,28 +627,34 @@ export default function GetInTouchClient() {
 
                     {currentStep === 3 && (
                         <div className="animate-fade-in text-center py-8">
-                            <div className="text-6xl mb-6 animate-scale-in">🎉</div>
-                            <h2 className="text-3xl font-bold mb-4" style={{ color: BRAND_TEXT.primary }}>
-                                Thanks for sharing this!
-                            </h2>
-                            <p className="text-lg mb-2" style={{ color: "var(--secondary-text)" }}>
-                                Someone from our team will reach out with a tailored plan for your goals.
-                            </p>
-                            <p className="text-lg font-semibold mb-4" style={{ color: BRAND_TEXT.primary }}>
-                                No spam. No pressure. Just real solutions.
-                            </p>
-                            <div className="mb-8 p-4 rounded-xl" style={{ background: `linear-gradient(90deg, ${BRAND.primary}15, ${BRAND.secondary}15)` }}>
-                                {isSubmitting ? (
-                                    <p className="text-sm flex items-center justify-center gap-2" style={{ color: "var(--secondary-text)" }}>
-                                        <Loader2 className="w-4 h-4 animate-spin" />
-                                        Sending your inquiry...
+                            {isSent && (
+                                <div className="animate-fade-in">
+                                    <div className="text-6xl mb-6 animate-scale-in">🎉</div>
+                                    <h2 className="text-3xl font-bold mb-4" style={{ color: BRAND_TEXT.primary }}>
+                                        Thanks for sharing this!
+                                    </h2>
+                                    <p className="text-lg mb-2" style={{ color: "var(--secondary-text)" }}>
+                                        Someone from our team will reach out with a tailored plan for your goals.
                                     </p>
-                                ) : (
-                                    <p className="text-sm" style={{ color: "var(--secondary-text)" }}>
-                                        Redirecting automatically in <span className="font-bold text-lg" style={{ color: BRAND_TEXT.primary }}>{countdown}</span> seconds...
+                                    <p className="text-lg font-semibold mb-4" style={{ color: BRAND_TEXT.primary }}>
+                                        No spam. No pressure. Just real solutions.
                                     </p>
-                                )}
-                            </div>
+                                </div>
+                            )}
+                            {!submitError && (
+                                <div className="mb-8 p-4 rounded-xl" style={{ background: `linear-gradient(90deg, ${BRAND.primary}15, ${BRAND.secondary}15)` }}>
+                                    {isSubmitting ? (
+                                        <p className="text-sm flex items-center justify-center gap-2" style={{ color: "var(--secondary-text)" }}>
+                                            <Loader2 className="w-4 h-4 animate-spin" />
+                                            Sending your inquiry...
+                                        </p>
+                                    ) : (
+                                        <p className="text-sm" style={{ color: "var(--secondary-text)" }}>
+                                            Redirecting automatically in <span className="font-bold text-lg" style={{ color: BRAND_TEXT.primary }}>{countdown}</span> seconds...
+                                        </p>
+                                    )}
+                                </div>
+                            )}
 
                             {submitError && (
                                 <div className="mb-6 p-4 rounded-xl border-2" style={{ borderColor: '#ef4444', background: 'rgba(239, 68, 68, 0.1)' }}>
@@ -642,30 +681,52 @@ export default function GetInTouchClient() {
                             </div>
 
                             <div className="flex justify-center flex-col sm:flex-row gap-4">
-                                <button
-                                    onClick={handleSubmit}
-                                    disabled={isSubmitting}
-                                    className="flex items-center justify-center gap-2 font-bold py-4 px-6 rounded-xl hover:shadow-xl hover:-translate-y-1 transition-all duration-300 text-lg disabled:opacity-70 disabled:cursor-not-allowed disabled:hover:translate-y-0"
-                                    style={{ background: BRAND.primary, color: "#ffffffff" }}
-                                >
-                                    {isSubmitting ? (
-                                        <>
-                                            <Loader2 className="w-5 h-5 animate-spin" />
-                                            Submitting...
-                                        </>
-                                    ) : (
-                                        <>
-                                            <Check /> Done
-                                        </>
-                                    )}
-                                </button>
+                                {submitError ? (
+                                    <>
+                                        <button
+                                            onClick={() => {
+                                                setSubmitError(null);
+                                                setCurrentStep(2);
+                                            }}
+                                            className="flex items-center gap-2 sm:w-auto px-6 py-3 font-semibold rounded-xl transition-all"
+                                            style={{ background: "var(--hover-bg)", color: "var(--foreground)" }}
+                                        >
+                                            <ArrowLeft /> Back
+                                        </button>
+                                        <button
+                                            onClick={handleSubmit}
+                                            className="font-bold py-4 px-6 rounded-xl hover:shadow-xl hover:-translate-y-1 transition-all duration-300 text-lg"
+                                            style={{ background: BRAND.primary, color: "#ffffffff" }}
+                                        >
+                                            🚀 Let&apos;s Build This
+                                        </button>
+                                    </>
+                                ) : (
+                                    <button
+                                        onClick={() => setShowSuccess(true)}
+                                        disabled={isSubmitting}
+                                        className="flex items-center justify-center gap-2 font-bold py-4 px-6 rounded-xl hover:shadow-xl hover:-translate-y-1 transition-all duration-300 text-lg disabled:opacity-70 disabled:cursor-not-allowed disabled:hover:translate-y-0"
+                                        style={{ background: BRAND.primary, color: "#ffffffff" }}
+                                    >
+                                        {isSubmitting ? (
+                                            <>
+                                                <Loader2 className="w-5 h-5 animate-spin" />
+                                                Submitting...
+                                            </>
+                                        ) : (
+                                            <>
+                                                <Check /> Done
+                                            </>
+                                        )}
+                                    </button>
+                                )}
                             </div>
                         </div>
                     )}
                 </div>
             </div>
 
-            {showSuccess && (
+            {isLeaving && (
                 <div
                     className="fixed inset-0 flex items-center justify-center z-50 animate-fade-in"
                     style={{ background: "color-mix(in srgb, var(--background) 95%, transparent)" }}
