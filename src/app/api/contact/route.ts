@@ -15,7 +15,8 @@ export async function POST(request: Request) {
             phone: z.string().trim().max(30).optional(),
             budget: z.string().trim().max(100).optional(),
             timeframe: z.string().trim().max(100).optional(),
-            fileName: z.string().trim().max(255).optional(),
+            // The contact page always sends fileName, as null: it has no file picker.
+            fileName: z.string().trim().max(255).nullish(),
         });
         const parsed = ContactSchema.safeParse(body);
         if (!parsed.success) {
