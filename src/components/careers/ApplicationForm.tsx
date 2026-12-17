@@ -7,6 +7,10 @@ import * as z from "zod";
 import { useState, useRef } from "react";
 import { Loader2, Upload, Paperclip, CheckCircle2 } from "lucide-react";
 
+// Vercel refuses a request over 4.5 MB before it reaches our server, and the request
+// holds the whole form as well as the file.
+const RESUME_MAX_BYTES = 4 * 1024 * 1024;
+
 // Define validation schema
 const formSchema = z.object({
     fullName: z.string().min(2, "Name must be at least 2 characters"),
@@ -17,7 +21,7 @@ const formSchema = z.object({
     coverLetter: z.string().optional().or(z.literal("")),
     resume: z.any()
         .refine((files) => files?.length === 1, "Resume is required")
-        .refine((files) => files?.[0]?.size <= 5000000, "Max file size is 5MB")
+        .refine((files) => files?.[0]?.size <= RESUME_MAX_BYTES, "Max file size is 4MB")
         .refine(
             (files) => ["application/pdf", "application/msword", "application/vnd.openxmlformats-officedocument.wordprocessingml.document"].includes(files?.[0]?.type),
             "Only .pdf, .doc, and .docx formats are supported"
@@ -211,7 +215,7 @@ export default function ApplicationForm({ jobTitle, onSuccess, onCancel }: Appli
                                     <p className="text-sm mb-1" style={{ color: "var(--foreground)" }}>
                                         <span className="font-semibold">Click to upload</span> or drag and drop
                                     </p>
-                                    <p className="text-xs" style={{ color: "var(--secondary-text)" }}>PDF, DOC, DOCX (Max 5MB)</p>
+                                    <p className="text-xs" style={{ color: "var(--secondary-text)" }}>PDF, DOC, DOCX (Max 4MB)</p>
                                 </>
                             )}
                         </div>
