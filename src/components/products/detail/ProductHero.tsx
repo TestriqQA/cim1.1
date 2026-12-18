@@ -100,6 +100,10 @@ export default function ProductHero({ product }: { product: Product }) {
                 .orbit-cw-upright { animation: orbit-spin 25s linear infinite reverse; }
                 .orbit-ccw { animation: orbit-spin 40s linear infinite reverse; }
                 .orbit-ccw-upright { animation: orbit-spin 40s linear infinite; }
+                /* The theme grey (#cbcccf on #f0f0f0) all but vanished in light mode,
+                   so there the rings take a deeper shade of the product's colour. */
+                .orbit-ring { border-color: var(--border-color); }
+                :global([data-theme="light"]) .orbit-ring { border-color: var(--orbit-ring-light); }
                 @media (prefers-reduced-motion: reduce) {
                     .orbit-cw, .orbit-cw-upright, .orbit-ccw, .orbit-ccw-upright { animation: none; }
                 }
@@ -232,8 +236,8 @@ export default function ProductHero({ product }: { product: Product }) {
                                 {orbitRings.map((ring) => (
                                     <div
                                         key={ring.size}
-                                        className={`absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 rounded-full border border-dashed ${ring.spin}`}
-                                        style={{ width: `${ring.size}%`, height: `${ring.size}%`, borderColor: "var(--border-color)" }}
+                                        className={`orbit-ring absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 rounded-full border border-dashed ${ring.spin}`}
+                                        style={{ width: `${ring.size}%`, height: `${ring.size}%`, "--orbit-ring-light": `${solidColor}99` } as React.CSSProperties}
                                     >
                                         {ring.items.map((tech, k) => {
                                             const angle = ((ring.startDeg + (k * 360) / ring.items.length) * Math.PI) / 180;
