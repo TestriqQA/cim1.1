@@ -30,6 +30,7 @@ const groups: Array<Group & { base: string }> = [
             ["typescript-development-services", "TypeScript Development Services"],
             ["vuejs-development-services", "Vue.js Development Services"],
             ["angular-development-services", "Angular Development Services"],
+            ["aws-development-services", "Cloud Development on AWS"],
             ["laravel-php", "Laravel & PHP Development"],
             ["nodejs-backend", "Node.js & Backend Development"],
             ["python-django", "Python & Django Development"],
