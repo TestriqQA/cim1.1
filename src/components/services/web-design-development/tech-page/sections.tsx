@@ -40,11 +40,13 @@ type HeroProps = {
     primary: string;
     note: string;
     logo: string;
+    /** Alt text when the picture is not the technology's own logo. */
+    logoAlt?: string;
     cards: [bottom: FloatingCard, top: FloatingCard];
     tools: { label: string; items: string[] };
 };
 
-export function TechHero({ name, badge, title, highlight, answer, primary, note, logo, cards, tools }: HeroProps) {
+export function TechHero({ name, badge, title, highlight, answer, primary, note, logo, logoAlt = `${name} logo`, cards, tools }: HeroProps) {
     return (
         <section className="relative pt-14 pb-16 overflow-hidden" style={{ backgroundColor: "var(--background)" }}>
             <div
@@ -86,7 +88,7 @@ export function TechHero({ name, badge, title, highlight, answer, primary, note,
                                 style={{ borderColor: "var(--tech-line)", background: "linear-gradient(135deg, var(--tech-tint), var(--card-bg))" }}
                             >
                                 <div className="w-40 h-40 md:w-48 md:h-48 relative drop-shadow-xl">
-                                    <Image src={logo} alt={`${name} logo`} fill className="object-contain" priority />
+                                    <Image src={logo} alt={logoAlt} fill className="object-contain" priority />
                                 </div>
                                 <div className="absolute w-72 h-72 rounded-full border opacity-20" style={{ borderColor: "var(--tech-hex)" }} />
                                 <div className="absolute w-96 h-96 rounded-full border opacity-10" style={{ borderColor: "var(--tech-hex)" }} />

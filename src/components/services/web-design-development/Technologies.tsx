@@ -94,6 +94,7 @@ export default function Technologies() {
     {
       name: "AWS",
       logo: "/images/techstack_logos/amazonwebservices-logo.svg",
+      href: "/services/web-design-development/aws-development-services",
     },
     { name: "Docker", logo: "/images/techstack_logos/docker-logo.svg" },
     { name: "Kubernetes", logo: "/images/techstack_logos/kubernetes-logo.svg" },
