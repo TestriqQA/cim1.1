@@ -24,6 +24,14 @@ import { dailyCounterKey, nextUtcMidnight } from "./kv";
 
 export const FREE_DAILY_LIMIT = 10;
 export const PRO_DAILY_LIMIT = 500;
+
+/** A license can carry its own daily quota; otherwise the Pro default applies. */
+export function licenseDailyLimit(record: { dailyLimit?: number }): number {
+  const n = record.dailyLimit;
+  return typeof n === "number" && Number.isInteger(n) && n > 0
+    ? n
+    : PRO_DAILY_LIMIT;
+}
 // Slightly larger than 24h so a counter created near midnight doesn't
 // evict before any client's local day has rolled over.
 const COUNTER_TTL_SECONDS = 25 * 3600;
