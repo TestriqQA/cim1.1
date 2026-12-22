@@ -21,7 +21,7 @@
 
 import { corsPreflight, jsonError, jsonResponse } from "@/lib/cim/cors";
 import { validateForDevice } from "@/lib/cim/license";
-import { PRO_DAILY_LIMIT, peekQuota } from "@/lib/cim/quota";
+import { licenseDailyLimit, peekQuota } from "@/lib/cim/quota";
 
 export const runtime = "edge";
 export const dynamic = "force-dynamic";
@@ -56,7 +56,11 @@ export async function POST(req: Request): Promise<Response> {
     return jsonError(403, result.error, { code: result.code });
   }
 
-  const quota = await peekQuota("license", result.record.key, PRO_DAILY_LIMIT);
+  const quota = await peekQuota(
+    "license",
+    result.record.key,
+    licenseDailyLimit(result.record),
+  );
 
   return jsonResponse(200, {
     ok: true,
