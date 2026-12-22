@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight, ArrowUpRight, Boxes } from "lucide-react";
+import { ArrowRight, ArrowUpRight } from "lucide-react";
+import { SECTION, SectionHead, WRAP } from "@/components/redesign/Section";
 import { listedProducts } from "@/data/products";
 
 // Our own products, one row each. Reads `listedProducts`, so a product that is
@@ -14,57 +15,16 @@ export default function Products() {
     <section
       id="products"
       aria-labelledby="home-products-heading"
-      className="py-12 sm:py-16 md:py-20 scroll-mt-20"
-      style={{
-        backgroundColor: "var(--background)",
-        borderTop: "1px solid var(--border-color)",
-      }}
+      className={`${SECTION} scroll-mt-20 bg-(--rd-bg)`}
     >
-      <div className="mx-auto w-full max-w-screen-2xl px-4 sm:px-6 md:px-12 xl:px-20">
-        <div className="text-center mb-8 sm:mb-10 md:mb-12">
-          <div
-            className="inline-flex items-center gap-2 whitespace-nowrap max-w-full px-3 py-1.5 sm:py-2 mb-4 rounded-full"
-            style={{
-              backgroundColor: "var(--card-bg)",
-              border: "1px solid var(--border-color)",
-            }}
-          >
-            <Boxes
-              className="w-4 h-4 flex-shrink-0"
-              style={{ color: "var(--brand-yellow)" }}
-              aria-hidden="true"
-            />
-            <span className="text-xs sm:text-sm font-semibold">
-              Built by Cinute InfoMedia
-            </span>
-          </div>
-          <h2
-            id="home-products-heading"
-            className="mb-3 sm:mb-2"
-            style={{ fontSize: "clamp(1.75rem, 5vw, 2.5rem)", fontWeight: 900 }}
-          >
-            Our{" "}
-            <span
-              style={{
-                background:
-                  "linear-gradient(90deg, var(--brand-purple), var(--brand-cyan))",
-                WebkitBackgroundClip: "text",
-                color: "transparent",
-              }}
-            >
-              Products
-            </span>
-          </h2>
-          <p
-            className="text-[0.9375rem] sm:text-base max-w-[700px] mx-auto"
-            style={{ color: "var(--secondary-text)" }}
-          >
-            AI software we design, build and run ourselves, made for people who
-            manage social media every day.
-          </p>
-        </div>
-
-        <ul className="max-w-5xl mx-auto space-y-4 sm:space-y-5">
+      <div className={WRAP}>
+        <SectionHead
+          label="Built by Cinute InfoMedia"
+          title="Our Products"
+          titleId="home-products-heading"
+          intro="AI software we design, build and run ourselves, made for people who manage social media every day."
+        />
+        <ul className="border-t border-(--rd-line)">
           {listedProducts.map((product) => {
             const siteUrl = product.externalUrl ?? product.extensionUrl;
             const siteLabel = product.externalUrl
@@ -74,13 +34,9 @@ export default function Products() {
             return (
               <li
                 key={product.slug}
-                className="flex flex-col md:flex-row md:items-center gap-5 md:gap-6 p-5 sm:p-6 rounded-2xl border transition-shadow duration-300 hover:shadow-lg"
-                style={{
-                  backgroundColor: "var(--card-bg)",
-                  borderColor: "var(--border-color)",
-                }}
+                className="flex flex-col gap-5 border-b border-(--rd-line) py-7 md:flex-row md:items-center md:gap-10 md:py-9"
               >
-                <div className="flex items-start gap-4 sm:gap-5 flex-1 min-w-0">
+                <div className="flex min-w-0 flex-1 items-start gap-4 sm:gap-6">
                   {/* Decorative: the product name is the next element. */}
                   <Image
                     src={product.logo}
@@ -88,51 +44,38 @@ export default function Products() {
                     width={64}
                     height={64}
                     unoptimized
-                    className="w-14 h-14 sm:w-16 sm:h-16 rounded-2xl flex-shrink-0"
+                    className="h-14 w-14 shrink-0 rounded-lg sm:h-16 sm:w-16"
                   />
                   <div className="min-w-0">
-                    <h3 className="text-lg sm:text-xl font-extrabold">
-                      <Link
-                        href={`/products/${product.slug}`}
-                        className="hover:underline"
-                      >
+                    <h3 className="text-[1.375rem] lg:text-[1.75rem]">
+                      <Link href={`/products/${product.slug}`} className="underline-offset-4 hover:underline">
                         {product.name}
                       </Link>
                     </h3>
-                    <p
-                      className="mt-1.5 text-[0.9375rem] sm:text-base leading-relaxed"
-                      style={{ color: "var(--secondary-text)" }}
-                    >
+                    <p className="mt-2 max-w-[68ch] text-(--rd-muted)">
                       {product.shortDescription ?? product.description}
                     </p>
                   </div>
                 </div>
 
-                <div className="flex flex-col sm:flex-row md:flex-col gap-2 md:w-52 flex-shrink-0">
+                <div className="flex shrink-0 flex-col gap-2 sm:flex-row md:w-56 md:flex-col">
                   {siteUrl && (
-                    <a
-                      href={siteUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center justify-center gap-2 min-h-11 px-5 py-2.5 rounded-full text-sm font-semibold text-white transition-opacity hover:opacity-90"
-                      style={{ backgroundColor: "var(--brand-blue-btn)" }}
-                    >
-                      {siteLabel}
-                      {!product.externalUrl && (
-                        <span className="sr-only">: {product.name}</span>
-                      )}
-                      <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
-                      <span className="sr-only">(opens in a new tab)</span>
+                    <a href={siteUrl} target="_blank" rel="noopener noreferrer" className="rd-btn rd-btn-brand">
+                      <span>
+                        {siteLabel}
+                        {!product.externalUrl && (
+                          <span className="sr-only">: {product.name}</span>
+                        )}
+                        <span className="sr-only"> (opens in a new tab)</span>
+                      </span>
+                      <ArrowUpRight size={17} aria-hidden="true" />
                     </a>
                   )}
-                  <Link
-                    href={`/products/${product.slug}`}
-                    className="inline-flex items-center justify-center gap-2 min-h-11 px-5 py-2.5 rounded-full text-sm font-semibold hover:underline"
-                    style={{ color: "var(--brand-blue-text)" }}
-                  >
-                    Learn more
-                    <span className="sr-only">about {product.name}</span>
-                    <ArrowRight className="w-4 h-4" aria-hidden="true" />
+                  <Link href={`/products/${product.slug}`} className="rd-btn rd-btn-plain">
+                    <span>
+                      Learn more<span className="sr-only"> about {product.name}</span>
+                    </span>
+                    <ArrowRight size={17} aria-hidden="true" />
                   </Link>
                 </div>
               </li>

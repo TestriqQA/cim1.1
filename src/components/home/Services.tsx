@@ -1,33 +1,18 @@
-"use client";
-import React, { useState } from "react";
+import React from "react";
 import Link from "next/link";
-import {
-  Globe,
-  Palette,
-  Search,
-  Target,
-  Share2,
-  Bot,
-  Workflow,
-  Code,
-  CheckCircle2,
-  ArrowRight,
-  Layers,
-} from "lucide-react";
+import { SECTION, SectionHead, WRAP } from "@/components/redesign/Section";
+import { ArrowRight, Check } from "lucide-react";
 
 export default function Services() {
-  const [activeService, setActiveService] = useState<number | null>(0);
-
   const services = [
     {
-      icon: <Globe className="w-6 h-6" />,
       title: "Web Design & Development",
       slug: "web-design-development",
       bullets: [
         <>
           <Link
             href="/services/web-design-development/business-corporate"
-            className="hover:text-[var(--brand-cyan)] hover:underline transition-colors"
+            className="rd-inline"
           >
             Business & corporate websites
           </Link>
@@ -35,7 +20,7 @@ export default function Services() {
         <>
           <Link
             href="/services/web-design-development/saas-development-services"
-            className="hover:text-[var(--brand-cyan)] hover:underline transition-colors"
+            className="rd-inline"
           >
             Web applications & SaaS platforms
           </Link>
@@ -44,14 +29,14 @@ export default function Services() {
           E-commerce ecosystems (
           <Link
             href="/services/web-design-development/shopify-development-services"
-            className="hover:text-[var(--brand-cyan)] hover:underline transition-colors"
+            className="rd-inline"
           >
             Shopify
           </Link>
           ,{" "}
           <Link
             href="/services/web-design-development/wordpress-development-services"
-            className="hover:text-[var(--brand-cyan)] hover:underline transition-colors"
+            className="rd-inline"
           >
             WooCommerce
           </Link>
@@ -59,13 +44,8 @@ export default function Services() {
         </>,
         "Key Results: Sub-2s load times, sustained organic growth",
       ],
-      gradientStyle: {
-        background:
-          "linear-gradient(90deg, var(--brand-cyan), var(--brand-blue))",
-      },
     },
     {
-      icon: <Code className="w-6 h-6" />,
       title: "Mobile App Development",
       slug: "mobile-app-development",
       bullets: [
@@ -73,14 +53,14 @@ export default function Services() {
           Native{" "}
           <Link
             href="/services/mobile-app-development/ios-app-development-company"
-            className="hover:text-[var(--brand-purple)] hover:underline transition-colors"
+            className="rd-inline"
           >
             iOS
           </Link>{" "}
           &{" "}
           <Link
             href="/services/mobile-app-development/android-app-development-company"
-            className="hover:text-[var(--brand-purple)] hover:underline transition-colors"
+            className="rd-inline"
           >
             Android app development
           </Link>
@@ -89,14 +69,14 @@ export default function Services() {
           Cross-platform (
           <Link
             href="/services/mobile-app-development/cross-platform-app-development-company"
-            className="hover:text-[var(--brand-purple)] hover:underline transition-colors"
+            className="rd-inline"
           >
             React Native
           </Link>
           ,{" "}
           <Link
             href="/services/mobile-app-development/cross-platform-app-development-company"
-            className="hover:text-[var(--brand-purple)] hover:underline transition-colors"
+            className="rd-inline"
           >
             Flutter
           </Link>
@@ -105,20 +85,15 @@ export default function Services() {
         <>
           <Link
             href="/services/mobile-app-development/enterprise-application-development-services"
-            className="hover:text-[var(--brand-purple)] hover:underline transition-colors"
+            className="rd-inline"
           >
             Enterprise mobile applications
           </Link>
         </>,
         "Key Results: Faster time-to-market",
       ],
-      gradientStyle: {
-        background:
-          "linear-gradient(90deg, var(--brand-purple), var(--brand-cyan))",
-      },
     },
     {
-      icon: <Share2 className="w-6 h-6" />,
       title: "Social Media Marketing",
       slug: "social-media-marketing-services",
       bullets: [
@@ -126,21 +101,21 @@ export default function Services() {
           Platform-specific strategies (
           <Link
             href="/services/social-media-marketing-services/facebook-marketing-services"
-            className="hover:text-[var(--accent-teal-text)] hover:underline transition-colors"
+            className="rd-inline"
           >
             Facebook
           </Link>
           ,{" "}
           <Link
             href="/services/social-media-marketing-services/instagram-marketing-services"
-            className="hover:text-[var(--accent-teal-text)] hover:underline transition-colors"
+            className="rd-inline"
           >
             Instagram
           </Link>
           ,{" "}
           <Link
             href="/services/social-media-marketing-services/linkedin-marketing-services"
-            className="hover:text-[var(--accent-teal-text)] hover:underline transition-colors"
+            className="rd-inline"
           >
             LinkedIn
           </Link>
@@ -150,13 +125,8 @@ export default function Services() {
         "Influencer marketing campaigns",
         "Key Results: Strong ROI on paid campaigns, higher engagement",
       ],
-      gradientStyle: {
-        background:
-          "linear-gradient(90deg, var(--brand-teal), var(--brand-cyan))",
-      },
     },
     {
-      icon: <Workflow className="w-6 h-6" />,
       title: "AI Workflows & Automations",
       slug: "ai-workflows-automations-services",
       bullets: [
@@ -166,7 +136,7 @@ export default function Services() {
           CRM/ERP integrations (
           <Link
             href="/services/ai-workflows-automations-services"
-            className="hover:text-[var(--brand-purple)] hover:underline transition-colors"
+            className="rd-inline"
           >
             Salesforce, HubSpot
           </Link>
@@ -174,13 +144,8 @@ export default function Services() {
         </>,
         "Key Results: significant hours saved monthly, significant cost reduction",
       ],
-      gradientStyle: {
-        background:
-          "linear-gradient(90deg, var(--brand-purple), var(--brand-yellow))",
-      },
     },
     {
-      icon: <Bot className="w-6 h-6" />,
       title: "AI-Powered Chatbots",
       slug: "ai-chatbots-services",
       bullets: [
@@ -189,27 +154,22 @@ export default function Services() {
         <>
           <Link
             href="/services/ai-chatbots-services"
-            className="hover:text-[var(--brand-cyan)] hover:underline transition-colors"
+            className="rd-inline"
           >
             WhatsApp & social media automation
           </Link>
         </>,
         "Key Results: Strong ROI, lower support costs",
       ],
-      gradientStyle: {
-        background:
-          "linear-gradient(90deg, var(--brand-cyan), var(--brand-purple))",
-      },
     },
     {
-      icon: <Search className="w-6 h-6" />,
       title: "Organic Growth & SEO",
       slug: "seo-services",
       bullets: [
         <>
           <Link
             href="/services/seo-services/technical-seo-services"
-            className="hover:text-[var(--brand-yellow)] hover:underline transition-colors"
+            className="rd-inline"
           >
             Technical SEO
           </Link>{" "}
@@ -218,14 +178,14 @@ export default function Services() {
         <>
           <Link
             href="/services/seo-services/on-page-seo-services"
-            className="hover:text-[var(--brand-yellow)] hover:underline transition-colors"
+            className="rd-inline"
           >
             On-page
           </Link>{" "}
           &{" "}
           <Link
             href="/services/seo-services/link-building"
-            className="hover:text-[var(--brand-yellow)] hover:underline transition-colors"
+            className="rd-inline"
           >
             off-page optimization
           </Link>
@@ -233,7 +193,7 @@ export default function Services() {
         <>
           <Link
             href="/services/seo-services/seo-content-writing-services"
-            className="hover:text-[var(--brand-yellow)] hover:underline transition-colors"
+            className="rd-inline"
           >
             Content strategy
           </Link>{" "}
@@ -241,20 +201,15 @@ export default function Services() {
         </>,
         "Key Results: Strong organic traffic growth, top rankings",
       ],
-      gradientStyle: {
-        background:
-          "linear-gradient(90deg, var(--brand-yellow), var(--brand-orange))",
-      },
     },
     {
-      icon: <Target className="w-6 h-6" />,
       title: "Performance Marketing",
       slug: "performance-marketing",
       bullets: [
         <>
           <Link
             href="/services/performance-marketing/google-ads"
-            className="hover:text-[var(--brand-orange)] hover:underline transition-colors"
+            className="rd-inline"
           >
             Google Ads
           </Link>{" "}
@@ -264,21 +219,21 @@ export default function Services() {
           Paid social campaigns (
           <Link
             href="/services/performance-marketing/meta-ads"
-            className="hover:text-[var(--brand-orange)] hover:underline transition-colors"
+            className="rd-inline"
           >
             Meta
           </Link>
           ,{" "}
           <Link
             href="/services/performance-marketing/linkedin-ads"
-            className="hover:text-[var(--brand-orange)] hover:underline transition-colors"
+            className="rd-inline"
           >
             LinkedIn
           </Link>
           ,{" "}
           <Link
             href="/services/performance-marketing/tiktok-ads"
-            className="hover:text-[var(--brand-orange)] hover:underline transition-colors"
+            className="rd-inline"
           >
             TikTok
           </Link>
@@ -287,13 +242,8 @@ export default function Services() {
         "Retargeting & remarketing strategies",
         "Key Results: Strong ROAS, precision targeting",
       ],
-      gradientStyle: {
-        background:
-          "linear-gradient(90deg, var(--brand-orange), var(--brand-purple))",
-      },
     },
     {
-      icon: <Palette className="w-6 h-6" />,
       title: "Brand Identity Design",
       slug: "brand-identity-design",
       bullets: [
@@ -302,180 +252,50 @@ export default function Services() {
         "Complete visual identity systems",
         "Key Results: Strong client retention, distinctive designs",
       ],
-      gradientStyle: {
-        background:
-          "linear-gradient(90deg, var(--brand-purple), var(--brand-orange))",
-      },
     },
   ];
 
   return (
-    <section
-      className="py-12 sm:py-16 md:py-20"
-      style={{ backgroundColor: "var(--card-bg)" }}
-    >
-      <div className="mx-auto w-full max-w-screen-2xl px-4 sm:px-6 md:px-12 xl:px-20">
-        <div className="text-center mb-8 sm:mb-10 md:mb-12">
-          <div
-            className="inline-flex items-center gap-2 whitespace-nowrap max-w-full px-3 py-1.5 sm:py-2 mb-4"
-            style={{
-              borderRadius: 999,
-              backgroundColor: "var(--background)",
-              border: "1px solid var(--border-color)",
-            }}
-          >
-            <Layers
-              className="w-4 h-4 flex-shrink-0"
-              style={{ color: "var(--brand-yellow)" }}
-            />
-            <span className="text-xs sm:text-sm" style={{ fontWeight: 600 }}>
-              Full-Stack Digital Presence Services
-            </span>
-          </div>
-          <h2
-            className="mb-3 sm:mb-2"
-            style={{ fontSize: "clamp(1.75rem, 5vw, 2.5rem)", fontWeight: 900 }}
-          >
-            Comprehensive Web Development Services &{" "}
-            <span
-              style={{
-                background:
-                  "linear-gradient(90deg, var(--brand-purple), var(--brand-cyan))",
-                WebkitBackgroundClip: "text",
-                color: "transparent",
-              }}
-            >
-              Digital Marketing Solutions
-            </span>
-          </h2>
-          <p
-            className="text-[0.9375rem] sm:text-base"
-            style={{
-              color: "var(--secondary-text)",
-              maxWidth: "700px",
-              margin: "0 auto",
-            }}
-          >
-            From corporate website development to enterprise mobile apps and
-            AI-driven marketing, our professional web development company offers
-            full-spectrum services designed to accelerate your digital
-            transformation.
-          </p>
-        </div>
-
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5 md:gap-6">
-          {services.map((service, idx) => (
+    <section className={`${SECTION} border-y border-(--rd-line) bg-(--rd-surface)`}>
+      <div className={WRAP}>
+        <SectionHead
+          label="Full-Stack Digital Presence Services"
+          title="Comprehensive Web Development Services & Digital Marketing Solutions"
+          intro="From corporate website development to enterprise mobile apps and AI-driven marketing, our professional web development company offers full-spectrum services designed to accelerate your digital transformation."
+        />
+        <div className="grid gap-4 md:grid-cols-2 md:gap-5 xl:grid-cols-4">
+          {services.map((service) => (
             <article
               key={service.title}
-              // Starts on the first card, follows the pointer, and clears when
-              // the pointer leaves — so the highlight is never left stranded on
-              // whichever card happened to be hovered last.
-              onMouseEnter={() => setActiveService(idx)}
-              onMouseLeave={() => setActiveService(null)}
-              className="relative p-5 sm:p-6 rounded-2xl border transition-all duration-500 cursor-pointer overflow-hidden"
-              style={{
-                backgroundColor: "var(--background)",
-                borderColor:
-                  activeService === idx ? "transparent" : "var(--border-color)",
-                boxShadow:
-                  activeService === idx
-                    ? "0 20px 60px rgba(0,0,0,0.1)"
-                    : undefined,
-                transform:
-                  activeService === idx
-                    ? "translateY(-8px) scale(1.02)"
-                    : undefined,
-              }}
+              className="flex flex-col rounded-lg border border-(--rd-line) bg-(--rd-bg) p-5 transition-colors hover:border-(--rd-brand-text) sm:p-6"
             >
-              {activeService === idx && (
-                <div
-                  style={{
-                    position: "absolute",
-                    inset: 0,
-                    opacity: 0.06,
-                    borderRadius: 16,
-                    ...service.gradientStyle,
-                  }}
-                />
-              )}
-
-              <div style={{ position: "relative", zIndex: 10 }}>
-                <div
-                  style={{
-                    display: "inline-flex",
-                    padding: 12,
-                    borderRadius: 12,
-                    color: "#fff",
-                    marginBottom: 12,
-                    ...service.gradientStyle,
-                  }}
-                >
-                  {service.icon}
-                </div>
-
-                <h3 style={{ fontWeight: 700, marginBottom: 8 }}>
-                  {service.title}
-                </h3>
-
-                <ul
-                  style={{
-                    marginBottom: 12,
-                    color: "var(--secondary-text)",
-                    listStyle: "none",
-                    padding: 0,
-                  }}
-                >
-                  {service.bullets.map((bullet, i) => (
-                    <li
-                      key={i}
-                      style={{
-                        display: "flex",
-                        gap: 8,
-                        alignItems: "flex-start",
-                        marginBottom: 6,
-                      }}
-                    >
-                      <CheckCircle2
-                        className="w-4 h-4 flex-shrink-0 mt-1"
-                        style={{ color: "var(--brand-blue)" }}
-                      />
-                      <span className="text-sm">{bullet}</span>
+              <h3 className="text-[1.375rem]">{service.title}</h3>
+              <ul className="mt-4 grow space-y-2 text-[0.9375rem] text-(--rd-muted)">
+                {service.bullets.map((bullet, i) =>
+                  i === service.bullets.length - 1 ? (
+                    <li key={i} className="pt-2 font-semibold text-(--rd-ink)">{bullet}</li>
+                  ) : (
+                    <li key={i} className="flex gap-2.5">
+                      <Check size={18} aria-hidden="true" className="mt-[3px] shrink-0 text-(--rd-brand-text)" />
+                      <span>{bullet}</span>
                     </li>
-                  ))}
-                </ul>
-
-                <div
-                  style={{
-                    display: "flex",
-                    justifyContent: "space-between",
-                    paddingTop: 12,
-                    borderTop: "1px solid var(--border-color)",
-                  }}
+                  ),
+                )}
+              </ul>
+              <div className="mt-5 flex items-center justify-between border-t border-(--rd-line) pt-3">
+                <Link
+                  href={`/services/${service.slug}`}
+                  className="inline-flex min-h-11 items-center gap-1.5 font-semibold text-(--rd-brand-text) underline-offset-4 hover:underline"
                 >
-                  <Link
-                    href={`/services/${service.slug}`}
-                    style={{
-                      color: "var(--brand-blue-text)",
-                      fontWeight: 600,
-                      display: "inline-flex",
-                      alignItems: "center",
-                      gap: 8,
-                    }}
-                    className="p-2 -ml-2 rounded-lg hover:bg-[rgba(var(--brand-blue-rgb),0.1)] transition-colors"
-                  >
-                    Learn more{" "}
-                    <span className="sr-only">about {service.title}</span>{" "}
-                    <ArrowRight className="w-4 h-4" />
-                  </Link>
-                  <Link
-                    href="/contact"
-                    style={{ color: "var(--secondary-text)" }}
-                    className="p-2 -mr-2 rounded-lg hover:text-[var(--foreground)] transition-colors"
-                  >
-                    Get quote{" "}
-                    <span className="sr-only">for {service.title}</span>
-                  </Link>
-                </div>
+                  Learn more <span className="sr-only">about {service.title}</span>
+                  <ArrowRight size={17} aria-hidden="true" />
+                </Link>
+                <Link
+                  href="/contact"
+                  className="inline-flex min-h-11 items-center text-(--rd-muted) underline-offset-4 hover:text-(--rd-ink) hover:underline"
+                >
+                  Get quote <span className="sr-only">for {service.title}</span>
+                </Link>
               </div>
             </article>
           ))}

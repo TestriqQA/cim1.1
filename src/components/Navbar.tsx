@@ -24,7 +24,7 @@ import {
   Box,
 } from "lucide-react";
 
-const services = [
+export const services = [
   {
     icon: Globe,
     title: "Web Design & Development",
@@ -82,7 +82,7 @@ const services = [
 ];
 
 // Helper function to get correct slug for services
-const getServiceSlug = (title: string) => {
+export const getServiceSlug = (title: string) => {
   if (title === "Social Media Marketing") {
     return "social-media-marketing-services";
   }
@@ -107,7 +107,7 @@ const getServiceSlug = (title: string) => {
 // render sites: the desktop dropdown, the mobile accordion, the sr-only crawl
 // nav, and the pre-hydration crawl nav in the `!mounted` branch. Keep in sync
 // with data/products.ts when a product is added or removed.
-const products = [
+export const products = [
   {
     title: "ChimeGenius AI Pro",
     description: "Smart comment & reply generator",

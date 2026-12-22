@@ -1,0 +1,278 @@
+/* CIM re-development design tokens. Scoped to .rd so pages that still use the
+   old design are not affected. */
+.rd {
+  --rd-bg: #f6f6f9;
+  --rd-surface: #ffffff;
+  --rd-ink: #111827;
+  --rd-muted: #4b5563;
+  --rd-line: #dcdce5;
+  --rd-field: #7a7f8c;
+  --rd-tint: #efeaf5;
+  --rd-brand: #4b277a;
+  --rd-brand-text: #4b277a;
+  --rd-on-brand: #ffffff;
+  --rd-on-brand-muted: #ddd2ec;
+  --rd-on-brand-line: #755899;
+  --rd-accent: #97288e;
+  --rd-cta: #fab900;
+  --rd-cta-hover: #ffcb33;
+  --rd-cta-ink: #111827;
+  --rd-error: #b42318;
+  --rd-footer: #17121f;
+
+  font-family: var(--rd-font-text), system-ui, sans-serif;
+  line-height: 1.6;
+  color: var(--rd-ink);
+  background: var(--rd-bg);
+}
+
+[data-theme="dark"] .rd {
+  color-scheme: dark;
+  --rd-bg: #121016;
+  --rd-surface: #1b1822;
+  --rd-ink: #f1eff5;
+  --rd-muted: #b9b4c4;
+  --rd-line: #35303f;
+  --rd-field: #8a8497;
+  --rd-tint: #2a2137;
+  --rd-brand-text: #cbb2ee;
+  --rd-accent: #d98ad2;
+  --rd-error: #ff9b91;
+  --rd-footer: #0c0a10;
+}
+
+/* One heading style for the whole design. */
+.rd h1,
+.rd h2,
+.rd h3,
+.rd .rd-display {
+  font-family: var(--rd-font-heading), var(--rd-font-text), system-ui, sans-serif;
+  font-weight: 600;
+  letter-spacing: -0.03em;
+  line-height: 1.08;
+  text-wrap: balance;
+}
+.rd h3,
+.rd .rd-display {
+  letter-spacing: -0.015em;
+  line-height: 1.15;
+}
+.rd h1 {
+  letter-spacing: -0.035em;
+  line-height: 1.04;
+}
+
+.rd h2.rd-small {
+  letter-spacing: -0.01em;
+  line-height: 1.25;
+}
+
+.rd ::selection {
+  background: var(--rd-cta);
+  color: var(--rd-cta-ink);
+}
+
+.rd :focus-visible {
+  outline: 3px solid var(--rd-brand-text);
+  outline-offset: 3px;
+}
+.rd .rd-on-brand :focus-visible,
+.rd footer :focus-visible {
+  outline-color: var(--rd-cta);
+}
+/* The form is a light card, also when it sits on the purple section. */
+.rd .rd-on-brand .rd-form :focus-visible {
+  outline-color: var(--rd-brand-text);
+}
+
+/* In the components layer, so Tailwind utilities can still override them. */
+@layer components {
+  .rd-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    min-height: 3rem;
+    padding: 0.7rem 1.4rem;
+    border-radius: 6px;
+    font-weight: 600;
+    line-height: 1.25;
+    text-align: center;
+    background: var(--rd-cta);
+    color: var(--rd-cta-ink);
+    transition: background-color 0.15s ease;
+  }
+  .rd-btn:hover {
+    background: var(--rd-cta-hover);
+  }
+  .rd-btn:disabled {
+    opacity: 0.65;
+    cursor: progress;
+  }
+  .rd-btn-line {
+    background: transparent;
+    color: var(--rd-on-brand);
+    box-shadow: inset 0 0 0 1.5px var(--rd-on-brand-muted);
+  }
+  .rd-btn-line:hover {
+    background: var(--rd-on-brand);
+    color: var(--rd-brand);
+  }
+
+  /* Text link with an arrow, used for the "Scope ..." and case study links. */
+  .rd-link {
+    color: var(--rd-brand-text);
+    font-weight: 600;
+    text-decoration: underline;
+    text-decoration-color: var(--rd-cta);
+    text-decoration-thickness: 2px;
+    text-underline-offset: 6px;
+  }
+  .rd-link:hover {
+    text-decoration-color: currentColor;
+  }
+
+  /* System map connectors: one marker travels along each line. */
+  .rd-wire {
+    position: relative;
+    width: 2px;
+    background: var(--rd-line);
+  }
+  .rd-wire::after {
+    content: "";
+    position: absolute;
+    left: -3px;
+    top: 0;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--rd-cta);
+    box-shadow: 0 0 0 1px var(--rd-cta-ink);
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .rd-wire::after {
+      animation: rd-travel 2.6s ease-in-out infinite;
+    }
+    .rd-wire[data-up]::after {
+      animation-direction: reverse;
+    }
+  }
+  @keyframes rd-travel {
+    from {
+      top: 0;
+    }
+    to {
+      top: calc(100% - 8px);
+    }
+  }
+
+  /* Lead form */
+  .rd-input {
+    width: 100%;
+    min-height: 3rem;
+    padding: 0.65rem 0.85rem;
+    border: 1.5px solid var(--rd-field);
+    border-radius: 6px;
+    background: var(--rd-surface);
+    color: var(--rd-ink);
+    font-size: 1rem;
+  }
+  .rd-input::placeholder {
+    color: var(--rd-muted);
+    opacity: 1;
+  }
+  .rd-input[aria-invalid="true"] {
+    border-color: var(--rd-error);
+  }
+  .rd-choice {
+    position: relative;
+    display: flex;
+    align-items: center;
+    min-height: 2.75rem;
+    padding: 0.45rem 0.85rem;
+    border: 1.5px solid var(--rd-field);
+    border-radius: 6px;
+    font-size: 0.9375rem;
+    line-height: 1.3;
+    cursor: pointer;
+  }
+  .rd-choice input {
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+    cursor: pointer;
+  }
+  .rd-choice:hover {
+    background: var(--rd-tint);
+  }
+  .rd-choice:has(:checked) {
+    border-color: var(--rd-brand);
+    background: var(--rd-brand);
+    color: #ffffff;
+    font-weight: 600;
+  }
+  .rd-choice:has(:focus-visible) {
+    outline: 3px solid var(--rd-brand-text);
+    outline-offset: 2px;
+  }
+
+  /* Drawer */
+  .rd-drawer {
+    margin: 0 0 0 auto;
+    width: min(34rem, 100vw);
+    max-width: none;
+    height: 100dvh;
+    max-height: none;
+    padding: 0;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    background: var(--rd-surface);
+    color: var(--rd-ink);
+  }
+  .rd-drawer::backdrop {
+    background: rgb(17 12 26 / 0.62);
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .rd-drawer[open] {
+      animation: rd-slide 0.22s ease-out;
+    }
+  }
+  @keyframes rd-slide {
+    from {
+      transform: translateX(3rem);
+      opacity: 0;
+    }
+  }
+}
+
+@layer components {
+  /* Links inside running text. */
+  .rd-inline {
+    text-decoration: underline;
+    text-decoration-color: color-mix(in srgb, currentColor 40%, transparent);
+    text-underline-offset: 3px;
+  }
+  .rd-inline:hover {
+    color: var(--rd-brand-text);
+    text-decoration-color: currentColor;
+  }
+  .rd-on-brand .rd-inline:hover {
+    color: var(--rd-on-brand);
+  }
+  .rd-btn-brand {
+    background: var(--rd-brand);
+    color: var(--rd-on-brand);
+  }
+  .rd-btn-brand:hover {
+    background: #3b1e62;
+  }
+  /* Outlined button on a light surface. */
+  .rd-btn-plain {
+    background: transparent;
+    color: var(--rd-ink);
+    box-shadow: inset 0 0 0 1.5px var(--rd-field);
+  }
+  .rd-btn-plain:hover {
+    background: var(--rd-tint);
+  }
+}

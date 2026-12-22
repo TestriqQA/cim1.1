@@ -1,4 +1,3 @@
-import dynamic from "next/dynamic";
 import { Metadata } from "next";
 import { getHeroCaseStudies } from "@/data/portfolio";
 import { listedProducts } from "@/data/products";
@@ -11,7 +10,13 @@ import CaseStudies from "@/components/home/CaseStudies";
 import Industries from "@/components/home/Industries";
 import BlogInsights from "@/components/home/BlogInsights";
 import Testimonials from "@/components/home/Testimonials";
+import Services from "@/components/home/Services";
+import FAQ from "@/components/home/FAQ";
 import CTA from "@/components/home/CTA";
+import "@/components/redesign/redesign.css";
+import { redesignFonts } from "@/components/redesign/fonts";
+import SiteHeader from "@/components/redesign/SiteHeader";
+import SiteFooter from "@/components/redesign/SiteFooter";
 import { getPageMetadata } from "@/lib/metadata";
 import {
   generateGraphSchema,
@@ -49,16 +54,6 @@ export const metadata: Metadata = {
 import { client } from "@/sanity/lib/client";
 import { moreStoriesQuery } from "@/sanity/lib/queries";
 import { mapSanityPostToBlogPost } from "@/sanity/lib/mapper";
-
-// Below-the-fold sections load as separate chunks so they hydrate in their
-// own tasks instead of one long main-thread block (SEO 4-week plan, P3).
-const Services = dynamic(() => import("@/components/home/Services"), {
-  loading: () => <div className="py-10 md:py-16" />,
-});
-
-const FAQ = dynamic(() => import("@/components/home/FAQ"), {
-  loading: () => <div className="py-10 md:py-16" />,
-});
 
 export const revalidate = 60;
 
@@ -236,28 +231,24 @@ export default async function Home() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(homePageSchema) }}
       />
-      <main
-        style={{
-          backgroundColor: "var(--background)",
-          color: "var(--foreground)",
-          scrollPaddingTop: "5rem",
-          scrollMarginTop: "5rem",
-        }}
-        className="min-h-screen overflow-hidden"
-      >
-        <Hero caseStudies={getHeroCaseStudies()} />
-        <Stats />
-        <div className="cv-auto"><CoreValues /></div>
-        <div className="cv-auto"><Services /></div>
-        <div className="cv-auto"><Products /></div>
-        <div className="cv-auto"><Process /></div>
-        <div className="cv-auto"><CaseStudies /></div>
-        <div className="cv-auto"><Industries /></div>
-        <div className="cv-auto"><BlogInsights posts={latestPosts} /></div>
-        <div className="cv-auto"><Testimonials /></div>
-        <div className="cv-auto"><FAQ /></div>
-        <div className="cv-auto"><CTA /></div>
-      </main>
+      <div className={`rd ${redesignFonts}`}>
+        <SiteHeader />
+        <main>
+          <Hero caseStudies={getHeroCaseStudies()} />
+          <Stats />
+          <div className="cv-auto"><CoreValues /></div>
+          <div className="cv-auto"><Services /></div>
+          <div className="cv-auto"><Products /></div>
+          <div className="cv-auto"><Process /></div>
+          <div className="cv-auto"><CaseStudies /></div>
+          <div className="cv-auto"><Industries /></div>
+          <div className="cv-auto"><BlogInsights posts={latestPosts} /></div>
+          <div className="cv-auto"><Testimonials /></div>
+          <div className="cv-auto"><FAQ /></div>
+          <div className="cv-auto"><CTA /></div>
+        </main>
+        <SiteFooter />
+      </div>
     </>
   );
 }

@@ -4,6 +4,7 @@ import "./globals.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import ThemeProviderClient from "@/components/ThemeProviderClient"; // client wrapper
+import OldChrome from "@/components/redesign/OldChrome";
 import DeferredGoogleAnalytics from "@/components/DeferredGoogleAnalytics";
 
 const inter = Inter({ subsets: ["latin"], display: "swap" });
@@ -31,9 +32,9 @@ export default function RootLayout({
         suppressHydrationWarning
       >
         <ThemeProviderClient>
-          <Navbar />
+          <OldChrome><Navbar /></OldChrome>
           {children}
-          <Footer />
+          <OldChrome><Footer /></OldChrome>
         </ThemeProviderClient>
         <DeferredGoogleAnalytics gaId="G-X378ZPPV30" />
       </body>

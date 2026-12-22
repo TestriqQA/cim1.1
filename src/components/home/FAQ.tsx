@@ -1,9 +1,10 @@
-import React from 'react';
+import React from "react";
 import Link from "next/link";
-import FaqSection from "@/components/ui/FaqSection";
+import { ChevronDown } from "lucide-react";
+import { H2, SECTION, WRAP } from "@/components/redesign/Section";
 
 export default function FAQ() {
-    const faqs = [
+  const faqs = [
     {
       q: "What makes Cinute InfoMedia different from other web development companies?",
       a: "We combine technical excellence with business strategy. Unlike typical web development agencies that just code to specs, we act as your growth partner - providing strategic guidance, data-driven recommendations, and continuous optimization. Our strong client retention and 300+ successful projects speak to our partnership approach.",
@@ -15,77 +16,77 @@ export default function FAQ() {
           We offer comprehensive solutions including{" "}
           <Link
             href="/services/web-design-development"
-            className="hover:text-[var(--brand-blue-text)] hover:underline transition-colors"
+            className="rd-inline"
           >
             custom website development
           </Link>{" "}
           (corporate,{" "}
           <Link
             href="/services/web-design-development/ecommerce-development-company"
-            className="hover:text-[var(--brand-blue-text)] hover:underline transition-colors"
+            className="rd-inline"
           >
             e-commerce
           </Link>
           ,{" "}
           <Link
             href="/services/web-design-development/saas-development-services"
-            className="hover:text-[var(--brand-blue-text)] hover:underline transition-colors"
+            className="rd-inline"
           >
             SaaS
           </Link>
           ),{" "}
           <Link
             href="/services/mobile-app-development"
-            className="hover:text-[var(--brand-blue-text)] hover:underline transition-colors"
+            className="rd-inline"
           >
             mobile app development
           </Link>{" "}
           (
           <Link
             href="/services/mobile-app-development/ios-app-development-company"
-            className="hover:text-[var(--brand-blue-text)] hover:underline transition-colors"
+            className="rd-inline"
           >
             iOS
           </Link>
           ,{" "}
           <Link
             href="/services/mobile-app-development/android-app-development-company"
-            className="hover:text-[var(--brand-blue-text)] hover:underline transition-colors"
+            className="rd-inline"
           >
             Android
           </Link>
           ,{" "}
           <Link
             href="/blog/mobile-app-development-trends-2026"
-            className="hover:text-[var(--brand-blue-text)] hover:underline transition-colors"
+            className="rd-inline"
           >
             cross-platform
           </Link>
           ), web applications with modern frameworks (
           <Link
             href="/blog/future-web-development-nextjs"
-            className="hover:text-[var(--brand-blue-text)] hover:underline transition-colors"
+            className="rd-inline"
           >
             Next.js
           </Link>
           , React, Laravel),{" "}
           <Link
             href="/services/web-design-development/wordpress-development-services"
-            className="hover:text-[var(--brand-blue-text)] hover:underline transition-colors"
+            className="rd-inline"
           >
             WordPress development
           </Link>
           , e-commerce development (
           <Link
             href="/services/web-design-development/shopify-development-services"
-            className="hover:text-[var(--brand-blue-text)] hover:underline transition-colors"
+            className="rd-inline"
           >
             Shopify
           </Link>
           ,{" "}
           <Link
             href="/services/web-design-development/wordpress-development-services"
-            className="hover:text-[var(--brand-blue-text)] hover:underline transition-colors"
+            className="rd-inline"
           >
             WooCommerce
           </Link>
@@ -104,7 +105,7 @@ export default function FAQ() {
           Yes! Every website we build includes foundational{" "}
           <Link
             href="/services/seo-services/technical-seo-services"
-            className="hover:text-[var(--brand-blue-text)] hover:underline transition-colors"
+            className="rd-inline"
           >
             technical SEO
           </Link>{" "}
@@ -113,7 +114,7 @@ export default function FAQ() {
           comprehensive{" "}
           <Link
             href="/services/seo-services"
-            className="hover:text-[var(--brand-blue-text)] hover:underline transition-colors"
+            className="rd-inline"
           >
             SEO services
           </Link>{" "}
@@ -141,21 +142,21 @@ export default function FAQ() {
           Yes! We&apos;re pioneers in{" "}
           <Link
             href="/services/ai-workflows-automations-services"
-            className="hover:text-[var(--brand-blue-text)] hover:underline transition-colors"
+            className="rd-inline"
           >
             AI-driven web solutions
           </Link>{" "}
           including{" "}
           <Link
             href="/services/ai-chatbots-services"
-            className="hover:text-[var(--brand-blue-text)] hover:underline transition-colors"
+            className="rd-inline"
           >
             AI-powered chatbots
           </Link>{" "}
           for customer support,{" "}
           <Link
             href="/blog/ai-workflows-automating-business-processes"
-            className="hover:text-[var(--brand-blue-text)] hover:underline transition-colors"
+            className="rd-inline"
           >
             workflow automation
           </Link>{" "}
@@ -167,12 +168,30 @@ export default function FAQ() {
     },
   ];
 
-    return (
-        <FaqSection
-            faqs={faqs}
-            accent="var(--brand-blue-text)"
-            subtitle="Answers to common questions about services, pricing and timelines"
-            background="var(--card-bg)"
-        />
-    );
+  // Native details: every answer stays in the served HTML, as the FAQPage
+  // schema needs, and the shared name keeps one answer open at a time.
+  return (
+    <section className={`${SECTION} bg-(--rd-surface)`}>
+      <div className={`${WRAP} grid gap-x-12 gap-y-8 lg:grid-cols-12`}>
+        <div className="lg:sticky lg:top-28 lg:col-span-4 lg:self-start">
+          <p className="mb-3 font-semibold text-(--rd-brand-text)">FAQ</p>
+          <h2 className={H2}>Frequently Asked Questions</h2>
+          <p className="mt-4 max-w-[44ch] text-(--rd-muted)">
+            Answers to common questions about services, pricing and timelines
+          </p>
+        </div>
+        <div className="border-t border-(--rd-line) lg:col-span-8">
+          {faqs.map((faq, i) => (
+            <details key={faq.q} name="home-faq" open={i === 0} className="group border-b border-(--rd-line)">
+              <summary className="flex list-none items-start justify-between gap-5 py-5 [&::-webkit-details-marker]:hidden">
+                <h3 className="text-lg group-open:text-(--rd-brand-text) lg:text-xl">{faq.q}</h3>
+                <ChevronDown size={20} aria-hidden="true" className="mt-0.5 shrink-0 text-(--rd-muted) group-open:rotate-180" />
+              </summary>
+              <div className="max-w-[72ch] pb-6 text-(--rd-muted)">{faq.a}</div>
+            </details>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
 }

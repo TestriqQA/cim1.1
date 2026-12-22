@@ -3,14 +3,9 @@
 import React, { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
-import {
-  ChevronRight,
-  BarChart3,
-  Lightbulb,
-  ArrowRight,
-  Globe,
-} from "lucide-react";
+import { ArrowRight, ChevronRight } from "lucide-react";
 import type { HeroCaseStudy } from "@/data/portfolio";
+import { WRAP } from "@/components/redesign/Section";
 
 // A swipe shorter than this is a tap or a scroll, not an intent to change card.
 const SWIPE_THRESHOLD_PX = 40;
@@ -73,421 +68,164 @@ export default function Hero({
   };
 
   return (
-    <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
-      {/* Background wash. The blurred colour orbs that used to sit here were
-          removed; only the flat top-down gradient remains. */}
-      <div className="absolute inset-0 overflow-hidden">
-        <div
-          className="absolute inset-0"
-          style={{
-            background:
-              "linear-gradient(180deg, rgba(255,255,255,0.02), transparent)",
-          }}
-        />
-      </div>
+    <section className="rd-on-brand bg-(--rd-brand) text-(--rd-on-brand)">
+      <div className={`${WRAP} grid items-center gap-10 py-12 md:py-16 lg:grid-cols-12 lg:gap-12 lg:py-20 xl:gap-16`}>
+        <div className="lg:col-span-7">
+          <p className="mb-5 font-semibold text-(--rd-cta)">Digital Presence & Digital Growth</p>
+          <h1 className="text-[2.25rem] sm:text-5xl xl:text-[4rem]">
+            Expert Web Development Company{" "}
+            <span className="block">Engineered for Global Growth</span>
+          </h1>
+          <p className="mt-6 max-w-[60ch] text-base text-(--rd-on-brand-muted) sm:text-lg">
+            We are your full-stack partner for online success, specializing in{" "}
+            <Link href="/services/web-design-development" className="rd-inline">
+              high-converting websites
+            </Link>
+            ,{" "}
+            <Link href="/services/seo-services" className="rd-inline">
+              strategic SEO
+            </Link>
+            ,{" "}
+            <Link href="/services/ai-workflows-automations-services" className="rd-inline">
+              AI-powered automation
+            </Link>
+            , and{" "}
+            <Link href="/services/performance-marketing" className="rd-inline">
+              performance marketing
+            </Link>{" "}
+            to ensure your brand stands out and scales globally.
+          </p>
+          <Link href="/contact" className="rd-btn mt-8 w-full sm:w-auto">
+            Start Your Free Digital Audit
+            <ArrowRight size={19} aria-hidden="true" />
+          </Link>
 
-      <div className="relative z-10 mx-auto w-full max-w-screen-2xl px-4 sm:px-6 md:px-12 xl:px-20 py-8 sm:py-10 md:py-12">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-10 md:gap-12 items-center">
-          {/* Left Content */}
-          {/* Left Content */}
-          <div className="lg:col-span-7 relative z-10">
-            <div
-              className="inline-flex items-center gap-2 px-3 py-1.5 sm:py-2 sm:px-4 rounded-full text-white text-xs sm:text-sm font-semibold mb-4 sm:mb-6 shadow-lg animate-fade-in"
-              style={{
-                background:
-                  "linear-gradient(90deg, var(--brand-purple), var(--brand-cyan))",
-              }}
-            >
-              <Globe className="w-4 h-4 animate-spin-slow" />
-              <span className="text-sm font-semibold">Digital Presence & Digital Growth</span>
+          <div className="mt-10 grid max-w-2xl gap-x-10 gap-y-5 border-t border-(--rd-on-brand-line) pt-6 sm:grid-cols-2">
+            <div>
+              <h2 className="rd-small text-lg">Data-first growth</h2>
+              <p className="mt-1 text-[0.9375rem] text-(--rd-on-brand-muted)">
+                Continuous testing, analytics & dashboards
+              </p>
             </div>
-
-            <h1 className="w-full min-w-0 break-words [overflow-wrap:anywhere] text-[1.75rem] leading-[1.15] tracking-tight sm:tracking-normal sm:text-4xl sm:leading-tight md:text-5xl lg:text-6xl font-black mb-4 sm:mb-6">
-              Expert Web Development Company
-              <br className="hidden sm:inline" />
-              <span
-                className="block min-w-0 break-words [overflow-wrap:anywhere] bg-clip-text text-transparent"
-                style={{
-                  background:
-                    "linear-gradient(90deg, var(--brand-blue), var(--brand-purple), var(--brand-cyan)) ",
-                  WebkitBackgroundClip: "text",
-                  color: "transparent",
-                }}
-              >
-                Engineered for Global Growth
-              </span>
-            </h1>
-
-            <p
-              className="text-[0.9375rem] sm:text-lg md:text-xl max-w-2xl mb-6 sm:mb-8 leading-relaxed"
-              style={{ color: "var(--secondary-text)" }}
-            >
-              We are your full-stack partner for online success, specializing in{" "}
-              <Link
-                href="/services/web-design-development"
-                className="hover:text-[var(--brand-cyan)] transition-colors border-b border-transparent hover:border-[var(--brand-cyan)]"
-              >
-                high-converting websites
-              </Link>
-              ,{" "}
-              <Link
-                href="/services/seo-services"
-                className="hover:text-[var(--brand-cyan)] transition-colors border-b border-transparent hover:border-[var(--brand-cyan)]"
-              >
-                strategic SEO
-              </Link>
-              ,{" "}
-              <Link
-                href="/services/ai-workflows-automations-services"
-                className="hover:text-[var(--brand-cyan)] transition-colors border-b border-transparent hover:border-[var(--brand-cyan)]"
-              >
-                AI-powered automation
-              </Link>
-              , and{" "}
-              <Link
-                href="/services/performance-marketing"
-                className="hover:text-[var(--brand-cyan)] transition-colors border-b border-transparent hover:border-[var(--brand-cyan)]"
-              >
-                performance marketing
-              </Link>{" "}
-              to ensure your brand stands out and scales globally.
-            </p>
-
-            <div className="flex flex-col sm:flex-row flex-wrap gap-3 sm:gap-4 mb-6 sm:mb-12">
-              <Link
-                href="/contact"
-                className="group relative w-full sm:w-auto justify-center px-5 py-3 sm:px-6 md:px-8 md:py-4 text-sm md:text-base text-white font-bold rounded-full overflow-hidden shadow-xl hover:shadow-2xl transition-all duration-300 sm:hover:scale-105"
-                style={{
-                  background:
-                    "linear-gradient(90deg, var(--brand-blue), var(--brand-cyan))",
-                }}
-              >
-                <span className="relative z-10 flex items-center justify-center gap-2">
-                  Start Your Free Digital Audit
-                  <ArrowRight className="w-5 h-5" />
-                </span>
-              </Link>
+            <div>
+              <h2 className="rd-small text-lg">Human-centered design</h2>
+              <p className="mt-1 text-[0.9375rem] text-(--rd-on-brand-muted)">UX backed by research</p>
             </div>
+          </div>
+        </div>
 
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-4">
-              <div
-                className="group p-4 rounded-2xl"
-                style={{
-                  backgroundColor: "var(--card-bg)",
-                  border: "1px solid var(--border-color)",
-                }}
-              >
-                <div className="flex items-start gap-3">
-                  <div
-                    className="p-2 rounded-lg shrink-0"
-                    style={{
-                      background:
-                        "linear-gradient(90deg, var(--brand-blue), var(--brand-cyan))",
-                      color: "#fff",
-                    }}
-                  >
-                    <BarChart3 className="w-5 h-5" />
-                  </div>
-                  <div>
-                    <h2 className="font-bold mb-1">Data-first growth</h2>
-                    <p
-                      className="text-sm"
-                      style={{ color: "var(--secondary-text)" }}
-                    >
-                      Continuous testing, analytics & dashboards
-                    </p>
-                  </div>
-                </div>
-              </div>
+        <aside className="lg:col-span-5">
+          {/* Case studies carousel. Every card is server-rendered and stays in
+              the DOM: the cards are stacked and crossfade rather than mount, so
+              each client and its link remain crawlable. */}
+          <div
+            role="region"
+            aria-roledescription="carousel"
+            aria-label="Client case studies"
+            className="rounded-lg bg-(--rd-surface) p-5 text-(--rd-ink) sm:p-7"
+            onMouseEnter={() => {
+              pausedRef.current = true;
+            }}
+            onMouseLeave={() => {
+              pausedRef.current = false;
+            }}
+            onFocusCapture={() => {
+              pausedRef.current = true;
+            }}
+            onBlurCapture={() => {
+              pausedRef.current = false;
+            }}
+            onTouchStart={handleTouchStart}
+            onTouchEnd={handleTouchEnd}
+            onClick={() => {
+              // A swipe ends in a click too; that one changed the slide
+              // already and must not also freeze it.
+              if (swipedRef.current) {
+                swipedRef.current = false;
+                return;
+              }
+              heldRef.current = !heldRef.current;
+            }}
+          >
+            {/* Every slide shares one grid cell, so the card is as tall as the
+                tallest slide and nothing reflows. */}
+            <div className="grid">
+              {caseStudies.map((study, index) => {
+                // Hidden slides stay in the markup but leave the tab order and
+                // the accessibility tree.
+                const isActive = index === activeSlide;
 
-              <div
-                className="group p-4 rounded-2xl"
-                style={{
-                  backgroundColor: "var(--card-bg)",
-                  border: "1px solid var(--border-color)",
-                }}
-              >
-                <div className="flex items-start gap-3">
+                return (
                   <div
-                    className="p-2 rounded-lg shrink-0"
-                    style={{
-                      background:
-                        "linear-gradient(90deg, var(--brand-yellow), var(--brand-orange))",
-                      color: "var(--foreground)",
-                    }}
+                    key={study.slug}
+                    role={isActive ? "group" : undefined}
+                    aria-roledescription={isActive ? "slide" : undefined}
+                    aria-label={
+                      isActive
+                        ? `${index + 1} of ${caseStudies.length}: ${study.client}`
+                        : undefined
+                    }
+                    aria-hidden={!isActive || undefined}
+                    inert={!isActive || undefined}
+                    className={`col-start-1 row-start-1 flex flex-col transition-opacity motion-reduce:transition-none ${
+                      isActive
+                        ? "opacity-100 delay-150 duration-500"
+                        : "pointer-events-none opacity-0 duration-300"
+                    }`}
                   >
-                    <Lightbulb className="w-5 h-5" />
-                  </div>
-                  <div>
-                    <h2 className="font-bold mb-1">Human-centered design</h2>
-                    <p
-                      className="text-sm"
-                      style={{ color: "var(--secondary-text)" }}
+                    <div className="flex items-center gap-3">
+                      {/* The plate follows the mark it carries: a logo drawn for
+                          dark ground keeps its dark ground. */}
+                      <div
+                        className="flex h-14 w-14 shrink-0 items-center justify-center overflow-hidden rounded-md border border-(--rd-line)"
+                        style={{ backgroundColor: study.logoPlate }}
+                      >
+                        <Image src={study.logo} alt={study.client} width={48} height={48} className="h-11 w-11 object-contain" />
+                      </div>
+                      <div className="min-w-0">
+                        <h3 className="line-clamp-1 text-xl">{study.client}</h3>
+                        <p className="line-clamp-1 text-sm text-(--rd-muted)">{study.category}</p>
+                      </div>
+                    </div>
+
+                    <div className="mt-6 grid grid-cols-2 gap-5 border-t border-(--rd-line) pt-5">
+                      {study.metrics.map((metric) => (
+                        <div key={metric.label}>
+                          <div className="rd-display text-[1.75rem] text-(--rd-brand-text) xl:text-[2rem]">{metric.value}</div>
+                          <div className="mt-1.5 line-clamp-2 min-h-[2.8em] text-sm leading-[1.4] text-(--rd-muted)">
+                            {metric.label}
+                          </div>
+                        </div>
+                      ))}
+                    </div>
+
+                    <Link
+                      href={`/portfolio/${study.slug}`}
+                      aria-label={`Case Study: ${study.client}`}
+                      className="mt-auto inline-flex min-h-11 w-fit items-center gap-1 pt-3 font-semibold text-(--rd-brand-text) underline-offset-4 hover:underline"
                     >
-                      UX backed by research
-                    </p>
+                      Case Study
+                      <ChevronRight size={17} aria-hidden="true" />
+                    </Link>
                   </div>
-                </div>
-              </div>
+                );
+              })}
             </div>
           </div>
 
-          {/* Right Side - Case Studies */}
-          {/* Right Side - Case Studies */}
-          <aside className="lg:col-span-5 relative z-10 animate-[fadeIn_0.8s_ease-out]">
-            <div className="space-y-4 sm:space-y-6">
-              {/* Case Studies carousel. Every card is server-rendered and
-                  stays in the DOM — the cards are stacked and crossfade rather
-                  than mounting — so each client and its link remain crawlable,
-                  and no carousel library lands in the bundle above the fold. */}
-              <div
-                className="relative"
-                role="region"
-                aria-roledescription="carousel"
-                aria-label="Client case studies"
-                onMouseEnter={() => {
-                  pausedRef.current = true;
-                }}
-                onMouseLeave={() => {
-                  pausedRef.current = false;
-                }}
-                onFocusCapture={() => {
-                  pausedRef.current = true;
-                }}
-                onBlurCapture={() => {
-                  pausedRef.current = false;
-                }}
-                onTouchStart={handleTouchStart}
-                onTouchEnd={handleTouchEnd}
-                onClick={() => {
-                  // A swipe ends in a click too; that one changed the slide
-                  // already and must not also freeze it.
-                  if (swipedRef.current) {
-                    swipedRef.current = false;
-                    return;
-                  }
-                  heldRef.current = !heldRef.current;
-                }}
-              >
-                {/* The frame is the container, not the slides: it holds the
-                    background, border, padding and glow, so it never takes
-                    part in the fade. That is what lets the two sides
-                    cross-fade — the incoming content starts before the
-                    outgoing has finished, so there is no blank frame in the
-                    middle and the card itself never blinks out. */}
-                <div
-                  className="relative p-4 sm:p-6 rounded-2xl sm:rounded-3xl overflow-hidden group hover:shadow-2xl hover:-translate-y-0.5 transition-all duration-300"
-                  style={{
-                    backgroundColor: "var(--card-bg)",
-                    border: "1px solid var(--border-color)",
-                  }}
-                >
-
-                  {/* Every slide occupies the same grid cell, so the frame is
-                      as tall as the tallest content and nothing reflows. */}
-                  <div className="grid">
-                    {caseStudies.map((study, index) => {
-                      // The cards that are not showing stay in the markup — that
-                      // is what keeps all five clients and their links crawlable
-                      // — but they are taken out of the tab order and hidden from
-                      // assistive tech while invisible. Opacity, never `display:
-                      // none`: hidden-by-opacity content is still read, and the
-                      // links still count.
-                      const isActive = index === activeSlide;
-
-                      return (
-                        <div
-                          key={study.slug}
-                          role={isActive ? "group" : undefined}
-                          aria-roledescription={isActive ? "slide" : undefined}
-                          aria-label={
-                            isActive
-                              ? `${index + 1} of ${caseStudies.length}: ${study.client}`
-                              : undefined
-                          }
-                          aria-hidden={!isActive || undefined}
-                          inert={!isActive || undefined}
-                          className={`col-start-1 row-start-1 motion-reduce:transition-none ${
-                            isActive
-                              ? // Starts while the old slide is still fading, so
-                                // there is never a blank frame between the two.
-                                "opacity-100 scale-100 translate-y-0 transition duration-500 delay-150 ease-[cubic-bezier(0.16,1,0.3,1)]"
-                              : // Leaves first; the overlap is short enough that
-                                // the two never read as doubled text.
-                                "opacity-0 scale-[0.985] -translate-y-1 pointer-events-none transition duration-300 ease-[cubic-bezier(0.4,0,1,1)]"
-                          }`}
-                        >
-                          <div className="flex flex-col items-start min-[390px]:flex-row min-[390px]:items-center justify-between gap-3 mb-4 sm:mb-5">
-                            <div className="flex min-w-0 items-center gap-2.5 sm:gap-3">
-                              {/* The plate follows the mark it carries: a logo
-                              drawn for dark ground keeps its dark ground. */}
-                              <div
-                                className="w-10 h-10 sm:w-12 sm:h-12 rounded-xl shrink-0 flex items-center justify-center overflow-hidden"
-                                style={{
-                                  backgroundColor: study.logoPlate,
-                                  border: "1px solid var(--border-color)",
-                                }}
-                              >
-                                <Image
-                                  src={study.logo}
-                                  alt={study.client}
-                                  width={40}
-                                  height={40}
-                                  className="w-8 h-8 sm:w-10 sm:h-10 object-contain"
-                                />
-                              </div>
-                              {/* One line each, so every slide's header is the
-                              same height and swiping shifts nothing. */}
-                              <div className="min-w-0">
-                                <h3
-                                  className="font-bold line-clamp-1"
-                                  style={{ color: "var(--foreground)" }}
-                                >
-                                  {study.client}
-                                </h3>
-                                <p
-                                  className="text-[11px] sm:text-xs line-clamp-1"
-                                  style={{ color: "var(--secondary-text)" }}
-                                >
-                                  {study.category}
-                                </p>
-                              </div>
-                            </div>
-                            {/* The accessible name spells out which case study this
-                                      opens, and keeps the visible label inside it (WCAG 2.5.3).
-                                      The right padding is 5px short of the left on purpose: the
-                                      chevron only inks 6 of its 24 viewBox units, so it carries
-                                      5.25px of its own blank space. Equal padding would leave the
-                                      label sitting visibly left of centre. */}
-                            <Link
-                              href={`/portfolio/${study.slug}`}
-                              aria-label={`Case Study: ${study.client}`}
-                              className="inline-flex w-fit max-w-fit shrink-0 items-center gap-1 whitespace-nowrap pl-3 pr-[7px] py-1.5 sm:py-1 text-xs font-semibold shadow-sm transition-transform duration-300 hover:scale-105 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#008ac1]"
-                              style={{
-                                borderRadius: 999,
-                                // One step darker than var(--brand-blue). The token
-                                // itself gives white only 3.88:1, under the 4.5:1 that
-                                // this 12px label needs for WCAG AA; this is 4.55:1.
-                                // Deliberately not the token, so the CTA keeps its hue.
-                                background: "#007eb0",
-                                color: "#fff",
-                              }}
-                            >
-                              Case Study
-                              <ChevronRight className="w-3.5 h-3.5 shrink-0 transition-transform duration-300 group-hover:translate-x-0.5" />
-                            </Link>
-                          </div>
-
-                          <div className="grid grid-cols-1 min-[390px]:grid-cols-2 gap-3 sm:gap-4 mb-0 sm:mb-4">
-                            {study.metrics.map((metric, metricIndex) => (
-                              <div
-                                key={metric.label}
-                                className="p-3 rounded-xl"
-                                style={{
-                                  backgroundColor: "var(--background)",
-                                  border: "1px solid var(--border-color)",
-                                }}
-                              >
-                                <div
-                                  className="text-xl sm:text-2xl font-black"
-                                  style={{
-                                    background:
-                                      metricIndex === 0
-                                        ? "linear-gradient(90deg, var(--brand-purple), var(--brand-cyan))"
-                                        : "linear-gradient(90deg, var(--brand-blue), var(--brand-cyan))",
-                                    backgroundClip: "text",
-                                    WebkitBackgroundClip: "text",
-                                    color: "transparent",
-                                  }}
-                                >
-                                  {metric.value}
-                                </div>
-                                {/* Two lines reserved: a one-line and a two-line
-                                label must occupy the same box, or the card
-                                resizes mid-swipe. */}
-                                <div
-                                  className="text-xs sm:text-sm line-clamp-2 min-h-[2rem] sm:min-h-[2.5rem]"
-                                  style={{ color: "var(--secondary-text)" }}
-                                >
-                                  {metric.label}
-                                </div>
-                              </div>
-                            ))}
-                          </div>
-                        </div>
-                      );
-                    })}
-                  </div>
-                </div>
-
+          <div className="mt-6 grid grid-cols-3 divide-x divide-(--rd-on-brand-line)">
+            {[
+              ["50+", "Projects"],
+              ["High", "Satisfaction"],
+              ["24/7", "Support"],
+            ].map(([value, label]) => (
+              <div key={label} className="px-4 first:pl-0 sm:px-6">
+                <div className="rd-display text-2xl sm:text-[1.75rem]">{value}</div>
+                <div className="mt-1 text-sm text-(--rd-on-brand-muted)">{label}</div>
               </div>
-
-              {/* Quick Stats */}
-              <div className="flex items-stretch justify-center gap-2.5 sm:gap-4 text-center">
-                <div
-                  className="min-w-0 flex-1 p-3 sm:p-4 rounded-xl sm:rounded-2xl"
-                  style={{
-                    backgroundColor: "var(--card-bg)",
-                    border: "1px solid var(--border-color)",
-                  }}
-                >
-                  <div
-                    className="text-xl sm:text-2xl font-black"
-                    style={{ color: "var(--foreground)" }}
-                  >
-                    50+
-                  </div>
-                  <div
-                    className="text-[11px] sm:text-xs"
-                    style={{ color: "var(--secondary-text)" }}
-                  >
-                    Projects
-                  </div>
-                </div>
-                <div
-                  className="min-w-0 flex-1 p-3 sm:p-4 rounded-xl sm:rounded-2xl"
-                  style={{
-                    backgroundColor: "var(--card-bg)",
-                    border: "1px solid var(--border-color)",
-                  }}
-                >
-                  <div
-                    className="text-xl sm:text-2xl font-black"
-                    style={{ color: "var(--foreground)" }}
-                  >
-                    High
-                  </div>
-                  <div
-                    className="text-[11px] sm:text-xs"
-                    style={{ color: "var(--secondary-text)" }}
-                  >
-                    Satisfaction
-                  </div>
-                </div>
-                <div
-                  className="min-w-0 flex-1 p-3 sm:p-4 rounded-xl sm:rounded-2xl"
-                  style={{
-                    backgroundColor: "var(--card-bg)",
-                    border: "1px solid var(--border-color)",
-                  }}
-                >
-                  <div
-                    className="text-xl sm:text-2xl font-black"
-                    style={{ color: "var(--foreground)" }}
-                  >
-                    24/7
-                  </div>
-                  <div
-                    className="text-[11px] sm:text-xs"
-                    style={{ color: "var(--secondary-text)" }}
-                  >
-                    Support
-                  </div>
-                </div>
-              </div>
-            </div>
-          </aside>
-        </div>
+            ))}
+          </div>
+        </aside>
       </div>
     </section>
   );
