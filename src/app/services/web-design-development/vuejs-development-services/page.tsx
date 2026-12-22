@@ -330,7 +330,7 @@ export default function VuejsDevelopmentPage() {
                     intro: "Cinute InfoMedia agrees these rules at the start of a Vue project, so the code is still easy to change when the people working on it change.",
                 }}
                 items={[
-                    { icon: FileCode2, title: "TypeScript in new components", body: "New components use the Composition API with TypeScript. A separate type-check runs on every change, because a Vite build does not check types by itself." },
+                    { icon: FileCode2, title: "TypeScript in new components", body: <>New components use the Composition API with <InLink href={`${WEB}/typescript-development-services`}>TypeScript</InLink>. A separate type-check runs on every change, because a Vite build does not check types by itself.</> },
                     { icon: ShieldCheck, title: "No unsafe HTML", body: "Vue escapes text in templates by default. We keep v-html away from anything a user can type, and never build a template from user input." },
                     { icon: TestTubes, title: "Tests at two levels", body: "Vitest covers components and business rules. Playwright covers journeys such as sign-up and checkout. Both run on every pull request." },
                     { icon: Database, title: "Shared data kept small", body: "Pinia stores hold only what several screens need. Everything else stays inside its component, so a change on one screen doesn't surprise another." },

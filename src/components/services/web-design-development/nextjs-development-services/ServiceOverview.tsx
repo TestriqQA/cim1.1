@@ -21,7 +21,7 @@ export default function ServiceOverview() {
         {
             icon: Code2,
             title: "API Routes & Backend",
-            description: <>Seamless serverless web application development with TypeScript and <Link href="/services/web-design-development/nodejs-backend" className="hover:text-[var(--accent-cyan-text)] transition-colors underline underline-offset-2">Next.js API routes</Link>.</>,
+            description: <>Seamless serverless web application development with <Link href="/services/web-design-development/typescript-development-services" className="hover:text-[var(--accent-cyan-text)] transition-colors underline underline-offset-2">TypeScript</Link> and <Link href="/services/web-design-development/nodejs-backend" className="hover:text-[var(--accent-cyan-text)] transition-colors underline underline-offset-2">Next.js API routes</Link>.</>,
         },
         {
             icon: Palette,

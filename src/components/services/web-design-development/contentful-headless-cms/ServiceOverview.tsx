@@ -36,7 +36,7 @@ export default function ServiceOverview() {
         {
             icon: Plug,
             title: "Frontend Integration",
-            description: <><span className="text-inherit">Connect Contentful with React, </span><Link href="/services/web-design-development/nextjs-development-services" className="underline underline-offset-2 text-[var(--accent-indigo-text)] hover:underline">Next.js</Link>, Gatsby, Vue, or any frontend framework for blazing-fast sites.</>,
+            description: <><span className="text-inherit">Connect Contentful with React, </span><Link href="/services/web-design-development/nextjs-development-services" className="underline underline-offset-2 text-[var(--accent-indigo-text)] hover:underline">Next.js</Link>, Gatsby, <Link href="/services/web-design-development/vuejs-development-services" className="underline underline-offset-2 text-[var(--accent-indigo-text)] hover:underline">Vue</Link>, or any frontend framework for blazing-fast sites.</>,
             gradient: "from-indigo-500 to-blue-400",
             accent: "var(--color-indigo-500, #6366f1)",
         },

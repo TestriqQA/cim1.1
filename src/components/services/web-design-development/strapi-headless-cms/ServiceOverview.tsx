@@ -36,7 +36,7 @@ export default function ServiceOverview() {
         {
             icon: Plug,
             title: "Frontend Integration",
-            description: <><span className="text-inherit">Seamlessly connect Strapi with React, </span><Link href="/services/web-design-development/nextjs-development-services" className="text-[var(--accent-violet-text)] hover:underline underline underline-offset-2">Next.js</Link>, Vue, Nuxt, or any frontend framework of your choice.</>,
+            description: <><span className="text-inherit">Seamlessly connect Strapi with React, </span><Link href="/services/web-design-development/nextjs-development-services" className="text-[var(--accent-violet-text)] hover:underline underline underline-offset-2">Next.js</Link>, <Link href="/services/web-design-development/vuejs-development-services" className="text-[var(--accent-violet-text)] hover:underline underline underline-offset-2">Vue</Link>, Nuxt, or any frontend framework of your choice.</>,
             gradient: "from-fuchsia-500 to-purple-400",
             accent: "var(--color-fuchsia-500, #d946ef)",
         },

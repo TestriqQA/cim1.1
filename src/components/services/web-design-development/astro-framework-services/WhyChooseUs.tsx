@@ -36,7 +36,7 @@ export default function WhyChooseUs() {
         {
             icon: Unlock,
             title: "Framework Freedom 🛠️",
-            description: "Astro integration with React and Vue allows you to use preferred frameworks together without conflicts or performance hits.",
+            description: <>Astro integration with React and <Link href="/services/web-design-development/vuejs-development-services" className="text-[var(--accent-orange-text)] hover:underline underline underline-offset-2">Vue</Link> allows you to use preferred frameworks together without conflicts or performance hits.</>,
             gradient: "from-pink-500 via-rose-500 to-red-500",
             iconColor: "var(--color-pink-500, #ec4899)",
         },
