@@ -8,7 +8,7 @@ export default function FAQ() {
     const faqs = [
         {
             question: "What is SaaS web application development?",
-            answer: <><Link href="/services/web-design-development" className="text-[var(--brand-blue-text)] underline">SaaS web application development</Link> is the process of building cloud-based software platforms delivered over the internet via subscription models. Unlike traditional software, SaaS applications are hosted on <Link href="/blog/category/web-development" className="text-[var(--brand-blue-text)] underline">cloud infrastructure</Link> (AWS, GCP, Azure), support multiple users (multi-tenancy), and offer features like automated billing, user management, and API integrations. Examples include Salesforce, Slack, and Zoom.</>
+            answer: <><Link href="/services/web-design-development" className="text-[var(--brand-blue-text)] underline">SaaS web application development</Link> is the process of building cloud-based software platforms delivered over the internet via subscription models. Unlike traditional software, SaaS applications are hosted on <Link href="/blog/category/web-development" className="text-[var(--brand-blue-text)] underline">cloud infrastructure</Link> (<Link href="/services/web-design-development/aws-development-services" className="text-[var(--brand-blue-text)] underline">AWS</Link>, GCP, Azure), support multiple users (multi-tenancy), and offer features like automated billing, user management, and API integrations. Examples include Salesforce, Slack, and Zoom.</>
         },
         {
             question: "How much does SaaS development cost in India?",

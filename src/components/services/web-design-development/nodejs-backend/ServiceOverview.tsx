@@ -31,7 +31,7 @@ export default function ServiceOverview() {
         {
             icon: Cloud,
             title: "Cloud Integration",
-            description: "AWS, Azure, and GCP deployment with auto-scaling, load balancing, and monitoring.",
+            description: <><Link href="/services/web-design-development/aws-development-services" className="underline underline-offset-2 hover:text-[#339933] transition-colors">AWS</Link>, Azure, and GCP deployment with auto-scaling, load balancing, and monitoring.</>,
         },
     ];
 

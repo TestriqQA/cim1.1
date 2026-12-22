@@ -47,10 +47,14 @@ export default function Footer() {
                 { name: "Shopify", href: "/services/web-design-development/shopify-development-services" },
                 { name: "Next.js", href: "/services/web-design-development/nextjs-development-services" },
                 { name: "React", href: "/services/web-design-development/react-development-services" },
+                { name: "TypeScript", href: "/services/web-design-development/typescript-development-services" },
+                { name: "Vue.js", href: "/services/web-design-development/vuejs-development-services" },
+                { name: "Angular", href: "/services/web-design-development/angular-development-services" },
                 { name: "Laravel & PHP", href: "/services/web-design-development/laravel-php" },
                 { name: "Node.js", href: "/services/web-design-development/nodejs-backend" },
                 { name: "Python & Django", href: "/services/web-design-development/python-django" },
                 { name: "Java Spring", href: "/services/web-design-development/java-spring-boot" },
+                { name: "Cloud on AWS", href: "/services/web-design-development/aws-development-services" },
                 { name: "Astro Framework", href: "/services/web-design-development/astro-framework-services" },
                 { name: "Headless CMS", href: "/services/web-design-development/headless-traditional-cms" },
                 { name: "Strapi CMS", href: "/services/web-design-development/strapi-headless-cms" },
@@ -342,7 +346,7 @@ export default function Footer() {
                                     {category.title}
                                     <ChevronDown className={`h-4 w-4 transition-transform ${expandedSection === idx ? "rotate-180" : ""}`} />
                                 </button>
-                                <div className={`overflow-hidden transition-all duration-300 ${expandedSection === idx ? "max-h-96" : "max-h-0"}`}>
+                                <div className={`overflow-hidden transition-all duration-300 ${expandedSection === idx ? "max-h-[40rem]" : "max-h-0"}`}>
                                     <ul className="px-4 pb-3 space-y-2">
                                         <li>
                                             <Link href={category.href} className="text-sm font-medium hover:underline" style={{ color: "var(--brand-blue-text)" }}>

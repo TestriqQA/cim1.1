@@ -49,6 +49,8 @@ export type LicenseRecord = {
   razorpayId?: string;
   devices: Device[];
   maxDevices: number;
+  // Per-license daily quota. Absent = the standard Pro limit.
+  dailyLimit?: number;
   notes?: string;
 };
 

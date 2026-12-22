@@ -25,6 +25,7 @@ import {
     FREE_DAILY_LIMIT,
     PRO_DAILY_LIMIT,
     checkAndIncrementQuota,
+    licenseDailyLimit,
 } from "@/lib/cim/quota";
 import { normalizeLicenseKey } from "@/lib/cim/kv";
 
@@ -134,10 +135,14 @@ export async function POST(req: Request): Promise<Response> {
     // update its UI on the next generation.
     const userAgent = req.headers.get("user-agent") ?? undefined;
     let plan: "free" | "pro" = "free";
+    let limit = FREE_DAILY_LIMIT;
 
     if (licenseKey) {
         const v = await validateForDevice(licenseKey, deviceId, userAgent);
-        if (v.ok) plan = "pro";
+        if (v.ok) {
+            plan = "pro";
+            limit = licenseDailyLimit(v.record);
+        }
     }
 
     // ---- 3. Model-by-plan enforcement ----
@@ -153,7 +158,6 @@ export async function POST(req: Request): Promise<Response> {
     }
 
     // ---- 4. Rate limit ----
-    const limit = plan === "pro" ? PRO_DAILY_LIMIT : FREE_DAILY_LIMIT;
     const bucketScope = plan === "pro" ? "license" : "anon";
     const bucketId = plan === "pro" ? licenseKey : deviceId;
 

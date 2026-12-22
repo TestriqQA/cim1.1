@@ -33,6 +33,26 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   // 2026-12-09: redesigns of 26 Nov-2 Dec, and every service page gained the
   // Related articles block (src/data/serviceBlogLinks.ts).
   const servicesLastModified = "2026-12-09T00:00:00.000Z";
+  // Pages published or edited after that date carry their own. Add a line here
+  // when you add a service page or change what one says or links to.
+  const serviceLastModified: Record<string, string> = {
+    // Published 11-21 Dec 2026
+    "web-design-development/typescript-development-services": d("2026-12-11"),
+    "web-design-development/angular-development-services": d("2026-12-17"),
+    "web-design-development/aws-development-services": d("2026-12-21"),
+    // New links to the technology pages, 22 Dec 2026
+    "web-design-development": d("2026-12-22"),
+    "web-design-development/react-development-services": d("2026-12-22"),
+    "web-design-development/vuejs-development-services": d("2026-12-22"),
+    "web-design-development/nextjs-development-services": d("2026-12-22"),
+    "web-design-development/nodejs-backend": d("2026-12-22"),
+    "web-design-development/saas-development-services": d("2026-12-22"),
+    "web-design-development/astro-framework-services": d("2026-12-22"),
+    "web-design-development/contentful-headless-cms": d("2026-12-22"),
+    "web-design-development/strapi-headless-cms": d("2026-12-22"),
+    "mobile-app-development": d("2026-12-22"),
+    "mobile-app-development/hybrid-app-development-services": d("2026-12-22"),
+  };
 
   // 1. Static Routes (with realistic, stable lastModified dates)
   const staticRoutes: MetadataRoute.Sitemap = [
@@ -97,7 +117,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
           const servicePriority = depth <= 1 ? 0.9 : depth === 2 ? 0.8 : 0.7;
           serviceRoutes.push({
             url: `${baseUrl}/services/${relativeRoute}`,
-            lastModified: servicesLastModified,
+            lastModified: serviceLastModified[relativeRoute] ?? servicesLastModified,
             changeFrequency: "weekly" as const,
             priority: servicePriority,
           });

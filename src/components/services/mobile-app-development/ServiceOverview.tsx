@@ -33,7 +33,7 @@ export default function ServiceOverview() {
         {
             icon: Server,
             title: "Scalable Backend",
-            description: <span>Build enterprise-grade infrastructure supporting 10,000+ concurrent users. Multi-tenant architecture with <Link href="/services/web-design-development/nodejs-backend" className="underline underline-offset-2 hover:text-[var(--brand-purple-text)]">Node.js</Link>, Python, .NET, and cloud services (AWS, Google Cloud, Azure).</span>,
+            description: <span>Build enterprise-grade infrastructure supporting 10,000+ concurrent users. Multi-tenant architecture with <Link href="/services/web-design-development/nodejs-backend" className="underline underline-offset-2 hover:text-[var(--brand-purple-text)]">Node.js</Link>, Python, .NET, and cloud services (<Link href="/services/web-design-development/aws-development-services" className="underline underline-offset-2 hover:text-[var(--brand-purple-text)]">AWS</Link>, Google Cloud, Azure).</span>,
             gradient: "from-[#fa709a] to-[#fee140]"
         },
         {
