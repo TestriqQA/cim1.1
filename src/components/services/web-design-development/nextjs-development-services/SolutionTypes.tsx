@@ -98,7 +98,7 @@ export default function SolutionTypes() {
             icon: ArrowRightLeft,
             title: "Next.js Migration Services",
             description:
-                "Seamless transition from legacy React, Vue, or Angular. Modernize your tech stack with minimal downtime.",
+                <>Seamless transition from legacy React, Vue, or <Link href="/services/web-design-development/angular-development-services" className="hover:text-[var(--accent-cyan-text)] transition-colors underline underline-offset-2">Angular</Link>. Modernize your tech stack with minimal downtime.</>,
             features: [
                 "Legacy Migration",
                 "Zero Downtime",
