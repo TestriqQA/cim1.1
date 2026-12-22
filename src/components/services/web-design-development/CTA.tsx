@@ -24,7 +24,7 @@ export default function CTA() {
               className="inline-flex items-center gap-2 px-3.5 py-1.5 sm:px-4 sm:py-2 rounded-full mb-5 sm:mb-6 border"
               style={{
                 background:
-                  "linear-gradient(90deg, color-mix(in srgb, var(--brand-blue) 8%, transparent), color-mix(in srgb, var(--brand-teal) 8%, transparent))",
+                  "color-mix(in srgb, var(--brand-blue) 8%, transparent)",
                 borderColor:
                   "color-mix(in srgb, var(--brand-blue) 20%, transparent)",
                 color: "var(--brand-blue-text)",
@@ -41,7 +41,7 @@ export default function CTA() {
               <span
                 style={{
                   background:
-                    "linear-gradient(90deg, var(--brand-blue), var(--brand-cyan), var(--brand-teal))",
+                    "var(--brand-blue)",
                   backgroundClip: "text",
                   WebkitBackgroundClip: "text",
                   color: "transparent",
@@ -71,7 +71,7 @@ export default function CTA() {
             <div className="flex flex-col md:flex-row gap-3 sm:gap-4 justify-center items-stretch md:items-center">
               <Link
                 href="/contact"
-                className="w-full md:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 sm:py-4 rounded-2xl text-sm md:text-base font-bold md:whitespace-nowrap bg-gradient-to-r from-[#008ac1] to-[#00b5ca] text-white hover:shadow-xl hover:scale-105 transition-all duration-300"
+                className="w-full md:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 sm:py-4 rounded-2xl text-sm md:text-base font-bold md:whitespace-nowrap bg-[#4b277a] text-white transition-all duration-300 rd-cta"
               >
                 Get Your Free Website Audit
                 <ArrowRight className="w-4 h-4 sm:w-5 sm:h-5 shrink-0" />
@@ -129,7 +129,7 @@ export default function CTA() {
                 className="text-3xl sm:text-4xl font-bold mb-1.5 sm:mb-2"
                 style={{
                   background:
-                    "linear-gradient(90deg, var(--brand-blue), var(--brand-teal))",
+                    "var(--brand-blue)",
                   backgroundClip: "text",
                   WebkitBackgroundClip: "text",
                   color: "transparent",

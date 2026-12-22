@@ -22,42 +22,42 @@ const solutions: Solution[] = [
         title: "Online Course Platforms",
         description: <>Create and sell <Link href="/services/web-design-development/edtech-lms" className="underline underline-offset-2 hover:underline" style={{ color: "var(--brand-purple-text)" }}>online courses</Link> with video lessons, quizzes, assignments, and progress tracking like Udemy or Skillshare.</>,
         features: ["Video Lessons", "Downloadable Resources", "Course Certificates", "Student Analytics"],
-        color: "from-[#a855f7] to-[#9333ea]",
+        color: "bg-[#4b277a] ",
     },
     {
         icon: Building2,
         title: "Corporate LMS",
         description: <>Enterprise <Link href="/services/web-design-development/business-corporate" className="underline underline-offset-2 hover:underline" style={{ color: "var(--brand-purple-text)" }}>learning management</Link> for employee training, onboarding, compliance, and skill development.</>,
         features: ["Team Management", "Skill Tracking", "Compliance Training", "Performance Reports"],
-        color: "from-[#ec4899] to-[#db2777]",
+        color: "bg-[#97288e] ",
     },
     {
         icon: GraduationCap,
         title: "Academic LMS",
         description: "Comprehensive learning platforms for schools and universities with grading, attendance, and parent portals.",
         features: ["Assignment Submission", "Gradebook", "Parent Portal", "Discussion Forums"],
-        color: "from-[#ea580c] to-[#c2410c]",
+        color: "bg-[#97288e] ",
     },
     {
         icon: Video,
         title: "Live Learning Platforms",
         description: <>Real-time <Link href="/services/web-design-development/entertainment-media" className="underline underline-offset-2 hover:underline" style={{ color: "var(--brand-purple-text)" }}>virtual classrooms</Link> with video conferencing, screen sharing, and interactive whiteboards.</>,
         features: ["Live Video Classes", "Real-time Chat", "Recording & Replay", "Breakout Rooms"],
-        color: "from-[#a855f7] to-[#9333ea]",
+        color: "bg-[#4b277a] ",
     },
     {
         icon: Briefcase,
         title: "Training Marketplaces",
         description: "Multi-instructor platforms where experts can create and monetize their courses with revenue sharing.",
         features: ["Instructor Portals", "Revenue Sharing", "Sales Analytics", "Instructor Verification"],
-        color: "from-[#ec4899] to-[#db2777]",
+        color: "bg-[#97288e] ",
     },
     {
         icon: Globe,
         title: "MOOC Platforms",
         description: "Massive open online courses with self-paced learning, discussion forums, and peer assessments.",
         features: ["Global Access", "Peer Learning", "Verified Certificates", "Community Forums"],
-        color: "from-[#ea580c] to-[#c2410c]",
+        color: "bg-[#97288e] ",
     },
 ];
 
@@ -202,11 +202,11 @@ export default function SolutionTypes() {
                                     tabIndex={isActive ? 0 : -1}
                                     onClick={() => select(idx)}
                                     className={`flex items-center justify-center gap-3 ${tabSizeClass} p-1.5 sm:flex-col sm:gap-2 sm:p-3 sm:min-h-[104px] rounded-xl border transition-colors duration-[400ms] ease-in-out motion-reduce:transition-none focus-visible:outline-none ${isActive
-                                        ? "bg-[#9333ea] border-[#9333ea] text-white focus-visible:brightness-120"
-                                        : "bg-[var(--card-bg)] border-[var(--border-color)] text-[var(--foreground)] hover:border-[#a855f7] focus-visible:border-[#a855f7]"
-                                        }`}
+ ? "bg-(--rd-brand) border-(--rd-brand) text-white focus-visible:brightness-120"
+ : "bg-[var(--card-bg)] border-[var(--border-color)] text-[var(--foreground)] hover:border-(--rd-brand-text) focus-visible:border-[#7447bc]"
+ }`}
                                 >
-                                    <span className={`w-8 h-8 lg:w-10 lg:h-10 rounded-lg flex items-center justify-center flex-shrink-0 bg-gradient-to-br ${solution.color}`}>
+                                    <span className={`w-8 h-8 lg:w-10 lg:h-10 rounded-lg flex items-center justify-center flex-shrink-0 ${solution.color}`}>
                                         <Icon className="w-4 h-4 lg:w-5 lg:h-5 text-white" aria-hidden="true" />
                                     </span>
                                     <span className="sr-only sm:not-sr-only text-xs sm:text-center lg:text-sm font-semibold leading-tight">
@@ -279,7 +279,7 @@ export default function SolutionTypes() {
                                                 1536px so the text lines don't get too long */}
                                             <div
                                                 aria-hidden="true"
-                                                className={`hidden lg:flex self-stretch min-h-56 rounded-2xl items-center justify-center bg-gradient-to-br ${solution.color}`}
+                                                className={`hidden lg:flex self-stretch min-h-56 rounded-2xl items-center justify-center ${solution.color}`}
                                             >
                                                 <Icon className="w-20 h-20 text-white" />
                                             </div>
@@ -305,7 +305,7 @@ export default function SolutionTypes() {
                         )}
                         <Link
                             href={solutionsCta.href ?? "/contact"}
-                            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 sm:px-8 py-4 rounded-full font-semibold text-white text-sm sm:text-lg text-center bg-gradient-to-r from-[#9333ea] to-[#7e22ce] transition-all duration-300 hover:scale-105 hover:shadow-xl hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-xl focus-visible:brightness-120"
+                            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 sm:px-8 py-4 rounded-md font-semibold text-white text-sm sm:text-lg text-center bg-[#4b277a] transition-all duration-300 hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-xl focus-visible:brightness-120 rd-cta"
                         >
                             {solutionsCta.label}
                             <ArrowRight className="w-5 h-5 flex-shrink-0" aria-hidden="true" />

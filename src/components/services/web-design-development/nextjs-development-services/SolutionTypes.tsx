@@ -40,7 +40,7 @@ export default function SolutionTypes() {
                 "Enterprise Security",
                 "Robust Data Handling",
             ],
-            accentColor: "#61dafb",
+            accentColor: "#6b41a3",
         },
         {
             icon: ShoppingCart,
@@ -53,7 +53,7 @@ export default function SolutionTypes() {
                 "Lower Bounce Rates",
                 "Optimized Checkout",
             ],
-            accentColor: "#00d4ff",
+            accentColor: "#5c35a9",
         },
         {
             icon: LayoutDashboard,
@@ -66,7 +66,7 @@ export default function SolutionTypes() {
                 "High Performance",
                 "Subscription Models",
             ],
-            accentColor: "#61dafb",
+            accentColor: "#6b41a3",
         },
         {
             icon: FileText,
@@ -79,7 +79,7 @@ export default function SolutionTypes() {
                 "Dynamic Content",
                 "Faster CMS Updates",
             ],
-            accentColor: "#00d4ff",
+            accentColor: "#5c35a9",
         },
         {
             icon: Smartphone,
@@ -92,7 +92,7 @@ export default function SolutionTypes() {
                 "Faster GTM",
                 "Reduced Dev Costs",
             ],
-            accentColor: "#61dafb",
+            accentColor: "#6b41a3",
         },
         {
             icon: ArrowRightLeft,
@@ -105,7 +105,7 @@ export default function SolutionTypes() {
                 "Modernized Stack",
                 "Improved Performance",
             ],
-            accentColor: "#00d4ff",
+            accentColor: "#5c35a9",
         },
     ];
 
@@ -189,9 +189,9 @@ export default function SolutionTypes() {
                                 <div className="mb-6">
                                     <div
                                         className={`w-16 h-16 rounded-2xl flex items-center justify-center transition duration-[400ms] ease-in-out motion-reduce:transition-none ${isHighlighted ? "scale-110" : "scale-100"}`}
-                                        style={{ background: `linear-gradient(135deg, ${solution.accentColor}, ${solution.accentColor}cc)` }}
+                                        style={{ background: `${solution.accentColor}` }}
                                     >
-                                        <Icon className="w-8 h-8 text-black" aria-hidden="true" />
+                                        <Icon className="w-8 h-8 text-white" aria-hidden="true" />
                                     </div>
                                 </div>
 
@@ -216,7 +216,7 @@ export default function SolutionTypes() {
                                                         className="w-6 h-6 rounded-full flex items-center justify-center flex-shrink-0"
                                                         style={{ backgroundColor: `${solution.accentColor}20` }}
                                                     >
-                                                        {/* #61dafb / #00d4ff are 1.6-1.8:1 on the light
+                                                        {/* #61dafb / #5c35a9 are 1.6-1.8:1 on the light
                                                             card, under the 3:1 an icon needs; the cyan
                                                             text token passes in both themes. */}
                                                         <Check

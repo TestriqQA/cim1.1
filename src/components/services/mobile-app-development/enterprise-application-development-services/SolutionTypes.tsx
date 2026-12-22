@@ -24,7 +24,7 @@ const solutions: Solution[] = [
         title: "Manufacturing",
         description: "Optimize your shop floor with Enterprise business process automation (BPA). We deliver production monitoring and quality control apps that integrate with Legacy system integration and middleware services.",
         features: ["Production monitoring", "Quality control apps", "Legacy system integration", "Middleware services"],
-        color: "from-[#3b82f6] to-[#2563eb]",
+        color: "bg-[#4b277a] ",
     },
     {
         icon: Heart,
@@ -39,7 +39,7 @@ const solutions: Solution[] = [
             </>
         ),
         features: ["HIPAA & GDPR compliant", "Patient engagement", "Clinical workflows", "ALM standards"],
-        color: "from-[#6366f1] to-[#4f46e5]",
+        color: "bg-[#4b277a] ",
     },
     {
         icon: Landmark,
@@ -54,14 +54,14 @@ const solutions: Solution[] = [
             </>
         ),
         features: ["Custom fintech solutions", "Bank-level encryption", "Regulatory compliance", "Secure transactions"],
-        color: "from-[#8b5cf6] to-[#7c3aed]",
+        color: "bg-[#4b277a] ",
     },
     {
         icon: Truck,
         title: "Logistics & Supply Chain",
         description: "Master your logistics with route optimization and real-time shipment tracking. Our Enterprise supply chain management (SCM) apps reduce overhead and improve delivery predictability in the APAC, EU, and US markets.",
         features: ["Route optimization", "Real-time tracking", "SCM apps", "Global market reach"],
-        color: "from-[#3b82f6] to-[#2563eb]",
+        color: "bg-[#4b277a] ",
     },
     {
         icon: Store,
@@ -76,7 +76,7 @@ const solutions: Solution[] = [
             </>
         ),
         features: ["Omnichannel solutions", "Inventory automation", "Retail employee apps", "POS cloud integration"],
-        color: "from-[#6366f1] to-[#4f46e5]",
+        color: "bg-[#4b277a] ",
     },
     {
         icon: Building,
@@ -91,7 +91,7 @@ const solutions: Solution[] = [
             </>
         ),
         features: ["Secure citizen portals", "Field inspection apps", "Case management", "FedRAMP compliance"],
-        color: "from-[#8b5cf6] to-[#7c3aed]",
+        color: "bg-[#4b277a] ",
     },
 ];
 
@@ -238,11 +238,11 @@ export default function SolutionTypes() {
                                     tabIndex={isActive ? 0 : -1}
                                     onClick={() => select(idx)}
                                     className={`flex items-center justify-center gap-3 ${tabSizeClass} p-1.5 sm:flex-col sm:gap-2 sm:p-3 sm:min-h-[104px] rounded-xl border transition-colors duration-[400ms] ease-in-out motion-reduce:transition-none focus-visible:outline-none ${isActive
-                                        ? "bg-[#2563eb] border-[#2563eb] text-white focus-visible:brightness-120"
-                                        : "bg-[var(--card-bg)] border-[var(--border-color)] text-[var(--foreground)] hover:border-[#2563eb] focus-visible:border-[#2563eb]"
-                                        }`}
+ ? "bg-(--rd-brand) border-(--rd-brand) text-white focus-visible:brightness-120"
+ : "bg-[var(--card-bg)] border-[var(--border-color)] text-[var(--foreground)] hover:border-(--rd-brand-text) focus-visible:border-[#7447b1]"
+ }`}
                                 >
-                                    <span className={`w-8 h-8 lg:w-10 lg:h-10 rounded-lg flex items-center justify-center flex-shrink-0 bg-gradient-to-br ${solution.color}`}>
+                                    <span className={`w-8 h-8 lg:w-10 lg:h-10 rounded-lg flex items-center justify-center flex-shrink-0 ${solution.color}`}>
                                         <Icon className="w-4 h-4 lg:w-5 lg:h-5 text-white" aria-hidden="true" />
                                     </span>
                                     <span className="sr-only sm:not-sr-only text-xs sm:text-center lg:text-sm font-semibold leading-tight">
@@ -315,7 +315,7 @@ export default function SolutionTypes() {
                                                 1536px so the text lines don't get too long */}
                                             <div
                                                 aria-hidden="true"
-                                                className={`hidden lg:flex self-stretch min-h-56 rounded-2xl items-center justify-center bg-gradient-to-br ${solution.color}`}
+                                                className={`hidden lg:flex self-stretch min-h-56 rounded-2xl items-center justify-center ${solution.color}`}
                                             >
                                                 <Icon className="w-20 h-20 text-white" />
                                             </div>
@@ -341,7 +341,7 @@ export default function SolutionTypes() {
                         )}
                         <Link
                             href={solutionsCta.href ?? "/contact"}
-                            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 sm:px-8 py-4 rounded-full font-semibold text-white text-sm sm:text-lg text-center bg-gradient-to-r from-[#2563eb] to-[#1d4ed8] transition-all duration-300 hover:scale-105 hover:shadow-xl hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-xl focus-visible:brightness-120"
+                            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 sm:px-8 py-4 rounded-md font-semibold text-white text-sm sm:text-lg text-center bg-[#4b277a] transition-all duration-300 hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-xl focus-visible:brightness-120 rd-cta"
                         >
                             {solutionsCta.label}
                             <ArrowRight className="w-5 h-5 flex-shrink-0" aria-hidden="true" />

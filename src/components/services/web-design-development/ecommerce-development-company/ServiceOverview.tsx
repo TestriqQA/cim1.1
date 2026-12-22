@@ -14,8 +14,8 @@ export default function ServiceOverview() {
                         className="inline-flex items-center gap-2 px-4 py-2 rounded-full mb-6 border"
                         style={{
                             background:
-                                "linear-gradient(90deg, color-mix(in srgb, #00b5ca 8%, transparent), color-mix(in srgb, #00efd6 8%, transparent))",
-                            borderColor: "color-mix(in srgb, #00b5ca 20%, transparent)",
+                                "color-mix(in srgb, #6b41a3 8%, transparent)",
+                            borderColor: "color-mix(in srgb, #5c35a5 20%, transparent)",
                             color: "var(--accent-cyan-text)",
                         }}
                     >
@@ -100,7 +100,7 @@ export default function ServiceOverview() {
                                         <div
                                             className="w-12 h-12 rounded-xl flex items-center justify-center flex-shrink-0"
                                             style={{
-                                                background: "linear-gradient(135deg, color-mix(in srgb, #00b5ca 15%, transparent), color-mix(in srgb, #00efd6 15%, transparent))",
+                                                background: "color-mix(in srgb, #6b41a3 15%, transparent)",
                                             }}
                                         >
                                             <Icon className="w-6 h-6" aria-hidden="true" style={{ color: "var(--accent-cyan-text)" }} />

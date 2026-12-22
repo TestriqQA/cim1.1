@@ -67,7 +67,7 @@ export default function WhyChooseUs() {
                         Why Choose{" "}
                         <span
                             className="text-transparent bg-clip-text"
-                            style={{ backgroundImage: `linear-gradient(to right, ${youtubeRed}, #ff4444)` }}
+                            style={{ backgroundColor: `${youtubeRed}` }}
                         >
                             Us?
                         </span>

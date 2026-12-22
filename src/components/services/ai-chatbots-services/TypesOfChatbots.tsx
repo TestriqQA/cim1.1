@@ -11,7 +11,7 @@ export default function TypesOfChatbots() {
             title: "AI Chatbot for Ecommerce Sales and Support",
             description: <span>Rocket your conversion rates with a <Link href="/services/web-design-development/shopify-development-services" className="underline underline-offset-2 hover:text-[var(--brand-blue-text)] transition-colors">Shopify-integrated AI chatbot</Link>. Automatically recommend products, recover abandoned carts, and track orders 24/7.</span>,
             features: ["Visual product search", "Personalized upsells", "Order tracking", "Cart recovery"],
-            gradient: "from-blue-600 to-cyan-500",
+            gradient: "bg-blue-600 ",
             iconBg: "bg-blue-500/10",
             iconColor: "text-blue-500",
             badgeColor: "bg-blue-500",
@@ -23,7 +23,7 @@ export default function TypesOfChatbots() {
             title: "Conversational AI for B2B Lead Generation",
             description: <span>Automate your top-of-funnel. Our <Link href="/services/performance-marketing" className="underline underline-offset-2 hover:text-[var(--accent-violet-text)] transition-colors">Automated lead qualification</Link> with AI chatbots engages visitors instantly, scores leads based on behavior, and syncs directly with your CRM.</span>,
             features: ["Salesforce integration", "Lead scoring", "Instant engagement", "CRM sync"],
-            gradient: "from-purple-600 to-pink-500",
+            gradient: "bg-purple-600 ",
             iconBg: "bg-purple-500/10",
             iconColor: "text-purple-500",
             badgeColor: "bg-purple-500",
@@ -35,7 +35,7 @@ export default function TypesOfChatbots() {
             title: "AI Chatbot for Healthcare Patient Engagement",
             description: <span>HIPAA-compliant assistants that handle <Link href="/services/web-design-development/healthcare-portals" className="underline underline-offset-2 hover:text-[var(--accent-green-text)] transition-colors">Automated appointment booking</Link> and symptom triage, freeing up your medical staff to focus on care.</span>,
             features: ["Secure patient intake", "Medical terminology NLU", "Appointment booking", "Symptom triage"],
-            gradient: "from-emerald-600 to-teal-500",
+            gradient: "bg-emerald-600 ",
             iconBg: "bg-emerald-500/10",
             iconColor: "text-emerald-500",
             badgeColor: "bg-emerald-500",
@@ -47,7 +47,7 @@ export default function TypesOfChatbots() {
             title: "AI Chatbot for Global Customer Service",
             description: "Slash wait times to zero. Our Multilingual AI chatbot for global customer service resolves 80% of Tier-1 queries instantly across time zones.",
             features: ["Zendesk integration", "Zero wait times", "Multilingual support", "Instant resolution"],
-            gradient: "from-orange-600 to-amber-500",
+            gradient: "bg-orange-600 ",
             iconBg: "bg-orange-500/10",
             iconColor: "text-orange-500",
             badgeColor: "bg-orange-500",
@@ -59,7 +59,7 @@ export default function TypesOfChatbots() {
             title: "Generative AI Chatbot for Internal Knowledge Base",
             description: "Empower your employees. Instantly retrieve policy documents, HR info, or technical specs using a Generative AI chatbot connected to your internal wiki.",
             features: ["Citation verification", "Policy retrieval", "HR automation", "Technical specs"],
-            gradient: "from-indigo-600 to-blue-500",
+            gradient: "bg-indigo-600 ",
             iconBg: "bg-indigo-500/10",
             iconColor: "text-indigo-500",
             badgeColor: "bg-indigo-500",
@@ -72,10 +72,10 @@ export default function TypesOfChatbots() {
             title: "AI Chatbot for WhatsApp and Social Media Automation",
             description: <span>Meet your customers where they are. We deploy <Link href="/services/social-media-marketing-services" className="underline underline-offset-2 hover:text-[var(--accent-green-text)] transition-colors">AI chatbot for WhatsApp</Link>, Messenger, and Instagram to automate engagement and broadcast updates.</span>,
             features: ["Multimedia support", "Broadcast analytics", "Instagram automation", "Messenger bots"],
-            gradient: "from-green-600 to-emerald-500",
+            gradient: "bg-green-600 ",
             iconBg: "bg-green-500/10",
             iconColor: "text-green-500",
-            badgeColor: "bg-green-500",
+            badgeColor: "bg-green-700",
             animation: "message-bounce",
             badge: "Social",
         },
@@ -84,7 +84,7 @@ export default function TypesOfChatbots() {
             title: "AI Chatbot for Financial Services and Banking",
             description: "Secure, compliant bots for balance checks, fraud alerts, and loan eligibility. Expertly engineered for the high-trust finance sector.",
             features: ["Voice-enabled", "Fraud alerts", "Loan eligibility", "Balance checks"],
-            gradient: "from-sky-600 to-blue-500",
+            gradient: "bg-sky-600 ",
             iconBg: "bg-sky-500/10",
             iconColor: "text-sky-500",
             badgeColor: "bg-sky-500",
@@ -96,7 +96,7 @@ export default function TypesOfChatbots() {
             title: "Low-Code AI Chatbot Builder for Small Business",
             description: "Need speed? We implement Low-code AI chatbot builder solutions that get you live in days, not months, without sacrificing intelligence.",
             features: ["Drag-and-drop design", "Quick deployment", "Smart intelligence", "Cost-effective"],
-            gradient: "from-violet-600 to-purple-500",
+            gradient: "bg-violet-600 ",
             iconBg: "bg-violet-500/10",
             iconColor: "text-violet-500",
             badgeColor: "bg-violet-500",
@@ -265,7 +265,7 @@ export default function TypesOfChatbots() {
                                     >
                                         {/* Animated gradient overlay */}
                                         <div
-                                            className={`absolute inset-0 bg-gradient-to-br ${type.gradient} opacity-0 group-hover:opacity-10 transition-opacity duration-500 animate-gradient-shift`}
+                                            className={`absolute inset-0 ${type.gradient} opacity-0 group-hover:opacity-10 transition-opacity duration-500 animate-gradient-shift`}
                                         />
 
                                         {/* Badge */}
@@ -362,7 +362,7 @@ export default function TypesOfChatbots() {
                             }}
                         >
                             {/* Animated background */}
-                            <div className="absolute inset-0 bg-gradient-to-r from-blue-500/5 via-purple-500/5 to-pink-500/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500 animate-gradient-shift" />
+                            <div className="absolute inset-0 bg-blue-500/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500 animate-gradient-shift" />
 
                             <div className="relative z-10 flex flex-col md:flex-row items-center justify-between gap-6">
                                 <div className="flex flex-col sm:flex-row items-center gap-4">
@@ -384,7 +384,7 @@ export default function TypesOfChatbots() {
                                     </div>
                                 </div>
 
-                                <Link href="/contact" className="group/button px-8 py-3 rounded-full bg-gradient-to-r from-blue-500 to-purple-500 text-white font-semibold cursor-pointer hover:shadow-lg hover:scale-105 transition-all duration-300 flex items-center gap-2">
+                                <Link href="/contact" className="group/button px-8 py-3 rounded-md bg-blue-500 text-white font-semibold cursor-pointer transition-all duration-300 flex items-center gap-2 rd-cta">
                                     <span>Get Started</span>
                                     <ArrowRight className="w-5 h-5 group-hover/button:translate-x-1 transition-transform duration-300" />
                                 </Link>

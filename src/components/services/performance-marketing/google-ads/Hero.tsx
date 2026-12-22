@@ -53,7 +53,7 @@ export default function Hero() {
                 <div
                     className="absolute inset-0 opacity-[0.03]"
                     style={{
-                        backgroundImage: `linear-gradient(${googleBlue} 1px, transparent 1px), linear-gradient(90deg, ${googleBlue} 1px, transparent 1px)`,
+                        backgroundImage: `none`,
                         backgroundSize: "40px 40px",
                     }}
                 />
@@ -94,7 +94,7 @@ export default function Hero() {
                             <span
                                 className="bg-clip-text text-transparent"
                                 style={{
-                                    backgroundImage: `linear-gradient(135deg, ${googleBlue}, ${googleGreen})`,
+                                    backgroundColor: `${googleBlue}`,
                                 }}
                             >
                                 Google Ads
@@ -129,10 +129,10 @@ export default function Hero() {
                         <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
                             <Link
                                 href="/contact"
-                                className="inline-flex items-center justify-center w-full sm:w-auto px-6 py-3 md:px-8 md:py-4 rounded-full font-bold text-base md:text-lg text-white transition-all transform hover:scale-105 focus-visible:outline-none focus-visible:scale-105"
+                                className="inline-flex items-center justify-center w-full sm:w-auto px-6 py-3 md:px-8 md:py-4 rounded-md font-bold text-base md:text-lg text-white transition-all transform focus-visible:outline-none focus-visible:scale-105 rd-cta"
                                 style={{
                                     // Darker shades of the same blue and green (user, 1 Dec 2026: "Keep gradient", "Just reduce the brightness"): white text 6.6:1 to 5.0:1, was 3.6:1 to 3.0:1.
-                                    background: "linear-gradient(135deg, #1a56c4, #15803d)",
+                                    background: "#4b277a",
                                 }}
                             >
                                 Get Free Audit
@@ -140,7 +140,7 @@ export default function Hero() {
                             </Link>
                             <Link
                                 href="#process"
-                                className="inline-flex items-center justify-center w-full sm:w-auto px-6 py-3 md:px-8 md:py-4 rounded-full font-semibold border transition-all hover:bg-accent"
+                                className="inline-flex items-center justify-center w-full sm:w-auto px-6 py-3 md:px-8 md:py-4 rounded-md font-semibold border transition-all hover:bg-accent"
                                 style={{
                                     borderColor: "var(--border-color)",
                                     color: "var(--foreground)",
@@ -196,7 +196,7 @@ export default function Hero() {
                                 return (
                                     <li key={type.label}>
                                         {type.href ? (
-                                            <Link href={type.href} className={`${tileClass} focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#4285f4]`} style={{ backgroundColor: "var(--background)" }}>
+                                            <Link href={type.href} className={`${tileClass} focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-(--rd-brand-text)`} style={{ backgroundColor: "var(--background)" }}>
                                                 {inner}
                                             </Link>
                                         ) : (

@@ -161,8 +161,8 @@ export default function TechStack() {
                     <div
                         className="inline-flex items-center gap-2 px-4 py-2 rounded-full mb-6 border"
                         style={{
-                            backgroundColor: "color-mix(in srgb, #0d9488 5%, transparent)",
-                            borderColor: "color-mix(in srgb, #0d9488 20%, transparent)",
+                            backgroundColor: "color-mix(in srgb, #5c3596 5%, transparent)",
+                            borderColor: "color-mix(in srgb, #5c3596 20%, transparent)",
                         }}
                     >
                         <Layers className="w-4 h-4" aria-hidden="true" style={{ color: "var(--accent-teal-text)" }} />
@@ -188,14 +188,14 @@ export default function TechStack() {
                         return (
                             <div
                                 key={tech.category}
-                                className="@container p-6 md:p-8 rounded-2xl border border-[var(--border-color)] transition duration-200 ease-out hover:border-[#0d9488] hover:-translate-y-1 motion-reduce:transition-colors motion-reduce:hover:translate-y-0"
+                                className="@container p-6 md:p-8 rounded-2xl border border-[var(--border-color)] transition duration-200 ease-out hover:border-(--rd-brand-text) hover:-translate-y-1 motion-reduce:transition-colors motion-reduce:hover:translate-y-0"
                                 style={{ backgroundColor: "var(--card-bg)" }}
                             >
                                 <div className={`flex items-center gap-3 ${tech.description ? "mb-2" : "mb-6"}`}>
                                     {/* The button shade, so the white icon passes 3:1 */}
                                     <div
                                         className="w-12 h-12 rounded-xl flex items-center justify-center flex-shrink-0"
-                                        style={{ background: "linear-gradient(135deg, #0f766e, #115e59)" }}
+                                        style={{ background: "#6b41a3" }}
                                     >
                                         <Icon className="w-6 h-6 text-white" aria-hidden="true" />
                                     </div>
@@ -222,7 +222,7 @@ export default function TechStack() {
                                         const body = (
                                             <>
                                                 <span
-                                                    className={`${tileClass} ${href ? "group-hover:border-[#0d9488] group-focus-visible:border-[#0d9488]" : ""}`}
+                                                    className={`${tileClass} ${href ? "group-hover:border-(--rd-brand-text) group-focus-visible:border-[#5c3596]" : ""}`}
                                                     aria-hidden="true"
                                                 >
                                                     {logos.length === 1 ? (
@@ -278,7 +278,7 @@ export default function TechStack() {
                             <div className="flex items-center gap-3 mb-6">
                                 <div
                                     className="w-12 h-12 rounded-xl flex items-center justify-center flex-shrink-0"
-                                    style={{ background: "linear-gradient(135deg, #0f766e, #115e59)" }}
+                                    style={{ background: "#6b41a3" }}
                                 >
                                     <techStats.icon className="w-6 h-6 text-white" aria-hidden="true" />
                                 </div>
@@ -291,7 +291,7 @@ export default function TechStack() {
                                     <div
                                         key={stat.label}
                                         className="flex flex-col-reverse items-center text-center gap-1 p-4 rounded-xl"
-                                        style={{ backgroundColor: "color-mix(in srgb, #0d9488 8%, transparent)" }}
+                                        style={{ backgroundColor: "color-mix(in srgb, #5c3596 8%, transparent)" }}
                                     >
                                         <dt className="text-xs" style={{ color: "var(--secondary-text)" }}>{stat.label}</dt>
                                         <dd className="text-2xl font-bold" style={{ color: "var(--accent-teal-text)" }}>{stat.value}</dd>

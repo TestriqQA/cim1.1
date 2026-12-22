@@ -55,7 +55,7 @@ export default function Culture() {
                         </span>
                         <h2 className="text-3xl md:text-5xl font-bold mb-6 leading-tight">
                             More Than Just a <br />
-                            <span className="text-transparent bg-clip-text" style={{ backgroundImage: "linear-gradient(90deg, var(--brand-blue), var(--brand-purple))" }}>
+                            <span className="text-transparent bg-clip-text" style={{ backgroundColor: "var(--brand-blue)" }}>
                                 Workplace
                             </span>
                         </h2>

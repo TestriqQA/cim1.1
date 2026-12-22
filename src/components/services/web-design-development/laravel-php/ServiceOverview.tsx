@@ -74,7 +74,7 @@ export default function ServiceOverview() {
                         Comprehensive{" "}
                         <span
                             style={{
-                                background: "linear-gradient(135deg, #FF2D20, #F05340)",
+                                background: "#97288e",
                                 WebkitBackgroundClip: "text",
                                 WebkitTextFillColor: "transparent",
                             }}
@@ -99,12 +99,12 @@ export default function ServiceOverview() {
                         return (
                             <div
                                 key={idx}
-                                className="p-6 md:p-8 rounded-3xl border border-[var(--border-color)] bg-card transition duration-200 ease-out hover:border-[#FF2D20] hover:-translate-y-1 motion-reduce:transition-colors motion-reduce:hover:translate-y-0"
+                                className="p-6 md:p-8 rounded-3xl border border-[var(--border-color)] bg-card transition duration-200 ease-out hover:border-(--rd-accent) hover:-translate-y-1 motion-reduce:transition-colors motion-reduce:hover:translate-y-0"
                             >
                                 <div
                                     className="w-14 h-14 rounded-2xl flex items-center justify-center mb-6"
                                     style={{
-                                        background: "linear-gradient(135deg, rgba(255, 45, 32, 0.1), rgba(240, 83, 64, 0.1))",
+                                        background: "rgba(255, 45, 32, 0.1)",
                                     }}
                                 >
                                     <Icon className="w-7 h-7" aria-hidden="true" style={{ color: "var(--accent-red-text)" }} />

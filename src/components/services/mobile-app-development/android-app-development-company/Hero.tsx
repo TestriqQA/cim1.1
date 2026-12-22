@@ -46,21 +46,21 @@ const hero: HeroData = {
             title="Android Ecosystem Expertise"
             apps={[
                 // the Kotlin mark is a notched K, not an app-icon square
-                { name: "Kotlin", icon: Code2, tile: "linear-gradient(135deg, #16a34a, #15803d)" },
-                { name: "Jetpack Compose", icon: LayoutTemplate, tile: "linear-gradient(135deg, #0d9488, #0f766e)" },
+                { name: "Kotlin", icon: Code2, tile: "#6b41a3" },
+                { name: "Jetpack Compose", icon: LayoutTemplate, tile: "#6b41a3" },
                 { name: "Android Studio", logo: "/images/techstack_logos/Android-Studio-logo.png" },
-                { name: "Firebase", icon: Flame, tile: "linear-gradient(135deg, #65a30d, #4d7c0f)" },
-                { name: "Room DB", icon: Database, tile: "linear-gradient(135deg, #16a34a, #15803d)" },
-                { name: "Coroutines", icon: Workflow, tile: "linear-gradient(135deg, #0d9488, #0f766e)" },
+                { name: "Firebase", icon: Flame, tile: "#6b41a3" },
+                { name: "Room DB", icon: Database, tile: "#6b41a3" },
+                { name: "Coroutines", icon: Workflow, tile: "#6b41a3" },
             ]}
             dockLabel="Platforms"
             dock={[
-                { name: "Android Phone", icon: Smartphone, tile: "linear-gradient(135deg, #16a34a, #15803d)" },
-                { name: "Android Tablet", icon: Tablet, tile: "linear-gradient(135deg, #0d9488, #0f766e)" },
-                { name: "Wear OS", icon: Watch, tile: "linear-gradient(135deg, #65a30d, #4d7c0f)" },
-                { name: "Android TV", icon: Tv, tile: "linear-gradient(135deg, #16a34a, #15803d)" },
+                { name: "Android Phone", icon: Smartphone, tile: "#6b41a3" },
+                { name: "Android Tablet", icon: Tablet, tile: "#6b41a3" },
+                { name: "Wear OS", icon: Watch, tile: "#6b41a3" },
+                { name: "Android TV", icon: Tv, tile: "#6b41a3" },
             ]}
-            wallpaper={["#3DDC84", "#0d9488", "#65a30d"]}
+            wallpaper={["#3DDC84", "#5c3596", "#5c35a4"]}
         />
     ),
 };
@@ -202,7 +202,7 @@ export default function Hero() {
                             className="inline-flex items-center gap-2 px-4 py-2 rounded-full mb-6 border transition-colors"
                             style={{
                                 background:
-                                    "linear-gradient(90deg, color-mix(in srgb, #3DDC84 8%, transparent), color-mix(in srgb, #78C257 8%, transparent))",
+                                    "color-mix(in srgb, #6b41a3 8%, transparent)",
                                 borderColor: "color-mix(in srgb, #3DDC84 20%, transparent)",
                                 color: "var(--accent-green-text)",
                             }}
@@ -273,7 +273,7 @@ export default function Hero() {
                         <div className="flex flex-col sm:flex-row gap-4 lg:justify-start justify-center">
                             <Link
                                 href={hero.cta.href}
-                                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 py-3 sm:px-6 md:px-8 md:py-4 rounded-2xl text-sm md:text-base font-semibold text-center bg-gradient-to-r from-[#047857] to-[#065f46] text-white transition-all duration-300 hover:scale-105 hover:shadow-xl hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-xl focus-visible:brightness-120"
+                                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 py-3 sm:px-6 md:px-8 md:py-4 rounded-2xl text-sm md:text-base font-semibold text-center bg-[#4b277a] text-white transition-all duration-300 hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-xl focus-visible:brightness-120 rd-cta"
                             >
                                 {hero.cta.label}
                                 <ArrowRight className="w-5 h-5 flex-shrink-0" aria-hidden="true" />
@@ -319,7 +319,7 @@ export default function Hero() {
                                         <Link
                                             key={chip.text}
                                             href={chip.href}
-                                            className="flex items-center justify-center gap-2 px-3 py-2 rounded-lg border border-[#3DDC84]/30 transition-colors duration-200 hover:border-[#3DDC84] focus-visible:outline-none focus-visible:border-[#3DDC84]"
+                                            className="flex items-center justify-center gap-2 px-3 py-2 rounded-lg border border-(--rd-brand-text)/30 transition-colors duration-200 hover:border-(--rd-brand-text) focus-visible:outline-none focus-visible:border-(--rd-brand-text)"
                                             style={{ backgroundColor: "var(--card-bg)" }}
                                         >
                                             {inner}
@@ -327,7 +327,7 @@ export default function Hero() {
                                     ) : (
                                         <div
                                             key={chip.text}
-                                            className="flex items-center justify-center gap-2 px-3 py-2 rounded-lg border border-[#3DDC84]/30"
+                                            className="flex items-center justify-center gap-2 px-3 py-2 rounded-lg border border-(--rd-brand-text)/30"
                                             style={{ backgroundColor: "var(--card-bg)" }}
                                         >
                                             {inner}

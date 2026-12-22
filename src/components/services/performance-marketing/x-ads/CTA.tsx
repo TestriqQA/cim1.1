@@ -55,7 +55,7 @@ export default function CTA() {
 
                         <Link
                             href="/contact"
-                            className="w-full sm:w-auto inline-flex items-center justify-center px-6 py-4 rounded-full font-bold text-sm sm:text-base md:text-lg text-[var(--background)] bg-[var(--foreground)] transition-opacity duration-300 motion-reduce:transition-none hover:opacity-85 focus-visible:outline-none focus-visible:opacity-85 focus-visible:ring-2 focus-visible:ring-[var(--foreground)] focus-visible:ring-offset-2 focus-visible:ring-offset-[var(--card-bg)]"
+                            className="w-full sm:w-auto inline-flex items-center justify-center px-6 py-4 rounded-md font-bold text-sm sm:text-base md:text-lg text-[var(--background)] bg-[var(--foreground)] transition-opacity duration-300 motion-reduce:transition-none hover:opacity-85 focus-visible:outline-none focus-visible:opacity-85 focus-visible:ring-2 focus-visible:ring-[var(--foreground)] focus-visible:ring-offset-2 focus-visible:ring-offset-[var(--card-bg)]"
                         >
                             Launch Campaign
                             <ArrowRight aria-hidden="true" className="w-5 h-5 flex-shrink-0 ml-2" />

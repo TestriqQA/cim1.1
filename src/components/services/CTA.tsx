@@ -12,10 +12,10 @@ export default function CTA() {
                     className="relative overflow-hidden rounded-3xl p-8 sm:p-10 md:p-12"
                     style={{
                         // Darkened from var(--brand-purple) -> var(--brand-cyan)
-                        // (#bc3feb -> #00efd6), which read as glaring at panel size
+                        // (#5c35a8 -> #5c35a6), which read as glaring at panel size
                         // and gave white text only 1.47:1 at the cyan end. These
                         // two give 6.0:1 and 4.7:1.
-                        background: "linear-gradient(135deg, #9632bc, #008376)",
+                        background: "#4b277a",
                     }}
                 >
 
@@ -44,14 +44,14 @@ export default function CTA() {
                         <div className="flex flex-col sm:flex-row gap-4 justify-center mb-8">
                             <Link
                                 href="/contact"
-                                className="group inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full font-semibold text-[#a21caf] bg-white transition-all duration-300 hover:scale-105 hover:shadow-2xl"
+                                className="group inline-flex items-center justify-center gap-2 px-8 py-4 rounded-md font-semibold text-(--rd-brand) bg-white transition-all duration-300 hover:scale-105 hover:shadow-2xl"
                             >
                                 Start Your Project
                                 <ArrowRight className="w-5 h-5 transition-transform group-hover:translate-x-1" />
                             </Link>
                             <Link
                                 href="/about"
-                                className="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full font-semibold text-white bg-white/10 backdrop-blur-sm border border-white/20 transition-all duration-300 hover:bg-white/20"
+                                className="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-md font-semibold text-white bg-white/10 backdrop-blur-sm border border-white/20 transition-all duration-300 hover:bg-white/20"
                             >
                                 Learn More About Us
                             </Link>

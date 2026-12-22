@@ -192,9 +192,9 @@ export default function TechStack() {
                                 aria-label={category.title}
                                 aria-pressed={isActive}
                                 className={`flex items-center justify-center min-h-11 sm:min-h-0 gap-2 px-3 sm:px-5 py-2 sm:py-3 rounded-lg sm:rounded-xl font-medium border transition duration-[400ms] ease-in-out motion-reduce:transition-none focus-visible:outline-none ${isActive
-                                    ? "bg-[#61dafb] border-[#61dafb] text-black focus-visible:brightness-120"
-                                    : "bg-[var(--card-bg)] border-[var(--border-color)] text-[var(--foreground)] hover:border-[#61dafb] focus-visible:border-[#61dafb]"
-                                    }`}
+ ? "bg-(--rd-brand) border-(--rd-brand) text-white focus-visible:brightness-120"
+ : "bg-[var(--card-bg)] border-[var(--border-color)] text-[var(--foreground)] hover:border-(--rd-brand-text) focus-visible:border-[#61dafb]"
+ }`}
                             >
                                 <Icon className="w-4 h-4 flex-shrink-0" aria-hidden="true" />
                                 <span className="hidden sm:inline">{category.title}</span>
@@ -235,7 +235,7 @@ export default function TechStack() {
                                 {categories[activeCategory].technologies.map((tech, idx) => (
                                     <div
                                         key={idx}
-                                        className={`flex items-center gap-4 p-4 rounded-xl border border-[var(--border-color)] transition duration-200 ease-out hover:border-[#61dafb] hover:-translate-y-1 motion-reduce:transition-colors motion-reduce:hover:translate-y-0 ${switched ? "tech-card-in" : ""}`}
+                                        className={`flex items-center gap-4 p-4 rounded-xl border border-[var(--border-color)] transition duration-200 ease-out hover:border-(--rd-brand-text) hover:-translate-y-1 motion-reduce:transition-colors motion-reduce:hover:translate-y-0 ${switched ? "tech-card-in" : ""}`}
                                         style={{
                                             backgroundColor: "var(--background)",
                                             animationDelay: switched ? `${idx * 40}ms` : undefined,

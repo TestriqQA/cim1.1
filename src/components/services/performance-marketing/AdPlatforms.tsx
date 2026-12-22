@@ -28,7 +28,7 @@ export default function AdPlatforms() {
             description: "Mastery of Search, Display, Shopping, Youtube, and Discovery ads.",
             stats: { reach: "5B+ daily searches", ctr: "4.2% avg CTR" },
             color: "#4285f4",
-            gradient: "from-blue-500 to-green-500",
+            gradient: "bg-blue-500 ",
             link: "/services/performance-marketing/google-ads",
         },
         {
@@ -37,7 +37,7 @@ export default function AdPlatforms() {
             description: "Advanced structuring for Facebook, Instagram, Messenger, and WhatsApp.",
             stats: { reach: "3B+ users", ctr: "1.6% avg CTR" },
             color: "#1877f2",
-            gradient: "from-blue-600 to-purple-600",
+            gradient: "bg-blue-600 ",
             link: "/services/performance-marketing/meta-ads",
         },
         {
@@ -46,7 +46,7 @@ export default function AdPlatforms() {
             description: "Expert B2B lead generation and Sponsored InMail campaigns.",
             stats: { reach: "900M+ professionals", ctr: "0.5% avg CTR" },
             color: "#0a66c2",
-            gradient: "from-blue-700 to-cyan-600",
+            gradient: "bg-blue-700 ",
             link: "/services/performance-marketing/linkedin-ads",
         },
         {
@@ -55,7 +55,7 @@ export default function AdPlatforms() {
             description: "Sponsored Products and Brands for marketplace dominance.",
             stats: { reach: "300M+ customers", ctr: "0.4% avg CTR" },
             color: "#FF9900",
-            gradient: "from-orange-500 to-yellow-400",
+            gradient: "bg-orange-500 ",
             link: "/services/performance-marketing/amazon-ads",
         },
         {
@@ -64,7 +64,7 @@ export default function AdPlatforms() {
             description: "Short-form video ads for Gen Z & Millennials",
             stats: { reach: "1B+ users", ctr: "2.5% avg CTR" },
             color: "#ff59ffff",
-            gradient: "from-pink-500 to-cyan-400",
+            gradient: "bg-pink-500 ",
             link: "/services/performance-marketing/tiktok-ads",
         },
         {
@@ -73,7 +73,7 @@ export default function AdPlatforms() {
             description: "Video advertising at scale",
             stats: { reach: "2B+ monthly users", ctr: "0.5% avg CTR" },
             color: "#ff0000",
-            gradient: "from-red-600 to-red-400",
+            gradient: "bg-red-600 ",
             link: "/services/performance-marketing/youtube-ads",
         },
         {
@@ -82,7 +82,7 @@ export default function AdPlatforms() {
             description: "High-value desktop & B2B audience",
             stats: { reach: "60M+ desktop users", ctr: "Higher purchasing power" },
             color: "#0078D4",
-            gradient: "from-blue-600 to-cyan-500",
+            gradient: "bg-blue-600 ",
             link: "/services/performance-marketing/microsoft-ads",
         },
         {
@@ -91,7 +91,7 @@ export default function AdPlatforms() {
             description: "Viral reach & real-time conversation",
             stats: { reach: "#1 for Discovery", ctr: "High Engagement" },
             color: "#ffffff",
-            gradient: "from-gray-900 to-black",
+            gradient: "bg-gray-900 ",
             link: "/services/performance-marketing/x-ads",
         }
     ];

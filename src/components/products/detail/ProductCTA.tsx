@@ -52,9 +52,9 @@ export default function ProductCTA({ product }: { product: Product }) {
 
     return (
         <section className="py-16 md:py-20 relative overflow-hidden border-t" style={{ backgroundColor: "var(--background)", borderColor: "#555555" }}>
-            <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-gray-500 to-transparent opacity-50" />
+            <div className="absolute inset-x-0 top-0 h-px bg-gray-500 opacity-50" />
             <div className="mx-auto px-6 md:px-12 xl:px-20 relative z-10">
-                <div className="relative rounded-3xl overflow-hidden border p-6 sm:p-8 md:p-12 text-center" style={{ background: "linear-gradient(135deg, var(--card-bg) 0%, var(--background) 100%)", borderColor: "var(--border-color)" }}>
+                <div className="relative rounded-3xl overflow-hidden border p-6 sm:p-8 md:p-12 text-center" style={{ background: "var(--card-bg)", borderColor: "var(--border-color)" }}>
                     <div className="absolute top-8 left-8 opacity-5 hidden xl:block">
                         <Icon className="w-24 h-24" style={{ color }} />
                     </div>

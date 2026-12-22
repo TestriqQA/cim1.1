@@ -25,7 +25,7 @@ const solutions: Solution[] = [
         href: "/services/web-design-development/wordpress-development-services",
         description: "Beautiful, fast personal blogs that showcase your voice and build your personal brand.",
         features: ["Custom themes", "Social integration", "Newsletter signup", "Portfolio showcase"],
-        color: "from-[#a855f7] to-[#9333ea]",
+        color: "bg-[#4b277a] ",
     },
     {
         icon: Briefcase,
@@ -33,28 +33,28 @@ const solutions: Solution[] = [
         href: "/services/web-design-development/business-corporate",
         description: "Professional content hubs that establish thought leadership and drive business growth.",
         features: ["Brand consistency", "Team collaboration", "Lead generation", "Analytics dashboard"],
-        color: "from-[#8b5cf6] to-[#7c3aed]",
+        color: "bg-[#4b277a] ",
     },
     {
         icon: Newspaper,
         title: "News Portals",
         description: "High-traffic news platforms with real-time updates and multi-author support.",
         features: ["Breaking news", "Category management", "Author profiles", "Ad integration"],
-        color: "from-[#ec4899] to-[#db2777]",
+        color: "bg-[#97288e] ",
     },
     {
         icon: BookImage,
         title: "Magazine Sites",
         description: "Rich, visually stunning magazine-style layouts for premium content experiences.",
         features: ["Featured stories", "Issue archives", "Subscription paywalls", "Print integration"],
-        color: "from-[#d946ef] to-[#c026d3]",
+        color: "bg-[#4b277a] ",
     },
     {
         icon: MessageSquare,
         title: "Community Forums",
         description: "Engaging community platforms that foster discussion and user-generated content.",
         features: ["Discussion threads", "User profiles", "Moderation tools", "Gamification"],
-        color: "from-[#c026d3] to-[#a21caf]",
+        color: "bg-[#4b277a] ",
     },
     {
         icon: GraduationCap,
@@ -62,7 +62,7 @@ const solutions: Solution[] = [
         href: "/services/web-design-development/edtech-lms",
         description: "Organized documentation and resource centers for products, services, or education.",
         features: ["Search functionality", "Category hierarchy", "Version control", "Feedback system"],
-        color: "from-[#9333ea] to-[#7e22ce]",
+        color: "bg-[#4b277a] ",
     },
 ];
 
@@ -203,11 +203,11 @@ export default function SolutionTypes() {
                                     tabIndex={isActive ? 0 : -1}
                                     onClick={() => select(idx)}
                                     className={`flex items-center justify-center gap-3 ${tabSizeClass} p-1.5 sm:flex-col sm:gap-2 sm:p-3 sm:min-h-[104px] rounded-xl border transition-colors duration-[400ms] ease-in-out motion-reduce:transition-none focus-visible:outline-none ${isActive
-                                        ? "bg-[#9333ea] border-[#9333ea] text-white focus-visible:brightness-120"
-                                        : "bg-[var(--card-bg)] border-[var(--border-color)] text-[var(--foreground)] hover:border-[#a855f7] focus-visible:border-[#a855f7]"
-                                        }`}
+ ? "bg-(--rd-brand) border-(--rd-brand) text-white focus-visible:brightness-120"
+ : "bg-[var(--card-bg)] border-[var(--border-color)] text-[var(--foreground)] hover:border-(--rd-brand-text) focus-visible:border-[#7447bc]"
+ }`}
                                 >
-                                    <span className={`w-8 h-8 lg:w-10 lg:h-10 rounded-lg flex items-center justify-center flex-shrink-0 bg-gradient-to-br ${solution.color}`}>
+                                    <span className={`w-8 h-8 lg:w-10 lg:h-10 rounded-lg flex items-center justify-center flex-shrink-0 ${solution.color}`}>
                                         <Icon className="w-4 h-4 lg:w-5 lg:h-5 text-white" aria-hidden="true" />
                                     </span>
                                     <span className="sr-only sm:not-sr-only text-xs sm:text-center lg:text-sm font-semibold leading-tight">
@@ -280,7 +280,7 @@ export default function SolutionTypes() {
                                                 1536px so the text lines don't get too long */}
                                             <div
                                                 aria-hidden="true"
-                                                className={`hidden lg:flex self-stretch min-h-56 rounded-2xl items-center justify-center bg-gradient-to-br ${solution.color}`}
+                                                className={`hidden lg:flex self-stretch min-h-56 rounded-2xl items-center justify-center ${solution.color}`}
                                             >
                                                 <Icon className="w-20 h-20 text-white" />
                                             </div>
@@ -306,7 +306,7 @@ export default function SolutionTypes() {
                         )}
                         <Link
                             href={solutionsCta.href ?? "/contact"}
-                            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 sm:px-8 py-4 rounded-full font-semibold text-white text-sm sm:text-lg text-center bg-gradient-to-r from-[#9333ea] to-[#7e22ce] transition-all duration-300 hover:scale-105 hover:shadow-xl hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-xl focus-visible:brightness-120"
+                            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 sm:px-8 py-4 rounded-md font-semibold text-white text-sm sm:text-lg text-center bg-[#4b277a] transition-all duration-300 hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-xl focus-visible:brightness-120 rd-cta"
                         >
                             {solutionsCta.label}
                             <ArrowRight className="w-5 h-5 flex-shrink-0" aria-hidden="true" />

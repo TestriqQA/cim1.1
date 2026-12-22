@@ -44,7 +44,7 @@ export default function SolutionTypes() {
                 "Audit logging",
                 "Multi-tenant architecture",
             ],
-            gradient: "from-[#306998] to-[#4B8BBE]",
+            gradient: "bg-[#4b277a] ",
         },
         {
             icon: Cloud,
@@ -56,7 +56,7 @@ export default function SolutionTypes() {
                 "User onboarding",
                 "Usage analytics",
             ],
-            gradient: "from-[#FFD43B] to-[#F0C419]",
+            gradient: "bg-[#97288e] ",
         },
         {
             icon: BarChart3,
@@ -68,7 +68,7 @@ export default function SolutionTypes() {
                 "Custom reports",
                 "Data exports",
             ],
-            gradient: "from-[#306998] to-[#1E4D7A]",
+            gradient: "bg-[#4b277a] ",
         },
         {
             icon: FileText,
@@ -80,7 +80,7 @@ export default function SolutionTypes() {
                 "Media library",
                 "SEO tools",
             ],
-            gradient: "from-[#4B8BBE] to-[#306998]",
+            gradient: "bg-[#4b277a] ",
         },
         {
             icon: Layers,
@@ -92,7 +92,7 @@ export default function SolutionTypes() {
                 "API versioning",
                 "Rate limiting",
             ],
-            gradient: "from-[#306998] to-[#FFD43B]",
+            gradient: "bg-[#4b277a] ",
         },
         {
             icon: Brain,
@@ -104,7 +104,7 @@ export default function SolutionTypes() {
                 "Prediction APIs",
                 "Automated insights",
             ],
-            gradient: "from-[#FFD43B] to-[#306998]",
+            gradient: "bg-[#4b277a] ",
         },
     ];
 
@@ -174,7 +174,7 @@ export default function SolutionTypes() {
                                 {/* Light tint on the highlighted card */}
                                 <div
                                     className={`absolute inset-0 pointer-events-none transition-opacity duration-[400ms] ease-in-out motion-reduce:transition-none ${isHighlighted ? "opacity-5" : "opacity-0"}`}
-                                    style={{ background: "linear-gradient(135deg, #306998, #4B8BBE)" }}
+                                    style={{ background: "#4b277a" }}
                                 />
 
                                 {/* Icon: the blue fill fades in rather than switching */}
@@ -184,7 +184,7 @@ export default function SolutionTypes() {
                                 >
                                     <div
                                         className={`absolute inset-0 rounded-xl transition-opacity duration-[400ms] ease-in-out motion-reduce:transition-none ${isHighlighted ? "opacity-100" : "opacity-0"}`}
-                                        style={{ background: "linear-gradient(135deg, #306998, #1E4D7A)" }}
+                                        style={{ background: "#4b277a" }}
                                     />
                                     <Icon
                                         aria-hidden="true"

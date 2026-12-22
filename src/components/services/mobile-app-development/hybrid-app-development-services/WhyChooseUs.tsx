@@ -21,14 +21,14 @@ const reasons: Reason[] = [
         icon: DollarSign,
         title: "Cost-Effective Mobile Solutions",
         description: "Save up to 50% on development costs compared to separate native builds without losing feature parity.",
-        color: "from-[#0891b2] to-[#0e7490]",
-        iconColor: "#0891b2",
+        color: "bg-[#4b277a] ",
+        iconColor: "#5c3591",
     },
     {
         icon: Zap,
         title: "Time-to-Market Advantage",
         description: "Launch on both iOS and Android in half the time, letting you capture market share while competitors are still coding.",
-        color: "from-[#0077b6] to-[#005f92]",
+        color: "bg-[#4b277a] ",
         iconColor: "#0077b6",
     },
     {
@@ -43,15 +43,15 @@ const reasons: Reason[] = [
                 strategy.
             </>
         ),
-        color: "from-[#0d9488] to-[#0f766e]",
-        iconColor: "#0d9488",
+        color: "bg-[#4b277a] ",
+        iconColor: "#5c3596",
     },
     {
         icon: Users,
         title: "Expert Authoritative Team",
         description: "With a proven record of successful projects, our team consists of verified industry experts in HTML5, JavaScript, and Native Bridge integration.",
-        color: "from-[#0891b2] to-[#0e7490]",
-        iconColor: "#0891b2",
+        color: "bg-[#4b277a] ",
+        iconColor: "#5c3591",
     },
     {
         icon: RefreshCw,
@@ -65,15 +65,15 @@ const reasons: Reason[] = [
                 .
             </>
         ),
-        color: "from-[#0077b6] to-[#005f92]",
+        color: "bg-[#4b277a] ",
         iconColor: "#0077b6",
     },
     {
         icon: HeartHandshake,
         title: "Full Lifecycle Support",
         description: "From Web to App conversion to hybrid app performance tuning, we are your long-term growth partner.",
-        color: "from-[#0d9488] to-[#0f766e]",
-        iconColor: "#0d9488",
+        color: "bg-[#4b277a] ",
+        iconColor: "#5c3596",
     },
 ];
 
@@ -189,7 +189,7 @@ export default function WhyChooseUs() {
                                     "--card-accent": reason.iconColor,
                                 } as CSSProperties}
                             >
-                                <div className={`${isLead ? "w-20 h-20" : "w-16 h-16"} rounded-2xl flex items-center justify-center mb-6 bg-gradient-to-br ${reason.color}`}>
+                                <div className={`${isLead ? "w-20 h-20" : "w-16 h-16"} rounded-2xl flex items-center justify-center mb-6 ${reason.color}`}>
                                     <Icon className={`${isLead ? "w-10 h-10" : "w-8 h-8"} text-white`} aria-hidden="true" />
                                 </div>
 
@@ -285,7 +285,7 @@ export default function WhyChooseUs() {
                         )}
                         <Link
                             href={whyCta.href ?? "/contact"}
-                            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 sm:px-8 py-4 rounded-full font-semibold text-white text-sm sm:text-lg text-center bg-gradient-to-r from-[#0e7490] to-[#155e75] transition-all duration-300 hover:scale-105 hover:shadow-xl hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-xl focus-visible:brightness-120"
+                            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 sm:px-8 py-4 rounded-md font-semibold text-white text-sm sm:text-lg text-center bg-[#4b277a] transition-all duration-300 hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-xl focus-visible:brightness-120 rd-cta"
                         >
                             {whyCta.label}
                             <ArrowRight className="w-5 h-5 flex-shrink-0" aria-hidden="true" />

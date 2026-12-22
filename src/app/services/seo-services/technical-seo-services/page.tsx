@@ -110,7 +110,7 @@ const breadcrumbLd = {
 
 export default function TechnicalSEOPage() {
     return (
-        <main style={{ "--page-selection-bg": "#8B5CF6" } as React.CSSProperties}>
+        <main style={{ "--page-selection-bg": "#7447b8" } as React.CSSProperties}>
             <script
                 type="application/ld+json"
                 dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbLd) }}
@@ -128,12 +128,12 @@ export default function TechnicalSEOPage() {
                 id="technical-seo-checklist"
                 badge={
                     // Section pill (30 Nov 2026), same style as this page's
-                    // other pills (#8B5CF6 at 15% / 40%). ListChecks = checklist.
+                    // other pills (#7447b8 at 15% / 40%). ListChecks = checklist.
                     <div
                         className="inline-flex items-center gap-2 px-4 py-2 rounded-full mb-6 border"
-                        style={{ backgroundColor: "#8B5CF615", borderColor: "#8B5CF640" }}
+                        style={{ backgroundColor: "#7447b815", borderColor: "#7447b840" }}
                     >
-                        <ListChecks className="w-4 h-4" style={{ color: "#8B5CF6" }} />
+                        <ListChecks className="w-4 h-4" style={{ color: "#7447b8" }} />
                         <span className="text-sm font-semibold" style={{ color: "var(--accent-violet-text)" }}>
                             Our Checklist
                         </span>

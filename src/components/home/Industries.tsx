@@ -71,17 +71,18 @@ export default function Industries() {
   ];
 
   return (
-    <section id="industries" className={`${SECTION} bg-(--rd-bg)`}>
+    <section id="industries" className={`${SECTION} bg-(--rd-tint)`}>
       <div className={WRAP}>
         <SectionHead
           label="Industry Focus"
           title="Expertise Across Key Sectors"
           intro="Our experience spans diverse industries, ensuring tailored strategies that deliver results."
         />
-        <div className="grid gap-x-10 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="flex flex-wrap items-center gap-x-6 gap-y-3 lg:gap-x-8 lg:gap-y-5">
           {industriesServed.map((industry, index) => (
-            <div key={index} className="rd-display border-t border-(--rd-line) py-5 text-xl md:py-6 lg:text-2xl">
-              {industry}
+            <div key={index} className="rd-display flex items-center gap-4 text-[1.75rem] text-(--rd-brand-text) sm:text-[2.5rem] lg:gap-6 lg:text-[2.75rem] xl:text-[3.25rem]">
+              <span aria-hidden="true" className="size-[0.32em] shrink-0 rounded-full bg-(--rd-accent)" />
+              <span>{industry}</span>
             </div>
           ))}
         </div>

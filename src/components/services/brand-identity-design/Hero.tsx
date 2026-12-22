@@ -54,7 +54,7 @@ export default function Hero() {
                             <div
                                 className="inline-flex items-center gap-2 px-4 py-2 rounded-full mb-6 border transition-colors"
                                 style={{
-                                    background: "linear-gradient(90deg, color-mix(in srgb, var(--brand-yellow) 10%, transparent), color-mix(in srgb, var(--brand-orange) 10%, transparent))",
+                                    background: "color-mix(in srgb, var(--brand-orange) 10%, transparent)",
                                     borderColor: "color-mix(in srgb, var(--brand-yellow) 30%, transparent)",
                                     color: "var(--accent-amber-text)",
                                 }}
@@ -118,7 +118,7 @@ export default function Hero() {
                         <div className="flex flex-col sm:flex-row flex-wrap gap-3 sm:gap-4 mt-8 justify-center lg:justify-start">
                             <Link
                                 href="/contact"
-                                className="inline-flex items-center justify-center gap-2 px-6 sm:px-8 py-3 sm:py-4 text-base sm:text-lg font-semibold rounded-full transition-all duration-300 transform hover:scale-105 shadow-lg text-black"
+                                className="inline-flex items-center justify-center gap-2 px-6 sm:px-8 py-3 sm:py-4 text-base sm:text-lg font-semibold rounded-md transition-all duration-300 transform text-white rd-cta"
                                 style={{ backgroundColor: "var(--brand-yellow)" }}
                             >
                                 Book Free Brand Audit
@@ -133,7 +133,7 @@ export default function Hero() {
                         <div
                             className="relative rounded-3xl shadow-2xl overflow-hidden p-6 max-w-md mx-auto"
                             style={{
-                                background: "linear-gradient(135deg, color-mix(in srgb, var(--brand-yellow) 10%, var(--card-bg)), var(--card-bg))",
+                                background: "var(--card-bg)",
                                 border: "1px solid var(--border-color)",
                             }}
                         >
@@ -147,9 +147,9 @@ export default function Hero() {
                                     <div className="text-center">
                                         <div
                                             className="w-12 h-12 mx-auto rounded-xl flex items-center justify-center mb-2"
-                                            style={{ background: "linear-gradient(135deg, var(--brand-yellow), var(--brand-orange))" }}
+                                            style={{ background: "var(--brand-orange)" }}
                                         >
-                                            <Sparkles className="w-6 h-6 text-black" />
+                                            <Sparkles className="w-6 h-6 text-white" />
                                         </div>
                                         <span className="text-[10px] font-bold uppercase tracking-wider" style={{ color: "var(--secondary-text)" }}>Logo Design</span>
                                     </div>
@@ -187,7 +187,7 @@ export default function Hero() {
                                     className="aspect-square rounded-xl p-3 overflow-hidden relative transition-transform hover:scale-105"
                                     style={{ backgroundColor: "var(--brand-yellow)" }}
                                 >
-                                    <span className="text-[10px] font-bold uppercase tracking-wider text-black/70 relative z-10">Patterns</span>
+                                    <span className="text-[10px] font-bold uppercase tracking-wider text-white relative z-10">Patterns</span>
                                     {/* Pattern Grid */}
                                     <div className="absolute inset-0">
                                         {[...Array(9)].map((_, i) => (

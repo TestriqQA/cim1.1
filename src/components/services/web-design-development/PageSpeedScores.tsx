@@ -25,9 +25,9 @@ const C = 2 * Math.PI * R;
 // PSI colours: the ring colour is the same in both themes; the number uses PSI's darker
 // light-mode text colour so it passes contrast on the light page
 const BANDS = {
-    good: { ring: "#0cce6b", text: "text-[#008800] [[data-theme=dark]_&]:text-[#0cce6b]" },
-    average: { ring: "#ffa400", text: "text-[#c33300] [[data-theme=dark]_&]:text-[#ffa400]" },
-    poor: { ring: "#ff4e42", text: "text-[#cc0000] [[data-theme=dark]_&]:text-[#ff4e42]" },
+    good: { ring: "#0cce6b", text: "text-(--rd-brand-text) [[data-theme=dark]_&]:text-[#0cce6b]" },
+    average: { ring: "#ffa400", text: "text-(--rd-accent) [[data-theme=dark]_&]:text-[#ffa400]" },
+    poor: { ring: "#ff4e42", text: "text-(--rd-accent) [[data-theme=dark]_&]:text-[#ff4e42]" },
 } as const;
 const bandOf = (value: number) => (value >= 90 ? BANDS.good : value >= 50 ? BANDS.average : BANDS.poor);
 

@@ -11,24 +11,24 @@ export default function WhyTypeScript() {
             title: "Fewer bugs reach your customers",
             body: "A type checker flags a missing field or the wrong kind of value while the developer is still writing the code. A mistake caught there costs minutes; the same mistake found by a customer costs support time and trust.",
             who: "Founder and QA lead",
-            gradient: "from-blue-500 to-sky-500",
-            accent: "var(--color-blue-500, #3b82f6)",
+            gradient: "bg-blue-500 ",
+            accent: "var(--color-blue-500, #7447b0)",
         },
         {
             icon: Wrench,
             title: "Large changes stop being risky",
             body: "Rename a field or change what an API returns, and the compiler lists every place in the codebase that now breaks. A big refactor becomes a checklist to work through, not a release you hope goes well.",
             who: "CTO or technical lead",
-            gradient: "from-indigo-500 to-violet-500",
-            accent: "var(--color-indigo-500, #6366f1)",
+            gradient: "bg-indigo-500 ",
+            accent: "var(--color-indigo-500, #7447b4)",
         },
         {
             icon: UserPlus,
             title: "New developers get productive sooner",
             body: "Types describe what every function expects and returns, right inside the editor. Someone new to the project, including your own future hires, can follow the code without reading all of it first.",
             who: "Product manager and CTO",
-            gradient: "from-emerald-500 to-teal-500",
-            accent: "var(--color-emerald-500, #10b981)",
+            gradient: "bg-emerald-500 ",
+            accent: "var(--color-emerald-500, #5c359a)",
         },
         {
             icon: Globe2,
@@ -39,8 +39,8 @@ export default function WhyTypeScript() {
                 </>
             ),
             who: "Founder or business owner",
-            gradient: "from-amber-500 to-orange-500",
-            accent: "var(--color-amber-500, #f59e0b)",
+            gradient: "bg-amber-500 ",
+            accent: "var(--color-amber-500, #a93c96)",
         },
     ];
 
@@ -64,7 +64,7 @@ export default function WhyTypeScript() {
                                 style={{ "--card-accent": b.accent } as CSSProperties}
                             >
                                 <div className="flex items-start gap-4 mb-4">
-                                    <div className={`w-14 h-14 flex-shrink-0 rounded-2xl flex items-center justify-center bg-gradient-to-br ${b.gradient}`}>
+                                    <div className={`w-14 h-14 flex-shrink-0 rounded-2xl flex items-center justify-center ${b.gradient}`}>
                                         <Icon className="w-7 h-7 text-white" aria-hidden="true" />
                                     </div>
                                     <div>

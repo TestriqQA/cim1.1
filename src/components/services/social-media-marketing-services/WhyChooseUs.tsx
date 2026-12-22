@@ -54,7 +54,7 @@ export default function WhyChooseUs() {
                         className="inline-flex items-center gap-2 px-4 py-2 rounded-full mb-6 border backdrop-blur-sm"
                         style={{
                             background:
-                                "linear-gradient(90deg, color-mix(in srgb, var(--brand-teal) 8%, transparent), color-mix(in srgb, var(--brand-teal) 8%, transparent))",
+                                "color-mix(in srgb, var(--brand-teal) 8%, transparent)",
                             borderColor: "color-mix(in srgb, var(--brand-teal) 20%, transparent)",
                             color: "var(--accent-teal-text)",
                         }}
@@ -70,7 +70,7 @@ export default function WhyChooseUs() {
                     <div
                         className="w-24 h-1.5 mx-auto mb-8 rounded-full"
                         style={{
-                            background: "linear-gradient(90deg, var(--brand-teal), var(--brand-cyan))",
+                            background: "var(--brand-teal)",
                         }}
                     />
 

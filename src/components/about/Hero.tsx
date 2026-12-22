@@ -50,7 +50,7 @@ export default function Hero() {
               className="inline-flex items-center gap-2 px-3 py-1.5 sm:px-4 sm:py-2 rounded-full mb-4 border transition-colors"
               style={{
                 background:
-                  "linear-gradient(90deg, color-mix(in srgb, var(--brand-blue) 8%, transparent), color-mix(in srgb, var(--brand-teal) 8%, transparent))",
+                  "color-mix(in srgb, var(--brand-blue) 8%, transparent)",
                 borderColor:
                   "color-mix(in srgb, var(--brand-blue) 20%, transparent)",
                 color: "var(--brand-blue-text)",
@@ -71,7 +71,7 @@ export default function Hero() {
                 className="bg-clip-text text-transparent"
                 style={{
                   background:
-                    "linear-gradient(90deg, var(--brand-blue), var(--brand-cyan), var(--brand-teal))",
+                    "var(--brand-blue)",
                   WebkitBackgroundClip: "text",
                   color: "transparent",
                 }}
@@ -85,7 +85,7 @@ export default function Hero() {
               className="w-24 sm:w-32 h-1 sm:h-1.5 mb-6 sm:mb-8 rounded-full lg:mx-0 mx-auto"
               style={{
                 background:
-                  "linear-gradient(90deg, var(--brand-blue), var(--brand-cyan), var(--brand-teal))",
+                  "var(--brand-blue)",
               }}
             />
 
@@ -189,7 +189,7 @@ export default function Hero() {
                   className="bg-clip-text text-transparent"
                   style={{
                     background:
-                      "linear-gradient(90deg, var(--brand-purple), var(--brand-yellow))",
+                      "var(--brand-purple)",
                     WebkitBackgroundClip: "text",
                     color: "transparent",
                   }}
@@ -227,8 +227,8 @@ export default function Hero() {
                   src="/images/CIM_Brand_Logo.png"
                   alt="CIM logo"
                   width={300}
-                  height={300}
-                  className="w-[200px] sm:w-[240px] md:w-[300px] max-w-full aspect-square"
+                  height={274}
+                  className="w-[200px] sm:w-[240px] md:w-[300px] max-w-full h-auto"
                   priority
                 />
               </div>
@@ -246,7 +246,7 @@ export default function Hero() {
                     className="bg-clip-text text-transparent"
                     style={{
                       background:
-                        "linear-gradient(90deg, var(--brand-blue), var(--brand-cyan))",
+                        "var(--brand-blue)",
                       WebkitBackgroundClip: "text",
                       color: "transparent",
                     }}

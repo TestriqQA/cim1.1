@@ -18,7 +18,7 @@ export default function CTA() {
             title: "Email Us",
             description: "Get a response within 24 hours",
             action: "contact@cinuteinfomedia.com",
-            color: "#fab900",
+            color: "#a93ca3",
             href: "mailto:contact@cinuteinfomedia.com"
         },
         {
@@ -42,7 +42,7 @@ export default function CTA() {
     // Theme-aware text equivalents. Only for TEXT sites — backgrounds/gradients/
     // shadows keep the raw hex so `${method.color}15`-style interpolation stays valid.
     const textAccent = (c: string) =>
-        c === "#fab900" ? "var(--accent-amber-text)" :
+        c === "#a93ca3" ? "var(--accent-amber-text)" :
             c === "#4b277a" ? "var(--accent-violet-text)" :
                 c === "#97288e" ? "var(--brand-purple-text)" : c;
 
@@ -146,7 +146,7 @@ export default function CTA() {
                         <p className="mb-4" style={{ color: "var(--secondary-text)" }}>Prefer to explore on your own?</p>
                         <a
                             href="/services"
-                            className="inline-flex items-center gap-2 px-8 py-4 rounded-full font-bold border-2 transition-all duration-300 hover:scale-105"
+                            className="inline-flex items-center gap-2 px-8 py-4 rounded-md font-bold border-2 transition-all duration-300 hover:scale-105"
                             style={{ backgroundColor: "var(--card-bg)", borderColor: "#4b277a", color: "var(--accent-violet-text)" }}
                         >
                             View All Services

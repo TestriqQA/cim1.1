@@ -20,7 +20,7 @@ export default function CTA() {
                 <div
                     className="absolute inset-0 opacity-[0.02]"
                     style={{
-                        backgroundImage: `linear-gradient(#61dafb 1px, transparent 1px), linear-gradient(90deg, #61dafb 1px, transparent 1px)`,
+                        backgroundImage: `none`,
                         backgroundSize: "80px 80px",
                     }}
                 />
@@ -35,7 +35,7 @@ export default function CTA() {
                         <div
                             className="inline-flex items-center gap-2 px-4 py-2 rounded-full mb-8 border"
                             style={{
-                                background: "linear-gradient(135deg, color-mix(in srgb, #61dafb 15%, transparent), color-mix(in srgb, #00d4ff 10%, transparent))",
+                                background: "color-mix(in srgb, #4b277a 15%, transparent)",
                                 borderColor: "color-mix(in srgb, #61dafb 40%, transparent)",
                             }}
                         >
@@ -69,9 +69,9 @@ export default function CTA() {
                         <div className="flex items-center justify-center">
                             <Link
                                 href="/contact"
-                                className="group w-full sm:w-auto inline-flex items-center justify-center text-center gap-2 px-4 py-3.5 sm:px-8 sm:py-4 rounded-xl font-semibold text-sm sm:text-base transition-all duration-300 hover:scale-105 hover:shadow-2xl hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-2xl focus-visible:brightness-120"
+                                className="rd-cta group w-full sm:w-auto inline-flex items-center justify-center text-center gap-2 px-4 py-3.5 sm:px-8 sm:py-4 rounded-xl font-semibold text-sm sm:text-base transition-all duration-300 hover:scale-105 hover:shadow-2xl hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-2xl focus-visible:brightness-120"
                                 style={{
-                                    background: "linear-gradient(135deg, #61dafb, #00d4ff)",
+                                    background: "#4b277a",
                                     color: "#000000",
                                 }}
                             >

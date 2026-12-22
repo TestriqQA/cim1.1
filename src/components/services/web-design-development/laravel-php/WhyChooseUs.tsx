@@ -15,37 +15,37 @@ export default function WhyChooseUs() {
             icon: Users,
             title: "Expert Laravel Developers",
             description: "Our team consists of certified Laravel developers with deep expertise in the PHP ecosystem.",
-            gradient: "from-[#FF2D20] to-[#E0261A]",
+            gradient: "bg-[#97288e] ",
         },
         {
             icon: Clock,
             title: "Rapid Development",
             description: "We leverage Laravel's tools and ecosystem to deliver robust applications faster than the competition.",
-            gradient: "from-[#F05340] to-[#FF2D20]",
+            gradient: "bg-[#97288e] ",
         },
         {
             icon: ShieldCheck,
             title: "Security First",
             description: "We implement Laravel's best security practices to protect your application against vulnerabilities.",
-            gradient: "from-[#E0261A] to-[#F05340]",
+            gradient: "bg-[#97288e] ",
         },
         {
             icon: Zap,
             title: "Performance Optimized",
             description: <>We fine-tune database queries, caching strategies, and server configs for <Link href="/blog/web-performance-optimization-speed" className="underline underline-offset-2 hover:underline text-[var(--accent-red-text)]">maximum speed</Link>.</>,
-            gradient: "from-[#FF2D20] to-[#C92218]",
+            gradient: "bg-[#97288e] ",
         },
         {
             icon: DollarSign,
             title: "Cost-Effective",
             description: "Open-source technology and rapid development cycles mean lower total cost of ownership.",
-            gradient: "from-[#F05340] to-[#E0261A]",
+            gradient: "bg-[#97288e] ",
         },
         {
             icon: HeartHandshake,
             title: "Long-Term Partnership",
             description: <>We provide ongoing <Link href="/services/additional-support-services" className="underline underline-offset-2 hover:underline text-[var(--accent-red-text)]">maintenance, updates, and support</Link> to ensure your app grows with you.</>,
-            gradient: "from-[#FF2D20] to-[#F05340]",
+            gradient: "bg-[#97288e] ",
         },
     ];
 
@@ -75,7 +75,7 @@ export default function WhyChooseUs() {
                         <span style={{ color: "var(--foreground)" }}>Why We're the </span>{" "}
                         <span
                             style={{
-                                background: "linear-gradient(135deg, #FF2D20, #F05340)",
+                                background: "#97288e",
                                 WebkitBackgroundClip: "text",
                                 WebkitTextFillColor: "transparent",
                             }}
@@ -97,13 +97,13 @@ export default function WhyChooseUs() {
                         return (
                             <div
                                 key={idx}
-                                className="p-6 md:p-8 rounded-3xl border border-[var(--border-color)] transition duration-200 ease-out hover:border-[#FF2D20] hover:-translate-y-1 motion-reduce:transition-colors motion-reduce:hover:translate-y-0"
+                                className="p-6 md:p-8 rounded-3xl border border-[var(--border-color)] transition duration-200 ease-out hover:border-(--rd-accent) hover:-translate-y-1 motion-reduce:transition-colors motion-reduce:hover:translate-y-0"
                                 style={{ backgroundColor: "var(--card-bg)" }}
                             >
                                 <div
                                     className="w-14 h-14 rounded-2xl flex items-center justify-center mb-6"
                                     style={{
-                                        background: "linear-gradient(135deg, rgba(255, 45, 32, 0.1), rgba(240, 83, 64, 0.1))",
+                                        background: "rgba(255, 45, 32, 0.1)",
                                     }}
                                 >
                                     <Icon className="w-7 h-7 text-[var(--accent-red-text)]" aria-hidden="true" />

@@ -14,7 +14,7 @@ export default function IndustriesAndUseCases() {
                 "HIPAA-compliant data processing",
                 "Medical record analysis",
             ],
-            gradient: "from-red-500 to-pink-500",
+            gradient: "bg-red-500 ",
             iconBg: "bg-red-500/10",
             iconColor: "text-red-500",
             animation: "heartbeat",
@@ -28,7 +28,7 @@ export default function IndustriesAndUseCases() {
                 "Automated audit trails",
                 "Regulatory reporting automation",
             ],
-            gradient: "from-green-500 to-emerald-500",
+            gradient: "bg-green-500 ",
             iconBg: "bg-green-500/10",
             iconColor: "text-green-500",
             animation: "coin-flip",
@@ -42,7 +42,7 @@ export default function IndustriesAndUseCases() {
                 "Personalized product recommendations",
                 "Customer support automation",
             ],
-            gradient: "from-purple-500 to-violet-500",
+            gradient: "bg-purple-500 ",
             iconBg: "bg-purple-500/10",
             iconColor: "text-purple-500",
             animation: "cart-bounce",
@@ -56,7 +56,7 @@ export default function IndustriesAndUseCases() {
                 "Campaign optimization",
                 "Content generation pipelines",
             ],
-            gradient: "from-blue-500 to-cyan-500",
+            gradient: "bg-blue-500 ",
             iconBg: "bg-blue-500/10",
             iconColor: "text-blue-500",
             animation: "graduation-toss",
@@ -70,7 +70,7 @@ export default function IndustriesAndUseCases() {
                 "IoT data processing",
                 "Quality control automation",
             ],
-            gradient: "from-slate-600 to-slate-800",
+            gradient: "bg-slate-600 ",
             iconBg: "bg-slate-500/10",
             iconColor: "text-slate-600",
             animation: "gear-rotate",
@@ -84,7 +84,7 @@ export default function IndustriesAndUseCases() {
                 "Churn prediction models",
                 "Automated billing workflows",
             ],
-            gradient: "from-orange-500 to-amber-500",
+            gradient: "bg-orange-500 ",
             iconBg: "bg-orange-500/10",
             iconColor: "text-orange-500",
             animation: "briefcase-swing",
@@ -160,13 +160,13 @@ export default function IndustriesAndUseCases() {
                                 >
                                     {/* Gradient overlay */}
                                     <div
-                                        className={`absolute inset-0 bg-gradient-to-br ${industry.gradient} opacity-0 group-hover:opacity-5 transition-opacity duration-500`}
+                                        className={`absolute inset-0 ${industry.gradient} opacity-0 group-hover:opacity-5 transition-opacity duration-500`}
                                     />
 
                                     {/* Animated corner lines */}
                                     <div className="absolute top-0 left-0 w-16 h-16 opacity-0 group-hover:opacity-100 transition-opacity duration-500">
-                                        <div className={`absolute top-0 left-0 w-1 h-full bg-gradient-to-b ${industry.gradient} transform origin-top scale-y-0 group-hover:scale-y-100 transition-transform duration-500`} />
-                                        <div className={`absolute top-0 left-0 w-full h-1 bg-gradient-to-r ${industry.gradient} transform origin-left scale-x-0 group-hover:scale-x-100 transition-transform duration-500 delay-100`} />
+                                        <div className={`absolute top-0 left-0 w-1 h-full ${industry.gradient} transform origin-top scale-y-0 group-hover:scale-y-100 transition-transform duration-500`} />
+                                        <div className={`absolute top-0 left-0 w-full h-1 ${industry.gradient} transform origin-left scale-x-0 group-hover:scale-x-100 transition-transform duration-500 delay-100`} />
                                     </div>
 
                                     {/* Icon container */}
@@ -206,7 +206,7 @@ export default function IndustriesAndUseCases() {
 
                                     {/* Bottom gradient line */}
                                     <div
-                                        className={`absolute bottom-0 left-0 h-1 w-0 bg-gradient-to-r ${industry.gradient} group-hover:w-full transition-all duration-700 ease-out`}
+                                        className={`absolute bottom-0 left-0 h-1 w-0 ${industry.gradient} group-hover:w-full transition-all duration-700 ease-out`}
                                     />
 
                                     {/* Background icon watermark */}
@@ -225,21 +225,21 @@ export default function IndustriesAndUseCases() {
                                 icon: Award,
                                 metric: "Broad",
                                 label: "Industries Served",
-                                gradient: "from-blue-500 to-cyan-500",
+                                gradient: "bg-blue-500 ",
                                 delay: "1.2s",
                             },
                             {
                                 icon: TrendingUp,
                                 metric: "Proven",
                                 label: "Workflows Deployed",
-                                gradient: "from-purple-500 to-pink-500",
+                                gradient: "bg-purple-500 ",
                                 delay: "1.3s",
                             },
                             {
                                 icon: Users,
                                 metric: "Significant",
                                 label: "Client Savings Generated",
-                                gradient: "from-green-500 to-emerald-500",
+                                gradient: "bg-green-500 ",
                                 delay: "1.4s",
                             },
                         ].map((item, i) => {
@@ -257,12 +257,12 @@ export default function IndustriesAndUseCases() {
                                 >
                                     {/* Animated gradient background */}
                                     <div
-                                        className={`absolute inset-0 bg-gradient-to-br ${item.gradient} opacity-0 group-hover:opacity-10 transition-opacity duration-500`}
+                                        className={`absolute inset-0 ${item.gradient} opacity-0 group-hover:opacity-10 transition-opacity duration-500`}
                                     />
 
                                     {/* Icon */}
                                     <div className="relative z-10 flex justify-center mb-4">
-                                        <div className={`w-14 h-14 rounded-full bg-gradient-to-br ${item.gradient} flex items-center justify-center animate-float-subtle`}>
+                                        <div className={`w-14 h-14 rounded-full ${item.gradient} flex items-center justify-center animate-float-subtle`}>
                                             <MetricIcon className="w-7 h-7 text-white" strokeWidth={2.5} />
                                         </div>
                                     </div>
@@ -285,8 +285,8 @@ export default function IndustriesAndUseCases() {
 
                                     {/* Decorative circles */}
                                     <div className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-500">
-                                        <div className={`absolute top-4 right-4 w-2 h-2 rounded-full bg-gradient-to-br ${item.gradient} animate-ping`} />
-                                        <div className={`absolute bottom-4 left-4 w-2 h-2 rounded-full bg-gradient-to-br ${item.gradient} animate-ping`} style={{ animationDelay: "0.5s" }} />
+                                        <div className={`absolute top-4 right-4 w-2 h-2 rounded-full ${item.gradient} animate-ping`} />
+                                        <div className={`absolute bottom-4 left-4 w-2 h-2 rounded-full ${item.gradient} animate-ping`} style={{ animationDelay: "0.5s" }} />
                                     </div>
                                 </div>
                             );
@@ -304,7 +304,7 @@ export default function IndustriesAndUseCases() {
                         }}
                     >
                         {/* Animated gradient background */}
-                        <div className="absolute inset-0 bg-gradient-to-r from-orange-500/5 via-amber-500/5 to-orange-500/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+                        <div className="absolute inset-0 bg-orange-500/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
 
                         {/* Decorative elements */}
                         <div className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-500">
@@ -315,7 +315,7 @@ export default function IndustriesAndUseCases() {
 
                         <div className="relative z-10 flex flex-col items-center">
                             <div className="flex justify-center mb-4">
-                                <div className="w-16 h-16 rounded-full bg-gradient-to-br from-orange-500 to-amber-500 flex items-center justify-center animate-pulse">
+                                <div className="w-16 h-16 rounded-full bg-orange-500 flex items-center justify-center animate-pulse">
                                     <Lightbulb className="w-8 h-8 text-white" />
                                 </div>
                             </div>
@@ -325,7 +325,7 @@ export default function IndustriesAndUseCases() {
                             </p>
                             <Link
                                 href="/contact"
-                                className="inline-flex items-center justify-center gap-2 px-6 py-3 text-sm sm:px-8 sm:text-base bg-gradient-to-r from-[#b45309] to-[#c2410c] hover:from-[#c2410c] hover:to-[#b45309] text-white font-bold rounded-full transition-all duration-300 shadow-xl hover:shadow-2xl hover:scale-105 group/button"
+                                className="inline-flex items-center justify-center gap-2 px-6 py-3 text-sm sm:px-8 sm:text-base bg-[#97288e] hover:bg-[#97288e] text-white font-bold rounded-md transition-all duration-300 group/button rd-cta"
                             >
                                 <span>Discuss Your Custom Solution</span>
                                 <GitBranch className="w-5 h-5 group-hover/button:rotate-12 transition-transform duration-300" />

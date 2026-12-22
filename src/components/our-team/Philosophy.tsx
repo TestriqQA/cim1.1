@@ -93,7 +93,7 @@ export default function Philosophy() {
                 aria-hidden="true"
                 className="relative mt-6 block h-1 w-14 rounded-full transition-all duration-500 group-hover:w-24"
                 style={{
-                  background: "linear-gradient(90deg, var(--brand-blue), var(--brand-teal))",
+                  background: "var(--brand-blue)",
                 }}
               />
 

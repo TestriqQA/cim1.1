@@ -23,7 +23,7 @@ const solutions: Solution[] = [
         title: "PPC Landing Pages",
         description: "Dedicated pages for your Google and Social Ads designed to match ad intent and maximize Quality Score.",
         features: ["Ad message matching", "Fast loading for mobile", "Clear value prop", "Conversion tracking"],
-        color: "from-[#10b981] to-[#0ea5e9]",
+        color: "bg-[#4b277a] ",
         meta: ["High ROAS", "Timeline: 5-7 days", "React · Analytics · A/B Tools"],
     },
     {
@@ -31,7 +31,7 @@ const solutions: Solution[] = [
         title: "Lead Gen / Squeeze Pages",
         description: "Minimalist pages focused on one thing: capturing contact information in exchange for a lead magnet.",
         features: ["Minimal distractions", "High-value offer", "Easy form entry", "Autoresponder sync"],
-        color: "from-[#0ea5e9] to-[#008ac1]",
+        color: "bg-[#4b277a] ",
         meta: ["Lead Volume", "Timeline: 3-5 days", "Next.js · HubSpot · Mailchimp"],
     },
     {
@@ -39,7 +39,7 @@ const solutions: Solution[] = [
         title: "Product Launch Pages",
         description: "Build hype and collect pre-orders for your new product. Feature-rich pages with video, benefits, and social proof.",
         features: ["Video integration", "Countdown timers", "Social proof", "Pre-order flows"],
-        color: "from-[#22c55e] to-[#10b981]",
+        color: "bg-[#4b277a] ",
         meta: ["Maximum Hype", "Timeline: 1-2 weeks", "Next.js · Stripe · Video"],
     },
     {
@@ -47,7 +47,7 @@ const solutions: Solution[] = [
         title: "Webinar Registration",
         description: "Get more attendees for your events with persuasive registration pages that highlight speaker value and urgency.",
         features: ["Speaker bios", "Event schedule", "Urgency timers", "Cal integration"],
-        color: "from-[#10b981] to-[#14b8a6]",
+        color: "bg-[#4b277a] ",
         meta: ["Event Fill", "Timeline: 3-5 days", "React · Zoom API · Calendar"],
     },
     {
@@ -55,7 +55,7 @@ const solutions: Solution[] = [
         title: "App Download Pages",
         description: "Showcase your mobile app's features and drive installs directly to the App Store and Google Play.",
         features: ["App Store badges", "Feature carousel", "QR codes", "Deep linking"],
-        color: "from-[#0ea5e9] to-[#3b82f6]",
+        color: "bg-[#4b277a] ",
         meta: ["More Installs", "Timeline: 1 week", "Next.js · Framer · Smart Links"],
     },
     {
@@ -63,7 +63,7 @@ const solutions: Solution[] = [
         title: "Click-Through Pages",
         description: "Warm up cold traffic before sending them to a checkout or offer page. Ideal for complex products requiring education.",
         features: ["Problem-Agitate-Solve", "Storytelling", "Bridge content", "Soft CTA"],
-        color: "from-[#22c55e] to-[#84cc16]",
+        color: "bg-[#4b277a] ",
         meta: ["Warm Leads", "Timeline: 1 week", "Next.js · Content · Pixel"],
     },
 ];
@@ -210,11 +210,11 @@ export default function SolutionTypes() {
                                     tabIndex={isActive ? 0 : -1}
                                     onClick={() => select(idx)}
                                     className={`flex items-center justify-center gap-3 ${tabSizeClass} p-1.5 sm:flex-col sm:gap-2 sm:p-3 sm:min-h-[104px] rounded-xl border transition-colors duration-[400ms] ease-in-out motion-reduce:transition-none focus-visible:outline-none ${isActive
-                                        ? "bg-[#047857] border-[#047857] text-white focus-visible:brightness-120"
-                                        : "bg-[var(--card-bg)] border-[var(--border-color)] text-[var(--foreground)] hover:border-[#10b981] focus-visible:border-[#10b981]"
-                                        }`}
+ ? "bg-(--rd-brand) border-(--rd-brand) text-white focus-visible:brightness-120"
+ : "bg-[var(--card-bg)] border-[var(--border-color)] text-[var(--foreground)] hover:border-(--rd-brand-text) focus-visible:border-[#5c359a]"
+ }`}
                                 >
-                                    <span className={`w-8 h-8 lg:w-10 lg:h-10 rounded-lg flex items-center justify-center flex-shrink-0 bg-gradient-to-br ${solution.color}`}>
+                                    <span className={`w-8 h-8 lg:w-10 lg:h-10 rounded-lg flex items-center justify-center flex-shrink-0 ${solution.color}`}>
                                         <Icon className="w-4 h-4 lg:w-5 lg:h-5 text-white" aria-hidden="true" />
                                     </span>
                                     <span className="sr-only sm:not-sr-only text-xs sm:text-center lg:text-sm font-semibold leading-tight">
@@ -287,7 +287,7 @@ export default function SolutionTypes() {
                                                 1536px so the text lines don't get too long */}
                                             <div
                                                 aria-hidden="true"
-                                                className={`hidden lg:flex self-stretch min-h-56 rounded-2xl items-center justify-center bg-gradient-to-br ${solution.color}`}
+                                                className={`hidden lg:flex self-stretch min-h-56 rounded-2xl items-center justify-center ${solution.color}`}
                                             >
                                                 <Icon className="w-20 h-20 text-white" />
                                             </div>
@@ -313,7 +313,7 @@ export default function SolutionTypes() {
                         )}
                         <Link
                             href={solutionsCta.href ?? "/contact"}
-                            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 sm:px-8 py-4 rounded-full font-semibold text-white text-sm sm:text-lg text-center bg-gradient-to-r from-[#047857] to-[#065f46] transition-all duration-300 hover:scale-105 hover:shadow-xl hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-xl focus-visible:brightness-120"
+                            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 sm:px-8 py-4 rounded-md font-semibold text-white text-sm sm:text-lg text-center bg-[#4b277a] transition-all duration-300 hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-xl focus-visible:brightness-120 rd-cta"
                         >
                             {solutionsCta.label}
                             <ArrowRight className="w-5 h-5 flex-shrink-0" aria-hidden="true" />

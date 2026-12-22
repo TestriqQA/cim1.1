@@ -180,7 +180,7 @@ const breadcrumbLd = {
 
 export default function EnterpriseAppDevelopmentPage() {
     return (
-        <main className="min-h-screen" style={{ "--page-selection-bg": "#2563eb" } as React.CSSProperties}>
+        <main className="min-h-screen" style={{ "--page-selection-bg": "#7447b1" } as React.CSSProperties}>
             <script
                 type="application/ld+json"
                 dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbLd) }}

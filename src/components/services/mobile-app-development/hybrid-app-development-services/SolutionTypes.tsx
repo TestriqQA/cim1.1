@@ -26,7 +26,7 @@ const solutions: Solution[] = [
         title: "Custom Hybrid App Development for Startups (MVPs)",
         description: "Validate your business model in record time. Our startup-focused solutions provide a cost-effective way to hit both iOS and Android markets simultaneously with a feature-rich MVP.",
         features: ["Rapid prototyping", "Fast market entry", "Cost-effective launch", "Investor-ready MVP"],
-        color: "from-[#0891b2] to-[#0e7490]",
+        color: "bg-[#4b277a] ",
     },
     {
         icon: ShoppingCart,
@@ -41,14 +41,14 @@ const solutions: Solution[] = [
             </>
         ),
         features: ["Secure payments", "AR product previews", "Push notifications", "Inventory sync"],
-        color: "from-[#0077b6] to-[#005f92]",
+        color: "bg-[#4b277a] ",
     },
     {
         icon: Building2,
         title: "B2B Hybrid Apps for Internal Operations",
         description: "Streamline your workforce. We build secure B2B hybrid apps for internal business operations, featuring robust data encryption and seamless ERP/CRM integration.",
         features: ["ERP/CRM integration", "Data encryption", "Offline reporting", "Employee workflows"],
-        color: "from-[#0d9488] to-[#0f766e]",
+        color: "bg-[#4b277a] ",
     },
     {
         icon: HeartPulse,
@@ -63,14 +63,14 @@ const solutions: Solution[] = [
             </>
         ),
         features: ["HIPAA compliance", "Telehealth features", "Secure messaging", "Patient records"],
-        color: "from-[#0891b2] to-[#0e7490]",
+        color: "bg-[#4b277a] ",
     },
     {
         icon: Watch,
         title: "Wearable and IoT Hybrid App Development",
         description: "The future is connected. Our developers build wearable and IoT hybrid solutions that sync with smartwatches and IoT devices, providing real-time data visualization.",
         features: ["Smartwatch sync", "IoT connectivity", "Real-time data", "Cross-device control"],
-        color: "from-[#0077b6] to-[#005f92]",
+        color: "bg-[#4b277a] ",
     },
     {
         icon: GraduationCap,
@@ -85,7 +85,7 @@ const solutions: Solution[] = [
             </>
         ),
         features: ["Offline reading", "Video streaming", "Progress tracking", "LMS integration"],
-        color: "from-[#0d9488] to-[#0f766e]",
+        color: "bg-[#4b277a] ",
     },
 ];
 
@@ -232,11 +232,11 @@ export default function SolutionTypes() {
                                     tabIndex={isActive ? 0 : -1}
                                     onClick={() => select(idx)}
                                     className={`flex items-center justify-center gap-3 ${tabSizeClass} p-1.5 sm:flex-col sm:gap-2 sm:p-3 sm:min-h-[104px] rounded-xl border transition-colors duration-[400ms] ease-in-out motion-reduce:transition-none focus-visible:outline-none ${isActive
-                                        ? "bg-[#0e7490] border-[#0e7490] text-white focus-visible:brightness-120"
-                                        : "bg-[var(--card-bg)] border-[var(--border-color)] text-[var(--foreground)] hover:border-[#00b4d8] focus-visible:border-[#00b4d8]"
-                                        }`}
+ ? "bg-(--rd-brand) border-(--rd-brand) text-white focus-visible:brightness-120"
+ : "bg-[var(--card-bg)] border-[var(--border-color)] text-[var(--foreground)] hover:border-(--rd-brand-text) focus-visible:border-[#00b4d8]"
+ }`}
                                 >
-                                    <span className={`w-8 h-8 lg:w-10 lg:h-10 rounded-lg flex items-center justify-center flex-shrink-0 bg-gradient-to-br ${solution.color}`}>
+                                    <span className={`w-8 h-8 lg:w-10 lg:h-10 rounded-lg flex items-center justify-center flex-shrink-0 ${solution.color}`}>
                                         <Icon className="w-4 h-4 lg:w-5 lg:h-5 text-white" aria-hidden="true" />
                                     </span>
                                     <span className="sr-only sm:not-sr-only text-xs sm:text-center lg:text-sm font-semibold leading-tight">
@@ -309,7 +309,7 @@ export default function SolutionTypes() {
                                                 1536px so the text lines don't get too long */}
                                             <div
                                                 aria-hidden="true"
-                                                className={`hidden lg:flex self-stretch min-h-56 rounded-2xl items-center justify-center bg-gradient-to-br ${solution.color}`}
+                                                className={`hidden lg:flex self-stretch min-h-56 rounded-2xl items-center justify-center ${solution.color}`}
                                             >
                                                 <Icon className="w-20 h-20 text-white" />
                                             </div>
@@ -335,7 +335,7 @@ export default function SolutionTypes() {
                         )}
                         <Link
                             href={solutionsCta.href ?? "/contact"}
-                            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 sm:px-8 py-4 rounded-full font-semibold text-white text-sm sm:text-lg text-center bg-gradient-to-r from-[#0e7490] to-[#155e75] transition-all duration-300 hover:scale-105 hover:shadow-xl hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-xl focus-visible:brightness-120"
+                            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 sm:px-8 py-4 rounded-md font-semibold text-white text-sm sm:text-lg text-center bg-[#4b277a] transition-all duration-300 hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-xl focus-visible:brightness-120 rd-cta"
                         >
                             {solutionsCta.label}
                             <ArrowRight className="w-5 h-5 flex-shrink-0" aria-hidden="true" />

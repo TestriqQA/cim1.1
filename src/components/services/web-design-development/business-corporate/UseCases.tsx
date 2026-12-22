@@ -20,8 +20,8 @@ const industries: Industry[] = [
         description: "Global enterprises requiring multi-region websites with localized content, unified brand standards, and integration with corporate systems.",
         example: "Global enterprise manufacturer with 40+ country sites",
         tag: "Multi-country",
-        color: "from-[#008ac1] to-[#00b5ca]",
-        iconColor: "#008ac1",
+        color: "bg-[#4b277a] ",
+        iconColor: "#7447c4",
     },
     {
         icon: Briefcase,
@@ -30,8 +30,8 @@ const industries: Industry[] = [
         description: "Law firms, consultancies, and accounting practices needing sophisticated websites that convey expertise and generate qualified leads.",
         example: "Global consulting firm with partner profiles and case studies",
         tag: "Partner network",
-        color: "from-[#f97316] to-[#ea580c]",
-        iconColor: "#f97316",
+        color: "bg-[#97288e] ",
+        iconColor: "#a93c9b",
     },
     {
         icon: GraduationCap,
@@ -40,8 +40,8 @@ const industries: Industry[] = [
         description: "Universities, colleges, and private schools with complex information architecture serving students, faculty, parents, and alumni.",
         example: "Private university with 200k+ pages and student portal",
         tag: "Large content estate",
-        color: "from-[#00efd6] to-[#00b5ca]",
-        iconColor: "#00efd6",
+        color: "bg-[#4b277a] ",
+        iconColor: "#5c35a6",
     },
     {
         icon: Stethoscope,
@@ -50,8 +50,8 @@ const industries: Industry[] = [
         description: "Hospital systems, medical groups, and healthcare networks requiring HIPAA-compliant websites with physician directories and patient resources.",
         example: "Regional hospital network with 15 facility sites",
         tag: "Multi-facility",
-        color: "from-[#bc3feb] to-[#f97316]",
-        iconColor: "#bc3feb",
+        color: "bg-[#4b277a] ",
+        iconColor: "#5c35a8",
     },
     {
         icon: Landmark,
@@ -60,8 +60,8 @@ const industries: Industry[] = [
         description: "Government agencies and public institutions requiring accessible, secure websites that serve diverse citizen needs and meet compliance standards.",
         example: "State agency with ADA-compliant citizen services portal",
         tag: "ADA Compliant",
-        color: "from-[#008ac1] to-[#bc3feb]",
-        iconColor: "#008ac1",
+        color: "bg-[#4b277a] ",
+        iconColor: "#7447c4",
     },
     {
         icon: Banknote,
@@ -70,8 +70,8 @@ const industries: Industry[] = [
         description: "Banks, investment firms, and insurance companies needing secure, trust-building websites with investor relations and regulatory content.",
         example: "Regional bank with branch locator and IR section",
         tag: "SOC 2-Aligned",
-        color: "from-[#ea580c] to-[#f97316]",
-        iconColor: "#ea580c",
+        color: "bg-[#97288e] ",
+        iconColor: "#a93c9c",
     },
 ];
 
@@ -107,8 +107,8 @@ export default function UseCases() {
                     <div
                         className="inline-flex items-center gap-2 px-4 py-2 rounded-full mb-6 border"
                         style={{
-                            backgroundColor: "color-mix(in srgb, #f97316 5%, transparent)",
-                            borderColor: "color-mix(in srgb, #f97316 20%, transparent)",
+                            backgroundColor: "color-mix(in srgb, #a93c9b 5%, transparent)",
+                            borderColor: "color-mix(in srgb, #a93c9b 20%, transparent)",
                         }}
                     >
                         <Factory className="w-4 h-4" aria-hidden="true" style={{ color: "var(--accent-orange-text)" }} />
@@ -139,7 +139,7 @@ export default function UseCases() {
                                 style={{ backgroundColor: "var(--card-bg)", "--card-accent": industry.iconColor } as CSSProperties}
                             >
                                 <div className="flex items-center gap-4 mb-4">
-                                    <div className={`w-12 h-12 rounded-xl flex items-center justify-center flex-shrink-0 bg-gradient-to-br ${industry.color}`}>
+                                    <div className={`w-12 h-12 rounded-xl flex items-center justify-center flex-shrink-0 ${industry.color}`}>
                                         <Icon className="w-6 h-6 text-white" aria-hidden="true" />
                                     </div>
                                     <h3 className="text-xl font-bold" style={{ color: "var(--foreground)" }}>
@@ -198,7 +198,7 @@ export default function UseCases() {
                         )}
                         <Link
                             href={industriesCta.href ?? "/contact"}
-                            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 sm:px-8 py-4 rounded-full font-semibold text-white text-sm sm:text-lg text-center bg-gradient-to-r from-[#c2410c] to-[#9a3412] transition-all duration-300 hover:scale-105 hover:shadow-xl hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-xl focus-visible:brightness-120"
+                            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 sm:px-8 py-4 rounded-md font-semibold text-white text-sm sm:text-lg text-center bg-[#97288e] transition-all duration-300 hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-xl focus-visible:brightness-120 rd-cta"
                         >
                             {industriesCta.label}
                             <ArrowRight className="w-5 h-5 flex-shrink-0" aria-hidden="true" />
@@ -206,7 +206,7 @@ export default function UseCases() {
                         {industriesCta.secondary && (
                             <Link
                                 href={industriesCta.secondary.href}
-                                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 mt-4 sm:mt-0 sm:ml-4 px-4 sm:px-8 py-4 rounded-full font-semibold text-sm sm:text-lg text-center border border-[var(--border-color)] transition-colors duration-200 hover:border-[#f97316] focus-visible:outline-none focus-visible:border-[#f97316]"
+                                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 mt-4 sm:mt-0 sm:ml-4 px-4 sm:px-8 py-4 rounded-md font-semibold text-sm sm:text-lg text-center border border-[var(--border-color)] transition-colors duration-200 hover:border-(--rd-accent) focus-visible:outline-none focus-visible:border-(--rd-accent)"
                                 style={{ color: "var(--foreground)" }}
                             >
                                 {industriesCta.secondary.label}

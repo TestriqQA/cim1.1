@@ -60,7 +60,7 @@ export default function WhyChooseUs() {
                         className="inline-flex items-center gap-2 px-4 py-2 rounded-full mb-6 border"
                         style={{
                             borderColor: "color-mix(in srgb, var(--brand-blue) 12%, transparent)",
-                            background: "linear-gradient(90deg, color-mix(in srgb,var(--brand-blue) 8%,transparent), color-mix(in srgb,var(--brand-purple) 8%,transparent))",
+                            background: "color-mix(in srgb,var(--brand-blue) 8%,transparent)",
                         }}
                     >
                         <Trophy className="w-4 h-4 text-[var(--brand-blue-text)]" />
@@ -73,7 +73,7 @@ export default function WhyChooseUs() {
 
                     <div
                         className="mx-auto mb-6 rounded-full w-20 sm:w-28 h-1 sm:h-1.5"
-                        style={{ background: "linear-gradient(90deg,var(--brand-blue),var(--brand-purple))" }}
+                        style={{ background: "var(--brand-blue)" }}
                     />
                 </div>
 
@@ -81,7 +81,7 @@ export default function WhyChooseUs() {
                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6 lg:gap-8 mb-10 sm:mb-16">
                     {reasons.map((reason, index) => {
                         const Icon = reason.icon;
-                        const grad = `linear-gradient(135deg, ${reason.colorFrom}, ${reason.colorTo})`;
+                        const grad = `${reason.colorFrom}`;
 
                         return (
                             <div
@@ -131,7 +131,7 @@ export default function WhyChooseUs() {
                                 <div
                                     className="text-2xl md:text-3xl font-bold mb-2"
                                     style={{
-                                        background: "linear-gradient(90deg, var(--brand-blue), var(--brand-purple))",
+                                        background: "var(--brand-blue)",
                                         WebkitBackgroundClip: "text",
                                         WebkitTextFillColor: "transparent",
                                     }}

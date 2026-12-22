@@ -6,7 +6,7 @@ import Link from "next/link";
 export default function Hero() {
     const features = [
         { icon: Shield, text: "24/7 Priority Support", color: "#4b277a" },
-        { icon: Clock, text: "Quick Response Time", color: "#fab900" },
+        { icon: Clock, text: "Quick Response Time", color: "#a93ca3" },
         { icon: Rocket, text: "Proactive Maintenance", color: "#97288e" },
         { icon: HeartHandshake, text: "Dedicated Success Team", color: "#4b277a" },
     ];
@@ -52,7 +52,7 @@ export default function Hero() {
                             <div
                                 className="inline-flex items-center gap-2 px-4 py-2 rounded-full mb-6 border transition-colors"
                                 style={{
-                                    background: "linear-gradient(90deg, color-mix(in srgb, #4b277a 10%, transparent), color-mix(in srgb, #97288e 10%, transparent))",
+                                    background: "color-mix(in srgb, #4b277a 10%, transparent)",
                                     borderColor: "color-mix(in srgb, #4b277a 30%, transparent)",
                                     color: "var(--accent-violet-text)",
                                 }}
@@ -66,7 +66,7 @@ export default function Hero() {
                         <h1 className="text-4xl md:text-5xl lg:text-5xl font-extrabold text-center lg:text-left leading-tight">
                             <span
                                 className="bg-clip-text text-transparent"
-                                style={{ background: "linear-gradient(135deg, #4b277a, #97288e)", WebkitBackgroundClip: "text" }}
+                                style={{ background: "#4b277a", WebkitBackgroundClip: "text" }}
                             >
                                 Ongoing Support.
                             </span>
@@ -119,15 +119,15 @@ export default function Hero() {
                         <div className="flex flex-col sm:flex-row flex-wrap gap-3 sm:gap-4 mt-8 sm:mt-10 justify-center lg:justify-start">
                             <Link
                                 href="/contact"
-                                className="inline-flex items-center justify-center gap-2 px-6 sm:px-8 py-3 sm:py-4 text-base sm:text-lg font-semibold rounded-full transition-all duration-300 transform hover:scale-105 shadow-lg text-white"
-                                style={{ background: "linear-gradient(135deg, #4b277a, #97288e)" }}
+                                className="inline-flex items-center justify-center gap-2 px-6 sm:px-8 py-3 sm:py-4 text-base sm:text-lg font-semibold rounded-md transition-all duration-300 transform text-white rd-cta"
+                                style={{ background: "#4b277a" }}
                             >
                                 Get Support Now
                                 <ArrowRight className="w-5 h-5" />
                             </Link>
                             <Link
                                 href="#services"
-                                className="inline-flex items-center justify-center gap-2 px-6 sm:px-8 py-3 sm:py-4 text-base sm:text-lg font-semibold rounded-full border-2 transition-all duration-300 hover:scale-105"
+                                className="inline-flex items-center justify-center gap-2 px-6 sm:px-8 py-3 sm:py-4 text-base sm:text-lg font-semibold rounded-md border-2 transition-all duration-300 hover:scale-105"
                                 style={{ borderColor: "#4b277a", color: "var(--accent-violet-text)" }}
                             >
                                 Explore Services
@@ -141,7 +141,7 @@ export default function Hero() {
                         <div
                             className="relative rounded-2xl md:rounded-3xl shadow-2xl p-5 md:p-6 max-w-lg mx-auto"
                             style={{
-                                background: "linear-gradient(135deg, color-mix(in srgb, #4b277a 10%, var(--card-bg)), var(--card-bg))",
+                                background: "color-mix(in srgb, #4b277a 10%, var(--card-bg))",
                                 border: "1px solid var(--border-color)",
                             }}
                         >
@@ -158,7 +158,7 @@ export default function Hero() {
                                         className="flex items-start gap-3 px-4 py-2 rounded-xl transition-all duration-300 group cursor-pointer"
                                         style={{ backgroundColor: "color-mix(in srgb, #4b277a 5%, var(--card-bg))" }}
                                     >
-                                        <CheckCircle2 className="w-5 h-5 flex-shrink-0 mt-0.5 group-hover:scale-110 transition-transform" style={{ color: "#fab900" }} />
+                                        <CheckCircle2 className="w-5 h-5 flex-shrink-0 mt-0.5 group-hover:scale-110 transition-transform" style={{ color: "#a93ca3" }} />
                                         <span className="text-base" style={{ color: "var(--secondary-text)" }}>{item}</span>
                                     </div>
                                 ))}
@@ -183,8 +183,8 @@ export default function Hero() {
                         <div
                             className="mt-6 p-6 md:p-8 rounded-2xl border max-w-lg mx-auto"
                             style={{
-                                backgroundColor: "color-mix(in srgb, #fab900 5%, var(--card-bg))",
-                                borderColor: "color-mix(in srgb, #fab900 20%, var(--border-color))",
+                                backgroundColor: "color-mix(in srgb, #a93ca3 5%, var(--card-bg))",
+                                borderColor: "color-mix(in srgb, #a93ca3 20%, var(--border-color))",
                             }}
                         >
                             <div className="flex items-center gap-3 mb-4">
@@ -202,7 +202,7 @@ export default function Hero() {
                                         key={tag}
                                         className="px-4 py-1.5 rounded-full text-sm font-medium"
                                         style={{
-                                            backgroundColor: "color-mix(in srgb, #fab900 15%, transparent)",
+                                            backgroundColor: "color-mix(in srgb, #a93ca3 15%, transparent)",
                                             color: "var(--accent-amber-text)",
                                         }}
                                     >

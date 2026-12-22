@@ -13,12 +13,12 @@ export default function SolutionTypes() {
     // light/dark-safe text token for the icon, fill = the tile's hover fill
     // (white icon >= 5:1).
     const palette = {
-        sky: { color: "#0ea5e9", text: "var(--accent-sky-text)", fill: "#0369a1" }, // Search Visibility: being seen
+        sky: { color: "#7447c0", text: "var(--accent-sky-text)", fill: "#7447c2" }, // Search Visibility: being seen
         red: { color: "#ef4444", text: "var(--accent-red-text)", fill: "#b91c1c" }, // Brand Defense: protection
-        green: { color: "#22c55e", text: "var(--accent-green-text)", fill: "#15803d" }, // Sales Growth: growth
-        violet: { color: "#8b5cf6", text: "var(--accent-violet-text)", fill: "#6d28d9" }, // New Customer Acq.: new audiences
-        amber: { color: "#f59e0b", text: "var(--accent-amber-text)", fill: "#b45309" }, // ACOS Reduction: spend / money
-        indigo: { color: "#6366f1", text: "var(--accent-indigo-text)", fill: "#4338ca" }, // Market Share: category share
+        green: { color: "#5c359e", text: "var(--accent-green-text)", fill: "#5c35a0" }, // Sales Growth: growth
+        violet: { color: "#7447b8", text: "var(--accent-violet-text)", fill: "#7447ba" }, // New Customer Acq.: new audiences
+        amber: { color: "#a93c96", text: "var(--accent-amber-text)", fill: "#a93c98" }, // ACOS Reduction: spend / money
+        indigo: { color: "#7447b4", text: "var(--accent-indigo-text)", fill: "#7447b6" }, // Market Share: category share
     };
 
     // Icons match their heading: Brand Defense Shield (was Trophy, now the Why

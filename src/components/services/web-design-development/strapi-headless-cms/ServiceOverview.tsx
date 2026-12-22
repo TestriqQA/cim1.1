@@ -16,43 +16,43 @@ export default function ServiceOverview() {
             icon: Shapes,
             title: "Custom Content Modeling",
             description: "Design flexible content types with custom fields, relations, and components tailored to your content strategy.",
-            gradient: "from-violet-600 to-purple-400",
-            accent: "var(--color-violet-600, #7c3aed)",
+            gradient: "bg-violet-600 ",
+            accent: "var(--color-violet-600, #7447b9)",
         },
         {
             icon: Server,
             title: "API Development",
             description: "Build powerful REST and GraphQL APIs with custom endpoints, middleware, and authentication strategies.",
-            gradient: "from-purple-500 to-indigo-400",
-            accent: "var(--color-purple-500, #a855f7)",
+            gradient: "bg-purple-500 ",
+            accent: "var(--color-purple-500, #7447bc)",
         },
         {
             icon: Blocks,
             title: "Plugin Development",
             description: "Extend Strapi's functionality with custom plugins or integrate from the marketplace ecosystem.",
-            gradient: "from-indigo-500 to-violet-400",
-            accent: "var(--color-indigo-500, #6366f1)",
+            gradient: "bg-indigo-500 ",
+            accent: "var(--color-indigo-500, #7447b4)",
         },
         {
             icon: Plug,
             title: "Frontend Integration",
             description: <><span className="text-inherit">Seamlessly connect Strapi with React, </span><Link href="/services/web-design-development/nextjs-development-services" className="text-[var(--accent-violet-text)] hover:underline underline underline-offset-2">Next.js</Link>, <Link href="/services/web-design-development/vuejs-development-services" className="text-[var(--accent-violet-text)] hover:underline underline underline-offset-2">Vue</Link>, Nuxt, or any frontend framework of your choice.</>,
-            gradient: "from-fuchsia-500 to-purple-400",
-            accent: "var(--color-fuchsia-500, #d946ef)",
+            gradient: "bg-fuchsia-500 ",
+            accent: "var(--color-fuchsia-500, #a93ca6)",
         },
         {
             icon: ArrowRightLeft,
             title: "Migration Services",
             description: <><span className="text-inherit">Migrate from </span><Link href="/services/web-design-development/wordpress-development-services" className="text-[var(--accent-pink-text)] hover:underline underline underline-offset-2">WordPress</Link>, <Link href="/services/web-design-development/contentful-headless-cms" className="text-[var(--accent-pink-text)] hover:underline underline underline-offset-2">Contentful</Link>, or legacy CMS platforms to Strapi with zero data loss.</>,
-            gradient: "from-pink-500 to-fuchsia-400",
-            accent: "var(--color-pink-500, #ec4899)",
+            gradient: "bg-pink-500 ",
+            accent: "var(--color-pink-500, #a93c90)",
         },
         {
             icon: Headphones,
             title: <Link href="/services/additional-support-services" className="hover:text-[var(--accent-indigo-text)] transition-colors">Support & Maintenance</Link>,
             description: <><span className="text-inherit">Ongoing support with security updates, </span><Link href="/blog/web-performance-optimization-speed" className="text-[var(--accent-violet-text)] hover:underline underline underline-offset-2">performance optimization</Link>, and 24/7 technical assistance.</>,
-            gradient: "from-violet-500 to-pink-400",
-            accent: "var(--color-violet-500, #8b5cf6)",
+            gradient: "bg-violet-500 ",
+            accent: "var(--color-violet-500, #7447b8)",
         },
     ];
 
@@ -70,7 +70,7 @@ export default function ServiceOverview() {
                         <span
                             className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-semibold leading-none"
                             style={{
-                                background: "linear-gradient(135deg, rgba(73, 69, 255, 0.1), rgba(47, 45, 200, 0.1))",
+                                background: "rgba(73, 69, 255, 0.1)",
                                 color: "var(--accent-indigo-text)",
                             }}
                         >
@@ -109,7 +109,7 @@ export default function ServiceOverview() {
                                 style={{ "--card-accent": service.accent } as CSSProperties}
                             >
                                 <div className="mb-6">
-                                    <div className={`w-16 h-16 rounded-2xl flex items-center justify-center bg-gradient-to-br ${service.gradient}`}>
+                                    <div className={`w-16 h-16 rounded-2xl flex items-center justify-center ${service.gradient}`}>
                                         <Icon className="w-8 h-8 text-white" aria-hidden="true" />
                                     </div>
                                 </div>

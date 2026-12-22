@@ -8,7 +8,7 @@ export default function ServiceOverview() {
     const [hoveredId, setHoveredId] = useState<number | null>(null);
 
     // Link Building Cyan theme color
-    const linkCyan = "#06b6d4";
+    const linkCyan = "#5c3590";
 
     // Icons by meaning, the same across the page (Technical SEO set, 30 Nov 2026):
     // outreach = Mail, guest posting = UserPen (was FileText; an author writing
@@ -104,7 +104,7 @@ export default function ServiceOverview() {
                                 <div
                                     className="w-14 h-14 rounded-2xl flex items-center justify-center mb-6 transition-colors duration-300"
                                     style={{
-                                        backgroundColor: isHovered ? "#155e75" : `${linkCyan}15`,
+                                        backgroundColor: isHovered ? "#5c3594" : `${linkCyan}15`,
                                     }}
                                 >
                                     <service.icon

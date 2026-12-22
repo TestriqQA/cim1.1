@@ -4,7 +4,7 @@ import Link from "next/link";
 
 // React page colours. The gradient uses react.dev's own blues; text that must meet
 // contrast in both themes uses the shared --accent-sky-text token (serviceAccents.ts).
-export const REACT_GRADIENT = "linear-gradient(135deg, #087EA4, #149ECA)";
+export const REACT_GRADIENT = "#4b277a";
 export const ACCENT_TEXT = "var(--accent-sky-text)";
 export const ACCENT_HEX = "#087EA4";
 
@@ -79,7 +79,7 @@ export function CtaButtons({ primary, secondary, align = "center" }: { primary: 
         <div className={`flex flex-col sm:flex-row flex-wrap items-center gap-4 ${align === "center" ? "justify-center" : "justify-center lg:justify-start"}`}>
             <Link
                 href="/contact"
-                className="w-full sm:w-auto inline-flex items-center justify-center px-6 sm:px-8 py-3 sm:py-4 rounded-full font-semibold text-white transition-all transform hover:scale-105 hover:shadow-lg hover:brightness-110 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-lg"
+                className="rd-cta w-full sm:w-auto inline-flex items-center justify-center px-6 sm:px-8 py-3 sm:py-4 rounded-md font-semibold text-white transition-all transform hover:scale-105 hover:shadow-lg hover:brightness-110 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-lg"
                 style={{ background: REACT_GRADIENT }}
             >
                 {primary}
@@ -87,7 +87,7 @@ export function CtaButtons({ primary, secondary, align = "center" }: { primary: 
             {secondary && (
                 <Link
                     href="/contact"
-                    className="w-full sm:w-auto inline-flex items-center justify-center px-6 sm:px-8 py-3 sm:py-4 rounded-full font-semibold border transition-colors hover:border-[#087EA4] focus-visible:outline-none focus-visible:border-[#087EA4]"
+                    className="w-full sm:w-auto inline-flex items-center justify-center px-6 sm:px-8 py-3 sm:py-4 rounded-md font-semibold border transition-colors hover:border-(--rd-brand-text) focus-visible:outline-none focus-visible:border-(--rd-brand-text)"
                     style={{ borderColor: "var(--border-color)", color: "var(--foreground)", backgroundColor: "var(--card-bg)" }}
                 >
                     {secondary}

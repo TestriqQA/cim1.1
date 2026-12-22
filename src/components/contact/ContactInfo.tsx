@@ -8,28 +8,28 @@ export default function ContactInfo() {
             title: 'Email Us',
             content: 'contact@cinuteinfomedia.com',
             link: 'mailto:contact@cinuteinfomedia.com',
-            color: 'from-[#008ac1] to-[#00b5ca]'
+            color: 'bg-[#4b277a] '
         },
         {
             icon: Phone,
             title: 'Call Us',
             content: '+91 9004988859',
             link: 'tel:+919004988859',
-            color: 'from-[#bc3feb] to-[#fab900]'
+            color: 'bg-[#4b277a] '
         },
         {
             icon: MapPin,
             title: 'Visit Us',
             content: 'Office #3, 2nd Floor, Ashley Tower, Kanakia Road, Vagad Nagar, Beverly Park, Mira Road, Mira Bhayandar, Mumbai, Maharashtra 401105',
             link: 'https://maps.google.com/?q=Office+3+2nd+Floor+Ashley+Tower+Kanakia+Road+Mira+Road+Mumbai+Maharashtra+401105',
-            color: 'from-[#00efd6] to-[#00b5ca]'
+            color: 'bg-[#4b277a] '
         },
         {
             icon: Clock,
             title: 'Working Hours',
             content: 'Mon - Sat: 9:00 AM - 8:00 PM',
             link: '/contact',
-            color: 'from-[#fab900] to-[#ee6500]'
+            color: 'bg-[#97288e] '
         }
     ];
 
@@ -47,13 +47,13 @@ export default function ContactInfo() {
                                     animation: `fadeInUp 0.5s ease-out ${index * 0.1}s both`
                                 }}
                             >
-                                <div className={`w-16 h-16 rounded-2xl bg-gradient-to-br ${item.color} p-4 mx-auto mb-6 group-hover:scale-110 transition-transform shadow-lg`}>
+                                <div className={`w-16 h-16 rounded-2xl ${item.color} p-4 mx-auto mb-6 group-hover:scale-110 transition-transform shadow-lg`}>
                                     <Icon className="w-full h-full text-white" />
                                 </div>
                                 <h3 className="text-xl font-bold text-gray-900 mb-3">
                                     {item.title}
                                 </h3>
-                                <a href={item.link} className="text-gray-600 hover:text-[#008ac1] transition-colors leading-relaxed block">
+                                <a href={item.link} className="text-gray-600 hover:text-(--rd-brand-text) transition-colors leading-relaxed block">
                                     {item.content}
                                 </a>
                             </div>
@@ -66,10 +66,10 @@ export default function ContactInfo() {
                     <p className="text-lg text-gray-600 mb-6">Follow us on social media</p>
                     <div className="flex justify-center space-x-6">
                         {[
-                            { icon: Facebook, color: 'hover:text-[#1877F2]' },
-                            { icon: Twitter, color: 'hover:text-[#1DA1F2]' },
-                            { icon: Instagram, color: 'hover:text-[#E4405F]' },
-                            { icon: Linkedin, color: 'hover:text-[#0A66C2]' }
+                            { icon: Facebook, color: 'hover:text-(--rd-brand-text)' },
+                            { icon: Twitter, color: 'hover:text-(--rd-brand-text)' },
+                            { icon: Instagram, color: 'hover:text-(--rd-accent)' },
+                            { icon: Linkedin, color: 'hover:text-(--rd-brand-text)' }
                         ].map((social, index) => {
                             const Icon = social.icon;
                             return (

@@ -35,7 +35,7 @@ export default function SupportPlans() {
             description: <span>Ideal for <Link href="/services/web-design-development/saas-development-services" className="underline underline-offset-2 hover:text-[var(--accent-violet-text)]">startups</Link> requiring Supplementary administrative services and tech maintenance.</span>,
             monthlyPrice: 599,
             yearlyPrice: 5990,
-            color: "#fab900",
+            color: "#a93ca3",
             popular: true,
             features: [
                 { text: "40 Hours/Month Dedicated Support", included: true },
@@ -72,12 +72,12 @@ export default function SupportPlans() {
     // Theme-aware text equivalents. Only for TEXT sites — backgrounds/gradients/
     // shadows keep the raw hex so `${plan.color}15`-style interpolation stays valid.
     const textAccent = (c: string) =>
-        c === "#fab900" ? "var(--accent-amber-text)" :
+        c === "#a93ca3" ? "var(--accent-amber-text)" :
             c === "#4b277a" ? "var(--accent-violet-text)" :
                 c === "#97288e" ? "var(--brand-purple-text)" : c;
 
-    // Opaque fill that keeps a white label readable (white on #fab900 is only 2.15:1).
-    const solidAccent = (c: string) => (c === "#fab900" ? "#b45309" : c);
+    // Opaque fill that keeps a white label readable (white on #a93ca3 is only 2.15:1).
+    const solidAccent = (c: string) => (c === "#a93ca3" ? "#a93c98" : c);
 
     return (
         <section
@@ -110,7 +110,7 @@ export default function SupportPlans() {
                     <div className="inline-flex items-center gap-2 sm:gap-3 p-1.5 rounded-full" style={{ backgroundColor: "var(--hover-bg)" }}>
                         <button
                             onClick={() => setBillingCycle("monthly")}
-                            className="px-4 sm:px-6 py-2 sm:py-2.5 rounded-full text-xs sm:text-sm font-semibold transition-all duration-300"
+                            className="px-4 sm:px-6 py-2 sm:py-2.5 rounded-md text-xs sm:text-sm font-semibold transition-all duration-300"
                             style={{
                                 backgroundColor: billingCycle === "monthly" ? "#4b277a" : "transparent",
                                 color: billingCycle === "monthly" ? "#fff" : "var(--secondary-text)",
@@ -120,7 +120,7 @@ export default function SupportPlans() {
                         </button>
                         <button
                             onClick={() => setBillingCycle("yearly")}
-                            className="px-4 sm:px-6 py-2 sm:py-2.5 rounded-full text-xs sm:text-sm font-semibold transition-all duration-300 flex items-center gap-1.5 sm:gap-2"
+                            className="px-4 sm:px-6 py-2 sm:py-2.5 rounded-md text-xs sm:text-sm font-semibold transition-all duration-300 flex items-center gap-1.5 sm:gap-2"
                             style={{
                                 backgroundColor: billingCycle === "yearly" ? "#4b277a" : "transparent",
                                 color: billingCycle === "yearly" ? "#fff" : "var(--secondary-text)",
@@ -129,7 +129,7 @@ export default function SupportPlans() {
                             Yearly
                             <span
                                 className="text-xs px-1.5 sm:px-2 py-0.5 rounded-full"
-                                style={{ backgroundColor: "#fab900", color: "#000" }}
+                                style={{ backgroundColor: "#97288e", color: "#fff" }}
                             >
                                 Save 17%
                             </span>
@@ -156,7 +156,7 @@ export default function SupportPlans() {
                                 {isPopular && (
                                     <div
                                         className="absolute -top-3 sm:-top-4 left-1/2 -translate-x-1/2 px-3 sm:px-4 py-1 sm:py-1.5 rounded-full text-xs sm:text-sm font-bold z-10 flex items-center gap-1 sm:gap-1.5"
-                                        style={{ backgroundColor: "#fab900", color: "#000" }}
+                                        style={{ backgroundColor: "#97288e", color: "#fff" }}
                                     >
                                         <Star className="w-3 h-3 sm:w-3.5 sm:h-3.5" />
                                         Most Popular
@@ -175,7 +175,7 @@ export default function SupportPlans() {
                                         <div
                                             className="w-10 h-10 sm:w-12 sm:h-12 md:w-14 md:h-14 rounded-xl sm:rounded-2xl flex items-center justify-center transition-all duration-300"
                                             style={{
-                                                background: `linear-gradient(135deg, ${plan.color}25, ${plan.color}10)`,
+                                                background: `${plan.color}25`,
                                                 transform: isHovered ? "rotate(-5deg) scale(1.1)" : "rotate(0) scale(1)",
                                             }}
                                         >

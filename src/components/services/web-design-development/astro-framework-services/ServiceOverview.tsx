@@ -16,43 +16,43 @@ export default function ServiceOverview() {
             icon: Megaphone,
             title: "Marketing & Landing Pages",
             description: "High-converting Astro development for marketing landing pages that load instantly and rank higher. Perfect for product launches and lead generation.",
-            gradient: "from-violet-600 to-purple-400",
-            accent: "var(--color-violet-600, #7c3aed)",
+            gradient: "bg-violet-600 ",
+            accent: "var(--color-violet-600, #7447b9)",
         },
         {
             icon: FileText,
             title: "Content-Driven Websites",
             description: <>Best Astro agency for high-performance <Link href="/services/web-design-development/headless-traditional-cms" className="text-[var(--accent-orange-text)] hover:underline underline underline-offset-2">blogs, portfolios, and publishing platforms</Link> optimized for SEO and reader experience. Built-in MDX support.</>,
-            gradient: "from-orange-500 to-amber-400",
-            accent: "var(--color-orange-500, #f97316)",
+            gradient: "bg-orange-500 ",
+            accent: "var(--color-orange-500, #a93c9b)",
         },
         {
             icon: ShoppingBag,
             title: "E-commerce Storefronts",
             description: <>Fast Astro framework for <Link href="/services/web-design-development/ecommerce-development-company" className="text-[var(--accent-orange-text)] hover:underline underline underline-offset-2">ecommerce websites</Link> with product catalogs and storefronts that convert. Integrate with Shopify or headless CMSs.</>,
-            gradient: "from-pink-500 to-rose-400",
-            accent: "var(--color-pink-500, #ec4899)",
+            gradient: "bg-pink-500 ",
+            accent: "var(--color-pink-500, #a93c90)",
         },
         {
             icon: BookOpen,
             title: "Documentation Sites",
             description: "Astro framework for SaaS documentation sites, developer portals, and knowledge bases with excellent search, versioning, and navigation.",
-            gradient: "from-blue-500 to-cyan-400",
-            accent: "var(--color-blue-500, #3b82f6)",
+            gradient: "bg-blue-500 ",
+            accent: "var(--color-blue-500, #7447b0)",
         },
         {
             icon: Blocks,
             title: "Multi-Framework Projects",
             description: "Astro integration with React and Vue components in a single project using Astro islands architecture. Build hybrid applications seamlessly.",
-            gradient: "from-emerald-500 to-teal-400",
-            accent: "var(--color-emerald-500, #10b981)",
+            gradient: "bg-emerald-500 ",
+            accent: "var(--color-emerald-500, #5c359a)",
         },
         {
             icon: ArrowRightLeft,
             title: "Migration to Astro",
             description: <>Astro migration services from <Link href="/services/web-design-development/nextjs-development-services" className="text-[var(--accent-orange-text)] hover:underline underline underline-offset-2">Next.js</Link> or Gatsby to reduce bundle sizes by 90% and improve <Link href="/blog/web-performance-optimization-speed" className="text-[var(--accent-orange-text)] hover:underline underline underline-offset-2">Core Web Vitals</Link> instantly.</>,
-            gradient: "from-indigo-500 to-violet-400",
-            accent: "var(--color-indigo-500, #6366f1)",
+            gradient: "bg-indigo-500 ",
+            accent: "var(--color-indigo-500, #7447b4)",
         },
     ];
 
@@ -70,7 +70,7 @@ export default function ServiceOverview() {
                         <span
                             className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-semibold leading-none"
                             style={{
-                                background: "linear-gradient(135deg, rgba(255, 93, 1, 0.1), rgba(255, 133, 52, 0.1))",
+                                background: "rgba(255, 93, 1, 0.1)",
                                 color: "var(--accent-orange-text)",
                             }}
                         >
@@ -109,7 +109,7 @@ export default function ServiceOverview() {
                                 style={{ "--card-accent": service.accent } as CSSProperties}
                             >
                                 <div className="mb-6">
-                                    <div className={`w-16 h-16 rounded-2xl flex items-center justify-center bg-gradient-to-br ${service.gradient}`}>
+                                    <div className={`w-16 h-16 rounded-2xl flex items-center justify-center ${service.gradient}`}>
                                         <Icon className="w-8 h-8 text-white" aria-hidden="true" />
                                     </div>
                                 </div>

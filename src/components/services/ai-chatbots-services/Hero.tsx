@@ -58,7 +58,7 @@ export default function Hero() {
                             className="inline-flex items-center gap-2 px-4 py-2 rounded-full mb-6 border transition-colors"
                             style={{
                                 background:
-                                    "linear-gradient(90deg, color-mix(in srgb, var(--brand-chatbot) 8%, transparent), color-mix(in srgb, var(--brand-blue) 8%, transparent))",
+                                    "color-mix(in srgb, var(--brand-chatbot) 8%, transparent)",
                                 borderColor: "color-mix(in srgb, var(--brand-chatbot) 20%, transparent)",
                                 color: "var(--accent-indigo-text)",
                             }}
@@ -87,7 +87,7 @@ export default function Hero() {
                             className="w-32 h-1.5 mb-8 rounded-full lg:mx-0 mx-auto mt-6"
                             style={{
                                 background:
-                                    "linear-gradient(90deg, var(--brand-chatbot), var(--brand-blue))",
+                                    "var(--brand-chatbot)",
                             }}
                         />
 
@@ -157,7 +157,7 @@ export default function Hero() {
                             <div className="text-center">
                                 <div className="text-2xl md:text-3xl font-bold mb-1"
                                     style={{
-                                        background: "linear-gradient(90deg, var(--brand-blue), var(--brand-chatbot))",
+                                        background: "var(--brand-blue)",
                                         WebkitBackgroundClip: "text",
                                         color: "transparent",
                                     }}
@@ -171,7 +171,7 @@ export default function Hero() {
                             <div className="text-center">
                                 <div className="text-2xl md:text-3xl font-bold mb-1"
                                     style={{
-                                        background: "linear-gradient(90deg, var(--brand-blue), var(--brand-chatbot))",
+                                        background: "var(--brand-blue)",
                                         WebkitBackgroundClip: "text",
                                         color: "transparent",
                                     }}
@@ -185,7 +185,7 @@ export default function Hero() {
                             <div className="text-center">
                                 <div className="text-2xl md:text-3xl font-bold mb-1"
                                     style={{
-                                        background: "linear-gradient(90deg, var(--brand-blue), var(--brand-chatbot))",
+                                        background: "var(--brand-blue)",
                                         WebkitBackgroundClip: "text",
                                         color: "transparent",
                                     }}
@@ -201,7 +201,7 @@ export default function Hero() {
                         {/* CTA Button */}
                         <Link
                             href="/contact"
-                            className="inline-flex items-center gap-2 px-8 py-4 bg-gradient-to-r from-[var(--brand-chatbot)] to-[#006d97] hover:from-[var(--brand-chatbot)] hover:to-[var(--brand-chatbot)] text-white rounded-2xl text-base font-bold transition-all shadow-lg hover:shadow-xl hover:scale-105"
+                            className="inline-flex items-center gap-2 px-8 py-4 bg-[var(--brand-chatbot)] hover:bg-[var(--brand-chatbot)] text-white rounded-2xl text-base font-bold transition-all rd-cta"
                         >
                             Book Free AI Strategy Audit
                             <ArrowRight className="w-5 h-5" />

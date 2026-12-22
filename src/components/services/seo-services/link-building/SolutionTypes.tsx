@@ -11,7 +11,7 @@ import Link from "next/link";
 // border turns cyan and the icon tile fills; no flip, lift or shadow.
 export default function SolutionTypes() {
     // Link Building Cyan theme color
-    const linkCyan = "#06b6d4";
+    const linkCyan = "#5c3590";
 
     // Icons by meaning (Technical SEO set, 30 Nov 2026): editorial links =
     // Quote (was FileEdit; earned citations and quotes), guest posts = UserPen
@@ -102,10 +102,10 @@ export default function SolutionTypes() {
                         return (
                             <div
                                 key={type.id}
-                                className={`group h-full flex flex-col p-6 md:p-8 rounded-2xl border border-[var(--border-color)] transition-colors duration-300 motion-reduce:transition-none hover:border-[#06b6d4]/60 lg:col-span-2 ${idx === linkTypes.length - 1 ? "md:col-span-2" : ""} ${idx === 3 ? "lg:col-start-2" : ""}`}
+                                className={`group h-full flex flex-col p-6 md:p-8 rounded-2xl border border-[var(--border-color)] transition-colors duration-300 motion-reduce:transition-none hover:border-(--rd-brand-text)/60 lg:col-span-2 ${idx === linkTypes.length - 1 ? "md:col-span-2" : ""} ${idx === 3 ? "lg:col-start-2" : ""}`}
                                 style={{ backgroundColor: "var(--card-bg)" }}
                             >
-                                <div className="w-14 h-14 rounded-2xl flex items-center justify-center mb-5 bg-[#06b6d4]/15 text-[#06b6d4] transition-colors duration-300 motion-reduce:transition-none group-hover:bg-[#155e75] group-hover:text-white">
+                                <div className="w-14 h-14 rounded-2xl flex items-center justify-center mb-5 bg-[#6b41a3]/15 text-(--rd-brand-text) transition-colors duration-300 motion-reduce:transition-none group-hover:bg-[#4b277a] group-hover:text-white">
                                     <Icon aria-hidden="true" className="w-7 h-7" />
                                 </div>
 

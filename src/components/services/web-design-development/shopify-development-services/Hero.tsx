@@ -43,7 +43,7 @@ export default function Hero() {
                 <div
                     className="absolute inset-0 opacity-[0.03]"
                     style={{
-                        backgroundImage: `linear-gradient(#96bf48 1px, transparent 1px), linear-gradient(90deg, #96bf48 1px, transparent 1px)`,
+                        backgroundImage: `none`,
                         backgroundSize: "60px 60px",
                     }}
                 />
@@ -68,7 +68,7 @@ export default function Hero() {
                         <div
                             className="inline-flex items-center gap-2 px-4 py-2 rounded-full border"
                             style={{
-                                background: "linear-gradient(135deg, color-mix(in srgb, #96bf48 10%, transparent), color-mix(in srgb, #5c8a1e 5%, transparent))",
+                                background: "color-mix(in srgb, #6b41a3 10%, transparent)",
                                 borderColor: "color-mix(in srgb, #96bf48 30%, transparent)",
                             }}
                         >
@@ -86,7 +86,7 @@ export default function Hero() {
                             Professional{" "}
                             <span
                                 style={{
-                                    background: "linear-gradient(135deg, #96bf48, #5c8a1e)",
+                                    background: "#6b41a3",
                                     WebkitBackgroundClip: "text",
                                     WebkitTextFillColor: "transparent",
                                 }}
@@ -131,7 +131,7 @@ export default function Hero() {
                                     <div
                                         className="text-lg sm:text-3xl font-bold font-mono whitespace-nowrap"
                                         style={{
-                                            background: "linear-gradient(135deg, #96bf48, #5c8a1e)",
+                                            background: "#6b41a3",
                                             WebkitBackgroundClip: "text",
                                             WebkitTextFillColor: "transparent",
                                         }}
@@ -149,10 +149,10 @@ export default function Hero() {
                         <div className="flex flex-wrap justify-center lg:justify-start gap-4 pt-4">
                             <Link
                                 href="/contact"
-                                className="group w-full sm:w-auto inline-flex items-center justify-center gap-2 min-h-12 sm:min-h-0 px-4 sm:px-6 py-2 sm:py-3 rounded-xl text-sm sm:text-base font-semibold transition-all duration-300 hover:scale-105 hover:shadow-xl hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-xl focus-visible:brightness-120"
+                                className="group w-full sm:w-auto inline-flex items-center justify-center gap-2 min-h-12 sm:min-h-0 px-4 sm:px-6 py-2 sm:py-3 rounded-xl text-sm sm:text-base font-semibold transition-all duration-300 hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-xl focus-visible:brightness-120 rd-cta"
                                 style={{
                                     // Deeper Shopify green: white text 4.9-7.1:1 (the light #96bf48 start was 2.1:1).
-                                    background: "linear-gradient(135deg, #527c1b, #3f6212)",
+                                    background: "#6b41a3",
                                     color: "#ffffff",
                                 }}
                             >
@@ -181,7 +181,7 @@ export default function Hero() {
                                 className="relative w-full max-w-lg aspect-square rounded-3xl overflow-hidden border"
                                 style={{
                                     borderColor: "color-mix(in srgb, #96bf48 30%, var(--border-color))",
-                                    background: "linear-gradient(135deg, color-mix(in srgb, #96bf48 5%, var(--card-bg)), var(--card-bg))",
+                                    background: "color-mix(in srgb, #6b41a3 5%, var(--card-bg))",
                                 }}
                             >
                                 <Image
@@ -204,7 +204,7 @@ export default function Hero() {
                                 <div className="flex items-center gap-3">
                                     <div
                                         className="w-12 h-12 rounded-xl flex items-center justify-center"
-                                        style={{ background: "linear-gradient(135deg, #96bf48, #5c8a1e)" }}
+                                        style={{ background: "#6b41a3" }}
                                     >
                                         <CheckCircle2 className="w-6 h-6 text-white" />
                                     </div>
@@ -230,7 +230,7 @@ export default function Hero() {
                                 <div className="flex items-center gap-3">
                                     <div
                                         className="w-12 h-12 rounded-xl flex items-center justify-center"
-                                        style={{ background: "linear-gradient(135deg, #5c8a1e, #96bf48)" }}
+                                        style={{ background: "#6b41a3" }}
                                     >
                                         <Boxes className="w-6 h-6 text-white" aria-hidden="true" />
                                     </div>
@@ -263,21 +263,21 @@ export default function Hero() {
                                 </span>
                                 <Link
                                     href="/services/web-design-development/wordpress-development-services"
-                                    className="px-3 py-1.5 rounded-full text-xs font-medium border hover:scale-105 transition-transform"
+                                    className="px-3 py-1.5 rounded-md text-xs font-medium border hover:scale-105 transition-transform"
                                     style={{ backgroundColor: "color-mix(in srgb, #96bf48 8%, transparent)", borderColor: "color-mix(in srgb, #96bf48 20%, transparent)", color: "var(--foreground)" }}
                                 >
                                     WooCommerce
                                 </Link>
                                 <Link
                                     href="/services/web-design-development/ecommerce-development-company"
-                                    className="px-3 py-1.5 rounded-full text-xs font-medium border hover:scale-105 transition-transform"
+                                    className="px-3 py-1.5 rounded-md text-xs font-medium border hover:scale-105 transition-transform"
                                     style={{ backgroundColor: "color-mix(in srgb, #96bf48 8%, transparent)", borderColor: "color-mix(in srgb, #96bf48 20%, transparent)", color: "var(--foreground)" }}
                                 >
                                     BigCommerce
                                 </Link>
                                 <Link
                                     href="/services/web-design-development/ecommerce-development-company"
-                                    className="px-3 py-1.5 rounded-full text-xs font-medium border hover:scale-105 transition-transform"
+                                    className="px-3 py-1.5 rounded-md text-xs font-medium border hover:scale-105 transition-transform"
                                     style={{ backgroundColor: "color-mix(in srgb, #96bf48 8%, transparent)", borderColor: "color-mix(in srgb, #96bf48 20%, transparent)", color: "var(--foreground)" }}
                                 >
                                     Magento

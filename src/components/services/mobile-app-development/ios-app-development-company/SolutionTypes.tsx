@@ -26,7 +26,7 @@ const solutions: Solution[] = [
         href: "/services/web-design-development/ecommerce-development-company",
         description: "Boost sales with Ecommerce and retail iOS app solutions. We integrate Apple Pay, ARKit, and personalized recommendation engines.",
         features: ["Apple Pay checkout", "ARKit 'Try-Before-Buy'", "Recommendation engines", "Higher cart values"],
-        color: "from-[#007AFF] to-[#0055D4]",
+        color: "bg-[#4b277a] ",
     },
     {
         icon: Building2,
@@ -34,7 +34,7 @@ const solutions: Solution[] = [
         href: "/services/mobile-app-development/enterprise-application-development-services",
         description: "Streamline operations with B2B iOS app development. Secure MDM-compatible apps featuring SSO, VPN, and custom analytics.",
         features: ["MDM compatibility", "SSO & VPN integration", "Workforce productivity", "Custom analytics"],
-        color: "from-[#5856D6] to-[#4240B0]",
+        color: "bg-[#4b277a] ",
     },
     {
         icon: Heart,
@@ -42,7 +42,7 @@ const solutions: Solution[] = [
         href: "/services/web-design-development/healthcare-portals",
         description: "Trust is paramount. We deliver HIPAA-compliant iOS apps. Secure patient portals, telemedicine, and fitness trackers with HealthKit.",
         features: ["HIPAA compliance", "HealthKit integration", "Telemedicine features", "Secure patient data"],
-        color: "from-[#AF52DE] to-[#8E3DBF]",
+        color: "bg-[#4b277a] ",
     },
     {
         icon: Wallet,
@@ -50,7 +50,7 @@ const solutions: Solution[] = [
         href: "/services/web-design-development/fintech-solutions",
         description: "Bank on security. Fintech solutions with biometric auth (FaceID/TouchID), data privacy consulting, and secure Metal visualization.",
         features: ["Biometric auth", "Real-time processing", "Data privacy consulting", "Metal data viz"],
-        color: "from-[#007AFF] to-[#0055D4]",
+        color: "bg-[#4b277a] ",
     },
     {
         icon: Gamepad2,
@@ -58,7 +58,7 @@ const solutions: Solution[] = [
         href: "/services/web-design-development/entertainment-media",
         description: "Create immersive worlds. We utilize Metal, SpriteKit, and SceneKit to build console-quality games and AR adventures.",
         features: ["Metal graphics", "SpriteKit & SceneKit", "Console-quality visual", "AR adventures"],
-        color: "from-[#5856D6] to-[#4240B0]",
+        color: "bg-[#4b277a] ",
     },
     {
         icon: GraduationCap,
@@ -73,7 +73,7 @@ const solutions: Solution[] = [
                 Interactive UI/UX
             </Link>,
         ],
-        color: "from-[#AF52DE] to-[#8E3DBF]",
+        color: "bg-[#4b277a] ",
     },
 ];
 
@@ -220,11 +220,11 @@ export default function SolutionTypes() {
                                     tabIndex={isActive ? 0 : -1}
                                     onClick={() => select(idx)}
                                     className={`flex items-center justify-center gap-3 ${tabSizeClass} p-1.5 sm:flex-col sm:gap-2 sm:p-3 sm:min-h-[104px] rounded-xl border transition-colors duration-[400ms] ease-in-out motion-reduce:transition-none focus-visible:outline-none ${isActive
-                                        ? "bg-[#0066CC] border-[#0066CC] text-white focus-visible:brightness-120"
-                                        : "bg-[var(--card-bg)] border-[var(--border-color)] text-[var(--foreground)] hover:border-[#007AFF] focus-visible:border-[#007AFF]"
-                                        }`}
+ ? "bg-(--rd-brand) border-(--rd-brand) text-white focus-visible:brightness-120"
+ : "bg-[var(--card-bg)] border-[var(--border-color)] text-[var(--foreground)] hover:border-(--rd-brand-text) focus-visible:border-[#007AFF]"
+ }`}
                                 >
-                                    <span className={`w-8 h-8 lg:w-10 lg:h-10 rounded-lg flex items-center justify-center flex-shrink-0 bg-gradient-to-br ${solution.color}`}>
+                                    <span className={`w-8 h-8 lg:w-10 lg:h-10 rounded-lg flex items-center justify-center flex-shrink-0 ${solution.color}`}>
                                         <Icon className="w-4 h-4 lg:w-5 lg:h-5 text-white" aria-hidden="true" />
                                     </span>
                                     <span className="sr-only sm:not-sr-only text-xs sm:text-center lg:text-sm font-semibold leading-tight">
@@ -297,7 +297,7 @@ export default function SolutionTypes() {
                                                 1536px so the text lines don't get too long */}
                                             <div
                                                 aria-hidden="true"
-                                                className={`hidden lg:flex self-stretch min-h-56 rounded-2xl items-center justify-center bg-gradient-to-br ${solution.color}`}
+                                                className={`hidden lg:flex self-stretch min-h-56 rounded-2xl items-center justify-center ${solution.color}`}
                                             >
                                                 <Icon className="w-20 h-20 text-white" />
                                             </div>
@@ -323,7 +323,7 @@ export default function SolutionTypes() {
                         )}
                         <Link
                             href={solutionsCta.href ?? "/contact"}
-                            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 sm:px-8 py-4 rounded-full font-semibold text-white text-sm sm:text-lg text-center bg-gradient-to-r from-[#0066CC] to-[#0055D4] transition-all duration-300 hover:scale-105 hover:shadow-xl hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-xl focus-visible:brightness-120"
+                            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 sm:px-8 py-4 rounded-md font-semibold text-white text-sm sm:text-lg text-center bg-[#4b277a] transition-all duration-300 hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-xl focus-visible:brightness-120 rd-cta"
                         >
                             {solutionsCta.label}
                             <ArrowRight className="w-5 h-5 flex-shrink-0" aria-hidden="true" />

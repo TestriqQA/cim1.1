@@ -145,22 +145,22 @@ export default function Process() {
                             >
                                 {/* Number on the line */}
                                 <div className="relative flex-shrink-0">
-                                    <div className="relative z-10 w-10 h-10 rounded-full border-2 border-[#667eea] flex items-center justify-center text-sm font-bold text-[var(--accent-indigo-text)] bg-[var(--card-bg)] transition-colors duration-200 group-hover:bg-[#4f46e5] group-hover:border-[#4f46e5] group-hover:text-white motion-reduce:transition-none">
+                                    <div className="relative z-10 w-10 h-10 rounded-full border-2 border-(--rd-brand-text) flex items-center justify-center text-sm font-bold text-[var(--accent-indigo-text)] bg-[var(--card-bg)] transition-colors duration-200 group-hover:bg-[#4b277a] group-hover:border-(--rd-brand-text) group-hover:text-white motion-reduce:transition-none">
                                         {step.number}
                                     </div>
                                 </div>
 
                                 {/* Connector: across to the next step from lg, down to it below lg */}
                                 {!isLast && !endsRow && (
-                                    <div aria-hidden="true" className="hidden lg:block absolute top-5 left-12 -right-4 h-0.5 bg-[#667eea]/50" />
+                                    <div aria-hidden="true" className="hidden lg:block absolute top-5 left-12 -right-4 h-0.5 bg-[#4b277a]/50" />
                                 )}
                                 {!isLast && (
-                                    <div aria-hidden="true" className="lg:hidden absolute left-5 top-12 -bottom-6 w-0.5 -translate-x-1/2 bg-[#667eea]/50" />
+                                    <div aria-hidden="true" className="lg:hidden absolute left-5 top-12 -bottom-6 w-0.5 -translate-x-1/2 bg-[#4b277a]/50" />
                                 )}
 
                                 {/* Step card */}
                                 <div
-                                    className="flex-1 min-w-0 p-6 rounded-2xl border border-[var(--border-color)] transition duration-200 ease-out group-hover:border-[#667eea] group-hover:-translate-y-1 motion-reduce:transition-colors motion-reduce:group-hover:translate-y-0"
+                                    className="flex-1 min-w-0 p-6 rounded-2xl border border-[var(--border-color)] transition duration-200 ease-out group-hover:border-(--rd-brand-text) group-hover:-translate-y-1 motion-reduce:transition-colors motion-reduce:group-hover:translate-y-0"
                                     style={{ backgroundColor: "var(--card-bg)" }}
                                 >
                                     {/* Icon beside the title (above it in narrow four-column cards at
@@ -169,7 +169,7 @@ export default function Process() {
                                     <div className={`flex ${cols === 4 ? "lg:flex-col xl:flex-row" : ""} items-start gap-3 mb-3`}>
                                         <div
                                             className="hidden sm:flex w-10 h-10 rounded-xl items-center justify-center text-white flex-shrink-0"
-                                            style={{ background: "linear-gradient(135deg, #4f46e5, #4338ca)" }}
+                                            style={{ background: "#4b277a" }}
                                         >
                                             <Icon className="w-5 h-5" aria-hidden="true" />
                                         </div>
@@ -211,7 +211,7 @@ export default function Process() {
                         )}
                         <Link
                             href={processCta.href ?? "/contact"}
-                            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 sm:px-8 py-4 rounded-full font-semibold text-white text-sm sm:text-lg text-center bg-gradient-to-r from-[#4f46e5] to-[#4338ca] transition-all duration-300 hover:scale-105 hover:shadow-xl hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-xl focus-visible:brightness-120"
+                            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 sm:px-8 py-4 rounded-md font-semibold text-white text-sm sm:text-lg text-center bg-[#4b277a] transition-all duration-300 hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-xl focus-visible:brightness-120 rd-cta"
                         >
                             {processCta.label}
                             <ArrowRight className="w-5 h-5 flex-shrink-0" aria-hidden="true" />

@@ -53,8 +53,8 @@ export default function CTA() {
                         <div className="flex flex-col sm:flex-row justify-center items-center gap-4">
                             <Link
                                 href="/contact"
-                                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-4 text-sm sm:text-base md:text-lg font-semibold rounded-full transition-all duration-300 transform hover:scale-105 shadow-lg hover:shadow-xl text-white"
-                                style={{ backgroundColor: "#166534" }}
+                                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-4 text-sm sm:text-base md:text-lg font-semibold rounded-md transition-all duration-300 transform text-white rd-cta"
+                                style={{ backgroundColor: "#5c35a1" }}
                             >
                                 Book Free Audit Today
                                 <ArrowRight className="w-5 h-5 flex-shrink-0" />

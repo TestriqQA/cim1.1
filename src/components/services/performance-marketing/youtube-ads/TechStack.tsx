@@ -79,7 +79,7 @@ export default function TechStack() {
                         Our{" "}
                         <span
                             className="text-transparent bg-clip-text"
-                            style={{ backgroundImage: `linear-gradient(to right, ${youtubeRed}, #ff5555)` }}
+                            style={{ backgroundColor: `${youtubeRed}` }}
                         >
                             Tech Stack
                         </span>

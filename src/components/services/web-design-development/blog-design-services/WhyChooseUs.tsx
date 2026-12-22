@@ -21,36 +21,36 @@ const reasons: Reason[] = [
         icon: ShieldCheck,
         title: "E-E-A-T Focused Architecture",
         description: <>We code with Google&apos;s Experience, Expertise, Authoritativeness, and Trustworthiness guidelines. Your site structure will signal <Link href="/services/seo-services/seo-content-writing-services" className="underline underline-offset-2 hover:underline" style={{ color: "var(--brand-purple-text)" }}>authority</Link> from Day 1.</>,
-        color: "from-[#a855f7] to-[#9333ea]",
-        iconColor: "#a855f7",
+        color: "bg-[#4b277a] ",
+        iconColor: "#7447bc",
     },
     {
         icon: Gauge,
         title: "Performance Obsessed",
         description: <>We prioritize News portal performance and speed optimization. Passing <Link href="/services/seo-services/technical-seo-services" className="underline underline-offset-2 hover:underline" style={{ color: "var(--brand-purple-text)" }}>Core Web Vitals</Link> is our baseline, not a goal.</>,
-        color: "from-[#ec4899] to-[#db2777]",
-        iconColor: "#ec4899",
+        color: "bg-[#97288e] ",
+        iconColor: "#a93c90",
     },
     {
         icon: Globe,
         title: "Global Reach, Hyper-Local Focus",
         description: <>Experience in building <Link href="/services/seo-services/local-seo-services" className="underline underline-offset-2 hover:underline" style={{ color: "var(--brand-purple-text)" }}>Hyper-local news portal</Link> development services that dominate regional search, while scaling to global traffic.</>,
-        color: "from-[#8b5cf6] to-[#7c3aed]",
-        iconColor: "#8b5cf6",
+        color: "bg-[#4b277a] ",
+        iconColor: "#7447b8",
     },
     {
         icon: FilePen,
         title: "Custom CMS Mastery",
         description: <>Whether it&apos;s <Link href="/services/web-design-development/headless-traditional-cms" className="underline underline-offset-2 hover:underline" style={{ color: "var(--brand-purple-text)" }}>Custom CMS development</Link> for news websites or headless setups, we give you control.</>,
-        color: "from-[#d946ef] to-[#c026d3]",
-        iconColor: "#d946ef",
+        color: "bg-[#4b277a] ",
+        iconColor: "#a93ca6",
     },
     {
         icon: TrendingUp,
         title: "Proven ROI",
         description: <>Our clients see an average of sustained traffic growth within 12 months via our integrated <Link href="/services/seo-services/technical-seo-services" className="underline underline-offset-2 hover:underline" style={{ color: "var(--brand-purple-text)" }}>technical SEO</Link>.</>,
-        color: "from-[#9333ea] to-[#7e22ce]",
-        iconColor: "#9333ea",
+        color: "bg-[#4b277a] ",
+        iconColor: "#7447bd",
     },
 ];
 
@@ -118,8 +118,8 @@ export default function WhyChooseUs() {
                     <div
                         className="inline-flex items-center gap-2 px-4 py-2 rounded-full mb-6 border"
                         style={{
-                            backgroundColor: "color-mix(in srgb, #a855f7 5%, transparent)",
-                            borderColor: "color-mix(in srgb, #a855f7 20%, transparent)",
+                            backgroundColor: "color-mix(in srgb, #7447bc 5%, transparent)",
+                            borderColor: "color-mix(in srgb, #7447bc 20%, transparent)",
                         }}
                     >
                         <Trophy className="w-4 h-4" aria-hidden="true" style={{ color: "var(--brand-purple-text)" }} />
@@ -166,7 +166,7 @@ export default function WhyChooseUs() {
                                     "--card-accent": reason.iconColor,
                                 } as CSSProperties}
                             >
-                                <div className={`${isLead ? "w-20 h-20" : "w-16 h-16"} rounded-2xl flex items-center justify-center mb-6 bg-gradient-to-br ${reason.color}`}>
+                                <div className={`${isLead ? "w-20 h-20" : "w-16 h-16"} rounded-2xl flex items-center justify-center mb-6 ${reason.color}`}>
                                     <Icon className={`${isLead ? "w-10 h-10" : "w-8 h-8"} text-white`} aria-hidden="true" />
                                 </div>
 
@@ -262,7 +262,7 @@ export default function WhyChooseUs() {
                         )}
                         <Link
                             href={whyCta.href ?? "/contact"}
-                            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 sm:px-8 py-4 rounded-full font-semibold text-white text-sm sm:text-lg text-center bg-gradient-to-r from-[#9333ea] to-[#7e22ce] transition-all duration-300 hover:scale-105 hover:shadow-xl hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-xl focus-visible:brightness-120"
+                            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 sm:px-8 py-4 rounded-md font-semibold text-white text-sm sm:text-lg text-center bg-[#4b277a] transition-all duration-300 hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-xl focus-visible:brightness-120 rd-cta"
                         >
                             {whyCta.label}
                             <ArrowRight className="w-5 h-5 flex-shrink-0" aria-hidden="true" />

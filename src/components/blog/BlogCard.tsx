@@ -37,7 +37,7 @@ export default function BlogCard({ post, variant = "default" }: BlogCardProps) {
             className="object-cover group-hover:scale-105 transition-transform duration-300"
             loader={sanityImageLoader}
           />
-          <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent" />
+          <div className="absolute inset-0 bg-black/60 " />
           <div className="absolute bottom-4 left-4 right-4">
             <span
               className="inline-block px-3 py-1 rounded-full text-sm font-medium text-white"

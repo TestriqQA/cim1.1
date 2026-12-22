@@ -92,7 +92,7 @@ export default function Process() {
                         return (
                             <li
                                 key={step.id}
-                                className="group h-full flex flex-col p-6 md:p-8 rounded-2xl border border-[var(--border-color)] transition-colors duration-300 motion-reduce:transition-none hover:border-[#ff0050]/60"
+                                className="group h-full flex flex-col p-6 md:p-8 rounded-2xl border border-[var(--border-color)] transition-colors duration-300 motion-reduce:transition-none hover:border-(--rd-accent)/60"
                                 style={{ backgroundColor: "var(--background)" }}
                             >
                                 <div className="flex items-center justify-between mb-5">

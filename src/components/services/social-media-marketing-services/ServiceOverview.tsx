@@ -17,7 +17,7 @@ export default function ServiceOverview() {
                         className="inline-flex items-center gap-2 px-4 py-2 rounded-full mb-6 border"
                         style={{
                             background:
-                                "linear-gradient(90deg, color-mix(in srgb, var(--brand-teal) 8%, transparent), color-mix(in srgb, var(--brand-teal) 8%, transparent))",
+                                "color-mix(in srgb, var(--brand-teal) 8%, transparent)",
                             borderColor: "color-mix(in srgb, var(--brand-teal) 20%, transparent)",
                             color: "var(--accent-teal-text)",
                         }}
@@ -33,7 +33,7 @@ export default function ServiceOverview() {
                     <div
                         className="w-24 h-1.5 mx-auto mb-8 rounded-full"
                         style={{
-                            background: "linear-gradient(90deg, var(--brand-teal), var(--brand-teal))",
+                            background: "var(--brand-teal)",
                         }}
                     />
                 </div>

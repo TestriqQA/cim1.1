@@ -9,7 +9,7 @@ import Link from "next/link";
 // and the icon tile fills in; no lift, shadow or glow.
 export default function WhyChooseUs() {
     // Content SEO Emerald theme color
-    const contentEmerald = "#10b981";
+    const contentEmerald = "#5c359a";
 
     // Icons by meaning (they were Sparkles, Globe, Zap, Database, UserCheck and
     // Search): proven portfolio = Award, international reach = Globe (kept),
@@ -89,10 +89,10 @@ export default function WhyChooseUs() {
                         return (
                             <div
                                 key={benefit.title}
-                                className="group h-full p-6 md:p-8 rounded-2xl border border-[var(--border-color)] transition-colors duration-300 motion-reduce:transition-none hover:border-[#10b981]/60"
+                                className="group h-full p-6 md:p-8 rounded-2xl border border-[var(--border-color)] transition-colors duration-300 motion-reduce:transition-none hover:border-(--rd-brand-text)/60"
                                 style={{ backgroundColor: "var(--card-bg)" }}
                             >
-                                <div className="w-12 h-12 rounded-xl flex items-center justify-center mb-5 bg-[#10b981]/15 text-[var(--accent-green-text)] transition-colors duration-300 motion-reduce:transition-none group-hover:bg-[#15803d] group-hover:text-white">
+                                <div className="w-12 h-12 rounded-xl flex items-center justify-center mb-5 bg-[#6b41a3]/15 text-[var(--accent-green-text)] transition-colors duration-300 motion-reduce:transition-none group-hover:bg-[#6b41a3] group-hover:text-white">
                                     <Icon className="w-6 h-6" aria-hidden="true" />
                                 </div>
                                 <h3 className="text-lg md:text-xl font-bold mb-2" style={{ color: "var(--foreground)" }}>

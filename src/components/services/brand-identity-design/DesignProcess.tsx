@@ -106,7 +106,7 @@ export default function DesignProcess() {
                                             {/* Mobile Step Number */}
                                             <div className="lg:hidden flex items-center gap-3 mb-4">
                                                 <div
-                                                    className="w-10 h-10 rounded-full flex items-center justify-center font-bold text-black"
+                                                    className="w-10 h-10 rounded-full flex items-center justify-center font-bold text-white"
                                                     style={{ backgroundColor: "var(--brand-yellow)" }}
                                                 >
                                                     {index + 1}
@@ -147,7 +147,7 @@ export default function DesignProcess() {
                                                 border: "4px solid var(--card-bg)",
                                             }}
                                         >
-                                            <Icon className="w-7 h-7 text-black" />
+                                            <Icon className="w-7 h-7 text-white" />
                                         </div>
                                     </div>
 
@@ -182,7 +182,7 @@ export default function DesignProcess() {
                 <div className="mt-8 md:mt-10 lg:mt-12 text-center">
                     <a
                         href="/contact"
-                        className="inline-flex items-center justify-center gap-2 px-6 sm:px-8 py-3 sm:py-4 rounded-full text-black font-semibold hover:scale-105 transition-transform shadow-lg text-base sm:text-lg w-full sm:w-auto"
+                        className="inline-flex items-center justify-center gap-2 px-6 sm:px-8 py-3 sm:py-4 rounded-md text-white font-semibold transition-transform text-base sm:text-lg w-full sm:w-auto rd-cta"
                         style={{ backgroundColor: "var(--brand-yellow)" }}
                     >
                         Start Your Brand Project

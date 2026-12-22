@@ -247,7 +247,7 @@ export default function ApplicationForm({ jobTitle, onSuccess, onCancel }: Appli
                 <button
                     type="button"
                     onClick={onCancel}
-                    className="flex-1 px-6 py-3 rounded-full font-semibold border hover:bg-[var(--card-bg)] transition-colors"
+                    className="flex-1 px-6 py-3 rounded-md font-semibold border hover:bg-[var(--card-bg)] transition-colors"
                     style={{ borderColor: "var(--border-color)", color: "var(--foreground)" }}
                 >
                     Cancel
@@ -255,8 +255,8 @@ export default function ApplicationForm({ jobTitle, onSuccess, onCancel }: Appli
                 <button
                     type="submit"
                     disabled={isSubmitting}
-                    className="flex-1 px-6 py-3 rounded-full font-semibold text-white transition-all hover:scale-[1.02] shadow-lg disabled:opacity-70 disabled:cursor-not-allowed flex items-center justify-center gap-2"
-                    style={{ background: "linear-gradient(90deg, var(--brand-blue), var(--brand-purple))" }}
+                    className="flex-1 px-6 py-3 rounded-md font-semibold text-white transition-all disabled:opacity-70 disabled:cursor-not-allowed flex items-center justify-center gap-2 rd-cta"
+                    style={{ background: "var(--brand-blue)" }}
                 >
                     {isSubmitting ? (
                         <>

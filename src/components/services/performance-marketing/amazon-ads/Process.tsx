@@ -91,7 +91,7 @@ export default function Process() {
                         return (
                             <li
                                 key={step.id}
-                                className="group h-full flex flex-col p-6 md:p-8 rounded-2xl border border-[var(--border-color)] transition-colors duration-300 motion-reduce:transition-none hover:border-[#FF9900]/60"
+                                className="group h-full flex flex-col p-6 md:p-8 rounded-2xl border border-[var(--border-color)] transition-colors duration-300 motion-reduce:transition-none hover:border-(--rd-accent)/60"
                                 style={{ backgroundColor: "var(--background)" }}
                             >
                                 <div className="flex items-center justify-between mb-5">
@@ -100,7 +100,7 @@ export default function Process() {
                                         {String(step.id).padStart(2, "0")}
                                     </span>
                                     <div
-                                        className="w-12 h-12 rounded-xl flex items-center justify-center transition-colors duration-300 motion-reduce:transition-none group-hover:!bg-[#c2410c]"
+                                        className="w-12 h-12 rounded-xl flex items-center justify-center transition-colors duration-300 motion-reduce:transition-none group-hover:!bg-[#a93c9d]"
                                         style={{ backgroundColor: `${amazonOrange}15` }}
                                     >
                                         <Icon aria-hidden="true" className="w-6 h-6 transition-colors duration-300 motion-reduce:transition-none group-hover:!text-white" style={{ color: "var(--accent-orange-text)" }} />

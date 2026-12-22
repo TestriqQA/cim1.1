@@ -15,43 +15,43 @@ export default function WhyChooseUs() {
             icon: Trophy,
             title: "Python Expertise",
             description: "Deep, dedicated Python development across diverse industries and applications.",
-            gradient: "from-amber-500 via-yellow-500 to-orange-500",
-            iconColor: "var(--color-amber-500, #f59e0b)",
+            gradient: "bg-amber-500 ",
+            iconColor: "var(--color-amber-500, #a93c96)",
         },
         {
             icon: Network,
             title: "Scalable Architecture",
             description: <>We design systems that grow with your business, from <Link href="/services/web-design-development/saas-development-services" className="text-[var(--brand-blue-text)] underline underline-offset-2 hover:underline">startup to enterprise scale</Link>.</>,
-            gradient: "from-blue-600 via-blue-500 to-cyan-500",
-            iconColor: "var(--color-blue-600, #2563eb)",
+            gradient: "bg-blue-600 ",
+            iconColor: "var(--color-blue-600, #7447b1)",
         },
         {
             icon: Shield,
             title: "Security First",
             description: <>Leveraging <Link href="/blog/cybersecurity-small-businesses" className="text-[var(--accent-green-text)] underline underline-offset-2 hover:underline">Django&apos;s built-in security features</Link> and industry best practices.</>,
-            gradient: "from-emerald-500 via-green-500 to-teal-500",
-            iconColor: "var(--color-emerald-500, #10b981)",
+            gradient: "bg-emerald-500 ",
+            iconColor: "var(--color-emerald-500, #5c359a)",
         },
         {
             icon: Server,
             title: "API Specialists",
             description: "Expert REST and GraphQL API development with Django REST Framework and FastAPI.",
-            gradient: "from-purple-500 via-violet-500 to-indigo-500",
-            iconColor: "var(--color-purple-500, #a855f7)",
+            gradient: "bg-purple-500 ",
+            iconColor: "var(--color-purple-500, #7447bc)",
         },
         {
             icon: Brain,
             title: "Data & AI Ready",
             description: <>Seamlessly integrate <Link href="/services/ai-workflows-automations-services" className="text-[var(--accent-pink-text)] underline underline-offset-2 hover:underline">machine learning</Link> and data science into your applications.</>,
-            gradient: "from-pink-500 via-rose-500 to-red-500",
-            iconColor: "var(--color-pink-500, #ec4899)",
+            gradient: "bg-pink-500 ",
+            iconColor: "var(--color-pink-500, #a93c90)",
         },
         {
             icon: HeartHandshake,
             title: "Ongoing Support",
             description: <>Long-term partnership with <Link href="/services/additional-support-services" className="text-[var(--accent-orange-text)] underline underline-offset-2 hover:underline">maintenance, updates</Link>, and continuous improvements.</>,
-            gradient: "from-orange-500 via-amber-500 to-yellow-500",
-            iconColor: "var(--color-orange-500, #f97316)",
+            gradient: "bg-orange-500 ",
+            iconColor: "var(--color-orange-500, #a93c9b)",
         },
     ];
 
@@ -68,7 +68,7 @@ export default function WhyChooseUs() {
                 <div className="text-center mb-10 md:mb-12">
                     <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full mb-6"
                         style={{
-                            background: "linear-gradient(135deg, rgba(48, 105, 152, 0.1), rgba(75, 139, 190, 0.1))",
+                            background: "rgba(48, 105, 152, 0.1)",
                             border: "1px solid rgba(48, 105, 152, 0.2)",
                         }}>
                         <Trophy className="w-4 h-4" aria-hidden="true" style={{ color: "var(--brand-blue-text)" }} />
@@ -102,7 +102,7 @@ export default function WhyChooseUs() {
                                 style={{ backgroundColor: "var(--card-bg)", "--card-accent": reason.iconColor } as CSSProperties}
                             >
                                 <div className="mb-6">
-                                    <div className={`w-16 h-16 rounded-2xl flex items-center justify-center bg-gradient-to-br ${reason.gradient}`}>
+                                    <div className={`w-16 h-16 rounded-2xl flex items-center justify-center ${reason.gradient}`}>
                                         <Icon className="w-8 h-8 text-white" aria-hidden="true" />
                                     </div>
                                 </div>

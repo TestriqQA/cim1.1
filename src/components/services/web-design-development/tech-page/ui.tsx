@@ -20,12 +20,12 @@ export type TechTheme = {
 };
 
 export function techTheme({ hex, gradient, accentText, solidHeadings }: TechTheme): CSSProperties {
-    const brand = `linear-gradient(135deg, ${gradient[0]}, ${gradient[1]})`;
+    const brand = `${gradient[0]}`;
     return {
         "--page-selection-bg": gradient[0],
         "--tech-hex": hex,
         "--tech-gradient": brand,
-        "--tech-heading": solidHeadings ? `linear-gradient(var(${accentText}), var(${accentText}))` : brand,
+        "--tech-heading": solidHeadings ? `var(${accentText})` : brand,
         "--tech-text": `var(${accentText})`,
         "--tech-tint": `color-mix(in srgb, ${hex} 7%, transparent)`,
         "--tech-line": `color-mix(in srgb, ${hex} 28%, transparent)`,
@@ -109,7 +109,7 @@ export function CtaButtons({ primary, secondary, align = "center" }: { primary: 
         <div className={`flex flex-col sm:flex-row flex-wrap items-center gap-4 ${align === "center" ? "justify-center" : "justify-center lg:justify-start"}`}>
             <Link
                 href="/contact"
-                className="w-full sm:w-auto inline-flex items-center justify-center px-6 sm:px-8 py-3 sm:py-4 rounded-full font-semibold text-white transition-all transform hover:scale-105 hover:shadow-lg hover:brightness-110 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-lg"
+                className="rd-cta w-full sm:w-auto inline-flex items-center justify-center px-6 sm:px-8 py-3 sm:py-4 rounded-md font-semibold text-white transition-all transform hover:scale-105 hover:shadow-lg hover:brightness-110 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-lg"
                 style={{ background: GRADIENT }}
             >
                 {primary}
@@ -117,7 +117,7 @@ export function CtaButtons({ primary, secondary, align = "center" }: { primary: 
             {secondary && (
                 <Link
                     href="/contact"
-                    className="w-full sm:w-auto inline-flex items-center justify-center px-6 sm:px-8 py-3 sm:py-4 rounded-full font-semibold border border-[color:var(--border-color)] transition-colors hover:border-[color:var(--tech-hex)] focus-visible:outline-none focus-visible:border-[color:var(--tech-hex)]"
+                    className="w-full sm:w-auto inline-flex items-center justify-center px-6 sm:px-8 py-3 sm:py-4 rounded-md font-semibold border border-[color:var(--border-color)] transition-colors hover:border-[color:var(--tech-hex)] focus-visible:outline-none focus-visible:border-[color:var(--tech-hex)]"
                     style={{ color: "var(--foreground)", backgroundColor: "var(--card-bg)" }}
                 >
                     {secondary}

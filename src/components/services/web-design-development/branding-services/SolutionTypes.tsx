@@ -24,7 +24,7 @@ const solutions: Solution[] = [
         href: "/services/web-design-development",
         description: "Stunning, immersive, full-screen galleries with smart lazy-loading and image protection to showcase your art safely.",
         features: ["Full-screen galleries", "Smart lazy-loading", "Image protection", "High-end presentation"],
-        color: "from-[#0891b2] to-[#0e7490]",
+        color: "bg-[#4b277a] ",
     },
     {
         icon: Code2,
@@ -32,7 +32,7 @@ const solutions: Solution[] = [
         href: "/services/web-design-development/nextjs-development-services",
         description: "Show, don't just tell. Integrate live GitHub repositories, technical blogs, and interactive code snippets.",
         features: ["Live GitHub repos", "Technical blogs", "Code snippets", "Full stack demos"],
-        color: "from-[#0e7490] to-[#155e75]",
+        color: "bg-[#4b277a] ",
     },
     {
         icon: Palette,
@@ -40,28 +40,28 @@ const solutions: Solution[] = [
         href: "/services/web-design-development",
         description: "A canvas for your creativity. Custom blog and portfolio setup featuring before-and-after sliders and Figma prototype embeds.",
         features: ["Before/after sliders", "Process documentation", "Figma embeds", "Design thinking"],
-        color: "from-[#0d9488] to-[#0f766e]",
+        color: "bg-[#4b277a] ",
     },
     {
         icon: Briefcase,
         title: "Freelancer Portfolio",
         description: <>Your 24/7 sales rep. Sites that highlight offerings and packages, integrated with <Link href="/services/seo-services" className="underline underline-offset-2 hover:underline" style={{ color: "var(--accent-cyan-text)" }}>digital footprint cleanup</Link> services.</>,
         features: ["Service offerings", "Package highlights", "Polished image", "High-value contracts"],
-        color: "from-[#0f766e] to-[#115e59]",
+        color: "bg-[#4b277a] ",
     },
     {
         icon: Mic,
         title: "Creator Portfolio",
         description: "Hub for your content universe. Centralize your output with social feeds, newsletters, and personal brand monitoring.",
         features: ["Social feeds", "Newsletter signups", "Brand monitoring", "Community engagement"],
-        color: "from-[#0891b2] to-[#0e7490]",
+        color: "bg-[#4b277a] ",
     },
     {
         icon: PenTool,
         title: "Artist Portfolio",
         description: "Elegant, minimalist luxury. Strip away noise to focus on art, creating a gallery experience that rivals physical exhibitions.",
         features: ["Minimalist luxury", "Digital gallery", "Collector attraction", "Focus on art"],
-        color: "from-[#0e7490] to-[#155e75]",
+        color: "bg-[#4b277a] ",
     },
 ];
 
@@ -202,11 +202,11 @@ export default function SolutionTypes() {
                                     tabIndex={isActive ? 0 : -1}
                                     onClick={() => select(idx)}
                                     className={`flex items-center justify-center gap-3 ${tabSizeClass} p-1.5 sm:flex-col sm:gap-2 sm:p-3 sm:min-h-[104px] rounded-xl border transition-colors duration-[400ms] ease-in-out motion-reduce:transition-none focus-visible:outline-none ${isActive
-                                        ? "bg-[#0e7490] border-[#0e7490] text-white focus-visible:brightness-120"
-                                        : "bg-[var(--card-bg)] border-[var(--border-color)] text-[var(--foreground)] hover:border-[#06b6d4] focus-visible:border-[#06b6d4]"
-                                        }`}
+ ? "bg-(--rd-brand) border-(--rd-brand) text-white focus-visible:brightness-120"
+ : "bg-[var(--card-bg)] border-[var(--border-color)] text-[var(--foreground)] hover:border-(--rd-brand-text) focus-visible:border-[#5c3590]"
+ }`}
                                 >
-                                    <span className={`w-8 h-8 lg:w-10 lg:h-10 rounded-lg flex items-center justify-center flex-shrink-0 bg-gradient-to-br ${solution.color}`}>
+                                    <span className={`w-8 h-8 lg:w-10 lg:h-10 rounded-lg flex items-center justify-center flex-shrink-0 ${solution.color}`}>
                                         <Icon className="w-4 h-4 lg:w-5 lg:h-5 text-white" aria-hidden="true" />
                                     </span>
                                     <span className="sr-only sm:not-sr-only text-xs sm:text-center lg:text-sm font-semibold leading-tight">
@@ -279,7 +279,7 @@ export default function SolutionTypes() {
                                                 1536px so the text lines don't get too long */}
                                             <div
                                                 aria-hidden="true"
-                                                className={`hidden lg:flex self-stretch min-h-56 rounded-2xl items-center justify-center bg-gradient-to-br ${solution.color}`}
+                                                className={`hidden lg:flex self-stretch min-h-56 rounded-2xl items-center justify-center ${solution.color}`}
                                             >
                                                 <Icon className="w-20 h-20 text-white" />
                                             </div>
@@ -305,7 +305,7 @@ export default function SolutionTypes() {
                         )}
                         <Link
                             href={solutionsCta.href ?? "/contact"}
-                            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 sm:px-8 py-4 rounded-full font-semibold text-white text-sm sm:text-lg text-center bg-gradient-to-r from-[#0e7490] to-[#155e75] transition-all duration-300 hover:scale-105 hover:shadow-xl hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-xl focus-visible:brightness-120"
+                            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 sm:px-8 py-4 rounded-md font-semibold text-white text-sm sm:text-lg text-center bg-[#4b277a] transition-all duration-300 hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-xl focus-visible:brightness-120 rd-cta"
                         >
                             {solutionsCta.label}
                             <ArrowRight className="w-5 h-5 flex-shrink-0" aria-hidden="true" />

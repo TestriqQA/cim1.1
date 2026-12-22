@@ -53,7 +53,7 @@ export default function IndustriesAndUseCases() {
             title: "Retail",
             description: <span>Increase in average order value. Deliver real-time <Link href="/services/web-design-development/shopify-development-services" className="underline underline-offset-2 hover:text-[var(--accent-violet-text)] transition-colors">personalized shopping</Link> experiences.</span>,
             benefits: ["Increased AOV", "Personalized shopping", "Inventory checks"],
-            accentColor: "#A78BFA",
+            accentColor: "#7447bb",
             secondaryIcon: ShoppingCart,
         },
         {
@@ -61,7 +61,7 @@ export default function IndustriesAndUseCases() {
             title: "Education",
             description: "Reduction in admin workload. Automate student support and enrollment queries.",
             benefits: ["Reduced workload", "Enrollment support", "Student FAQs"],
-            accentColor: "#F59E0B",
+            accentColor: "#a93c96",
             secondaryIcon: Users,
         },
         {
@@ -69,7 +69,7 @@ export default function IndustriesAndUseCases() {
             title: "Travel",
             description: <span>Instant changes & multilingual support. Automate <Link href="/services/web-design-development/travel-and-hospitality-services" className="underline underline-offset-2 hover:text-[var(--accent-green-text)] transition-colors">booking</Link> and itinerary management.</span>,
             benefits: ["Instant changes", "Booking management", "24/7 Support"],
-            accentColor: "#10B981",
+            accentColor: "#5c359a",
             secondaryIcon: Globe,
         },
     ];
@@ -120,7 +120,7 @@ export default function IndustriesAndUseCases() {
                                 <div
                                     className="absolute inset-0 rounded-3xl"
                                     style={{
-                                        background: `linear-gradient(135deg, ${industry.accentColor}40, transparent)`,
+                                        background: `${industry.accentColor}40`,
                                         opacity: isHovered ? 1 : 0,
                                         transition: "opacity 0.4s ease",
                                     }}

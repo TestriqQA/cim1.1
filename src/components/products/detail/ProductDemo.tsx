@@ -227,7 +227,7 @@ function DemoVideoPlayer({ src, poster, name, color }: { src: string; poster: st
 
             {started && (
                 <div
-                    className={`absolute inset-x-0 bottom-0 px-2 sm:px-4 pt-6 sm:pt-10 pb-1 sm:pb-2 bg-gradient-to-t from-black/75 via-black/35 to-transparent transition-opacity duration-300 ${showBar ? "opacity-100" : "opacity-0 pointer-events-none"}`}
+                    className={`absolute inset-x-0 bottom-0 px-2 sm:px-4 pt-6 sm:pt-10 pb-1 sm:pb-2 bg-black/75 transition-opacity duration-300 ${showBar ? "opacity-100" : "opacity-0 pointer-events-none"}`}
                     onFocus={wake}
                 >
                     {/* Progress bar, above the time. The range input on top does the

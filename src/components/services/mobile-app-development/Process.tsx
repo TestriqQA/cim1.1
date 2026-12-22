@@ -106,14 +106,14 @@ export default function Process() {
                                         <div
                                             className="w-16 h-16 rounded-2xl flex items-center justify-center mb-4 transition-all duration-500 hover:scale-125 hover:rotate-12 cursor-pointer relative group"
                                             style={{
-                                                background: "linear-gradient(135deg, var(--brand-purple), var(--brand-yellow))",
+                                                background: "var(--brand-purple)",
                                             }}
                                         >
                                             {/* Pulsing ring */}
                                             <div
                                                 className="absolute inset-0 rounded-2xl animate-ping opacity-0 group-hover:opacity-75"
                                                 style={{
-                                                    background: "linear-gradient(135deg, var(--brand-purple), var(--brand-yellow))",
+                                                    background: "var(--brand-purple)",
                                                 }}
                                             />
                                             <Icon className="w-8 h-8 text-white relative z-10" />
@@ -130,7 +130,7 @@ export default function Process() {
                                                 <div
                                                     className="absolute top-0 left-0 w-full h-0 transition-all duration-1000"
                                                     style={{
-                                                        background: "linear-gradient(180deg, var(--brand-purple), var(--brand-yellow))",
+                                                        background: "var(--brand-purple)",
                                                         animation: `fillDown 2s ease-out ${index * 0.3}s forwards`
                                                     }}
                                                 />
@@ -150,7 +150,7 @@ export default function Process() {
                                         <div
                                             className="absolute inset-0 opacity-0 group-hover/card:opacity-10 transition-opacity duration-500"
                                             style={{
-                                                background: "linear-gradient(135deg, var(--brand-purple), var(--brand-yellow))",
+                                                background: "var(--brand-purple)",
                                             }}
                                         />
 
@@ -186,7 +186,7 @@ export default function Process() {
                                         <div
                                             className="absolute top-0 right-0 w-20 h-20 opacity-0 group-hover/card:opacity-20 transition-opacity duration-500"
                                             style={{
-                                                background: "linear-gradient(225deg, var(--brand-purple), transparent)",
+                                                background: "var(--brand-purple)",
                                                 borderTopRightRadius: "1rem",
                                             }}
                                         />

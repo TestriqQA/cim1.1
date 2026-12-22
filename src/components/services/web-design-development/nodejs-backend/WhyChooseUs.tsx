@@ -19,7 +19,7 @@ export default function WhyChooseUs() {
         },
         {
             icon: Gauge,
-            title: <Link href="/services/seo-services/technical-seo-services" className="hover:text-[#339933] transition-colors">Performance First</Link>,
+            title: <Link href="/services/seo-services/technical-seo-services" className="hover:text-(--rd-brand-text) transition-colors">Performance First</Link>,
             description:
                 "Every API we build is optimized for speed. We obsess over response times and throughput.",
         },
@@ -99,12 +99,12 @@ export default function WhyChooseUs() {
                         return (
                             <div
                                 key={idx}
-                                className="p-6 md:p-8 rounded-2xl border border-[var(--border-color)] transition duration-200 ease-out hover:border-[#339933] hover:-translate-y-1 motion-reduce:transition-colors motion-reduce:hover:translate-y-0"
+                                className="p-6 md:p-8 rounded-2xl border border-[var(--border-color)] transition duration-200 ease-out hover:border-(--rd-brand-text) hover:-translate-y-1 motion-reduce:transition-colors motion-reduce:hover:translate-y-0"
                                 style={{ backgroundColor: "var(--card-bg)" }}
                             >
                                 <div
                                     className="w-14 h-14 rounded-xl flex items-center justify-center mb-4"
-                                    style={{ background: "linear-gradient(135deg, #339933, #215732)" }}
+                                    style={{ background: "#6b41a3" }}
                                 >
                                     <Icon className="w-7 h-7 text-white" aria-hidden="true" />
                                 </div>

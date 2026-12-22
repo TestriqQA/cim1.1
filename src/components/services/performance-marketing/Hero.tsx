@@ -53,7 +53,7 @@ export default function Hero() {
                             <div
                                 className="inline-flex items-center gap-2 px-4 py-2 rounded-full mb-6 border transition-colors"
                                 style={{
-                                    background: "linear-gradient(90deg, color-mix(in srgb, var(--brand-orange) 10%, transparent), color-mix(in srgb, var(--brand-yellow) 10%, transparent))",
+                                    background: "color-mix(in srgb, var(--brand-orange) 10%, transparent)",
                                     borderColor: "color-mix(in srgb, var(--brand-orange) 30%, transparent)",
                                     color: "var(--accent-orange-text)",
                                 }}
@@ -120,15 +120,15 @@ export default function Hero() {
 
                             <Link
                                 href="/contact"
-                                className="inline-flex items-center justify-center gap-2 px-6 sm:px-8 py-3 sm:py-4 text-base sm:text-lg font-semibold rounded-full transition-all duration-300 transform hover:scale-105 shadow-lg text-white"
-                                style={{ backgroundColor: "#c2410c" }}
+                                className="inline-flex items-center justify-center gap-2 px-6 sm:px-8 py-3 sm:py-4 text-base sm:text-lg font-semibold rounded-md transition-all duration-300 transform text-white rd-cta"
+                                style={{ backgroundColor: "#a93c9d" }}
                             >
                                 Get Free Performance Audit
                                 <ArrowRight className="w-5 h-5" />
                             </Link>
                             <Link
                                 href="#case-studies"
-                                className="inline-flex items-center justify-center gap-2 px-6 sm:px-8 py-3 sm:py-4 text-base sm:text-lg font-semibold rounded-full border-2 transition-all duration-300 hover:scale-105"
+                                className="inline-flex items-center justify-center gap-2 px-6 sm:px-8 py-3 sm:py-4 text-base sm:text-lg font-semibold rounded-md border-2 transition-all duration-300 hover:scale-105"
                                 style={{ borderColor: "var(--brand-orange)", color: "var(--accent-orange-text)" }}
                             >
                                 View Success Stories
@@ -142,7 +142,7 @@ export default function Hero() {
                         <div
                             className="flex items-center justify-center relative rounded-3xl shadow-2xl overflow-hidden"
                             style={{
-                                background: "linear-gradient(135deg, color-mix(in srgb, var(--brand-orange) 10%, var(--card-bg)), var(--card-bg))",
+                                background: "color-mix(in srgb, var(--brand-orange) 10%, var(--card-bg))",
                                 border: "1px solid var(--border-color)",
                             }}
                         >
@@ -174,7 +174,7 @@ export default function Hero() {
                             <div className="flex flex-wrap gap-2">
                                 <Link
                                     href="/services/performance-marketing/google-ads"
-                                    className="px-3 py-1 rounded-full text-xs font-medium hover:scale-105 transition-transform"
+                                    className="px-3 py-1 rounded-md text-xs font-medium hover:scale-105 transition-transform"
                                     style={{
                                         backgroundColor: "color-mix(in srgb, var(--brand-orange) 15%, transparent)",
                                         color: "var(--accent-orange-text)",
@@ -184,7 +184,7 @@ export default function Hero() {
                                 </Link>
                                 <Link
                                     href="/services/performance-marketing/meta-ads"
-                                    className="px-3 py-1 rounded-full text-xs font-medium hover:scale-105 transition-transform"
+                                    className="px-3 py-1 rounded-md text-xs font-medium hover:scale-105 transition-transform"
                                     style={{
                                         backgroundColor: "color-mix(in srgb, var(--brand-orange) 15%, transparent)",
                                         color: "var(--accent-orange-text)",
@@ -194,7 +194,7 @@ export default function Hero() {
                                 </Link>
                                 <Link
                                     href="/services/performance-marketing/linkedin-ads"
-                                    className="px-3 py-1 rounded-full text-xs font-medium hover:scale-105 transition-transform"
+                                    className="px-3 py-1 rounded-md text-xs font-medium hover:scale-105 transition-transform"
                                     style={{
                                         backgroundColor: "color-mix(in srgb, var(--brand-orange) 15%, transparent)",
                                         color: "var(--accent-orange-text)",

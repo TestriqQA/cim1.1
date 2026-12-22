@@ -21,43 +21,43 @@ export default function Analytics() {
             icon: Target,
             title: "KPI Tracking",
             description: "Monitoring core metrics like Cost Per Acquisition (CPA), Return on Ad Spend (ROAS), and Customer Lifetime Value (CLV).",
-            gradient: "linear-gradient(135deg, var(--brand-teal), var(--brand-cyan))",
+            gradient: "var(--brand-teal)",
             accentColor: "var(--brand-teal)",
         },
         {
             icon: Activity,
             title: "Engagement Metrics",
             description: "Tracking likes, shares, comments, and save rates to gauge content resonance and audience loyalty.",
-            gradient: "linear-gradient(135deg, #10b981, #059669)",
-            accentColor: "#10b981",
+            gradient: "#6b41a3",
+            accentColor: "#5c359a",
         },
         {
             icon: ShoppingCart,
             title: "Lead & Conversion Tracking",
             description: <>Implementing robust tracking and <Link href="/services/performance-marketing" className="underline underline-offset-2 hover:text-[var(--accent-teal-text)] hover:underline transition-colors">Conversion Rate Optimization (CRO)</Link> to attribute leads, sales, and sign-ups directly to social media campaigns.</>,
-            gradient: "linear-gradient(135deg, #8b5cf6, #6366f1)",
-            accentColor: "#8b5cf6",
+            gradient: "#4b277a",
+            accentColor: "#7447b8",
         },
         {
             icon: TestTube2,
             title: "Campaign Optimization",
             description: "Continuous A/B testing of creatives, audiences, and ad copy to ensure peak campaign efficiency.",
-            gradient: "linear-gradient(135deg, #f59e0b, #d97706)",
-            accentColor: "#f59e0b",
+            gradient: "#97288e",
+            accentColor: "#a93c96",
         },
         {
             icon: FileText,
             title: "Monthly Reporting",
             description: "Providing clear, executive-level reports that translate complex data into actionable business insights.",
-            gradient: "linear-gradient(135deg, #3b82f6, #2563eb)",
-            accentColor: "#3b82f6",
+            gradient: "#4b277a",
+            accentColor: "#7447b0",
         },
         {
             icon: DollarSign,
             title: "ROI Optimization",
             description: "Continuous refinement of strategies based on performance data to maximize your return on investment.",
-            gradient: "linear-gradient(135deg, #ec4899, #db2777)",
-            accentColor: "#ec4899",
+            gradient: "#97288e",
+            accentColor: "#a93c90",
         },
     ];
 
@@ -76,7 +76,7 @@ export default function Analytics() {
                         className="inline-flex items-center gap-2 px-4 py-2 rounded-full mb-6 border backdrop-blur-sm"
                         style={{
                             background:
-                                "linear-gradient(90deg, color-mix(in srgb, var(--brand-teal) 8%, transparent), color-mix(in srgb, var(--brand-teal) 8%, transparent))",
+                                "color-mix(in srgb, var(--brand-teal) 8%, transparent)",
                             borderColor: "color-mix(in srgb, var(--brand-teal) 20%, transparent)",
                             color: "var(--accent-teal-text)",
                         }}
@@ -92,7 +92,7 @@ export default function Analytics() {
                     <div
                         className="w-24 h-1.5 mx-auto mb-8 rounded-full"
                         style={{
-                            background: "linear-gradient(90deg, var(--brand-teal), var(--brand-cyan))",
+                            background: "var(--brand-teal)",
                         }}
                     />
 

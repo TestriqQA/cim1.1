@@ -81,8 +81,8 @@ export default function Hero() {
                             className="inline-flex items-center gap-2 px-4 py-2 rounded-full mb-6 border transition-colors"
                             style={{
                                 background:
-                                    "linear-gradient(90deg, color-mix(in srgb, #00b5ca 8%, transparent), color-mix(in srgb, #00efd6 8%, transparent))",
-                                borderColor: "color-mix(in srgb, #00b5ca 20%, transparent)",
+                                    "color-mix(in srgb, #6b41a3 8%, transparent)",
+                                borderColor: "color-mix(in srgb, #5c35a5 20%, transparent)",
                                 color: "var(--accent-cyan-text)",
                             }}
                         >
@@ -91,7 +91,7 @@ export default function Hero() {
                             <span className="text-[13px] min-[360px]:text-sm font-semibold whitespace-nowrap">E-commerce Store Development</span>
                         </div>
 
-                        {/* Heading: the highlight uses the cyan text token (#00b5ca was 2.2:1 on the light page).
+                        {/* Heading: the highlight uses the cyan text token (#5c35a5 was 2.2:1 on the light page).
                             30px on phones (4 lines at 375 instead of 6). */}
                         <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-[44px] font-extrabold leading-tight mb-8 lg:mb-6">
                             <span style={{ color: "var(--accent-cyan-text)" }}>
@@ -147,7 +147,7 @@ export default function Hero() {
                         <div className="flex flex-col sm:flex-row gap-4 lg:justify-start justify-center">
                             <Link
                                 href="/contact"
-                                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 md:px-8 md:py-4 rounded-2xl text-sm md:text-base font-semibold bg-gradient-to-r from-[#0e7490] to-[#155e75] text-white transition-all duration-300 hover:scale-105 hover:shadow-xl hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-xl focus-visible:brightness-120"
+                                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 md:px-8 md:py-4 rounded-2xl text-sm md:text-base font-semibold bg-[#4b277a] text-white transition-all duration-300 hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-xl focus-visible:brightness-120 rd-cta"
                             >
                                 Get Your Free Audit &amp; Quote
                                 <ArrowRight className="w-5 h-5 flex-shrink-0" aria-hidden="true" />
@@ -168,15 +168,15 @@ export default function Hero() {
 
                         {/* Platforms, each with its real logo (alt="" as the name is written beside it): the two links get a border hover; Magento is a label (no page of its own) */}
                         <div className="mt-12 flex gap-4 justify-center w-full z-10 relative">
-                            <Link href="/services/web-design-development/shopify-development-services" className="flex items-center gap-2 px-3 py-2 rounded-lg border border-[#00b5ca]/30 transition-colors duration-200 hover:border-[#00b5ca] focus-visible:outline-none focus-visible:border-[#00b5ca]" style={{ backgroundColor: "var(--card-bg)" }}>
+                            <Link href="/services/web-design-development/shopify-development-services" className="flex items-center gap-2 px-3 py-2 rounded-lg border border-(--rd-brand-text)/30 transition-colors duration-200 hover:border-(--rd-brand-text) focus-visible:outline-none focus-visible:border-(--rd-brand-text)" style={{ backgroundColor: "var(--card-bg)" }}>
                                 <Image src="/images/techstack_logos/shopify-logo.png" alt="" width={16} height={16} className="w-4 h-4 object-contain" />
                                 <span className="text-xs font-bold" style={{ color: "var(--foreground)" }}>Shopify</span>
                             </Link>
-                            <Link href="/services/web-design-development/wordpress-development-services" className="flex items-center gap-2 px-3 py-2 rounded-lg border border-[#00b5ca]/30 transition-colors duration-200 hover:border-[#00b5ca] focus-visible:outline-none focus-visible:border-[#00b5ca]" style={{ backgroundColor: "var(--card-bg)" }}>
+                            <Link href="/services/web-design-development/wordpress-development-services" className="flex items-center gap-2 px-3 py-2 rounded-lg border border-(--rd-brand-text)/30 transition-colors duration-200 hover:border-(--rd-brand-text) focus-visible:outline-none focus-visible:border-(--rd-brand-text)" style={{ backgroundColor: "var(--card-bg)" }}>
                                 <Image src="/images/techstack_logos/WooCommerce-logo.png" alt="" width={16} height={16} className="w-4 h-4 object-contain" />
                                 <span className="text-xs font-bold" style={{ color: "var(--foreground)" }}>WooCommerce</span>
                             </Link>
-                            <div className="flex items-center gap-2 px-3 py-2 rounded-lg border border-[#00b5ca]/30" style={{ backgroundColor: "var(--card-bg)" }}>
+                            <div className="flex items-center gap-2 px-3 py-2 rounded-lg border border-(--rd-brand-text)/30" style={{ backgroundColor: "var(--card-bg)" }}>
                                 <Image src="/images/techstack_logos/Magento-logo.svg" alt="" width={16} height={16} className="w-4 h-4 object-contain" />
                                 <span className="text-xs font-bold" style={{ color: "var(--foreground)" }}>Magento Ready</span>
                             </div>

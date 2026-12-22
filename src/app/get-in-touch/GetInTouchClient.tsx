@@ -34,12 +34,12 @@ interface FormData {
 const BRAND = {
     primary: "#4b277a",
     secondary: "#97288e",
-    accent: "#fab900",
+    accent: "#a93ca3",
 };
 
 // BRAND stays vivid for backgrounds, borders and gradients. TEXT uses the
 // theme-aware tokens: #4b277a is only 1.55:1 on the dark background and
-// #fab900 under 2:1 on the light one.
+// #a93ca3 under 2:1 on the light one.
 const BRAND_TEXT = {
     primary: "var(--accent-violet-text)",
     secondary: "var(--brand-purple-text)",
@@ -239,7 +239,7 @@ export default function GetInTouchClient() {
         return () => clearTimeout(timer);
     }, [isSent, isLeaving, countdown]);
 
-    const gradient = `linear-gradient(135deg, ${BRAND.primary}, ${BRAND.secondary})`;
+    const gradient = `${BRAND.primary}`;
 
     return (
         <main
@@ -442,7 +442,7 @@ export default function GetInTouchClient() {
                             <div className="mt-8">
                                 <button
                                     onClick={() => handleNext(2)}
-                                    className="flex items-center justify-center w-full font-bold py-4 px-6 rounded-xl hover:shadow-xl hover:-translate-y-1 transition-all duration-300 text-lg gap-4"
+                                    className="rd-cta flex items-center justify-center w-full font-bold py-4 px-6 rounded-xl hover:shadow-xl hover:-translate-y-1 transition-all duration-300 text-lg gap-4"
                                     style={{ background: BRAND.primary, color: "#ffffffff" }}
                                 >
                                     Next <ArrowRight aria-hidden="true" />
@@ -472,7 +472,7 @@ export default function GetInTouchClient() {
                                                         ? BRAND.primary
                                                         : "var(--border-color)",
                                                     background: formData.services.includes(service.value)
-                                                        ? `linear-gradient(135deg, ${BRAND.primary}10, ${BRAND.secondary}10)`
+                                                        ? `${BRAND.primary}10`
                                                         : "transparent",
                                                 }}
                                             >
@@ -532,7 +532,7 @@ export default function GetInTouchClient() {
                                                 style={{
                                                     borderColor: formData.budget === option.value ? BRAND.primary : "var(--border-color)",
                                                     background: formData.budget === option.value
-                                                        ? `linear-gradient(90deg, ${BRAND.primary}10, ${BRAND.secondary}10)`
+                                                        ? `${BRAND.primary}10`
                                                         : "transparent",
                                                 }}
                                             >
@@ -576,7 +576,7 @@ export default function GetInTouchClient() {
                                                 style={{
                                                     borderColor: formData.timeline === option.value ? BRAND.primary : "var(--border-color)",
                                                     background: formData.timeline === option.value
-                                                        ? `linear-gradient(90deg, ${BRAND.primary}10, ${BRAND.secondary}10)`
+                                                        ? `${BRAND.primary}10`
                                                         : "transparent",
                                                 }}
                                             >
@@ -616,7 +616,7 @@ export default function GetInTouchClient() {
                                 </button>
                                 <button
                                     onClick={() => handleNext(3)}
-                                    className="flex-1 font-bold py-4 px-6 rounded-xl hover:shadow-xl hover:-translate-y-1 transition-all duration-300 text-lg"
+                                    className="rd-cta flex-1 font-bold py-4 px-6 rounded-xl hover:shadow-xl hover:-translate-y-1 transition-all duration-300 text-lg"
                                     style={{ background: BRAND.primary, color: "#ffffffff" }}
                                 >
                                     🚀 Let&apos;s Build This
@@ -642,7 +642,7 @@ export default function GetInTouchClient() {
                                 </div>
                             )}
                             {!submitError && (
-                                <div className="mb-8 p-4 rounded-xl" style={{ background: `linear-gradient(90deg, ${BRAND.primary}15, ${BRAND.secondary}15)` }}>
+                                <div className="mb-8 p-4 rounded-xl" style={{ background: `${BRAND.primary}15` }}>
                                     {isSubmitting ? (
                                         <p className="text-sm flex items-center justify-center gap-2" style={{ color: "var(--secondary-text)" }}>
                                             <Loader2 className="w-4 h-4 animate-spin" />
@@ -673,7 +673,7 @@ export default function GetInTouchClient() {
                                     style={{
                                         borderColor: BRAND.primary,
                                         color: BRAND_TEXT.primary,
-                                        background: `linear-gradient(90deg, ${BRAND.primary}08, ${BRAND.secondary}08)`,
+                                        background: `${BRAND.primary}08`,
                                     }}
                                 >
                                     👉 Learn more about us here
@@ -695,7 +695,7 @@ export default function GetInTouchClient() {
                                         </button>
                                         <button
                                             onClick={handleSubmit}
-                                            className="font-bold py-4 px-6 rounded-xl hover:shadow-xl hover:-translate-y-1 transition-all duration-300 text-lg"
+                                            className="rd-cta font-bold py-4 px-6 rounded-xl hover:shadow-xl hover:-translate-y-1 transition-all duration-300 text-lg"
                                             style={{ background: BRAND.primary, color: "#ffffffff" }}
                                         >
                                             🚀 Let&apos;s Build This
@@ -705,7 +705,7 @@ export default function GetInTouchClient() {
                                     <button
                                         onClick={() => setShowSuccess(true)}
                                         disabled={isSubmitting}
-                                        className="flex items-center justify-center gap-2 font-bold py-4 px-6 rounded-xl hover:shadow-xl hover:-translate-y-1 transition-all duration-300 text-lg disabled:opacity-70 disabled:cursor-not-allowed disabled:hover:translate-y-0"
+                                        className="rd-cta flex items-center justify-center gap-2 font-bold py-4 px-6 rounded-xl hover:shadow-xl hover:-translate-y-1 transition-all duration-300 text-lg disabled:opacity-70 disabled:cursor-not-allowed disabled:hover:translate-y-0"
                                         style={{ background: BRAND.primary, color: "#ffffffff" }}
                                     >
                                         {isSubmitting ? (

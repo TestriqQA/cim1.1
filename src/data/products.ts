@@ -153,7 +153,7 @@ export const products: Product[] = [
     closingCtaLabel: "Get Started Free",
 
     icon: "MessageSquare",
-    color: "bg-gradient-to-br from-[#fc9700] to-[#fbb53f]",
+    color: " bg-[#fc9700] ",
     accentColor: "#fc9700",
     features: [
       { icon: "Sparkles", title: "AI-Powered Comment Generation", description: "Analyzes post context — text, images, hashtags, and sentiment — to generate relevant, natural-sounding comments and replies in one click." },
@@ -263,7 +263,7 @@ export const products: Product[] = [
     closingCtaLabel: "Visit Massthread",
 
     icon: "Share2",
-    color: "bg-gradient-to-br from-[#6d28d9] to-[#f97316]",
+    color: " bg-[#6d28d9] ",
     accentColor: "#4e51d2",
     features: [
       { icon: "Sparkles", title: "A Brand Voice It Keeps", description: "Set your tone, vocabulary, colours, logo and the phrases you never use. Every draft is written from that brand kit." },
@@ -364,7 +364,7 @@ export const products: Product[] = [
     closingCtaLabel: "Start your free trial",
 
     icon: "Share2",
-    color: "bg-gradient-to-br from-[#008ac1] to-[#4e51d2]",
+    color: " bg-[#008ac1] ",
     accentColor: "#4e51d2",
     features: [
       { icon: "Target", title: "Strategy Built From Your Profile", description: "A data-driven content roadmap shaped by your expertise, industry and audience, so every post has a reason to exist." },
@@ -502,7 +502,7 @@ export const products: Product[] = [
     closingCtaLabel: "Start free",
 
     icon: "Monitor",
-    color: "bg-gradient-to-br from-[#008ac1] to-[#00b5ca]",
+    color: " bg-[#008ac1] ",
     accentColor: "#008ac1",
     features: [
       { icon: "LayoutDashboard", title: "A Living Inventory", description: "Custom fields per category, photos, QR-coded labels and an immutable audit trail, with full CSV import and export. The spreadsheet retires." },
@@ -636,7 +636,7 @@ export const products: Product[] = [
     closingCtaLabel: "Visit TopCareerLive",
 
     icon: "Workflow",
-    color: "bg-gradient-to-br from-[#6db75c] to-[#00b5ca]",
+    color: " bg-[#6db75c] ",
     accentColor: "#6db75c",
     features: [
       { icon: "Sparkles", title: "Matching by Skills and Goals", description: "Candidates are connected to roles that fit their skills, experience and career goals rather than to everything that shares a job title." },

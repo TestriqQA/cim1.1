@@ -65,7 +65,7 @@ const ProductPrivacyClient: React.FC<ProductPrivacyClientProps> = ({ policy, slu
                 <div
                     className={`text-center mb-12 transition-all duration-1000 ${isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"}`}
                 >
-                    <div className="inline-flex items-center justify-center w-16 h-16 rounded-2xl mb-6" style={{ background: "linear-gradient(135deg, var(--brand-purple), var(--brand-cyan))" }}>
+                    <div className="inline-flex items-center justify-center w-16 h-16 rounded-2xl mb-6" style={{ background: "var(--brand-purple)" }}>
                         <Shield className="w-8 h-8 text-white" />
                     </div>
                     <h1 className="text-4xl sm:text-5xl font-bold mb-4" style={{ color: "var(--foreground)" }}>
@@ -113,7 +113,7 @@ const ProductPrivacyClient: React.FC<ProductPrivacyClientProps> = ({ policy, slu
                             <h2
                                 className="text-2xl font-bold mb-4 bg-clip-text text-transparent"
                                 style={{
-                                    background: "linear-gradient(90deg,var(--brand-purple),var(--brand-cyan))",
+                                    background: "var(--brand-purple)",
                                     WebkitBackgroundClip: "text",
                                     color: "transparent",
                                 }}
@@ -159,7 +159,7 @@ const ProductPrivacyClient: React.FC<ProductPrivacyClientProps> = ({ policy, slu
                         <span
                             className="bg-clip-text text-transparent"
                             style={{
-                                background: "linear-gradient(90deg,var(--brand-orange),var(--brand-yellow))",
+                                background: "var(--brand-orange)",
                                 WebkitBackgroundClip: "text",
                                 color: "transparent",
                             }}
@@ -264,7 +264,7 @@ const ProductPrivacyClient: React.FC<ProductPrivacyClientProps> = ({ policy, slu
                     <Link
                         href={`/products/${slug}`}
                         className="inline-flex items-center gap-2 px-6 py-3 rounded-full text-sm font-semibold text-white transition-transform hover:scale-105"
-                        style={{ background: "linear-gradient(90deg, var(--brand-blue), var(--brand-teal))" }}
+                        style={{ background: "var(--brand-blue)" }}
                     >
                         <ArrowLeft className="w-4 h-4" />
                         Back to {policy.productName}

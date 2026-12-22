@@ -11,7 +11,7 @@ export default function Process() {
             number: "01",
             title: "Expert Audit & Discovery",
             description: "Deep analysis of your competition and global market trends. We define technical requirements for enterprise scalability.",
-            color: "from-[#008ac1] to-[#00b5ca]",
+            color: "bg-[#4b277a] ",
         },
         {
             anchor: "step-architecture",
@@ -19,7 +19,7 @@ export default function Process() {
             number: "02",
             title: "Strategic Architecture",
             description: <>Planning for Core Web Vitals and global accessibility. We design high-fidelity <Link href="/blog/ui-ux-design-principles-best-practices" className="underline underline-offset-2 hover:text-[var(--brand-blue-text)] hover:underline transition-colors">UI/UX</Link> that reflects brand authority.</>,
-            color: "from-[#bc3feb] to-[#fab900]",
+            color: "bg-[#4b277a] ",
         },
         {
             anchor: "step-engineering",
@@ -27,7 +27,7 @@ export default function Process() {
             number: "03",
             title: "Agile Engineering",
             description: <>rigorously tested delivery using modern, secure tech stacks (<Link href="/services/web-design-development/nextjs-development-services" className="underline underline-offset-2 hover:text-[var(--brand-blue-text)] hover:underline transition-colors">Next.js</Link>, <Link href="/blog/future-web-development-nextjs" className="underline underline-offset-2 hover:text-[var(--brand-blue-text)] hover:underline transition-colors">TypeScript</Link>). Clean, modular code for future growth.</>,
-            color: "from-[#fab900] to-[#ee6500]",
+            color: "bg-[#97288e] ",
         },
         {
             anchor: "step-seo",
@@ -35,7 +35,7 @@ export default function Process() {
             number: "04",
             title: "Global SEO & Performance",
             description: <>Rigorous QA with built-in <Link href="/services/seo-services/technical-seo-services" className="underline underline-offset-2 hover:text-[var(--brand-blue-text)] hover:underline transition-colors">technical SEO</Link> that has delivered 300% <Link href="/services/seo-services" className="underline underline-offset-2 hover:text-[var(--brand-blue-text)] hover:underline transition-colors">organic traffic growth</Link> for global clients.</>,
-            color: "from-[#00efd6] to-[#00b5ca]",
+            color: "bg-[#4b277a] ",
         },
         {
             anchor: "step-deployment",
@@ -43,7 +43,7 @@ export default function Process() {
             number: "05",
             title: "Seamless Deployment",
             description: <>Zero-downtime launch with <Link href="/services/web-design-development/aws-development-services" className="underline underline-offset-2 hover:text-[var(--brand-blue-text)] hover:underline transition-colors">AWS</Link>/Vercel integration and final cross-region performance monitoring.</>,
-            color: "from-[#008ac1] to-[#bc3feb]",
+            color: "bg-[#4b277a] ",
         },
         {
             anchor: "step-optimization",
@@ -51,7 +51,7 @@ export default function Process() {
             number: "06",
             title: "Continuous Optimization",
             description: <>24/7 <Link href="/contact" className="underline underline-offset-2 hover:text-[var(--brand-blue-text)] hover:underline transition-colors">technical support</Link> and performance tuning based on real-time data to maintain your competitive edge.</>,
-            color: "from-[#ee6500] to-[#fab900]",
+            color: "bg-[#97288e] ",
         },
     ];
 
@@ -79,7 +79,7 @@ export default function Process() {
                     <div
                         className="w-24 h-1.5 mx-auto rounded-full"
                         style={{
-                            background: "linear-gradient(90deg, var(--brand-blue), var(--brand-teal))",
+                            background: "var(--brand-blue)",
                         }}
                     />
                 </div>
@@ -90,7 +90,7 @@ export default function Process() {
                     <div
                         className="hidden lg:block absolute left-1/2 transform -translate-x-1/2 w-1 top-0 bottom-0 rounded-full"
                         style={{
-                            background: "linear-gradient(180deg, var(--brand-blue), var(--brand-teal))",
+                            background: "var(--brand-blue)",
                             opacity: 0.3,
                         }}
                     />
@@ -118,14 +118,14 @@ export default function Process() {
                                         >
                                             {/* Hover Gradient Background */}
                                             <div
-                                                className={`absolute inset-0 rounded-3xl opacity-0 group-hover:opacity-10 transition-opacity duration-500 bg-gradient-to-br ${step.color}`}
+                                                className={`absolute inset-0 rounded-3xl opacity-0 group-hover:opacity-10 transition-opacity duration-500 ${step.color}`}
                                             />
 
                                             <div className="relative">
                                                 {/* Icon for Mobile */}
                                                 <div className="lg:hidden mb-4 sm:mb-6">
                                                     <div
-                                                        className={`w-14 h-14 sm:w-16 sm:h-16 rounded-2xl flex items-center justify-center bg-gradient-to-br ${step.color} shadow-lg`}
+                                                        className={`w-14 h-14 sm:w-16 sm:h-16 rounded-2xl flex items-center justify-center ${step.color} shadow-lg`}
                                                     >
                                                         <Icon className="w-7 h-7 sm:w-8 sm:h-8 text-white" />
                                                     </div>
@@ -151,9 +151,9 @@ export default function Process() {
                                                                 orange) are not contrast-safe as 12px text. */}
                                                             <span
                                                                 aria-hidden="true"
-                                                                className={`absolute inset-0 opacity-15 bg-gradient-to-r ${step.color}`}
+                                                                className={`absolute inset-0 opacity-15 ${step.color}`}
                                                             />
-                                                            <span className={`relative w-2 h-2 rounded-full bg-gradient-to-r ${step.color}`}></span>
+                                                            <span className={`relative w-2 h-2 rounded-full ${step.color}`}></span>
                                                             <span className="relative">Step {idx + 1} of {steps.length}</span>
                                                         </span>
                                                     </div>
@@ -171,14 +171,14 @@ export default function Process() {
                                             <div
                                                 className="absolute -inset-4 rounded-full opacity-20"
                                                 style={{
-                                                    background: `linear-gradient(135deg, var(--brand-blue), var(--brand-teal))`,
+                                                    background: `var(--brand-blue)`,
                                                     animation: `spin 10s linear infinite`,
                                                 }}
                                             />
 
                                             {/* Main Circle */}
                                             <div
-                                                className={`relative w-24 h-24 rounded-full flex items-center justify-center bg-gradient-to-br ${step.color} shadow-2xl group-hover/icon:scale-125 transition-transform duration-500`}
+                                                className={`relative w-24 h-24 rounded-full flex items-center justify-center ${step.color} shadow-2xl group-hover/icon:scale-125 transition-transform duration-500`}
                                                 style={{
                                                     border: "4px solid var(--background)",
                                                 }}
@@ -198,7 +198,7 @@ export default function Process() {
                                                 <div
                                                     className="w-8 h-1 rounded-full"
                                                     style={{
-                                                        background: `linear-gradient(90deg, var(--brand-blue), var(--brand-teal))`,
+                                                        background: `var(--brand-blue)`,
                                                     }}
                                                 />
                                             </div>
@@ -208,7 +208,7 @@ export default function Process() {
                                     {/* Spacer with Step Number for layout balance */}
                                     <div className="hidden lg:flex flex-1 items-center justify-center">
                                         <div
-                                            className={`text-8xl font-black opacity-10 transition-all duration-500 group-hover:opacity-20 bg-gradient-to-br ${step.color} bg-clip-text text-transparent`}
+                                            className={`text-8xl font-black opacity-10 transition-all duration-500 group-hover:opacity-20 ${step.color} bg-clip-text text-transparent`}
                                         >
                                             {step.number}
                                         </div>
@@ -233,7 +233,7 @@ export default function Process() {
                                 <div
                                     className="text-4xl font-bold mb-2"
                                     style={{
-                                        background: "linear-gradient(90deg, var(--brand-blue), var(--brand-teal))",
+                                        background: "var(--brand-blue)",
                                         WebkitBackgroundClip: "text",
                                         WebkitTextFillColor: "transparent",
                                     }}
@@ -248,7 +248,7 @@ export default function Process() {
                                 <div
                                     className="text-4xl font-bold mb-2"
                                     style={{
-                                        background: "linear-gradient(90deg, var(--brand-blue), var(--brand-teal))",
+                                        background: "var(--brand-blue)",
                                         WebkitBackgroundClip: "text",
                                         WebkitTextFillColor: "transparent",
                                     }}
@@ -263,7 +263,7 @@ export default function Process() {
                                 <div
                                     className="text-4xl font-bold mb-2"
                                     style={{
-                                        background: "linear-gradient(90deg, var(--brand-blue), var(--brand-teal))",
+                                        background: "var(--brand-blue)",
                                         WebkitBackgroundClip: "text",
                                         WebkitTextFillColor: "transparent",
                                     }}
@@ -299,7 +299,7 @@ export default function Process() {
                     <div className="inline-block">
                         <Link
                             href="/contact"
-                            className="inline-flex items-center gap-2 px-6 py-3 md:px-8 md:py-4 rounded-2xl text-sm md:text-base font-semibold bg-gradient-to-r from-[#008ac1] to-[#00b5ca] text-white hover:shadow-xl transform hover:scale-105 transition-all duration-300"
+                            className="inline-flex items-center gap-2 px-6 py-3 md:px-8 md:py-4 rounded-2xl text-sm md:text-base font-semibold bg-[#4b277a] text-white transform transition-all duration-300 rd-cta"
                         >
                             Start Your Project
                             <span>→</span>

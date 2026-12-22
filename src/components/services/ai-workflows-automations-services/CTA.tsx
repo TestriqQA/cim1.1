@@ -30,7 +30,7 @@ export default function CTA() {
                         <div className="flex flex-col md:flex-row gap-4 justify-center mb-8 md:mb-12">
                             <Link
                                 href="/contact"
-                                className="inline-flex items-center justify-center gap-2 px-4 sm:px-6 py-3 md:px-8 md:py-4 bg-gradient-to-r from-[#fab900] to-[#ee6500] hover:from-[#fab900] hover:to-[#fab900] text-black rounded-full text-sm md:text-lg font-bold transition-all shadow-lg hover:shadow-xl hover:scale-105"
+                                className="inline-flex items-center justify-center gap-2 px-4 sm:px-6 py-3 md:px-8 md:py-4 bg-[#a93ca3] hover:bg-[#a93ca3] text-white rounded-md text-sm md:text-lg font-bold transition-all rd-cta"
                             >
                                 <Zap className="w-5 h-5" />
                                 Get Your Free Proposal
@@ -96,7 +96,7 @@ export default function CTA() {
                                     <div
                                         className="w-12 h-12 rounded-lg p-2.5 flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform"
                                         style={{
-                                            background: "linear-gradient(135deg, var(--brand-orange), var(--brand-orange))",
+                                            background: "var(--brand-orange)",
                                         }}
                                     >
                                         <Icon className="w-full h-full text-white" />

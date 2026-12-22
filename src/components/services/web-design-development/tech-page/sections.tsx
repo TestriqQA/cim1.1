@@ -13,12 +13,12 @@ const cardHover =
 
 /** Icon tile gradient (Tailwind classes) + the card's own hover-border colour. */
 const TILES = {
-    sky: ["from-sky-500 to-blue-500", "var(--color-sky-500, #0ea5e9)"],
-    blue: ["from-blue-600 to-indigo-600", "var(--color-blue-600, #2563eb)"],
-    emerald: ["from-emerald-500 to-teal-500", "var(--color-emerald-500, #10b981)"],
-    violet: ["from-violet-500 to-indigo-500", "var(--color-violet-500, #8b5cf6)"],
-    amber: ["from-amber-500 to-orange-500", "var(--color-amber-500, #f59e0b)"],
-    rose: ["from-rose-500 to-pink-500", "var(--color-rose-500, #f43f5e)"],
+    sky: ["bg-sky-500 ", "var(--color-sky-500, #7447c0)"],
+    blue: ["bg-blue-600 ", "var(--color-blue-600, #7447b1)"],
+    emerald: ["bg-emerald-500 ", "var(--color-emerald-500, #5c359a)"],
+    violet: ["bg-violet-500 ", "var(--color-violet-500, #7447b8)"],
+    amber: ["bg-amber-500 ", "var(--color-amber-500, #a93c96)"],
+    rose: ["bg-rose-500 ", "var(--color-rose-500, #a93c94)"],
 } as const;
 type Tile = keyof typeof TILES;
 
@@ -52,7 +52,7 @@ export function TechHero({ name, badge, title, highlight, answer, primary, note,
             <div
                 className="absolute inset-0 z-0 opacity-[0.03]"
                 style={{
-                    backgroundImage: "linear-gradient(var(--tech-hex) 1px, transparent 1px), linear-gradient(90deg, var(--tech-hex) 1px, transparent 1px)",
+                    backgroundImage: "none",
                     backgroundSize: "40px 40px",
                 }}
             />
@@ -85,7 +85,7 @@ export function TechHero({ name, badge, title, highlight, answer, primary, note,
                         <div className="relative flex items-center justify-center">
                             <div
                                 className="relative w-full max-w-lg aspect-square rounded-3xl overflow-hidden border flex items-center justify-center"
-                                style={{ borderColor: "var(--tech-line)", background: "linear-gradient(135deg, var(--tech-tint), var(--card-bg))" }}
+                                style={{ borderColor: "var(--tech-line)", background: "var(--tech-tint)" }}
                             >
                                 <div className="w-40 h-40 md:w-48 md:h-48 relative drop-shadow-xl">
                                     <Image src={logo} alt={logoAlt} fill className="object-contain" priority />
@@ -144,7 +144,7 @@ export function Benefits({ heading, items }: { heading: Heading; items: Benefit[
                 {items.map(({ icon: Icon, title, body, who, tile }) => (
                     <div key={title} className={cardHover} style={{ "--card-accent": TILES[tile][1] } as CSSProperties}>
                         <div className="flex items-start gap-4 mb-4">
-                            <div className={`w-14 h-14 flex-shrink-0 rounded-2xl flex items-center justify-center bg-gradient-to-br ${TILES[tile][0]}`}>
+                            <div className={`w-14 h-14 flex-shrink-0 rounded-2xl flex items-center justify-center ${TILES[tile][0]}`}>
                                 <Icon className="w-7 h-7 text-white" aria-hidden="true" />
                             </div>
                             <div>
@@ -253,7 +253,7 @@ export function UseCases({ heading, items }: { heading: Heading; items: UseCase[
             <div className="grid md:grid-cols-2 lg:grid-cols-3 md:auto-rows-fr gap-8">
                 {items.map(({ icon: Icon, industry, title, body, tile }) => (
                     <div key={title} className={cardHover} style={{ "--card-accent": TILES[tile][1] } as CSSProperties}>
-                        <div className={`w-14 h-14 mb-5 rounded-2xl flex items-center justify-center bg-gradient-to-br ${TILES[tile][0]}`}>
+                        <div className={`w-14 h-14 mb-5 rounded-2xl flex items-center justify-center ${TILES[tile][0]}`}>
                             <Icon className="w-7 h-7 text-white" aria-hidden="true" />
                         </div>
                         <p className="text-sm font-semibold mb-1" style={{ color: ACCENT_TEXT }}>{industry}</p>
@@ -325,7 +325,7 @@ export function ProcessTimeline({ heading, steps }: { heading: Heading; steps: S
                                         </div>
                                     </div>
 
-                                    {idx < steps.length - 1 && <div className="lg:hidden h-8 w-0.5 bg-gradient-to-b from-[color:var(--tech-hex)] to-transparent opacity-30 my-2" />}
+                                    {idx < steps.length - 1 && <div className="lg:hidden h-8 w-0.5 bg-[color:var(--tech-hex)] opacity-30 my-2" />}
                                 </li>
                             );
                         })}

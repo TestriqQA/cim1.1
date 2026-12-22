@@ -16,43 +16,43 @@ export default function ServiceOverview() {
             icon: Code2,
             title: "Custom Django Applications",
             description: <>Bespoke web applications tailored to your business logic, from startups to <Link href="/services/web-design-development/business-corporate" className="text-[var(--brand-blue-text)] underline underline-offset-2 hover:underline">enterprise-grade solutions</Link>.</>,
-            gradient: "from-blue-600 to-blue-400",
-            accent: "var(--color-blue-600, #2563eb)",
+            gradient: "bg-blue-600 ",
+            accent: "var(--color-blue-600, #7447b1)",
         },
         {
             icon: Server,
             title: "API Development",
             description: "RESTful and GraphQL APIs using Django REST Framework and FastAPI for seamless integrations.",
-            gradient: "from-amber-500 to-yellow-400",
-            accent: "var(--color-amber-500, #f59e0b)",
+            gradient: "bg-amber-500 ",
+            accent: "var(--color-amber-500, #a93c96)",
         },
         {
             icon: FileJson,
             title: "Django CMS Solutions",
             description: <><Link href="/services/web-design-development/headless-traditional-cms" className="text-[var(--brand-blue-text)] underline underline-offset-2 hover:underline">Content management systems</Link> with Wagtail or Django CMS for flexible content editing workflows.</>,
-            gradient: "from-teal-500 to-cyan-400",
-            accent: "var(--color-teal-500, #14b8a6)",
+            gradient: "bg-teal-500 ",
+            accent: "var(--color-teal-500, #5c3595)",
         },
         {
             icon: ShoppingCart,
             title: "E-commerce with Django",
             description: <>Custom <Link href="/services/web-design-development/ecommerce-development-company" className="text-[var(--brand-blue-text)] underline underline-offset-2 hover:underline">online stores</Link> and marketplaces using Django Oscar or bespoke e-commerce solutions.</>,
-            gradient: "from-purple-500 to-pink-400",
-            accent: "var(--color-purple-500, #a855f7)",
+            gradient: "bg-purple-500 ",
+            accent: "var(--color-purple-500, #7447bc)",
         },
         {
             icon: ArrowRightLeft,
             title: "Legacy Migration",
             description: "Migrate your outdated systems to modern Django architecture with zero data loss.",
-            gradient: "from-orange-500 to-red-400",
-            accent: "var(--color-orange-500, #f97316)",
+            gradient: "bg-orange-500 ",
+            accent: "var(--color-orange-500, #a93c9b)",
         },
         {
             icon: Gauge,
             title: "Performance & Scaling",
             description: <>Optimize and scale with Celery, Redis, <Link href="/blog/web-performance-optimization-speed" className="text-[var(--brand-blue-text)] underline underline-offset-2 hover:underline">caching strategies</Link>, and database optimization.</>,
-            gradient: "from-green-500 to-emerald-400",
-            accent: "var(--color-green-500, #22c55e)",
+            gradient: "bg-green-500 ",
+            accent: "var(--color-green-500, #5c359e)",
         },
     ];
 
@@ -70,7 +70,7 @@ export default function ServiceOverview() {
                         <span
                             className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-semibold leading-none"
                             style={{
-                                background: "linear-gradient(135deg, rgba(48, 105, 152, 0.1), rgba(75, 139, 190, 0.1))",
+                                background: "rgba(48, 105, 152, 0.1)",
                                 color: "var(--brand-blue-text)",
                             }}
                         >
@@ -110,7 +110,7 @@ export default function ServiceOverview() {
                                 style={{ "--card-accent": service.accent } as CSSProperties}
                             >
                                 <div className="mb-6">
-                                    <div className={`w-16 h-16 rounded-2xl flex items-center justify-center bg-gradient-to-br ${service.gradient}`}>
+                                    <div className={`w-16 h-16 rounded-2xl flex items-center justify-center ${service.gradient}`}>
                                         <Icon className="w-8 h-8 text-white" aria-hidden="true" />
                                     </div>
                                 </div>

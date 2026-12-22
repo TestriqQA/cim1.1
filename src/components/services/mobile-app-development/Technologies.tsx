@@ -91,7 +91,7 @@ export default function Technologies() {
                                 <div
                                     className="absolute inset-0 rounded-2xl opacity-0 group-hover:opacity-5 transition-opacity duration-500 pointer-events-none"
                                     style={{
-                                        background: "linear-gradient(135deg, var(--brand-purple), var(--brand-yellow))",
+                                        background: "var(--brand-purple)",
                                     }}
                                 />
 
@@ -100,7 +100,7 @@ export default function Technologies() {
                                         <div
                                             className="w-12 h-12 rounded-lg p-2.5 transition-all duration-300 group-hover:scale-110 group-hover:rotate-6"
                                             style={{
-                                                background: "linear-gradient(135deg, var(--brand-purple), var(--brand-yellow))",
+                                                background: "var(--brand-purple)",
                                             }}
                                         >
                                             <Icon className="w-full h-full text-white" />

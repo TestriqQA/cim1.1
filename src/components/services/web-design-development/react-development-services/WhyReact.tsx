@@ -11,16 +11,16 @@ export default function WhyReact() {
             title: "Change one part without breaking the rest",
             body: "A React interface is built from self-contained components. A pricing table or a booking form is built once and reused, so one fix reaches every screen that uses it, and each release stays small.",
             who: "Product manager",
-            gradient: "from-sky-500 to-cyan-500",
-            accent: "var(--color-sky-500, #0ea5e9)",
+            gradient: "bg-sky-500 ",
+            accent: "var(--color-sky-500, #7447c0)",
         },
         {
             icon: Users,
             title: "Easier to staff, now and later",
             body: "React is one of the most widely used front-end libraries, so the next developer you hire will probably know it already. That lowers the risk of depending on a single agency, including us.",
             who: "Founder or business owner",
-            gradient: "from-emerald-500 to-teal-500",
-            accent: "var(--color-emerald-500, #10b981)",
+            gradient: "bg-emerald-500 ",
+            accent: "var(--color-emerald-500, #5c359a)",
         },
         {
             icon: Smartphone,
@@ -32,8 +32,8 @@ export default function WhyReact() {
                 </>
             ),
             who: "Founder and CTO",
-            gradient: "from-violet-500 to-indigo-500",
-            accent: "var(--color-violet-500, #8b5cf6)",
+            gradient: "bg-violet-500 ",
+            accent: "var(--color-violet-500, #7447b8)",
         },
         {
             icon: ShieldCheck,
@@ -44,8 +44,8 @@ export default function WhyReact() {
                 </>
             ),
             who: "CTO or technical lead",
-            gradient: "from-orange-500 to-amber-500",
-            accent: "var(--color-orange-500, #f97316)",
+            gradient: "bg-orange-500 ",
+            accent: "var(--color-orange-500, #a93c9b)",
         },
     ];
 
@@ -70,7 +70,7 @@ export default function WhyReact() {
                                 style={{ "--card-accent": r.accent } as CSSProperties}
                             >
                                 <div className="flex items-start gap-4 mb-4">
-                                    <div className={`w-14 h-14 flex-shrink-0 rounded-2xl flex items-center justify-center bg-gradient-to-br ${r.gradient}`}>
+                                    <div className={`w-14 h-14 flex-shrink-0 rounded-2xl flex items-center justify-center ${r.gradient}`}>
                                         <Icon className="w-7 h-7 text-white" aria-hidden="true" />
                                     </div>
                                     <div>

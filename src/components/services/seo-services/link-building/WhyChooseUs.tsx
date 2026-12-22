@@ -10,7 +10,7 @@ import Link from "next/link";
 // icon tile fills in; the 3D tilt, cyan shadow and icon grow are removed.
 export default function WhyChooseUs() {
     // Link Building Cyan theme color
-    const linkCyan = "#06b6d4";
+    const linkCyan = "#5c3590";
 
     // Icons by meaning: white-hat / no risk = ShieldCheck (was Shield),
     // niche relevance = Target (kept), reporting = FileChartColumn (was
@@ -86,10 +86,10 @@ export default function WhyChooseUs() {
                         return (
                             <div
                                 key={benefit.id}
-                                className="group h-full flex flex-col p-6 md:p-8 rounded-2xl border border-[var(--border-color)] transition-colors duration-300 motion-reduce:transition-none hover:border-[#06b6d4]/60"
+                                className="group h-full flex flex-col p-6 md:p-8 rounded-2xl border border-[var(--border-color)] transition-colors duration-300 motion-reduce:transition-none hover:border-(--rd-brand-text)/60"
                                 style={{ backgroundColor: "var(--card-bg)" }}
                             >
-                                <div className="w-12 h-12 rounded-xl flex items-center justify-center mb-5 bg-[#06b6d4]/15 text-[#06b6d4] transition-colors duration-300 motion-reduce:transition-none group-hover:bg-[#155e75] group-hover:text-white">
+                                <div className="w-12 h-12 rounded-xl flex items-center justify-center mb-5 bg-[#6b41a3]/15 text-(--rd-brand-text) transition-colors duration-300 motion-reduce:transition-none group-hover:bg-[#4b277a] group-hover:text-white">
                                     <Icon className="w-6 h-6" aria-hidden="true" />
                                 </div>
                                 <h3 className="text-lg md:text-xl font-bold mb-2" style={{ color: "var(--foreground)" }}>

@@ -334,7 +334,7 @@ function CategoriesContent({ categories, posts, sidebarCategories, popularPosts,
                                                 <div
                                                     className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300"
                                                     style={{
-                                                        background: `linear-gradient(135deg, color-mix(in srgb, ${category.color} 10%, transparent), transparent)`,
+                                                        background: `color-mix(in srgb, ${category.color} 10%, transparent)`,
                                                     }}
                                                 />
 

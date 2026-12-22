@@ -39,7 +39,7 @@ export default function AuthorClient({ author, posts }: { author: Author; posts:
                         <div
                             className="absolute inset-0"
                             style={{
-                                background: "linear-gradient(135deg, color-mix(in srgb, var(--brand-purple) 10%, transparent), color-mix(in srgb, var(--brand-cyan) 10%, transparent))",
+                                background: "color-mix(in srgb, var(--brand-purple) 10%, transparent)",
                             }}
                         />
 
@@ -51,7 +51,7 @@ export default function AuthorClient({ author, posts }: { author: Author; posts:
                                     <div className="relative mb-6 ">
                                         <div
                                             className="absolute -inset-2 rounded-full"
-                                            style={{ background: "linear-gradient(135deg, color-mix(in srgb, var(--brand-purple) 30%, transparent), color-mix(in srgb, var(--brand-cyan) 30%, transparent))" }}
+                                            style={{ background: "color-mix(in srgb, var(--brand-purple) 30%, transparent)" }}
                                         />
                                         <Image
                                             src={author.image}
@@ -132,7 +132,7 @@ export default function AuthorClient({ author, posts }: { author: Author; posts:
                                     {author.email && (
                                         <a
                                             href={`mailto:${author.email}`}
-                                            className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl font-semibold text-white transition-all duration-200 hover:shadow-lg hover:scale-105"
+                                            className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl font-semibold text-white transition-all duration-200 rd-cta"
                                             style={{ backgroundColor: "var(--brand-purple-btn)" }}
                                         >
                                             <Mail className="w-4 h-4" />

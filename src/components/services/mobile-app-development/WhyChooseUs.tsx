@@ -92,7 +92,7 @@ export default function WhyChooseUs() {
                                 <div
                                     className="absolute inset-0 opacity-0 group-hover:opacity-10 transition-opacity duration-300"
                                     style={{
-                                        background: "linear-gradient(135deg, var(--brand-purple), var(--brand-yellow))",
+                                        background: "var(--brand-purple)",
                                     }}
                                 />
 
@@ -100,7 +100,7 @@ export default function WhyChooseUs() {
                                     <div
                                         className="w-14 h-14 rounded-xl p-3 mb-4 transition-all duration-300 group-hover:scale-110"
                                         style={{
-                                            background: "linear-gradient(135deg, var(--brand-purple), var(--brand-yellow))",
+                                            background: "var(--brand-purple)",
                                         }}
                                     >
                                         <Icon className="w-full h-full text-white" />
@@ -149,7 +149,7 @@ export default function WhyChooseUs() {
                                     {/* CIM Header */}
                                     <th className="text-center px-6 py-4">
                                         <div className="flex flex-col items-center gap-1">
-                                            <Image src="/images/CIM_Brand_Logo.png" alt="CIM Logo" width={50} height={50} />
+                                            <Image src="/images/CIM_Brand_Logo.png" alt="CIM Logo" width={50} height={46} />
                                         </div>
                                         <span className="font-semibold" style={{ color: "var(--foreground)" }}>
                                             CIM

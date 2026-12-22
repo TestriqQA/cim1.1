@@ -30,7 +30,7 @@ export default function CTA() {
                     <div
                         className="absolute inset-0 opacity-[0.08] pointer-events-none"
                         style={{
-                            backgroundImage: "linear-gradient(white 1px, transparent 1px), linear-gradient(90deg, white 1px, transparent 1px)",
+                            backgroundImage: "none",
                             backgroundSize: "40px 40px",
                         }}
                         aria-hidden="true"
@@ -56,7 +56,7 @@ export default function CTA() {
 
                             <Link
                                 href="/contact"
-                                className="w-full sm:w-auto inline-flex items-center justify-center px-5 py-3 sm:px-8 sm:py-4 bg-white hover:bg-[#fde8ea] rounded-full font-bold text-sm min-[375px]:text-base sm:text-lg transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-[#6e0011]"
+                                className="w-full sm:w-auto inline-flex items-center justify-center px-5 py-3 sm:px-8 sm:py-4 bg-white hover:bg-[#efeaf5] rounded-md font-bold text-sm min-[375px]:text-base sm:text-lg transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-[#6e0011]"
                                 style={{ color: FILL }}
                             >
                                 Get Free Audit

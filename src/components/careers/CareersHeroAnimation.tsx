@@ -53,9 +53,9 @@ export default function CareersHeroAnimation() {
             >
                 <defs>
                     <linearGradient id="grad-timeline" x1="0%" y1="0%" x2="100%" y2="0%">
-                        <stop offset="0%" stopColor="#008ac1" />
-                        <stop offset="50%" stopColor="#bc3feb" />
-                        <stop offset="100%" stopColor="#10b981" />
+                        <stop offset="0%" stopColor="#6b41a3" />
+                        <stop offset="50%" stopColor="#97288e" />
+                        <stop offset="100%" stopColor="#6b41a3" />
                     </linearGradient>
                     <filter id="glow-soft" x="-20%" y="-20%" width="140%" height="140%">
                         <feGaussianBlur stdDeviation="3" result="coloredBlur" />
@@ -80,14 +80,14 @@ export default function CareersHeroAnimation() {
                     <g transform="translate(0, 0)">
                         <circle cx="0" cy="0" r="24" fill="#0f172a" stroke="#334155" strokeWidth="2" />
                         <g style={{ animation: "step-activate 9s linear infinite", animationDelay: "0s" }}>
-                            <circle cx="0" cy="0" r="24" fill="#0f172a" stroke="#008ac1" strokeWidth="2" filter="url(#glow-soft)" />
-                            <circle cx="0" cy="0" r="24" fill="#008ac1" opacity="0.2">
+                            <circle cx="0" cy="0" r="24" fill="#0f172a" stroke="#6b41a3" strokeWidth="2"  />
+                            <circle cx="0" cy="0" r="24" fill="#6b41a3" opacity="0.2">
                                 <animate attributeName="r" values="24; 36" dur="1s" repeatCount="indefinite" begin="0s" />
                                 <animate attributeName="opacity" values="0.2; 0" dur="1s" repeatCount="indefinite" begin="0s" />
                             </circle>
                             {/* Icon: Document */}
-                            <path d="M-8 -10 H8 V10 H-8 Z" fill="none" stroke="#00efd6" strokeWidth="2" rx="2" />
-                            <path d="M-4 -4 H4 M-4 0 H4 M-4 4 H2" stroke="#00efd6" strokeWidth="1.5" />
+                            <path d="M-8 -10 H8 V10 H-8 Z" fill="none" stroke="#cbb2ee" strokeWidth="2" rx="2" />
+                            <path d="M-4 -4 H4 M-4 0 H4 M-4 4 H2" stroke="#cbb2ee" strokeWidth="1.5" />
                         </g>
                         {/* Text Label */}
                         <text x="0" y="45" textAnchor="middle" fill="#94a3b8" fontSize="14" fontWeight="500" style={{ animation: "step-activate 9s linear infinite" }}>Application</text>
@@ -97,14 +97,14 @@ export default function CareersHeroAnimation() {
                     <g transform="translate(250, 0)">
                         <circle cx="0" cy="0" r="24" fill="#0f172a" stroke="#334155" strokeWidth="2" />
                         <g style={{ animation: "step-activate 9s linear infinite", animationDelay: "3s" }}>
-                            <circle cx="0" cy="0" r="24" fill="#0f172a" stroke="#bc3feb" strokeWidth="2" filter="url(#glow-soft)" />
-                            <circle cx="0" cy="0" r="24" fill="#bc3feb" opacity="0.2">
+                            <circle cx="0" cy="0" r="24" fill="#0f172a" stroke="#97288e" strokeWidth="2"  />
+                            <circle cx="0" cy="0" r="24" fill="#97288e" opacity="0.2">
                                 <animate attributeName="r" values="24; 36" dur="1s" repeatCount="indefinite" begin="3s" />
                                 <animate attributeName="opacity" values="0.2; 0" dur="1s" repeatCount="indefinite" begin="3s" />
                             </circle>
                             {/* Icon: Chat / Interview */}
-                            <path d="M-10 -4 L0 8 L10 -4" fill="none" stroke="#e879f9" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
-                            <rect x="-8" y="-8" width="16" height="12" rx="2" stroke="#e879f9" strokeWidth="2" fill="none" />
+                            <path d="M-10 -4 L0 8 L10 -4" fill="none" stroke="#e3a6dc" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+                            <rect x="-8" y="-8" width="16" height="12" rx="2" stroke="#e3a6dc" strokeWidth="2" fill="none" />
                         </g>
                         <text x="0" y="45" textAnchor="middle" fill="#94a3b8" fontSize="14" fontWeight="500" style={{ animation: "step-activate 9s linear infinite", animationDelay: "3s" }}>Interview</text>
                     </g>
@@ -113,13 +113,13 @@ export default function CareersHeroAnimation() {
                     <g transform="translate(500, 0)">
                         <circle cx="0" cy="0" r="24" fill="#0f172a" stroke="#334155" strokeWidth="2" />
                         <g style={{ animation: "step-activate 9s linear infinite", animationDelay: "6s" }}>
-                            <circle cx="0" cy="0" r="24" fill="#0f172a" stroke="#10b981" strokeWidth="2" filter="url(#glow-soft)" />
-                            <circle cx="0" cy="0" r="24" fill="#10b981" opacity="0.2">
+                            <circle cx="0" cy="0" r="24" fill="#0f172a" stroke="#6b41a3" strokeWidth="2"  />
+                            <circle cx="0" cy="0" r="24" fill="#6b41a3" opacity="0.2">
                                 <animate attributeName="r" values="24; 36" dur="1s" repeatCount="indefinite" begin="6s" />
                                 <animate attributeName="opacity" values="0.2; 0" dur="1s" repeatCount="indefinite" begin="6s" />
                             </circle>
                             {/* Icon: Checkmark / Star */}
-                            <path d="M-8 0 L-2 6 L8 -6" fill="none" stroke="#34d399" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round">
+                            <path d="M-8 0 L-2 6 L8 -6" fill="none" stroke="#cbb2ee" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round">
                                 <animate attributeName="stroke-dasharray" values="0,20; 20,0" dur="0.5s" fill="freeze" begin="6s" />
                             </path>
                         </g>
@@ -134,8 +134,8 @@ export default function CareersHeroAnimation() {
                     <animate attributeName="opacity" values="0;1;1;0" dur="3s" begin="0s" repeatCount="indefinite" />
                     <animateTransform attributeName="transform" type="translate" values="150,190; 150,180; 150,180; 150,170" dur="3s" begin="0s" repeatCount="indefinite" />
 
-                    <rect x="-90" y="-20" width="180" height="40" rx="20" fill="#0f172a" stroke="rgba(0,138,193,0.5)" strokeWidth="1" filter="url(#glow-soft)" />
-                    <circle cx="-70" cy="0" r="4" fill="#008ac1" />
+                    <rect x="-90" y="-20" width="180" height="40" rx="20" fill="#0f172a" stroke="rgba(107,65,163,0.5)" strokeWidth="1"  />
+                    <circle cx="-70" cy="0" r="4" fill="#6b41a3" />
                     <text x="-55" y="5" fontFamily="sans-serif" fontSize="12" fill="#e2e8f0" fontWeight="600">Resume Reviewed</text>
                 </g>
 
@@ -144,8 +144,8 @@ export default function CareersHeroAnimation() {
                     <animate attributeName="opacity" values="0;1;1;0" dur="3s" begin="3s" repeatCount="indefinite" />
                     <animateTransform attributeName="transform" type="translate" values="400,190; 400,180; 400,180; 400,170" dur="3s" begin="3s" repeatCount="indefinite" />
 
-                    <rect x="-100" y="-20" width="200" height="40" rx="20" fill="#0f172a" stroke="rgba(188,63,235,0.5)" strokeWidth="1" filter="url(#glow-soft)" />
-                    <circle cx="-80" cy="0" r="4" fill="#bc3feb" />
+                    <rect x="-100" y="-20" width="200" height="40" rx="20" fill="#0f172a" stroke="rgba(151,40,142,0.5)" strokeWidth="1"  />
+                    <circle cx="-80" cy="0" r="4" fill="#97288e" />
                     <text x="-65" y="5" fontFamily="sans-serif" fontSize="12" fill="#e2e8f0" fontWeight="600">Technical Interview</text>
                 </g>
 
@@ -154,8 +154,8 @@ export default function CareersHeroAnimation() {
                     <animate attributeName="opacity" values="0;1;1;0" dur="3s" begin="6s" repeatCount="indefinite" />
                     <animateTransform attributeName="transform" type="translate" values="650,190; 650,180; 650,180; 650,170" dur="3s" begin="6s" repeatCount="indefinite" />
 
-                    <rect x="-90" y="-20" width="180" height="40" rx="20" fill="#0f172a" stroke="rgba(16,185,129,0.5)" strokeWidth="1" filter="url(#glow-soft)" />
-                    <circle cx="-70" cy="0" r="4" fill="#10b981" />
+                    <rect x="-90" y="-20" width="180" height="40" rx="20" fill="#0f172a" stroke="rgba(107,65,163,0.5)" strokeWidth="1"  />
+                    <circle cx="-70" cy="0" r="4" fill="#6b41a3" />
                     <text x="-55" y="5" fontFamily="sans-serif" fontSize="12" fill="#e2e8f0" fontWeight="600">You're Hired!</text>
                 </g>
 

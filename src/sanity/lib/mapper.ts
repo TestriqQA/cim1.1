@@ -67,7 +67,7 @@ function serializePortableTextBlock(block: any): string {
                 if (markDef?._type === 'link') {
                     // Handle links with proper styling
                     const href = markDef.href || '#';
-                    text = `<a href="${href}" class="text-[var(--brand-purple)] hover:underline transition-colors">${text}</a>`;
+                    text = `<a href="${href}" class="text-[var(--brand-purple-text)] hover:underline transition-colors">${text}</a>`;
                 } else if (mark === 'strong') {
                     text = `<strong style='color: var(--foreground)'>${text}</strong>`;
                 } else if (mark === 'em') {

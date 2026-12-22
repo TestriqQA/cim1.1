@@ -36,7 +36,7 @@ export default function Technologies() {
             icon: Brain,
             title: "AI Models & APIs",
             description: "Cutting-edge AI technology powering intelligent workflows",
-            gradient: "from-purple-600 to-violet-500",
+            gradient: "bg-purple-600 ",
             iconBg: "bg-purple-500/10",
             iconColor: "text-purple-500",
             items: [
@@ -51,7 +51,7 @@ export default function Technologies() {
             icon: Cloud,
             title: "Cloud Services",
             description: "Scalable, reliable infrastructure for production workflows",
-            gradient: "from-blue-600 to-cyan-500",
+            gradient: "bg-blue-600 ",
             iconBg: "bg-blue-500/10",
             iconColor: "text-blue-500",
             items: [
@@ -66,7 +66,7 @@ export default function Technologies() {
             icon: Database,
             title: <Link href="/services/web-design-development" className="hover:text-[var(--accent-green-text)] transition-colors">CRM / ERP Integrations</Link>,
             description: "Seamless connectivity with your existing business systems",
-            gradient: "from-emerald-600 to-teal-500",
+            gradient: "bg-emerald-600 ",
             iconBg: "bg-emerald-500/10",
             iconColor: "text-emerald-500",
             items: [
@@ -81,7 +81,7 @@ export default function Technologies() {
             icon: Zap,
             title: "Orchestration Tools",
             description: "Visual workflow management and agentic frameworks",
-            gradient: "from-orange-600 to-amber-500",
+            gradient: "bg-orange-600 ",
             iconBg: "bg-orange-500/10",
             iconColor: "text-orange-500",
             items: [
@@ -166,12 +166,12 @@ export default function Technologies() {
                                     }}
                                 >
                                     {/* Gradient overlay */}
-                                    <div className={`absolute inset-0 bg-gradient-to-br ${category.gradient} opacity-0 group-hover:opacity-5 transition-opacity duration-500`} />
+                                    <div className={`absolute inset-0 ${category.gradient} opacity-0 group-hover:opacity-5 transition-opacity duration-500`} />
 
                                     {/* Corner decoration */}
                                     <div className="absolute top-0 right-0 w-32 h-32 opacity-0 group-hover:opacity-100 transition-opacity duration-500">
-                                        <div className={`absolute top-0 right-0 w-1 h-full bg-gradient-to-b ${category.gradient} opacity-30`} />
-                                        <div className={`absolute top-0 right-0 w-full h-1 bg-gradient-to-l ${category.gradient} opacity-30`} />
+                                        <div className={`absolute top-0 right-0 w-1 h-full ${category.gradient} opacity-30`} />
+                                        <div className={`absolute top-0 right-0 w-full h-1 ${category.gradient} opacity-30`} />
                                     </div>
 
                                     {/* Header */}
@@ -238,7 +238,7 @@ export default function Technologies() {
                                     </div>
 
                                     {/* Bottom gradient line */}
-                                    <div className={`absolute bottom-0 left-0 h-1 w-0 bg-gradient-to-r ${category.gradient} group-hover:w-full transition-all duration-700 ease-out`} />
+                                    <div className={`absolute bottom-0 left-0 h-1 w-0 ${category.gradient} group-hover:w-full transition-all duration-700 ease-out`} />
                                 </div>
                             );
                         })}
@@ -258,10 +258,10 @@ export default function Technologies() {
                             }}
                         >
                             {/* Gradient overlay */}
-                            <div className="absolute inset-0 bg-gradient-to-br from-green-600 to-emerald-500 opacity-0 group-hover:opacity-5 transition-opacity duration-500" />
+                            <div className="absolute inset-0 bg-green-600 opacity-0 group-hover:opacity-5 transition-opacity duration-500" />
 
                             <div className="flex flex-col sm:flex-row items-start sm:items-center gap-3 sm:gap-4 mb-8">
-                                <div className="w-14 h-14 rounded-xl bg-gradient-to-br from-green-500 to-emerald-500 flex items-center justify-center shadow-lg transition-transform duration-300 group-hover:scale-110 group-hover:rotate-3">
+                                <div className="w-14 h-14 rounded-xl bg-green-500 flex items-center justify-center shadow-lg transition-transform duration-300 group-hover:scale-110 group-hover:rotate-3">
                                     <Shield className="w-7 h-7 text-white" strokeWidth={2.5} />
                                 </div>
                                 <div>
@@ -289,7 +289,7 @@ export default function Technologies() {
                             </ul>
 
                             {/* Bottom gradient line */}
-                            <div className="absolute bottom-0 left-0 h-1 w-0 bg-gradient-to-r from-green-500 to-emerald-500 group-hover:w-full transition-all duration-700 ease-out" />
+                            <div className="absolute bottom-0 left-0 h-1 w-0 bg-green-500 group-hover:w-full transition-all duration-700 ease-out" />
                         </div>
 
                         {/* Data Pipelines Card */}
@@ -304,10 +304,10 @@ export default function Technologies() {
                             }}
                         >
                             {/* Gradient overlay */}
-                            <div className="absolute inset-0 bg-gradient-to-br from-blue-600 to-cyan-500 opacity-0 group-hover:opacity-5 transition-opacity duration-500" />
+                            <div className="absolute inset-0 bg-blue-600 opacity-0 group-hover:opacity-5 transition-opacity duration-500" />
 
                             <div className="flex flex-col sm:flex-row items-start sm:items-center gap-3 sm:gap-4 mb-8">
-                                <div className="w-14 h-14 rounded-xl bg-gradient-to-br from-blue-500 to-cyan-500 flex items-center justify-center shadow-lg transition-transform duration-300 group-hover:scale-110 group-hover:rotate-3">
+                                <div className="w-14 h-14 rounded-xl bg-blue-500 flex items-center justify-center shadow-lg transition-transform duration-300 group-hover:scale-110 group-hover:rotate-3">
                                     <Database className="w-7 h-7 text-white" strokeWidth={2.5} />
                                 </div>
                                 <div>
@@ -340,7 +340,7 @@ export default function Technologies() {
                             </div>
 
                             {/* Bottom gradient line */}
-                            <div className="absolute bottom-0 left-0 h-1 w-0 bg-gradient-to-r from-blue-500 to-cyan-500 group-hover:w-full transition-all duration-700 ease-out" />
+                            <div className="absolute bottom-0 left-0 h-1 w-0 bg-blue-500 group-hover:w-full transition-all duration-700 ease-out" />
                         </div>
                     </div>
 
@@ -355,7 +355,7 @@ export default function Technologies() {
                         }}
                     >
                         {/* Background gradient */}
-                        <div className="absolute inset-0 bg-gradient-to-r from-purple-500/5 via-orange-500/5 to-blue-500/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+                        <div className="absolute inset-0 bg-purple-500/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
 
                         <div className="relative z-10">
                             <h3 className="text-2xl md:text-3xl font-bold mb-4" style={{ color: "var(--foreground)" }}>
@@ -364,7 +364,7 @@ export default function Technologies() {
                             <p className="text-lg mb-8 max-w-2xl mx-auto" style={{ color: "var(--secondary-text)" }}>
                                 Our team can integrate with virtually any system, API, or platform. Let's discuss your specific requirements.
                             </p>
-                            <Link href="/contact" className="inline-flex items-center justify-center gap-2 px-6 py-3 text-sm sm:px-8 sm:text-base bg-gradient-to-r from-[#b45309] to-[#c2410c] hover:from-[#c2410c] hover:to-[#b45309] text-white font-bold rounded-full transition-all duration-300 shadow-xl hover:shadow-2xl hover:scale-105 group/button mx-auto">
+                            <Link href="/contact" className="inline-flex items-center justify-center gap-2 px-6 py-3 text-sm sm:px-8 sm:text-base bg-[#97288e] hover:bg-[#97288e] text-white font-bold rounded-md transition-all duration-300 group/button mx-auto rd-cta">
                                 <span>Discuss Integration Options</span>
                                 <ArrowRight className="w-5 h-5 group-hover/button:translate-x-1 transition-transform duration-300" />
                             </Link>

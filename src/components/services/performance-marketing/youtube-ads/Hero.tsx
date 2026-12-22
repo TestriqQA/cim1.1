@@ -54,7 +54,7 @@ export default function Hero() {
                 <div
                     className="absolute inset-0 opacity-[0.03]"
                     style={{
-                        backgroundImage: `linear-gradient(${youtubeRed} 1px, transparent 1px), linear-gradient(90deg, ${youtubeRed} 1px, transparent 1px)`,
+                        backgroundImage: `none`,
                         backgroundSize: "40px 40px",
                     }}
                 />
@@ -95,7 +95,7 @@ export default function Hero() {
                             <span
                                 className="text-transparent bg-clip-text"
                                 style={{
-                                    backgroundImage: `linear-gradient(to right, ${youtubeRed}, #FF4444)`,
+                                    backgroundColor: `${youtubeRed}`,
                                 }}
                             >
                                 YouTube Ads
@@ -130,10 +130,10 @@ export default function Hero() {
                         <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
                             <Link
                                 href="/contact"
-                                className="inline-flex items-center justify-center w-full sm:w-auto px-6 py-3 md:px-8 md:py-4 rounded-full font-bold text-base md:text-lg text-white transition-all transform hover:scale-105 focus-visible:outline-none focus-visible:scale-105"
+                                className="inline-flex items-center justify-center w-full sm:w-auto px-6 py-3 md:px-8 md:py-4 rounded-md font-bold text-base md:text-lg text-white transition-all transform focus-visible:outline-none focus-visible:scale-105 rd-cta"
                                 style={{
                                     // Darker reds (was #FF0000 to #cc0000, white text 4.0:1 at the start): white text 5.9:1 to 7.9:1.
-                                    background: "linear-gradient(to right, #cc0000, #a50e0e)",
+                                    background: "#97288e",
                                 }}
                             >
                                 Start Campaign
@@ -141,7 +141,7 @@ export default function Hero() {
                             </Link>
                             <Link
                                 href="#process"
-                                className="inline-flex items-center justify-center w-full sm:w-auto px-6 py-3 md:px-8 md:py-4 rounded-full font-semibold border transition-all hover:bg-accent"
+                                className="inline-flex items-center justify-center w-full sm:w-auto px-6 py-3 md:px-8 md:py-4 rounded-md font-semibold border transition-all hover:bg-accent"
                                 style={{
                                     borderColor: "var(--border-color)",
                                     color: "var(--foreground)",

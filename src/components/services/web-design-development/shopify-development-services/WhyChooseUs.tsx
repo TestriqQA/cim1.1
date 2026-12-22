@@ -16,42 +16,42 @@ export default function WhyChooseUs() {
             title: "Certified Shopify Partners",
             description:
                 "As a certified Shopify marketing agency, we have direct access to the latest beta features and priority support from Shopify experts.",
-            gradient: "from-[#96bf48] to-[#5c8a1e]",
+            gradient: "bg-[#4b277a] ",
         },
         {
             icon: Target,
             title: "Conversion-First Approach",
             description:
                 "Our Shopify conversion rate optimization (CRO) services help clients see a 35% average increase in AOV through strategic upsells.",
-            gradient: "from-[#5c8a1e] to-[#b4d97c]",
+            gradient: "bg-[#4b277a] ",
         },
         {
             icon: TrendingUp,
             title: "2026 SEO Readiness",
             description:
                 <span>Optimized for the post-December 2025 Google core update, we implement high-E-E-A-T content and JSON-LD schema to dominate <Link href="/services/seo-services/ecommerce-seo-services" className="text-[var(--accent-lime-text)] underline underline-offset-2 hover:underline">AI search results</Link>.</span>,
-            gradient: "from-[#96bf48] to-[#b4d97c]",
+            gradient: "bg-[#4b277a] ",
         },
         {
             icon: Globe,
             title: "Global Scale Support",
             description:
                 "Specializing in multi-currency setups and global trade nuances to help brands expand seamlessly into US, EU, and APAC markets.",
-            gradient: "from-[#b4d97c] to-[#96bf48]",
+            gradient: "bg-[#4b277a] ",
         },
         {
             icon: BadgeCheck,
             title: "Thoroughly Tested Deployment",
             description:
                 "Rigorous QA involving automated load testing and manual checks to ensure stable launches and maintain customer trust.",
-            gradient: "from-[#5c8a1e] to-[#96bf48]",
+            gradient: "bg-[#4b277a] ",
         },
         {
             icon: ShieldCheck,
             title: "Data Security & Trust",
             description:
                 "Prioritizing Shopify maintenance and ongoing support with regular security patches and GDPR/CCPA compliance audits.",
-            gradient: "from-[#96bf48] to-[#5c8a1e]",
+            gradient: "bg-[#4b277a] ",
         },
     ];
 
@@ -83,7 +83,7 @@ export default function WhyChooseUs() {
                         Your{" "}
                         <span
                             style={{
-                                background: "linear-gradient(135deg, #96bf48, #5c8a1e)",
+                                background: "#6b41a3",
                                 WebkitBackgroundClip: "text",
                                 WebkitTextFillColor: "transparent",
                             }}
@@ -111,13 +111,13 @@ export default function WhyChooseUs() {
                         return (
                             <div
                                 key={idx}
-                                className="p-6 md:p-8 rounded-2xl border border-[var(--border-color)] transition duration-200 ease-out hover:border-[#96bf48] hover:-translate-y-1 motion-reduce:transition-colors motion-reduce:hover:translate-y-0"
+                                className="p-6 md:p-8 rounded-2xl border border-[var(--border-color)] transition duration-200 ease-out hover:border-(--rd-brand-text) hover:-translate-y-1 motion-reduce:transition-colors motion-reduce:hover:translate-y-0"
                                 style={{ backgroundColor: "var(--card-bg)" }}
                             >
                                 <div className="mb-4">
                                     <div
                                         className="w-14 h-14 rounded-xl flex items-center justify-center"
-                                        style={{ background: "linear-gradient(135deg, #96bf48, #5c8a1e)" }}
+                                        style={{ background: "#6b41a3" }}
                                     >
                                         <Icon className="w-7 h-7 text-white" aria-hidden="true" />
                                     </div>

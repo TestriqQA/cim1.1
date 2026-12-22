@@ -9,7 +9,7 @@ import Link from "next/link";
 // green and the icon tile fills in; no lift, shadow or glow.
 export default function WhyChooseUs() {
     // SEO Green theme color
-    const seoGreen = "#22C55E";
+    const seoGreen = "#5c359e";
 
     // Icons by meaning (they used to be CheckCircle, TrendingUp, Target, Award,
     // Clock, Users, which mostly didn't match the titles): experience = Award,
@@ -87,10 +87,10 @@ export default function WhyChooseUs() {
                         return (
                             <div
                                 key={benefit.title}
-                                className="group h-full p-6 md:p-8 rounded-2xl border border-[var(--border-color)] transition-colors duration-300 motion-reduce:transition-none hover:border-[#22C55E]/60"
+                                className="group h-full p-6 md:p-8 rounded-2xl border border-[var(--border-color)] transition-colors duration-300 motion-reduce:transition-none hover:border-(--rd-brand-text)/60"
                                 style={{ backgroundColor: "var(--card-bg)" }}
                             >
-                                <div className="w-12 h-12 rounded-xl flex items-center justify-center mb-5 bg-[#22C55E]/15 text-[#22C55E] transition-colors duration-300 motion-reduce:transition-none group-hover:bg-[#166534] group-hover:text-white">
+                                <div className="w-12 h-12 rounded-xl flex items-center justify-center mb-5 bg-[#6b41a3]/15 text-(--rd-brand-text) transition-colors duration-300 motion-reduce:transition-none group-hover:bg-[#6b41a3] group-hover:text-white">
                                     <Icon className="w-6 h-6" aria-hidden="true" />
                                 </div>
                                 <h3 className="text-lg md:text-xl font-bold mb-2" style={{ color: "var(--foreground)" }}>

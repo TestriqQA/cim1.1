@@ -94,7 +94,7 @@ export const metadata = pageMetadata;
 
 // Burnt orange: white text reaches 5:1 on both shades. Headings use the text colour, because the
 // gradient looks dim on the dark theme.
-const THEME = techTheme({ hex: "#EA7A17", gradient: ["#B45309", "#C2410C"], accentText: "--accent-orange-text", solidHeadings: true });
+const THEME = techTheme({ hex: "#EA7A17", gradient: ["#a93c98", "#a93c9d"], accentText: "--accent-orange-text", solidHeadings: true });
 
 export default function AwsDevelopmentPage() {
     return (

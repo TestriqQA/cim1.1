@@ -57,7 +57,7 @@ export default function Hero() {
                 <div
                     className="absolute inset-0 opacity-[0.03]"
                     style={{
-                        backgroundImage: `linear-gradient(${linkedInBlue} 1px, transparent 1px), linear-gradient(90deg, ${linkedInBlue} 1px, transparent 1px)`,
+                        backgroundImage: `none`,
                         backgroundSize: "40px 40px",
                     }}
                 />
@@ -99,7 +99,7 @@ export default function Hero() {
                             <span
                                 className="bg-clip-text text-transparent"
                                 style={{
-                                    backgroundImage: "linear-gradient(135deg, var(--accent-linkedin-text), var(--accent-linkedin-text))",
+                                    backgroundColor: "var(--accent-linkedin-text)",
                                 }}
                             >
                                 LinkedIn Ads
@@ -135,9 +135,9 @@ export default function Hero() {
                         <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
                             <Link
                                 href="/contact"
-                                className="inline-flex items-center justify-center w-full sm:w-auto px-6 py-3 md:px-8 md:py-4 rounded-full font-bold text-base md:text-lg text-white transition-all transform hover:scale-105 focus-visible:outline-none focus-visible:scale-105"
+                                className="inline-flex items-center justify-center w-full sm:w-auto px-6 py-3 md:px-8 md:py-4 rounded-md font-bold text-base md:text-lg text-white transition-all transform focus-visible:outline-none focus-visible:scale-105 rd-cta"
                                 style={{
-                                    background: "linear-gradient(135deg, #0a66c2, #004182)",
+                                    background: "#4b277a",
                                 }}
                             >
                                 Get Free Audit
@@ -145,7 +145,7 @@ export default function Hero() {
                             </Link>
                             <Link
                                 href="#process"
-                                className="inline-flex items-center justify-center w-full sm:w-auto px-6 py-3 md:px-8 md:py-4 rounded-full font-semibold border transition-all hover:bg-accent"
+                                className="inline-flex items-center justify-center w-full sm:w-auto px-6 py-3 md:px-8 md:py-4 rounded-md font-semibold border transition-all hover:bg-accent"
                                 style={{
                                     borderColor: "var(--border-color)",
                                     color: "var(--foreground)",

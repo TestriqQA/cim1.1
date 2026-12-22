@@ -16,43 +16,43 @@ export default function ServiceOverview() {
             icon: Building2,
             title: "Enterprise Applications",
             description: <><Link href="/services/web-design-development/business-corporate" className="text-[var(--accent-green-text)] underline underline-offset-2 hover:underline">Large-scale business applications</Link> with complex workflows, multi-tenancy, and high availability.</>,
-            gradient: "from-green-600 to-emerald-400",
-            accent: "var(--color-green-600, #16a34a)",
+            gradient: "bg-green-600 ",
+            accent: "var(--color-green-600, #5c359f)",
         },
         {
             icon: Cloud,
             title: "Microservices Architecture",
             description: "Distributed systems with Spring Cloud, service discovery, API gateways, and circuit breakers.",
-            gradient: "from-orange-500 to-amber-400",
-            accent: "var(--color-orange-500, #f97316)",
+            gradient: "bg-orange-500 ",
+            accent: "var(--color-orange-500, #a93c9b)",
         },
         {
             icon: Server,
             title: "RESTful & GraphQL APIs",
             description: <><Link href="/blog/web-performance-optimization-speed" className="text-[var(--accent-sky-text)] underline underline-offset-2 hover:underline">High-performance APIs</Link> with Spring Web, WebFlux for reactive programming, and comprehensive documentation.</>,
-            gradient: "from-blue-500 to-cyan-400",
-            accent: "var(--color-blue-500, #3b82f6)",
+            gradient: "bg-blue-500 ",
+            accent: "var(--color-blue-500, #7447b0)",
         },
         {
             icon: Shield,
             title: "Security Implementation",
             description: "OAuth2, JWT, Spring Security, and enterprise-grade authentication and authorization systems.",
-            gradient: "from-purple-500 to-violet-400",
-            accent: "var(--color-purple-500, #a855f7)",
+            gradient: "bg-purple-500 ",
+            accent: "var(--color-purple-500, #7447bc)",
         },
         {
             icon: ArrowRightLeft,
             title: "Legacy Modernization",
             description: "Migrate from Java EE, Struts, or older frameworks to modern Spring Boot architecture.",
-            gradient: "from-rose-500 to-pink-400",
-            accent: "var(--color-rose-500, #f43f5e)",
+            gradient: "bg-rose-500 ",
+            accent: "var(--color-rose-500, #a93c94)",
         },
         {
             icon: Gauge,
             title: "Performance Optimization",
             description: <>JVM tuning, <Link href="/blog/web-performance-optimization-speed" className="text-[var(--accent-teal-text)] underline underline-offset-2 hover:underline">caching strategies</Link>, database optimization, and high-throughput processing.</>,
-            gradient: "from-teal-500 to-green-400",
-            accent: "var(--color-teal-500, #14b8a6)",
+            gradient: "bg-teal-500 ",
+            accent: "var(--color-teal-500, #5c3595)",
         },
     ];
 
@@ -70,7 +70,7 @@ export default function ServiceOverview() {
                         <span
                             className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-semibold leading-none"
                             style={{
-                                background: "linear-gradient(135deg, rgba(109, 179, 63, 0.1), rgba(90, 154, 50, 0.1))",
+                                background: "rgba(109, 179, 63, 0.1)",
                                 color: "var(--accent-green-text)",
                             }}
                         >
@@ -110,7 +110,7 @@ export default function ServiceOverview() {
                                 style={{ "--card-accent": service.accent } as CSSProperties}
                             >
                                 <div className="mb-6">
-                                    <div className={`w-16 h-16 rounded-2xl flex items-center justify-center bg-gradient-to-br ${service.gradient}`}>
+                                    <div className={`w-16 h-16 rounded-2xl flex items-center justify-center ${service.gradient}`}>
                                         <Icon className="w-8 h-8 text-white" aria-hidden="true" />
                                     </div>
                                 </div>

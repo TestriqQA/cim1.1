@@ -6,7 +6,7 @@ import Image from "next/image";
 
 export default function Hero() {
     // Local SEO Amber theme color
-    const localAmber = "#F59E0B";
+    const localAmber = "#a93c96";
 
     return (
         <section
@@ -21,7 +21,7 @@ export default function Hero() {
                 <div
                     className="absolute inset-0 opacity-[0.03]"
                     style={{
-                        backgroundImage: `linear-gradient(${localAmber} 1px, transparent 1px), linear-gradient(90deg, ${localAmber} 1px, transparent 1px)`,
+                        backgroundImage: `none`,
                         backgroundSize: "40px 40px",
                     }}
                 />
@@ -140,8 +140,8 @@ export default function Hero() {
                         <div className="flex flex-wrap items-center justify-center lg:justify-start gap-4 animate-slideUp delay-300">
                             <Link
                                 href="/contact"
-                                className="w-full sm:w-auto inline-flex items-center justify-center px-6 sm:px-8 py-3 sm:py-4 rounded-full font-semibold text-white transition-all transform hover:scale-105 hover:shadow-lg"
-                                style={{ backgroundColor: "#b45309" }}
+                                className="w-full sm:w-auto inline-flex items-center justify-center px-6 sm:px-8 py-3 sm:py-4 rounded-md font-semibold text-white transition-all transform rd-cta"
+                                style={{ backgroundColor: "#a93c98" }}
                             >
                                 Get Your Free Local SEO Audit
                                 <ArrowRight className="w-5 h-5 ml-2" />
@@ -149,7 +149,7 @@ export default function Hero() {
 
                             <Link
                                 href="#process"
-                                className="w-full sm:w-auto inline-flex items-center justify-center px-6 sm:px-8 py-3 sm:py-4 rounded-full font-semibold border transition-all hover:bg-accent"
+                                className="w-full sm:w-auto inline-flex items-center justify-center px-6 sm:px-8 py-3 sm:py-4 rounded-md font-semibold border transition-all hover:bg-accent"
                                 style={{
                                     borderColor: "var(--border-color)",
                                     color: "var(--foreground)"

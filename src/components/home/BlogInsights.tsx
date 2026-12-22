@@ -20,8 +20,9 @@ export default function BlogInsights({ posts }: BlogInsightsProps) {
           title="Insights, strategies & industry trends"
           intro="Stay ahead with expert perspectives on digital marketing, web development, and business growth."
         />
-        <div className="grid gap-5 lg:grid-cols-3 lg:gap-7">
-          {latestPosts.map((post) => {
+        <div className="grid gap-5 xl:grid-cols-2 xl:gap-6">
+          {latestPosts.map((post, i) => {
+            const lead = i === 0;
             const formattedDate = new Date(post.publishedAt).toLocaleDateString("en-US", {
               year: "numeric",
               month: "short",
@@ -29,15 +30,15 @@ export default function BlogInsights({ posts }: BlogInsightsProps) {
             });
 
             return (
-              <Link key={post.id} href={`/blog/${post.slug}`} className="group">
-                <article className="h-full overflow-hidden rounded-lg border border-(--rd-line) bg-(--rd-bg) transition-colors group-hover:border-(--rd-brand-text) md:flex lg:flex-col">
-                  <div className="relative aspect-video shrink-0 md:w-2/5 md:self-center lg:w-full lg:self-auto">
+              <Link key={post.id} href={`/blog/${post.slug}`} className={`group ${lead ? "xl:row-span-2" : ""}`}>
+                <article className={`h-full overflow-hidden rounded-lg bg-(--rd-bg) md:flex ${lead ? "xl:flex-col" : ""}`}>
+                  <div className={`relative aspect-video shrink-0 overflow-hidden md:w-2/5 md:self-center ${lead ? "xl:w-full xl:self-auto" : "xl:ml-5 xl:rounded-md"}`}>
                     <Image
                       src={post.image}
                       alt={post.title}
                       fill
-                      sizes="(max-width: 768px) 100vw, (max-width: 1024px) 40vw, 33vw"
-                      className="object-cover"
+                      sizes={lead ? "(max-width: 768px) 100vw, (max-width: 1280px) 40vw, 50vw" : "(max-width: 768px) 100vw, 40vw"}
+                      className="object-cover transition-transform duration-300 motion-safe:group-hover:scale-[1.03]"
                     />
                   </div>
                   <div className="flex min-w-0 grow flex-col p-5 sm:p-6">
@@ -46,7 +47,7 @@ export default function BlogInsights({ posts }: BlogInsightsProps) {
                       <span>{formattedDate}</span>
                       <span>{post.readTime} min read</span>
                     </div>
-                    <h3 className="mt-3 text-[1.375rem] underline-offset-4 line-clamp-2 group-hover:underline">{post.title}</h3>
+                    <h3 className={`mt-3 text-[1.375rem] underline-offset-4 line-clamp-3 group-hover:underline ${lead ? "xl:text-[2.25rem]" : ""}`}>{post.title}</h3>
                     <p className="mt-2 mb-5 grow text-[0.9375rem] text-(--rd-muted)"><span className="line-clamp-2">{post.excerpt}</span></p>
                     <div className="flex items-center justify-between gap-3 border-t border-(--rd-line) pt-4">
                       <div className="flex min-w-0 items-center gap-3">

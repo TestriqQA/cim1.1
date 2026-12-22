@@ -73,10 +73,10 @@ export default function HowItWorks({ product }: { product: Product }) {
                         return (
                             <div key={idx} className="relative" onMouseEnter={() => setHoveredStep(idx)} onMouseLeave={() => setHoveredStep(null)}>
                                 {idx < product.process.length - 1 && (
-                                    <div className="hidden xl:block absolute top-8 left-[calc(50%+2rem)] w-[calc(100%-4rem)] h-0.5 z-0" style={{ background: `linear-gradient(90deg, ${color}40, ${color}10)` }} />
+                                    <div className="hidden xl:block absolute top-8 left-[calc(50%+2rem)] w-[calc(100%-4rem)] h-0.5 z-0" style={{ background: `${color}40` }} />
                                 )}
                                 <div className={`relative z-10 p-6 md:p-8 rounded-3xl border transition-all duration-300 h-full ${isHovered ? "-translate-y-2" : ""}`} style={{ borderColor: isHovered ? color : "var(--border-color)", backgroundColor: "var(--background)" }}>
-                                    <div className="w-16 h-16 rounded-2xl flex items-center justify-center mb-6 text-2xl font-black text-white" style={{ background: `linear-gradient(135deg, ${solidColor}, ${solidColor}dd)` }}>
+                                    <div className="w-16 h-16 rounded-2xl flex items-center justify-center mb-6 text-2xl font-black text-white" style={{ background: `${solidColor}` }}>
                                         {step.step}
                                     </div>
                                     <h3 className="text-lg font-bold mb-3" style={{ color: "var(--foreground)" }}>{step.title}</h3>

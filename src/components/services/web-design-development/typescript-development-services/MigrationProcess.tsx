@@ -69,7 +69,7 @@ export default function MigrationProcess() {
                                 <li key={step.title} className={`group relative flex flex-col items-center ${isEven ? "lg:flex-row" : "lg:flex-row-reverse"}`}>
                                     <div className="w-full lg:w-5/12">
                                         <div
-                                            className="p-6 md:p-8 rounded-3xl border transition-all duration-300 group-hover:shadow-xl group-hover:border-[#3178C6]/50 group-hover:-translate-y-2 motion-reduce:group-hover:translate-y-0"
+                                            className="p-6 md:p-8 rounded-3xl border transition-all duration-300 group-hover:shadow-xl group-hover:border-(--rd-brand-text)/50 group-hover:-translate-y-2 motion-reduce:group-hover:translate-y-0"
                                             style={{ backgroundColor: "var(--card-bg)", borderColor: "var(--border-color)" }}
                                         >
                                             <div className="flex items-center gap-4 mb-4">
@@ -98,8 +98,8 @@ export default function MigrationProcess() {
                                     </div>
 
                                     <div className="absolute left-1/2 -translate-x-1/2 hidden lg:flex items-center justify-center z-10">
-                                        <div className="w-12 h-12 rounded-full border-4 border-muted bg-background flex items-center justify-center transition-all duration-300 group-hover:border-[#3178C6] group-hover:scale-125">
-                                            <div className="w-3 h-3 rounded-full bg-muted-foreground transition-colors duration-300 group-hover:bg-[#3178C6]" />
+                                        <div className="w-12 h-12 rounded-full border-4 border-muted bg-background flex items-center justify-center transition-all duration-300 group-hover:border-(--rd-brand-text) group-hover:scale-125">
+                                            <div className="w-3 h-3 rounded-full bg-muted-foreground transition-colors duration-300 group-hover:bg-[#4b277a]" />
                                         </div>
                                     </div>
 
@@ -109,7 +109,7 @@ export default function MigrationProcess() {
                                         </div>
                                     </div>
 
-                                    {idx < STEPS.length - 1 && <div className="lg:hidden h-8 w-0.5 bg-gradient-to-b from-[#3178C6] to-transparent opacity-30 my-2" />}
+                                    {idx < STEPS.length - 1 && <div className="lg:hidden h-8 w-0.5 bg-[#4b277a] opacity-30 my-2" />}
                                 </li>
                             );
                         })}

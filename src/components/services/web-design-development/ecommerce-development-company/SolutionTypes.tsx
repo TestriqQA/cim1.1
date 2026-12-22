@@ -54,35 +54,35 @@ export default function SolutionTypes() {
             title: "B2C Online Stores",
             description: "Capture the consumer market with visually stunning, high-converting storefronts. As an expert Ecommerce website design company, we craft immersive brand experiences with Ecommerce product page optimization that showcases your catalog in its best light.",
             features: ["Product galleries", "Wishlist & favorites", "Reviews & ratings", "Social sharing"],
-            color: "from-[#008ac1] to-[#00b5ca]",
+            color: "bg-[#4b277a] ",
         },
         {
             icon: Building2,
             title: "B2B E-commerce Platforms",
             description: <>Streamline your wholesale operations with sophisticated <Link href="/services/web-design-development/business-corporate" className="underline underline-offset-2 hover:underline text-[var(--brand-blue-text)]">B2B ecommerce platform development</Link>. We enable complex features like tiered pricing, bulk ordering, and <Link href="/services/web-design-development/nodejs-backend" className="underline underline-offset-2 hover:underline text-[var(--brand-blue-text)]">Custom API integrations</Link> for ecommerce stores (ERP/CRM) to automate your back-office workflows.</>,
             features: ["Custom pricing tiers", "Quote requests", "Bulk order tools", "Account hierarchies"],
-            color: "from-[#bc3feb] to-[#fab900]",
+            color: "bg-[#4b277a] ",
         },
         {
             icon: Store,
             title: "Marketplace Solutions",
             description: "Launch your own Amazon-style platform. We build robust multi-vendor marketplaces with unified checkouts, vendor dashboards, and complex commission structures, positioning you as a central hub in your niche Ecommerce Ecosystem.",
             features: ["Vendor onboarding", "Split payments", "Seller analytics", "Dispute resolution"],
-            color: "from-[#fab900] to-[#ee6500]",
+            color: "bg-[#97288e] ",
         },
         {
             icon: RefreshCw,
             title: "Subscription Commerce",
             description: <>Build predictable revenue streams with <Link href="/services/web-design-development/saas-development-services" className="underline underline-offset-2 hover:underline text-[var(--accent-cyan-text)]">Subscription-based ecommerce</Link> store setup. We integrate flexible billing engines and churn-reduction tools, ensuring seamless recurring payments and superior subscriber management.</>,
             features: ["Recurring billing", "Skip/pause options", "Subscriber portal", "Renewal reminders"],
-            color: "from-[#00efd6] to-[#00b5ca]",
+            color: "bg-[#4b277a] ",
         },
         {
             icon: Unplug,
             title: "Headless Commerce",
             description: <>Future-proof your business with <Link href="/services/web-design-development/headless-traditional-cms" className="underline underline-offset-2 hover:underline text-[var(--brand-blue-text)]">Headless ecommerce development</Link> services. By decoupling the frontend from the backend, we deliver lightning-fast omnichannel experiences that let you sell anywhere - web, mobile, IoT, or voice.</>,
             features: ["API-first design", "Custom frontends", "Omnichannel ready", "Future-proof stack"],
-            color: "from-[#008ac1] to-[#bc3feb]",
+            color: "bg-[#4b277a] ",
         },
     ];
 
@@ -157,11 +157,11 @@ export default function SolutionTypes() {
                                     tabIndex={isActive ? 0 : -1}
                                     onClick={() => select(idx)}
                                     className={`flex items-center justify-center gap-3 min-h-11 min-w-11 p-1.5 sm:flex-col sm:gap-2 sm:p-3 sm:min-h-[104px] rounded-xl border transition-colors duration-[400ms] ease-in-out motion-reduce:transition-none focus-visible:outline-none ${isActive
-                                        ? "bg-[#0e7490] border-[#0e7490] text-white focus-visible:brightness-120"
-                                        : "bg-[var(--card-bg)] border-[var(--border-color)] text-[var(--foreground)] hover:border-[#00b5ca] focus-visible:border-[#00b5ca]"
-                                        }`}
+ ? "bg-(--rd-brand) border-(--rd-brand) text-white focus-visible:brightness-120"
+ : "bg-[var(--card-bg)] border-[var(--border-color)] text-[var(--foreground)] hover:border-(--rd-brand-text) focus-visible:border-[#5c35a5]"
+ }`}
                                 >
-                                    <span className={`w-8 h-8 lg:w-10 lg:h-10 rounded-lg flex items-center justify-center flex-shrink-0 bg-gradient-to-br ${solution.color}`}>
+                                    <span className={`w-8 h-8 lg:w-10 lg:h-10 rounded-lg flex items-center justify-center flex-shrink-0 ${solution.color}`}>
                                         <Icon className="w-4 h-4 lg:w-5 lg:h-5 text-white" aria-hidden="true" />
                                     </span>
                                     <span className="sr-only sm:not-sr-only text-xs sm:text-center lg:text-sm font-semibold leading-tight">
@@ -213,7 +213,7 @@ export default function SolutionTypes() {
                                                 1536px so the text lines don't get too long */}
                                             <div
                                                 aria-hidden="true"
-                                                className={`hidden lg:flex self-stretch min-h-56 rounded-2xl items-center justify-center bg-gradient-to-br ${solution.color}`}
+                                                className={`hidden lg:flex self-stretch min-h-56 rounded-2xl items-center justify-center ${solution.color}`}
                                             >
                                                 <Icon className="w-20 h-20 text-white" />
                                             </div>
@@ -232,7 +232,7 @@ export default function SolutionTypes() {
                     </p>
                     <Link
                         href="/contact"
-                        className="w-full sm:w-auto inline-flex items-center justify-center px-4 sm:px-8 py-4 rounded-full font-semibold text-white text-base sm:text-lg bg-gradient-to-r from-[#0e7490] to-[#155e75] transition-all duration-300 hover:scale-105 hover:shadow-xl hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-xl focus-visible:brightness-120"
+                        className="w-full sm:w-auto inline-flex items-center justify-center px-4 sm:px-8 py-4 rounded-md font-semibold text-white text-base sm:text-lg bg-[#4b277a] transition-all duration-300 hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-xl focus-visible:brightness-120 rd-cta"
                     >
                         Let&apos;s Discuss Your Project
                     </Link>

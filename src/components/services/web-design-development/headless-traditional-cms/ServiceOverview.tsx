@@ -53,7 +53,7 @@ export default function ServiceOverview() {
                 <div
                     className="absolute inset-0"
                     style={{
-                        backgroundImage: `radial-gradient(circle at 2px 2px, #9333ea 1px, transparent 0)`,
+                        backgroundImage: `none`,
                         backgroundSize: "48px 48px",
                     }}
                 />
@@ -69,7 +69,7 @@ export default function ServiceOverview() {
                             borderColor: "var(--border-color)",
                         }}
                     >
-                        <LayoutGrid className="w-4 h-4" aria-hidden="true" style={{ color: "#9333ea" }} />
+                        <LayoutGrid className="w-4 h-4" aria-hidden="true" style={{ color: "#7447bd" }} />
                         <span className="text-sm font-semibold" style={{ color: "var(--accent-violet-text)" }}>
                             Why CMS Matters
                         </span>
@@ -105,12 +105,12 @@ export default function ServiceOverview() {
                         return (
                             <div
                                 key={idx}
-                                className="p-6 md:p-8 rounded-2xl border border-[var(--border-color)] transition duration-200 ease-out hover:border-[#9333ea] hover:-translate-y-1 motion-reduce:transition-colors motion-reduce:hover:translate-y-0"
+                                className="p-6 md:p-8 rounded-2xl border border-[var(--border-color)] transition duration-200 ease-out hover:border-(--rd-brand-text) hover:-translate-y-1 motion-reduce:transition-colors motion-reduce:hover:translate-y-0"
                                 style={{ backgroundColor: "var(--card-bg)" }}
                             >
                                 <div
                                     className="w-14 h-14 rounded-xl flex items-center justify-center mb-4"
-                                    style={{ background: "linear-gradient(135deg, #9333ea, #7e22ce)" }}
+                                    style={{ background: "#4b277a" }}
                                 >
                                     <Icon className="w-7 h-7 text-white" aria-hidden="true" />
                                 </div>

@@ -84,7 +84,7 @@ export default function DesignTools() {
             {/* Background */}
             <div className="absolute inset-0 overflow-hidden pointer-events-none opacity-20">
                 <div className="absolute inset-0" style={{
-                    backgroundImage: `linear-gradient(135deg, var(--brand-yellow) 0%, transparent 50%)`,
+                    backgroundColor: `var(--brand-purple)`,
                     opacity: 0.1,
                 }} />
             </div>

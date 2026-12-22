@@ -54,7 +54,7 @@ export default function CTA() {
                             Ready to Grow with{" "}
                             <span
                                 className="bg-clip-text text-transparent"
-                                style={{ backgroundImage: `linear-gradient(135deg, ${googleBlue}, ${googleGreen})` }}
+                                style={{ backgroundColor: `${googleBlue}` }}
                             >
                                 Google Ads?
                             </span>
@@ -66,7 +66,7 @@ export default function CTA() {
 
                         <Link
                             href="/contact"
-                            className="w-full sm:w-auto inline-flex items-center justify-center px-6 py-3 md:px-8 md:py-4 rounded-full font-bold text-base md:text-lg text-white bg-[#1a56c4] transition-colors duration-300 motion-reduce:transition-none hover:bg-[#1747a6] focus-visible:outline-none focus-visible:bg-[#1747a6] focus-visible:ring-2 focus-visible:ring-[#4285f4] focus-visible:ring-offset-2 focus-visible:ring-offset-[var(--background)]"
+                            className="w-full sm:w-auto inline-flex items-center justify-center px-6 py-3 md:px-8 md:py-4 rounded-md font-bold text-base md:text-lg text-white bg-[#4b277a] transition-colors duration-300 motion-reduce:transition-none hover:bg-[#4b277a] focus-visible:outline-none focus-visible:bg-[#4b277a] focus-visible:ring-2 focus-visible:ring-(--rd-brand-text) focus-visible:ring-offset-2 focus-visible:ring-offset-[var(--background)] rd-cta"
                         >
                             Get Free Audit
                             <ArrowRight aria-hidden="true" className="w-5 h-5 ml-2 flex-shrink-0" />

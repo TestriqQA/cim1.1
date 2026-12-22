@@ -23,14 +23,14 @@ const solutions: Solution[] = [
         title: "Patient Portals",
         description: "Empower patients with secure access to their health records, appointment scheduling, prescription refills, and provider messaging.",
         features: ["Health Records Access", "Appointment Booking", "Secure Messaging", "Bill Pay Integration"],
-        color: "from-[#3b82f6] to-[#2563eb]",
+        color: "bg-[#4b277a] ",
     },
     {
         icon: Video,
         title: "Telehealth Platforms",
         description: "Enable virtual care delivery with HIPAA-compliant video consultations, remote patient monitoring, and digital health tools.",
         features: ["Video Consultations", "Remote Monitoring", "E-Prescriptions", "Virtual Waiting Rooms"],
-        color: "from-[#6366f1] to-[#4f46e5]",
+        color: "bg-[#4b277a] ",
     },
     {
         icon: Building2,
@@ -38,7 +38,7 @@ const solutions: Solution[] = [
         href: "/services/web-design-development/business-corporate",
         description: "Streamline clinical operations with scheduling, billing, documentation, and workflow automation tools.",
         features: ["Scheduling Systems", "Billing & Claims", "Clinical Documentation", "Staff Management"],
-        color: "from-[#8b5cf6] to-[#7c3aed]",
+        color: "bg-[#4b277a] ",
     },
     {
         icon: Pill,
@@ -46,7 +46,7 @@ const solutions: Solution[] = [
         href: "/services/web-design-development/ecommerce-development-company",
         description: "Digital platforms for medication management, prescription processing, and pharmacy operations.",
         features: ["Prescription Processing", "Inventory Management", "Drug Interactions", "Patient Education"],
-        color: "from-[#3b82f6] to-[#2563eb]",
+        color: "bg-[#4b277a] ",
     },
     {
         icon: Brain,
@@ -54,14 +54,14 @@ const solutions: Solution[] = [
         href: "/services/web-design-development/saas-development-services",
         description: "Specialized solutions for behavioral health including therapy scheduling, progress tracking, and secure communication.",
         features: ["Therapy Scheduling", "Progress Tracking", "Crisis Resources", "Group Sessions"],
-        color: "from-[#6366f1] to-[#4f46e5]",
+        color: "bg-[#4b277a] ",
     },
     {
         icon: Activity,
         title: "Health Analytics",
         description: "Data-driven insights for population health management, outcome tracking, and quality improvement.",
         features: ["Population Health", "Outcome Analytics", "Quality Metrics", "Predictive Modeling"],
-        color: "from-[#8b5cf6] to-[#7c3aed]",
+        color: "bg-[#4b277a] ",
     },
 ];
 
@@ -206,11 +206,11 @@ export default function SolutionTypes() {
                                     tabIndex={isActive ? 0 : -1}
                                     onClick={() => select(idx)}
                                     className={`flex items-center justify-center gap-3 ${tabSizeClass} p-1.5 sm:flex-col sm:gap-2 sm:p-3 sm:min-h-[104px] rounded-xl border transition-colors duration-[400ms] ease-in-out motion-reduce:transition-none focus-visible:outline-none ${isActive
-                                        ? "bg-[#2563eb] border-[#2563eb] text-white focus-visible:brightness-120"
-                                        : "bg-[var(--card-bg)] border-[var(--border-color)] text-[var(--foreground)] hover:border-[#3b82f6] focus-visible:border-[#3b82f6]"
-                                        }`}
+ ? "bg-(--rd-brand) border-(--rd-brand) text-white focus-visible:brightness-120"
+ : "bg-[var(--card-bg)] border-[var(--border-color)] text-[var(--foreground)] hover:border-(--rd-brand-text) focus-visible:border-[#7447b0]"
+ }`}
                                 >
-                                    <span className={`w-8 h-8 lg:w-10 lg:h-10 rounded-lg flex items-center justify-center flex-shrink-0 bg-gradient-to-br ${solution.color}`}>
+                                    <span className={`w-8 h-8 lg:w-10 lg:h-10 rounded-lg flex items-center justify-center flex-shrink-0 ${solution.color}`}>
                                         <Icon className="w-4 h-4 lg:w-5 lg:h-5 text-white" aria-hidden="true" />
                                     </span>
                                     <span className="sr-only sm:not-sr-only text-xs sm:text-center lg:text-sm font-semibold leading-tight">
@@ -283,7 +283,7 @@ export default function SolutionTypes() {
                                                 1536px so the text lines don't get too long */}
                                             <div
                                                 aria-hidden="true"
-                                                className={`hidden lg:flex self-stretch min-h-56 rounded-2xl items-center justify-center bg-gradient-to-br ${solution.color}`}
+                                                className={`hidden lg:flex self-stretch min-h-56 rounded-2xl items-center justify-center ${solution.color}`}
                                             >
                                                 <Icon className="w-20 h-20 text-white" />
                                             </div>
@@ -309,7 +309,7 @@ export default function SolutionTypes() {
                         )}
                         <Link
                             href={solutionsCta.href ?? "/contact"}
-                            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 sm:px-8 py-4 rounded-full font-semibold text-white text-sm sm:text-lg text-center bg-gradient-to-r from-[#2563eb] to-[#1d4ed8] transition-all duration-300 hover:scale-105 hover:shadow-xl hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-xl focus-visible:brightness-120"
+                            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 sm:px-8 py-4 rounded-md font-semibold text-white text-sm sm:text-lg text-center bg-[#4b277a] transition-all duration-300 hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-xl focus-visible:brightness-120 rd-cta"
                         >
                             {solutionsCta.label}
                             <ArrowRight className="w-5 h-5 flex-shrink-0" aria-hidden="true" />

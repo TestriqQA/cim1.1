@@ -13,7 +13,7 @@ export default function CTA() {
                 <div
                     className="absolute inset-0 opacity-[0.02]"
                     style={{
-                        backgroundImage: `linear-gradient(#339933 1px, transparent 1px), linear-gradient(90deg, #339933 1px, transparent 1px)`,
+                        backgroundImage: `none`,
                         backgroundSize: "80px 80px",
                     }}
                 />
@@ -29,7 +29,7 @@ export default function CTA() {
                         <div
                             className="inline-flex items-center gap-2 px-4 py-2 rounded-full mb-8 border"
                             style={{
-                                background: "linear-gradient(135deg, color-mix(in srgb, #339933 15%, transparent), color-mix(in srgb, #68a063 10%, transparent))",
+                                background: "color-mix(in srgb, #6b41a3 15%, transparent)",
                                 borderColor: "color-mix(in srgb, #339933 40%, transparent)",
                             }}
                         >
@@ -46,7 +46,7 @@ export default function CTA() {
                         >
                             Ready to{" "}
                             <span style={{ color: "var(--accent-green-text)" }}>
-                                <Link href="/services/web-design-development/saas-development-services" className="hover:underline decoration-[#339933] underline-offset-4">
+                                <Link href="/services/web-design-development/saas-development-services" className="hover:underline decoration-(--rd-brand-text) underline-offset-4">
                                     Scale Your Backend
                                 </Link>
                             </span>
@@ -65,9 +65,9 @@ export default function CTA() {
                         <div className="flex items-center justify-center">
                             <Link
                                 href="/contact"
-                                className="w-full sm:w-auto group inline-flex items-center justify-center gap-2 px-6 py-4 rounded-xl font-bold text-sm sm:text-base md:text-lg text-white transition-all duration-300 hover:scale-105 hover:shadow-2xl hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-2xl focus-visible:brightness-120"
+                                className="w-full sm:w-auto group inline-flex items-center justify-center gap-2 px-6 py-4 rounded-xl font-bold text-sm sm:text-base md:text-lg text-white transition-all duration-300 hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-2xl focus-visible:brightness-120 rd-cta"
                                 style={{
-                                    background: "linear-gradient(135deg, #2B7F2B, #215732)",
+                                    background: "#6b41a3",
                                     color: "#ffffff",
                                 }}
                             >

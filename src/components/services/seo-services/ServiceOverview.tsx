@@ -110,8 +110,8 @@ export default function ServiceOverview() {
                         </div>
                         <Link
                             href="/contact"
-                            className="inline-flex items-center gap-2 px-6 py-3 rounded-full text-white font-semibold hover:scale-105 transition-transform"
-                            style={{ backgroundColor: "#166534" }}
+                            className="inline-flex items-center gap-2 px-6 py-3 rounded-md text-white font-semibold transition-transform rd-cta"
+                            style={{ backgroundColor: "#5c35a1" }}
                             aria-label="Get started with organic growth"
                         >
                             Get Started

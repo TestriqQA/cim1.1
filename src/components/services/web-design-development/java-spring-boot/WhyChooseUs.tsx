@@ -16,22 +16,22 @@ export default function WhyChooseUs() {
             icon: Shield,
             title: "Enterprise Security",
             description: "Bank-grade security with Spring Security, OAuth2, and comprehensive vulnerability protection.",
-            gradient: "from-green-600 via-emerald-500 to-teal-500",
-            iconColor: "var(--color-green-600, #16a34a)",
+            gradient: "bg-green-600 ",
+            iconColor: "var(--color-green-600, #5c359f)",
         },
         {
             icon: Gauge,
             title: <Link href="/blog/web-performance-optimization-speed" className="hover:text-[var(--accent-orange-text)] transition-colors">High Performance</Link>,
             description: "Optimized JVM applications with sub-millisecond response times and massive throughput.",
-            gradient: "from-orange-500 via-amber-500 to-yellow-500",
-            iconColor: "var(--color-orange-500, #f97316)",
+            gradient: "bg-orange-500 ",
+            iconColor: "var(--color-orange-500, #a93c9b)",
         },
         {
             icon: Users,
             title: "Expert Java Team",
             description: "Certified Spring professionals with deep enterprise Java experience.",
-            gradient: "from-emerald-500 via-green-500 to-lime-500",
-            iconColor: "var(--color-emerald-500, #10b981)",
+            gradient: "bg-emerald-500 ",
+            iconColor: "var(--color-emerald-500, #5c359a)",
         },
         {
             icon: Clock,
@@ -39,22 +39,22 @@ export default function WhyChooseUs() {
             // A plain apostrophe: "&apos;" inside a JS string is not decoded and
             // showed up literally on the page.
             description: "Spring Boot's auto-configuration and our patterns accelerate development cycles.",
-            gradient: "from-blue-500 via-indigo-500 to-purple-500",
-            iconColor: "var(--color-blue-500, #3b82f6)",
+            gradient: "bg-blue-500 ",
+            iconColor: "var(--color-blue-500, #7447b0)",
         },
         {
             icon: Award,
             title: "Production Proven",
             description: "enterprise applications deployed, handling billions of transactions daily.",
-            gradient: "from-rose-500 via-pink-500 to-fuchsia-500",
-            iconColor: "var(--color-rose-500, #f43f5e)",
+            gradient: "bg-rose-500 ",
+            iconColor: "var(--color-rose-500, #a93c94)",
         },
         {
             icon: Headphones,
             title: <Link href="/services/additional-support-services" className="hover:text-[var(--accent-cyan-text)] transition-colors">24/7 Support</Link>,
             description: "Round-the-clock monitoring and support for mission-critical applications.",
-            gradient: "from-cyan-500 via-sky-500 to-blue-500",
-            iconColor: "var(--color-cyan-500, #06b6d4)",
+            gradient: "bg-cyan-500 ",
+            iconColor: "var(--color-cyan-500, #5c3590)",
         },
     ];
 
@@ -71,7 +71,7 @@ export default function WhyChooseUs() {
                 <div className="text-center mb-10 md:mb-12">
                     <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full mb-6"
                         style={{
-                            background: "linear-gradient(135deg, rgba(109, 179, 63, 0.1), rgba(90, 154, 50, 0.1))",
+                            background: "rgba(109, 179, 63, 0.1)",
                             border: "1px solid rgba(109, 179, 63, 0.2)",
                         }}>
                         <Trophy className="w-4 h-4" aria-hidden="true" style={{ color: "var(--accent-green-text)" }} />
@@ -105,7 +105,7 @@ export default function WhyChooseUs() {
                                 style={{ backgroundColor: "var(--card-bg)", "--card-accent": reason.iconColor } as CSSProperties}
                             >
                                 <div className="mb-6">
-                                    <div className={`w-16 h-16 rounded-2xl flex items-center justify-center bg-gradient-to-br ${reason.gradient}`}>
+                                    <div className={`w-16 h-16 rounded-2xl flex items-center justify-center ${reason.gradient}`}>
                                         <Icon className="w-8 h-8 text-white" aria-hidden="true" />
                                     </div>
                                 </div>

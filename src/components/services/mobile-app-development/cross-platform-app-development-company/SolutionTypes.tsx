@@ -24,7 +24,7 @@ const solutions: Solution[] = [
         title: "Startups & MVPs",
         description: "Validate your idea fast. Our custom cross-platform app development for startups focuses on rapid MVP delivery. Launch on both platforms simultaneously to gather user feedback and secure funding without burning your runway.",
         features: ["Rapid MVP delivery", "Simultaneous launch", "User feedback gathering", "Cost-effective scaling"],
-        color: "from-[#6366f1] to-[#4f46e5]",
+        color: "bg-[#4b277a] ",
     },
     {
         icon: ShoppingCart,
@@ -39,7 +39,7 @@ const solutions: Solution[] = [
             </>
         ),
         features: ["Shoppable apps", "Unified inventory", "Secure checkout", "Personalized recommendations"],
-        color: "from-[#8b5cf6] to-[#7c3aed]",
+        color: "bg-[#4b277a] ",
     },
     {
         icon: Building2,
@@ -54,7 +54,7 @@ const solutions: Solution[] = [
             </>
         ),
         features: ["Streamlined operations", "IT infrastructure integration", "Secure & scalable", "Workforce empowerment"],
-        color: "from-[#764ba2] to-[#5b3a80]",
+        color: "bg-[#4b277a] ",
     },
     {
         icon: MessageCircle,
@@ -69,14 +69,14 @@ const solutions: Solution[] = [
             </>
         ),
         features: ["Real-time messaging", "Video calling", "Media sharing", "Consistent experience"],
-        color: "from-[#6366f1] to-[#4f46e5]",
+        color: "bg-[#4b277a] ",
     },
     {
         icon: Car,
         title: "On-Demand Services",
         description: "Dominate the gig economy. Our on-demand cross-platform app developers for hire build Uber-style booking, tracking, and delivery apps. robust driver/customer modules with real-time geolocation and payment integration.",
         features: ["Booking & tracking", "Driver/customer modules", "Real-time geolocation", "Payment integration"],
-        color: "from-[#8b5cf6] to-[#7c3aed]",
+        color: "bg-[#4b277a] ",
     },
     {
         icon: Wallet,
@@ -95,7 +95,7 @@ const solutions: Solution[] = [
             </>
         ),
         features: ["HIPAA compliance", "Biometric authentication", "Data encryption", "Secure architecture"],
-        color: "from-[#764ba2] to-[#5b3a80]",
+        color: "bg-[#4b277a] ",
     },
 ];
 
@@ -242,11 +242,11 @@ export default function SolutionTypes() {
                                     tabIndex={isActive ? 0 : -1}
                                     onClick={() => select(idx)}
                                     className={`flex items-center justify-center gap-3 ${tabSizeClass} p-1.5 sm:flex-col sm:gap-2 sm:p-3 sm:min-h-[104px] rounded-xl border transition-colors duration-[400ms] ease-in-out motion-reduce:transition-none focus-visible:outline-none ${isActive
-                                        ? "bg-[#4f46e5] border-[#4f46e5] text-white focus-visible:brightness-120"
-                                        : "bg-[var(--card-bg)] border-[var(--border-color)] text-[var(--foreground)] hover:border-[#667eea] focus-visible:border-[#667eea]"
-                                        }`}
+ ? "bg-(--rd-brand) border-(--rd-brand) text-white focus-visible:brightness-120"
+ : "bg-[var(--card-bg)] border-[var(--border-color)] text-[var(--foreground)] hover:border-(--rd-brand-text) focus-visible:border-[#667eea]"
+ }`}
                                 >
-                                    <span className={`w-8 h-8 lg:w-10 lg:h-10 rounded-lg flex items-center justify-center flex-shrink-0 bg-gradient-to-br ${solution.color}`}>
+                                    <span className={`w-8 h-8 lg:w-10 lg:h-10 rounded-lg flex items-center justify-center flex-shrink-0 ${solution.color}`}>
                                         <Icon className="w-4 h-4 lg:w-5 lg:h-5 text-white" aria-hidden="true" />
                                     </span>
                                     <span className="sr-only sm:not-sr-only text-xs sm:text-center lg:text-sm font-semibold leading-tight">
@@ -319,7 +319,7 @@ export default function SolutionTypes() {
                                                 1536px so the text lines don't get too long */}
                                             <div
                                                 aria-hidden="true"
-                                                className={`hidden lg:flex self-stretch min-h-56 rounded-2xl items-center justify-center bg-gradient-to-br ${solution.color}`}
+                                                className={`hidden lg:flex self-stretch min-h-56 rounded-2xl items-center justify-center ${solution.color}`}
                                             >
                                                 <Icon className="w-20 h-20 text-white" />
                                             </div>
@@ -345,7 +345,7 @@ export default function SolutionTypes() {
                         )}
                         <Link
                             href={solutionsCta.href ?? "/contact"}
-                            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 sm:px-8 py-4 rounded-full font-semibold text-white text-sm sm:text-lg text-center bg-gradient-to-r from-[#4f46e5] to-[#4338ca] transition-all duration-300 hover:scale-105 hover:shadow-xl hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-xl focus-visible:brightness-120"
+                            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 sm:px-8 py-4 rounded-md font-semibold text-white text-sm sm:text-lg text-center bg-[#4b277a] transition-all duration-300 hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-xl focus-visible:brightness-120 rd-cta"
                         >
                             {solutionsCta.label}
                             <ArrowRight className="w-5 h-5 flex-shrink-0" aria-hidden="true" />

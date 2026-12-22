@@ -13,7 +13,7 @@ export default function Location() {
 
     // helper for gradient using CSS vars
     const gradient = (startVar = "--brand-blue", endVar = "--brand-teal", angle = "135deg") =>
-        `linear-gradient(${angle}, var(${startVar}), var(${endVar}))`;
+        `var(${startVar})`;
 
     return (
         <section
@@ -28,7 +28,7 @@ export default function Location() {
                 <div
                     className="rounded-3xl p-1 shadow-2xl overflow-hidden"
                     style={{
-                        // outer gradient border (used to be from-[#008ac1] to-[#00b5ca])
+                        // outer gradient border (used to be from-[#7447c4] to-[#5c35a5])
                         background: gradient("--brand-blue", "--brand-teal", "90deg"),
                     }}
                 >
@@ -42,7 +42,7 @@ export default function Location() {
                     >
                         {/* Interactive Facade / Map */}
                         {!isMapLoaded ? (
-                            <div className="absolute inset-0 flex flex-col items-center justify-start gap-3 pt-10 lg:justify-center lg:pt-0 bg-gray-100 dark:bg-gray-800">
+                            <div className="absolute inset-0 flex flex-col items-center justify-start gap-3 pt-10 lg:justify-center lg:pt-0 bg-(--rd-tint)">
                                 <button
                                     onClick={() => setIsMapLoaded(true)}
                                     className="group relative flex items-center gap-3 px-6 py-3 rounded-xl font-semibold text-white shadow-lg transition-transform hover:scale-105"
@@ -54,7 +54,7 @@ export default function Location() {
                                     <MapPin className="w-5 h-5" />
                                     <span>Load Interactive Map</span>
                                 </button>
-                                <p className="text-xs opacity-60 px-4 text-center lg:absolute lg:bottom-4 lg:right-6">
+                                <p className="text-xs px-4 text-(--rd-muted) text-center lg:absolute lg:bottom-4 lg:right-6">
                                     Click to load map. This prevents third-party cookies from loading automatically.
                                 </p>
                             </div>
@@ -96,9 +96,9 @@ export default function Location() {
                                         href="https://maps.app.goo.gl/ak5SjeUnrDyWLXFNA"
                                         target="_blank"
                                         rel="noopener noreferrer"
-                                        className="inline-block mt-3 px-4 py-2 rounded-lg text-sm font-medium transition-colors"
+                                        className="rd-cta inline-block mt-3 px-4 py-2 rounded-lg text-sm font-medium transition-colors"
                                         style={{
-                                            // button background gradient (was bg-[#008ac1] text-white hover:#0077a6)
+                                            // button background gradient (was bg-[#7447c4] text-white hover:#0077a6)
                                             background: gradient("--brand-blue", "--brand-teal", "90deg"),
                                             color: "white",
                                         }}

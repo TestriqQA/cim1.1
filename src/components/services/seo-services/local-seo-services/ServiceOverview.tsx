@@ -16,7 +16,7 @@ export default function ServiceOverview() {
     const [hoveredCard, setHoveredCard] = useState<number | null>(null);
 
     // Local SEO Amber theme color
-    const localAmber = "#F59E0B";
+    const localAmber = "#a93c96";
 
     const services = [
         // Icons by meaning (Technical SEO set, 30 Nov 2026): Google Business
@@ -33,31 +33,31 @@ export default function ServiceOverview() {
             icon: Contact,
             title: <span><Link href="/services/seo-services/link-building" className="hover:underline">Local Citations</Link> & <Link href="/services/seo-services/technical-seo-services" className="hover:underline">NAP Consistency</Link></span>,
             description: "Building authoritative citations across 50+ high-DA directories - Inconsistent NAP data is the #1 reason local businesses fail to rank. We manually audit and correct your business listings.",
-            color: "#3B82F6",
+            color: "#7447b0",
         },
         {
             icon: Star,
             title: <>Review Management & Reputation SEO</>,
             description: "Generate 5-star reviews & professionally respond to all feedback - Reviews account for 15.4% of Google's local ranking algorithm. We implement automated SMS/email review request workflows.",
-            color: "#10B981",
+            color: "#5c359a",
         },
         {
             icon: Layout,
             title: <span><Link href="/services/seo-services/on-page-seo-services" className="hover:underline">On-Page Localization</Link> & <Link href="/services/web-design-development/landing-pages" className="hover:underline">Landing Pages</Link></span>,
             description: <>Location-specific schema, keywords & geo-targeted content - We create dedicated <Link href="/services/web-design-development/landing-pages" className="underline underline-offset-2 hover:text-[var(--accent-violet-text)] transition-colors">landing pages</Link> for each service area with unique LocalBusiness schema markup and city-specific keywords.</>,
-            color: "#8B5CF6",
+            color: "#7447b8",
         },
         {
             icon: Map,
             title: <Link href="/services/seo-services" className="hover:underline">Google Map Pack Optimization</Link>,
             description: "Proprietary tactics to secure the Local 3-Pack - The Map Pack appears above organic results for 93% of local searches. We optimize for Google's proximity, relevance, and prominence signals.",
-            color: "#EC4899",
+            color: "#a93c90",
         },
         {
             icon: Smartphone,
             title: <span>Mobile & 'Near Me' Search Optimization</span>,
             description: 'Flawless mobile experience for on-the-go searchers - 76% of local searches happen on mobile devices, with 28% converting within 24 hours. We ensure your site has 2-second load times on 4G.',
-            color: "#06B6D4",
+            color: "#5c3590",
         },
     ];
 

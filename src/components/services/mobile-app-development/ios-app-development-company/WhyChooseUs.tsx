@@ -38,28 +38,28 @@ const reasons: Reason[] = [
                 .
             </>
         ),
-        color: "from-[#007AFF] to-[#0055D4]",
+        color: "bg-[#4b277a] ",
         iconColor: "#007AFF",
     },
     {
         icon: Shield,
         title: "Apple Guidelines Expertise",
         description: "Rejection is not an option. Our deep knowledge of the Apple Developer Program and review guidelines ensures faster time-to-market.",
-        color: "from-[#5856D6] to-[#4240B0]",
+        color: "bg-[#4b277a] ",
         iconColor: "#5856D6",
     },
     {
         icon: HeartHandshake,
         title: "Dedicated iOS Team",
         description: "Hire a team that lives and breathes mobile. Our developers are certified experts in Custom API integration, Push Notifications, and On-device Intelligence.",
-        color: "from-[#AF52DE] to-[#8E3DBF]",
+        color: "bg-[#4b277a] ",
         iconColor: "#AF52DE",
     },
     {
         icon: Users,
         title: "Enterprise Experience",
         description: "We have scaled apps to millions of users. From iOS app migration to legacy code modernization, we handle enterprise-grade loads.",
-        color: "from-[#007AFF] to-[#0055D4]",
+        color: "bg-[#4b277a] ",
         iconColor: "#007AFF",
     },
 ];
@@ -176,7 +176,7 @@ export default function WhyChooseUs() {
                                     "--card-accent": reason.iconColor,
                                 } as CSSProperties}
                             >
-                                <div className={`${isLead ? "w-20 h-20" : "w-16 h-16"} rounded-2xl flex items-center justify-center mb-6 bg-gradient-to-br ${reason.color}`}>
+                                <div className={`${isLead ? "w-20 h-20" : "w-16 h-16"} rounded-2xl flex items-center justify-center mb-6 ${reason.color}`}>
                                     <Icon className={`${isLead ? "w-10 h-10" : "w-8 h-8"} text-white`} aria-hidden="true" />
                                 </div>
 
@@ -272,7 +272,7 @@ export default function WhyChooseUs() {
                         )}
                         <Link
                             href={whyCta.href ?? "/contact"}
-                            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 sm:px-8 py-4 rounded-full font-semibold text-white text-sm sm:text-lg text-center bg-gradient-to-r from-[#0066CC] to-[#0055D4] transition-all duration-300 hover:scale-105 hover:shadow-xl hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-xl focus-visible:brightness-120"
+                            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 sm:px-8 py-4 rounded-md font-semibold text-white text-sm sm:text-lg text-center bg-[#4b277a] transition-all duration-300 hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-xl focus-visible:brightness-120 rd-cta"
                         >
                             {whyCta.label}
                             <ArrowRight className="w-5 h-5 flex-shrink-0" aria-hidden="true" />

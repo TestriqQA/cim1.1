@@ -18,7 +18,7 @@ export default function CTA() {
                 <div
                     className="text-center px-6 py-6 sm:px-10 sm:py-8 md:px-16 md:py-10 rounded-2xl sm:rounded-3xl border relative overflow-hidden"
                     style={{
-                        background: "linear-gradient(135deg, color-mix(in srgb, var(--brand-yellow) 10%, var(--card-bg)), var(--card-bg))",
+                        background: "var(--card-bg)",
                         borderColor: "color-mix(in srgb, var(--brand-yellow) 30%, var(--border-color))",
                     }}
                 >
@@ -65,7 +65,7 @@ export default function CTA() {
                     <div className="flex flex-col sm:flex-row flex-wrap gap-3 sm:gap-4 justify-center">
                         <Link
                             href="/contact"
-                            className="inline-flex items-center justify-center gap-2 px-6 sm:px-8 py-3 rounded-full text-black font-semibold hover:scale-105 transition-transform shadow-lg text-base sm:text-lg"
+                            className="inline-flex items-center justify-center gap-2 px-6 sm:px-8 py-3 rounded-md text-white font-semibold transition-transform text-base sm:text-lg rd-cta"
                             style={{ backgroundColor: "var(--brand-yellow)" }}
                         >
                             Book Your Free Consultation
@@ -73,7 +73,7 @@ export default function CTA() {
                         </Link>
                         <Link
                             href="/contact"
-                            className="inline-flex items-center justify-center gap-2 px-6 sm:px-8 py-3 rounded-full border-2 font-semibold hover:scale-105 transition-transform text-base sm:text-lg"
+                            className="inline-flex items-center justify-center gap-2 px-6 sm:px-8 py-3 rounded-md border-2 font-semibold hover:scale-105 transition-transform text-base sm:text-lg"
                             style={{ borderColor: "var(--brand-yellow)", color: "var(--accent-amber-text)" }}
                         >
                             <Phone className="w-5 h-5" />

@@ -28,7 +28,7 @@ export default function Process() {
             title: "Discovery & Strategy",
             description: "We audit your current support/sales workflows, identify automation opportunities, and define clear KPIs for success.",
             icon: Search,
-            color: "#6366F1",
+            color: "#7447b4",
         },
         {
             anchor: "step-design",
@@ -36,7 +36,7 @@ export default function Process() {
             title: "Conversation Design",
             description: "Our linguists map out user intents, utterances, and dialogue flows to ensure natural, empathetic interactions.",
             icon: MessageSquare,
-            color: "#8B5CF6",
+            color: "#7447b8",
         },
         {
             anchor: "step-development",
@@ -44,7 +44,7 @@ export default function Process() {
             title: "Development & Training",
             description: "We build the bot using best-in-class LLMs (GPT-4o, Claude 3.5), fine-tuning them on your proprietary data securely.",
             icon: Brain,
-            color: "#EC4899",
+            color: "#a93c90",
         },
         {
             anchor: "step-integration",
@@ -52,7 +52,7 @@ export default function Process() {
             title: "Integration",
             description: <span>We connect the chatbot to your <Link href="/services/web-design-development" className="underline underline-offset-2 hover:text-[var(--brand-blue-text)] transition-colors">Tech Stack</Link>-CRM, ERP, Helpdesk, and eCommerce platforms-for real-time data sync.</span>,
             icon: Plug,
-            color: "#F59E0B",
+            color: "#a93c96",
         },
         {
             anchor: "step-testing",
@@ -60,7 +60,7 @@ export default function Process() {
             title: "Testing & Optimization",
             description: "Rigorous QA including stress testing, bias detection, and fallback handling before go-live.",
             icon: TestTube,
-            color: "#10B981",
+            color: "#5c359a",
         },
         {
             anchor: "step-launch",
@@ -68,19 +68,19 @@ export default function Process() {
             title: "Launch & Evolve",
             description: "We deploy the bot and monitor performance 24/7, using active learning to improve accuracy over time.",
             icon: LineChart,
-            color: "#06B6D4",
+            color: "#5c3590",
         },
     ];
 
     // Map per-step brand hue (used for borders/gradients/shadows) to an AA-contrast
     // theme-aware token when the same hue is applied as TEXT.
     const textAccentMap: Record<string, string> = {
-        "#6366f1": "var(--accent-indigo-text)",
-        "#8b5cf6": "var(--accent-violet-text)",
-        "#ec4899": "var(--accent-pink-text)",
-        "#f59e0b": "var(--accent-amber-text)",
-        "#10b981": "var(--accent-green-text)",
-        "#06b6d4": "var(--accent-cyan-text)",
+        "#7447b4": "var(--accent-indigo-text)",
+        "#7447b8": "var(--accent-violet-text)",
+        "#a93c90": "var(--accent-pink-text)",
+        "#a93c96": "var(--accent-amber-text)",
+        "#5c359a": "var(--accent-green-text)",
+        "#5c3590": "var(--accent-cyan-text)",
     };
     const textAccent = (c: string) => textAccentMap[c.toLowerCase()] ?? c;
 
@@ -117,7 +117,7 @@ export default function Process() {
                     <div
                         className="absolute left-5 md:left-1/2 top-0 bottom-0 w-0.5 -translate-x-1/2"
                         style={{
-                            background: "linear-gradient(180deg, var(--brand-chatbot), transparent)",
+                            background: "var(--brand-chatbot)",
                         }}
                     />
 

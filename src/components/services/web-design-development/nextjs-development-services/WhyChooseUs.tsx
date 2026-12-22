@@ -17,42 +17,42 @@ export default function WhyChooseUs() {
             title: "Deep Experience",
             description:
                 <>Our team brings deep combined expertise in <Link href="/services/web-design-development" className="hover:text-[var(--accent-cyan-text)] transition-colors underline underline-offset-2">web design and development</Link>, ensuring enterprise-grade solutions for every project.</>,
-            gradient: "from-[#61dafb] to-[#00d4ff]",
+            gradient: "bg-[#4b277a] ",
         },
         {
             icon: Handshake,
             title: "Vercel & AWS Partners",
             description:
                 "As certified Vercel and AWS partners, we specialize in advanced Next.js SEO audit and optimization services that drive results.",
-            gradient: "from-[#00d4ff] to-[#61dafb]",
+            gradient: "bg-[#4b277a] ",
         },
         {
             icon: Trophy,
             title: "Top React Agency",
             description:
                 "Ranked as a top React development agency for three consecutive years, delivering high-performance applications globally.",
-            gradient: "from-[#61dafb] to-[#00d4ff]",
+            gradient: "bg-[#4b277a] ",
         },
         {
             icon: Wrench,
             title: "Expert Maintenance",
             description:
                 "Our Next.js maintenance and ongoing support services ensure your app stays updated with the latest security patches and features.",
-            gradient: "from-[#00d4ff] to-[#61dafb]",
+            gradient: "bg-[#4b277a] ",
         },
         {
             icon: Gauge,
             title: "Performance Obsessed",
             description:
                 "Our implementations consistently achieve near-perfect Lighthouse scores, focusing on Next.js speed optimization and Core Web Vitals.",
-            gradient: "from-[#61dafb] to-[#00d4ff]",
+            gradient: "bg-[#4b277a] ",
         },
         {
             icon: ShieldCheck,
             title: "E-E-A-T Driven",
             description:
                 <>We follow Google&apos;s <Link href="/blog/mastering-seo-organic-growth" className="hover:text-[var(--accent-cyan-text)] transition-colors underline underline-offset-2">E-E-A-T</Link> guidelines to ensure your platform is authoritative, trustworthy, and expert-led.</>,
-            gradient: "from-[#00d4ff] to-[#61dafb]",
+            gradient: "bg-[#4b277a] ",
         },
     ];
 
@@ -109,14 +109,14 @@ export default function WhyChooseUs() {
                         return (
                             <div
                                 key={idx}
-                                className="p-6 md:p-8 rounded-2xl border border-[var(--border-color)] transition duration-200 ease-out hover:border-[#61dafb] hover:-translate-y-1 motion-reduce:transition-colors motion-reduce:hover:translate-y-0"
+                                className="p-6 md:p-8 rounded-2xl border border-[var(--border-color)] transition duration-200 ease-out hover:border-(--rd-brand-text) hover:-translate-y-1 motion-reduce:transition-colors motion-reduce:hover:translate-y-0"
                                 style={{ backgroundColor: "var(--card-bg)" }}
                             >
                                 <div
                                     className="w-14 h-14 rounded-xl flex items-center justify-center mb-4"
-                                    style={{ background: "linear-gradient(135deg, #61dafb, #00d4ff)" }}
+                                    style={{ background: "#4b277a" }}
                                 >
-                                    <Icon className="w-7 h-7 text-black" aria-hidden="true" />
+                                    <Icon className="w-7 h-7 text-white" aria-hidden="true" />
                                 </div>
                                 <h3
                                     className="text-xl font-bold mb-2"

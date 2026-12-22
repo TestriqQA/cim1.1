@@ -13,7 +13,7 @@ import Link from "next/link";
 
 // Colour cards: each industry keeps its colour. `color` is decorative only (top line, tints, hover border);
 // text uses the theme token (`text`), and the hover icon fill is a darker shade so white stays >= 4.5:1:
-// sky #0369a1 5.9:1, violet #7e22ce 7.0:1, orange #c2410c 5.2:1, green #047857 5.5:1, red #b91c1c 6.5:1, indigo #4338ca 7.4:1.
+// sky #7447c2 5.9:1, violet #7447be 7.0:1, orange #a93c9d 5.2:1, green #5c359c 5.5:1, red #b91c1c 6.5:1, indigo #7447b6 7.4:1.
 type Solution = {
     icon: LucideIcon;
     key: string;
@@ -33,10 +33,10 @@ const solutions: Solution[] = [
         title: <Link href="/services/web-design-development/ecommerce-development-company" className="hover:underline text-inherit">E-commerce Brands</Link>,
         description: <>Dynamic Catalog Ads + <Link href="/services/web-design-development/shopify-development-services" className="text-[var(--accent-facebook-text)] hover:underline underline underline-offset-2">Shopify</Link> Integration. Scale your online store with Facebook ads management for ecommerce.</>,
         features: ["Strong ROAS Growth", "Product catalog sync", "Dynamic retargeting", "Conversion tracking"],
-        color: "#0EA5E9",
+        color: "#7447c0",
         text: "var(--accent-sky-text)",
-        hoverBorder: "hover:!border-[#0EA5E9]",
-        hoverFill: "group-hover:!bg-[#0369a1]",
+        hoverBorder: "hover:!border-[#7447c0]",
+        hoverFill: "group-hover:!bg-[#7447c2]",
     },
     {
         icon: Building2,
@@ -45,10 +45,10 @@ const solutions: Solution[] = [
         description: "Whitepaper Lead Gen + Professional Targeting. Generate qualified leads for B2B services with precision targeting.",
         // was "$12 Average CPL" (unverified number)
         features: ["Low Cost per Lead", "Lead gen forms", "LinkedIn mirror targeting", "CRM integration"],
-        color: "#A855F7",
+        color: "#7447bc",
         text: "var(--accent-violet-text)",
-        hoverBorder: "hover:!border-[#A855F7]",
-        hoverFill: "group-hover:!bg-[#7e22ce]",
+        hoverBorder: "hover:!border-[#7447bc]",
+        hoverFill: "group-hover:!bg-[#7447be]",
     },
     {
         icon: Home,
@@ -57,10 +57,10 @@ const solutions: Solution[] = [
         description: "Real estate Facebook advertising services. Showcase properties to qualified buyers via map-based targeting and virtual tour ads.",
         // was "90% Lead Quality Rate" (unverified number)
         features: ["High Lead Quality", "Location targeting", "Property listings", "Virtual tour ads"],
-        color: "#F97316",
+        color: "#a93c9b",
         text: "var(--accent-orange-text)",
-        hoverBorder: "hover:!border-[#F97316]",
-        hoverFill: "group-hover:!bg-[#c2410c]",
+        hoverBorder: "hover:!border-[#a93c9b]",
+        hoverFill: "group-hover:!bg-[#a93c9d]",
     },
     {
         icon: GraduationCap,
@@ -69,10 +69,10 @@ const solutions: Solution[] = [
         description: "Course Enrollment + Webinar Funnels. Enroll students with targeted campaigns promoting online courses and educational content.",
         // was "300% Scaling Results" (unverified number)
         features: ["Proven Scaling Results", "Course promotion", "Webinar registration", "Student targeting"],
-        color: "#10B981",
+        color: "#5c359a",
         text: "var(--accent-green-text)",
-        hoverBorder: "hover:!border-[#10B981]",
-        hoverFill: "group-hover:!bg-[#047857]",
+        hoverBorder: "hover:!border-[#5c359a]",
+        hoverFill: "group-hover:!bg-[#5c359c]",
     },
     {
         // HeartPulse = healthcare (was Sparkles).
@@ -93,10 +93,10 @@ const solutions: Solution[] = [
         title: <Link href="/services/web-design-development/business-corporate" className="hover:underline text-inherit">Professional Services</Link>,
         description: "Facebook advertising for professional services. Build authority and generate leads for consulting, legal, and financial services.",
         features: ["Trust-First Ad Creative", "Authority building", "Appointment booking", "Client testimonials"],
-        color: "#6366F1",
+        color: "#7447b4",
         text: "var(--accent-indigo-text)",
-        hoverBorder: "hover:!border-[#6366F1]",
-        hoverFill: "group-hover:!bg-[#4338ca]",
+        hoverBorder: "hover:!border-[#7447b4]",
+        hoverFill: "group-hover:!bg-[#7447b6]",
     },
 ];
 

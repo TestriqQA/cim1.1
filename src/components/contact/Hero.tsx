@@ -128,7 +128,7 @@ export default function Hero() {
   ];
 
   const gradient = (startVar: string, endVar: string, angle = "135deg") =>
-    `linear-gradient(${angle}, var(${startVar}), var(${endVar}))`;
+    `var(${startVar})`;
 
   // ---------- NEW: Inline contact form (previously in ContactForm.tsx) ----------
   // We place the full form JSX here inside the right column so the form is now located in Hero.
@@ -550,7 +550,7 @@ export default function Hero() {
                 className="text-xl font-bold mb-3"
                 style={{
                   background:
-                    "linear-gradient(90deg, var(--brand-blue), var(--brand-teal))",
+                    "var(--brand-blue)",
                   WebkitBackgroundClip: "text",
                   color: "transparent",
                 }}
@@ -662,7 +662,7 @@ export default function Hero() {
                           setIsSuccess(false);
                           resetForm();
                         }}
-                        className="px-6 py-2 rounded-xl font-medium transition"
+                        className="px-6 py-2 rounded-xl font-medium transition rd-cta"
                         style={{
                           background: "var(--brand-black)",
                           color: "white",

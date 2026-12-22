@@ -54,7 +54,7 @@ export default function Hero() {
                             className="inline-flex items-center gap-2 px-4 py-2 rounded-full mb-6 border transition-colors"
                             style={{
                                 background:
-                                    "linear-gradient(90deg, color-mix(in srgb, var(--brand-teal) 8%, transparent), color-mix(in srgb, var(--brand-cyan) 8%, transparent))",
+                                    "color-mix(in srgb, var(--brand-teal) 8%, transparent)",
                                 borderColor: "color-mix(in srgb, var(--brand-teal) 20%, transparent)",
                                 color: "var(--accent-teal-text)",
                             }}
@@ -83,7 +83,7 @@ export default function Hero() {
                             className="w-32 h-1.5 mb-8 rounded-full lg:mx-0 mx-auto mt-4"
                             style={{
                                 background:
-                                    "linear-gradient(90deg, var(--brand-teal), var(--brand-cyan))",
+                                    "var(--brand-teal)",
                             }}
                         />
 
@@ -172,7 +172,7 @@ export default function Hero() {
                             <div className="text-center">
                                 <div className="text-xl md:text-4xl lg:text-3xl xl:text-4xl font-bold mb-1"
                                     style={{
-                                        background: "linear-gradient(90deg, var(--brand-teal), var(--brand-cyan))",
+                                        background: "var(--brand-teal)",
                                         WebkitBackgroundClip: "text",
                                         color: "transparent",
                                     }}
@@ -186,7 +186,7 @@ export default function Hero() {
                             <div className="text-center">
                                 <div className="text-xl md:text-4xl lg:text-3xl xl:text-4xl font-bold mb-1"
                                     style={{
-                                        background: "linear-gradient(90deg, var(--brand-teal), var(--brand-cyan))",
+                                        background: "var(--brand-teal)",
                                         WebkitBackgroundClip: "text",
                                         color: "transparent",
                                     }}
@@ -200,7 +200,7 @@ export default function Hero() {
                             <div className="text-center">
                                 <div className="text-xl md:text-4xl lg:text-3xl xl:text-4xl font-bold mb-1"
                                     style={{
-                                        background: "linear-gradient(90deg, var(--brand-teal), var(--brand-cyan))",
+                                        background: "var(--brand-teal)",
                                         WebkitBackgroundClip: "text",
                                         color: "transparent",
                                     }}
@@ -215,7 +215,7 @@ export default function Hero() {
 
                         {/* CTA Buttons */}
                         <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
-                            <Link href="/contact" className="inline-flex items-center justify-center gap-2 px-6 py-3 md:px-8 md:py-4 rounded-full text-sm md:text-base font-semibold shadow-lg" style={{ background: "linear-gradient(135deg, var(--brand-teal), var(--brand-cyan))", color: "white" }}>
+                            <Link href="/contact" className="inline-flex items-center justify-center gap-2 px-6 py-3 md:px-8 md:py-4 rounded-md text-sm md:text-base font-semibold rd-cta" style={{ background: "var(--brand-teal)", color: "white" }}>
                                 Start Growing Now
                                 <ArrowRight className="w-5 h-5" />
                             </Link>
@@ -264,7 +264,7 @@ export default function Hero() {
                             </p>
                             <div className="flex flex-wrap gap-2">
                                 <Link href="/blog/content-marketing-strategies-work"
-                                    className="px-3 py-1 rounded-full text-xs font-semibold hover:bg-[color-mix(in srgb, var(--brand-teal) 25%, transparent)] transition-colors"
+                                    className="px-3 py-1 rounded-md text-xs font-semibold hover:bg-[color-mix(in srgb, var(--brand-teal) 25%, transparent)] transition-colors"
                                     style={{
                                         backgroundColor: "color-mix(in srgb, var(--brand-teal) 15%, transparent)",
                                         color: "var(--accent-teal-text)",
@@ -282,7 +282,7 @@ export default function Hero() {
                                     Community Mgmt
                                 </span>
                                 <Link href="/services/performance-marketing"
-                                    className="px-3 py-1 rounded-full text-xs font-semibold hover:bg-[color-mix(in srgb, var(--brand-teal) 25%, transparent)] transition-colors"
+                                    className="px-3 py-1 rounded-md text-xs font-semibold hover:bg-[color-mix(in srgb, var(--brand-teal) 25%, transparent)] transition-colors"
                                     style={{
                                         backgroundColor: "color-mix(in srgb, var(--brand-teal) 15%, transparent)",
                                         color: "var(--accent-teal-text)",
@@ -291,7 +291,7 @@ export default function Hero() {
                                     Paid Ads
                                 </Link>
                                 <Link href="/services/performance-marketing"
-                                    className="px-3 py-1 rounded-full text-xs font-semibold hover:bg-[color-mix(in srgb, var(--brand-teal) 25%, transparent)] transition-colors"
+                                    className="px-3 py-1 rounded-md text-xs font-semibold hover:bg-[color-mix(in srgb, var(--brand-teal) 25%, transparent)] transition-colors"
                                     style={{
                                         backgroundColor: "color-mix(in srgb, var(--brand-teal) 15%, transparent)",
                                         color: "var(--accent-teal-text)",

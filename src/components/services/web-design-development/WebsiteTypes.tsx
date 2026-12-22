@@ -46,7 +46,7 @@ export default function WebsiteTypes() {
         "Professional design",
         "Trust building",
       ],
-      color: "from-[#f97316] to-[#ea580c]",
+      color: "bg-[#97288e] ",
       href: "/services/web-design-development/business-corporate",
     },
     {
@@ -60,7 +60,7 @@ export default function WebsiteTypes() {
         "Scalable",
         "Subscription ready",
       ],
-      color: "from-[#008ac1] to-[#bc3feb]",
+      color: "bg-[#4b277a] ",
       href: "/services/web-design-development/saas-development-services",
     },
     {
@@ -74,7 +74,7 @@ export default function WebsiteTypes() {
         "Conversion optimized",
         "Scalable architecture",
       ],
-      color: "from-[#00b5ca] to-[#00efd6]",
+      color: "bg-[#4b277a] ",
       href: "/services/web-design-development/ecommerce-development-company",
     },
     {
@@ -88,7 +88,7 @@ export default function WebsiteTypes() {
         "High performance",
         "Engagement tools",
       ],
-      color: "from-[#a855f7] to-[#ec4899]",
+      color: "bg-[#4b277a] ",
       href: "/services/web-design-development/blog-design-services",
     },
     {
@@ -102,7 +102,7 @@ export default function WebsiteTypes() {
         "Professional presentation",
         "Client testimonials",
       ],
-      color: "from-[#06b6d4] to-[#0891b2]",
+      color: "bg-[#4b277a] ",
       href: "/services/web-design-development/branding-services",
     },
   ];
@@ -119,7 +119,7 @@ export default function WebsiteTypes() {
         "Video streaming",
         "Certificates",
       ],
-      color: "from-[#a855f7] to-[#ec4899]",
+      color: "bg-[#4b277a] ",
       href: "/services/web-design-development/edtech-lms",
     },
     {
@@ -133,7 +133,7 @@ export default function WebsiteTypes() {
         "Telemedicine",
         "Secure messaging",
       ],
-      color: "from-[#3b82f6] to-[#6366f1]",
+      color: "bg-[#4b277a] ",
       href: "/services/web-design-development/healthcare-portals",
     },
     {
@@ -147,7 +147,7 @@ export default function WebsiteTypes() {
         "Advanced filters",
         "Lead management",
       ],
-      color: "from-[#0d9488] to-[#14b8a6]",
+      color: "bg-[#4b277a] ",
       href: "/services/web-design-development/real-estate-platforms",
     },
     {
@@ -161,7 +161,7 @@ export default function WebsiteTypes() {
         "Encryption",
         "Payment integration",
       ],
-      color: "from-[#ee6500] to-[#fab900]",
+      color: "bg-[#97288e] ",
       href: "/services/web-design-development/fintech-solutions",
     },
     {
@@ -175,7 +175,7 @@ export default function WebsiteTypes() {
         "Payment gateway",
         "Reviews & ratings",
       ],
-      color: "from-[#fab900] to-[#00efd6]",
+      color: "bg-[#4b277a] ",
       href: "/services/web-design-development/travel-and-hospitality-services",
     },
     {
@@ -189,7 +189,7 @@ export default function WebsiteTypes() {
         "Subscription models",
         "Live chat",
       ],
-      color: "from-[#bc3feb] to-[#008ac1]",
+      color: "bg-[#4b277a] ",
       href: "/services/web-design-development/entertainment-media",
     },
   ];
@@ -206,7 +206,7 @@ export default function WebsiteTypes() {
         "Optimized performance",
         "SEO friendly",
       ],
-      color: "from-[#000000] to-[#333333]",
+      color: "bg-[#000000] ",
       href: "/services/web-design-development/nextjs-development-services",
     },
     {
@@ -220,7 +220,7 @@ export default function WebsiteTypes() {
         "Flexible",
         "Scalable",
       ],
-      color: "from-[#21759b] to-[#00b5ca]",
+      color: "bg-[#4b277a] ",
       href: "/services/web-design-development/headless-traditional-cms",
     },
     {
@@ -234,7 +234,7 @@ export default function WebsiteTypes() {
         "Store setup",
         "Optimization",
       ],
-      color: "from-[#96bf48] to-[#96bf48]",
+      color: "bg-[#4b277a] ",
       href: "/services/web-design-development/shopify-development-services",
     },
     {
@@ -248,7 +248,7 @@ export default function WebsiteTypes() {
         "Real-time data",
         "Database design",
       ],
-      color: "from-[#339933] to-[#68a063]",
+      color: "bg-[#4b277a] ",
       href: "/services/web-design-development/nodejs-backend",
     },
     {
@@ -262,7 +262,7 @@ export default function WebsiteTypes() {
         "API Development",
         "Enterprise Solutions",
       ],
-      color: "from-[#FF2D20] to-[#F05340]",
+      color: "bg-[#97288e] ",
       href: "/services/web-design-development/laravel-php",
     },
     {
@@ -276,7 +276,7 @@ export default function WebsiteTypes() {
         "Plugin Development",
         "Performance Optimization",
       ],
-      color: "from-[#0073AA] to-[#0096D6]",
+      color: "bg-[#4b277a] ",
       href: "/services/web-design-development/wordpress-development-services",
     },
     {
@@ -290,7 +290,7 @@ export default function WebsiteTypes() {
         "SaaS Platforms",
         "Data Dashboards",
       ],
-      color: "from-[#306998] to-[#FFD43B]",
+      color: "bg-[#4b277a] ",
       href: "/services/web-design-development/python-django",
     },
     {
@@ -304,7 +304,7 @@ export default function WebsiteTypes() {
         "Multi-Framework",
         "SSG & SSR",
       ],
-      color: "from-[#7C3AED] to-[#FF5D01]",
+      color: "bg-[#4b277a] ",
       href: "/services/web-design-development/astro-framework-services",
     },
     {
@@ -318,7 +318,7 @@ export default function WebsiteTypes() {
         "Enterprise Apps",
         "Cloud Native",
       ],
-      color: "from-[#6DB33F] to-[#F89820]",
+      color: "bg-[#4b277a] ",
       href: "/services/web-design-development/java-spring-boot",
     },
     {
@@ -332,7 +332,7 @@ export default function WebsiteTypes() {
         "Accessibility",
         "Multisite",
       ],
-      color: "from-[#0678BE] to-[#29A8DF]",
+      color: "bg-[#4b277a] ",
       href: "/services/web-design-development/drupal-cms",
     },
     {
@@ -346,7 +346,7 @@ export default function WebsiteTypes() {
         "Open Source",
         "Customizable",
       ],
-      color: "from-[#4945FF] to-[#7B79FF]",
+      color: "bg-[#4b277a] ",
       href: "/services/web-design-development/strapi-headless-cms",
     },
     {
@@ -360,7 +360,7 @@ export default function WebsiteTypes() {
         "High Availability",
         "Global CDN",
       ],
-      color: "from-[#0286FF] to-[#4DA3FF]",
+      color: "bg-[#4b277a] ",
       href: "/services/web-design-development/contentful-headless-cms",
     },
   ];
@@ -390,12 +390,12 @@ export default function WebsiteTypes() {
           >
             {/* Header with Icon */}
             <div
-              className={`flex items-center gap-3 p-4 sm:p-6 bg-gradient-to-br ${type.color} relative overflow-hidden`}
+              className={`flex items-center gap-3 p-4 sm:p-6 ${type.color} relative overflow-hidden`}
             >
               <div
                 className="absolute inset-0 opacity-10"
                 style={{
-                  background: "linear-gradient(135deg, white, transparent)",
+                  background: "white",
                 }}
               />
               <Icon className="w-8 h-8 text-white relative z-10" />
@@ -418,7 +418,7 @@ export default function WebsiteTypes() {
                 {type.features.map((feature, fidx) => (
                   <li key={fidx} className="flex items-start gap-2 text-sm">
                     <span
-                      className={`w-2 h-2 rounded-full flex-shrink-0 mt-1.5 bg-gradient-to-br ${type.color}`}
+                      className={`w-2 h-2 rounded-full flex-shrink-0 mt-1.5 ${type.color}`}
                     />
                     <span style={{ color: "var(--secondary-text)" }}>
                       {feature}
@@ -512,7 +512,7 @@ export default function WebsiteTypes() {
             className="w-24 h-1.5 mx-auto rounded-full"
             style={{
               background:
-                "linear-gradient(90deg, var(--brand-blue), var(--brand-teal))",
+                "var(--brand-blue)",
             }}
           />
         </div>
@@ -612,7 +612,7 @@ export default function WebsiteTypes() {
 
           <Link
             href="/contact"
-            className="inline-flex items-center gap-2 px-6 py-3 rounded-xl font-semibold bg-gradient-to-r from-[#008ac1] to-[#00b5ca] text-white hover:shadow-lg transform hover:scale-105 transition-all duration-300"
+            className="inline-flex items-center gap-2 px-6 py-3 rounded-xl font-semibold bg-[#4b277a] text-white transform transition-all duration-300 rd-cta"
           >
             Schedule a Consultation
             <span>→</span>

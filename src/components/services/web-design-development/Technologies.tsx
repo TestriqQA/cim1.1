@@ -230,7 +230,7 @@ export default function Technologies() {
             className="w-24 h-1.5 mx-auto rounded-full"
             style={{
               background:
-                "linear-gradient(90deg, var(--brand-blue), var(--brand-teal))",
+                "var(--brand-blue)",
             }}
           />
         </div>
@@ -240,7 +240,7 @@ export default function Technologies() {
           {/* Frontend Technologies */}
           <div>
             <div className="flex items-center gap-3 mb-5 sm:mb-8">
-              <div className="w-10 h-10 sm:w-12 sm:h-12 shrink-0 rounded-xl flex items-center justify-center bg-gradient-to-br from-[#008ac1] to-[#00b5ca]">
+              <div className="w-10 h-10 sm:w-12 sm:h-12 shrink-0 rounded-xl flex items-center justify-center bg-[#4b277a] ">
                 <Code2 className="w-5 h-5 sm:w-6 sm:h-6 shrink-0 text-white" />
               </div>
               <h3
@@ -261,7 +261,7 @@ export default function Technologies() {
           {/* Backend Technologies */}
           <div>
             <div className="flex items-center gap-3 mb-5 sm:mb-8">
-              <div className="w-10 h-10 sm:w-12 sm:h-12 shrink-0 rounded-xl flex items-center justify-center bg-gradient-to-br from-[#bc3feb] to-[#fab900]">
+              <div className="w-10 h-10 sm:w-12 sm:h-12 shrink-0 rounded-xl flex items-center justify-center bg-[#4b277a] ">
                 <Database className="w-5 h-5 sm:w-6 sm:h-6 shrink-0 text-white" />
               </div>
               <h3
@@ -282,7 +282,7 @@ export default function Technologies() {
           {/* Cloud & DevOps */}
           <div>
             <div className="flex items-center gap-3 mb-5 sm:mb-8">
-              <div className="w-10 h-10 sm:w-12 sm:h-12 shrink-0 rounded-xl flex items-center justify-center bg-gradient-to-br from-[#fab900] to-[#ee6500]">
+              <div className="w-10 h-10 sm:w-12 sm:h-12 shrink-0 rounded-xl flex items-center justify-center bg-[#97288e] ">
                 <Cloud className="w-5 h-5 sm:w-6 sm:h-6 shrink-0 text-white" />
               </div>
               <h3
@@ -303,7 +303,7 @@ export default function Technologies() {
           {/* Tools & Others */}
           <div>
             <div className="flex items-center gap-3 mb-5 sm:mb-8">
-              <div className="w-10 h-10 sm:w-12 sm:h-12 shrink-0 rounded-xl flex items-center justify-center bg-gradient-to-br from-[#00efd6] to-[#00b5ca]">
+              <div className="w-10 h-10 sm:w-12 sm:h-12 shrink-0 rounded-xl flex items-center justify-center bg-[#4b277a] ">
                 <Zap className="w-5 h-5 sm:w-6 sm:h-6 shrink-0 text-white" />
               </div>
               <h3
@@ -354,7 +354,7 @@ export default function Technologies() {
 
           <Link
             href="/contact"
-            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 sm:px-8 py-3.5 sm:py-4 rounded-2xl text-sm sm:text-base font-bold bg-gradient-to-r from-[#008ac1] to-[#00b5ca] text-white hover:shadow-xl hover:scale-105 transition-all duration-300"
+            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 sm:px-8 py-3.5 sm:py-4 rounded-2xl text-sm sm:text-base font-bold bg-[#4b277a] text-white transition-all duration-300 rd-cta"
           >
             Get Your Free Website Audit
             <span>→</span>

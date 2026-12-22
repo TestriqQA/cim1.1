@@ -80,7 +80,7 @@ const ProductSupportClient: React.FC<ProductSupportClientProps> = ({ support, sl
                 >
                     <div
                         className="inline-flex items-center justify-center w-16 h-16 rounded-2xl mb-6"
-                        style={{ background: "linear-gradient(135deg, var(--brand-blue), var(--brand-teal))" }}
+                        style={{ background: "var(--brand-blue)" }}
                     >
                         <Headphones className="w-8 h-8 text-white" />
                     </div>
@@ -99,7 +99,7 @@ const ProductSupportClient: React.FC<ProductSupportClientProps> = ({ support, sl
                 <div
                     className={`mb-12 p-6 rounded-xl transition-all duration-1000 delay-100 ${isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"}`}
                     style={{
-                        background: "linear-gradient(135deg, var(--brand-blue), var(--brand-teal))",
+                        background: "var(--rd-brand)",
                         boxShadow: "0 12px 40px rgba(0,0,0,0.12)",
                     }}
                 >
@@ -162,7 +162,7 @@ const ProductSupportClient: React.FC<ProductSupportClientProps> = ({ support, sl
                         <span
                             className="bg-clip-text text-transparent"
                             style={{
-                                background: "linear-gradient(90deg, var(--brand-purple), var(--brand-cyan))",
+                                background: "var(--brand-purple)",
                                 WebkitBackgroundClip: "text",
                                 color: "transparent",
                             }}
@@ -186,7 +186,7 @@ const ProductSupportClient: React.FC<ProductSupportClientProps> = ({ support, sl
                                 >
                                     <div
                                         className="w-12 h-12 rounded-xl flex items-center justify-center mb-4"
-                                        style={{ background: "linear-gradient(135deg, var(--brand-blue), var(--brand-teal))" }}
+                                        style={{ background: "var(--brand-blue)" }}
                                     >
                                         <IconComponent className="w-6 h-6 text-white" />
                                     </div>
@@ -220,7 +220,7 @@ const ProductSupportClient: React.FC<ProductSupportClientProps> = ({ support, sl
                         <span
                             className="bg-clip-text text-transparent"
                             style={{
-                                background: "linear-gradient(90deg, var(--brand-orange), var(--brand-yellow))",
+                                background: "var(--brand-orange)",
                                 WebkitBackgroundClip: "text",
                                 color: "transparent",
                             }}
@@ -285,7 +285,7 @@ const ProductSupportClient: React.FC<ProductSupportClientProps> = ({ support, sl
                         <span
                             className="bg-clip-text text-transparent"
                             style={{
-                                background: "linear-gradient(90deg, var(--brand-purple), var(--brand-cyan))",
+                                background: "var(--brand-purple)",
                                 WebkitBackgroundClip: "text",
                                 color: "transparent",
                             }}
@@ -301,7 +301,7 @@ const ProductSupportClient: React.FC<ProductSupportClientProps> = ({ support, sl
                         <a
                             href={`mailto:${support.supportEmail}`}
                             className="inline-flex items-center gap-2 px-6 py-3 rounded-full text-sm font-semibold text-white transition-transform hover:scale-105"
-                            style={{ background: "linear-gradient(90deg, var(--brand-blue), var(--brand-teal))" }}
+                            style={{ background: "var(--brand-blue)" }}
                         >
                             <Mail className="w-4 h-4" />
                             Email Support Team
@@ -341,7 +341,7 @@ const ProductSupportClient: React.FC<ProductSupportClientProps> = ({ support, sl
                     <Link
                         href={`/products/${slug}`}
                         className="inline-flex items-center gap-2 px-6 py-3 rounded-full text-sm font-semibold text-white transition-transform hover:scale-105"
-                        style={{ background: "linear-gradient(90deg, var(--brand-blue), var(--brand-teal))" }}
+                        style={{ background: "var(--brand-blue)" }}
                     >
                         <ArrowLeft className="w-4 h-4" />
                         Back to {support.productName}

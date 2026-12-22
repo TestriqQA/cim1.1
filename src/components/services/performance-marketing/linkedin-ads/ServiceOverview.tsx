@@ -97,7 +97,7 @@ export default function ServiceOverview() {
                         return (
                             <div
                                 key={idx}
-                                className="group h-full flex flex-col p-6 md:p-8 rounded-2xl border border-[var(--border-color)] transition-colors duration-300 motion-reduce:transition-none hover:border-[#0a66c2]/60"
+                                className="group h-full flex flex-col p-6 md:p-8 rounded-2xl border border-[var(--border-color)] transition-colors duration-300 motion-reduce:transition-none hover:border-(--rd-brand-text)/60"
                                 style={{ backgroundColor: "var(--card-bg)", ["--svc-fill" as string]: fill }}
                             >
                                 <div

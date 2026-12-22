@@ -16,7 +16,7 @@ export default function CTA() {
                     <div
                         className="inline-flex items-center gap-2 px-4 py-2 rounded-full mb-6"
                         style={{
-                            background: "linear-gradient(135deg, rgba(255, 93, 1, 0.1), rgba(255, 133, 52, 0.1))",
+                            background: "rgba(255, 93, 1, 0.1)",
                             border: "1px solid rgba(255, 93, 1, 0.3)",
                         }}
                     >
@@ -53,9 +53,9 @@ export default function CTA() {
                     {/* CTA Button */}
                     <Link
                         href="/contact"
-                        className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-4 rounded-full font-bold text-sm sm:text-base md:text-lg text-white transition-all transform hover:scale-105 hover:shadow-xl hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-xl focus-visible:brightness-120"
+                        className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-4 rounded-md font-bold text-sm sm:text-base md:text-lg text-white transition-all transform hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-xl focus-visible:brightness-120 rd-cta"
                         style={{
-                            background: "linear-gradient(135deg, #C94600, #B33E00)",
+                            background: "#97288e",
                         }}
                     >
                         Start Your Project

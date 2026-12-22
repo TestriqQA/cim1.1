@@ -53,7 +53,7 @@ export default function CTA() {
 
                         <Link
                             href="/contact"
-                            className="w-full sm:w-auto inline-flex items-center justify-center px-6 py-3 md:px-8 md:py-4 rounded-full font-bold text-base md:text-lg text-white bg-[#c5221f] transition-colors duration-300 motion-reduce:transition-none hover:bg-[#a50e0e] focus-visible:outline-none focus-visible:bg-[#a50e0e] focus-visible:ring-2 focus-visible:ring-[#FF0000] focus-visible:ring-offset-2 focus-visible:ring-offset-[var(--background)]"
+                            className="w-full sm:w-auto inline-flex items-center justify-center px-6 py-3 md:px-8 md:py-4 rounded-md font-bold text-base md:text-lg text-white bg-[#97288e] transition-colors duration-300 motion-reduce:transition-none hover:bg-[#97288e] focus-visible:outline-none focus-visible:bg-[#97288e] focus-visible:ring-2 focus-visible:ring-(--rd-accent) focus-visible:ring-offset-2 focus-visible:ring-offset-[var(--background)] rd-cta"
                         >
                             Get Your Proposal
                             <ArrowRight aria-hidden="true" className="w-5 h-5 ml-2 flex-shrink-0" />

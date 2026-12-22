@@ -1,56 +1,199 @@
 @import "tailwindcss";
+@custom-variant dark (&:where([data-theme=dark], [data-theme=dark] *));
+
+/* The brand palette and shape, also behind Tailwind's own colour names, so the
+   pages written with blue-500, teal-600 and so on follow the design. Green, red
+   and yellow keep their meaning for messages and status. */
+@theme {
+  --radius-xl: 0.5rem;
+  --radius-2xl: 0.5rem;
+  --radius-3xl: 0.5rem;
+  --color-blue-50: #f6f2fb;
+  --color-blue-100: #efeaf5;
+  --color-blue-200: #ddd2ec;
+  --color-blue-300: #cbb2ee;
+  --color-blue-400: #a98bd6;
+  --color-blue-500: #6b41a3;
+  --color-blue-600: #5c3590;
+  --color-blue-700: #4b277a;
+  --color-blue-800: #3a1d60;
+  --color-blue-900: #2b1548;
+  --color-blue-950: #1d0e33;
+  --color-indigo-50: #f6f2fb;
+  --color-indigo-100: #efeaf5;
+  --color-indigo-200: #ddd2ec;
+  --color-indigo-300: #cbb2ee;
+  --color-indigo-400: #a98bd6;
+  --color-indigo-500: #6b41a3;
+  --color-indigo-600: #5c3590;
+  --color-indigo-700: #4b277a;
+  --color-indigo-800: #3a1d60;
+  --color-indigo-900: #2b1548;
+  --color-indigo-950: #1d0e33;
+  --color-violet-50: #f6f2fb;
+  --color-violet-100: #efeaf5;
+  --color-violet-200: #ddd2ec;
+  --color-violet-300: #cbb2ee;
+  --color-violet-400: #a98bd6;
+  --color-violet-500: #6b41a3;
+  --color-violet-600: #5c3590;
+  --color-violet-700: #4b277a;
+  --color-violet-800: #3a1d60;
+  --color-violet-900: #2b1548;
+  --color-violet-950: #1d0e33;
+  --color-purple-50: #f6f2fb;
+  --color-purple-100: #efeaf5;
+  --color-purple-200: #ddd2ec;
+  --color-purple-300: #cbb2ee;
+  --color-purple-400: #a98bd6;
+  --color-purple-500: #6b41a3;
+  --color-purple-600: #5c3590;
+  --color-purple-700: #4b277a;
+  --color-purple-800: #3a1d60;
+  --color-purple-900: #2b1548;
+  --color-purple-950: #1d0e33;
+  --color-sky-50: #f6f2fb;
+  --color-sky-100: #efeaf5;
+  --color-sky-200: #ddd2ec;
+  --color-sky-300: #cbb2ee;
+  --color-sky-400: #a98bd6;
+  --color-sky-500: #6b41a3;
+  --color-sky-600: #5c3590;
+  --color-sky-700: #4b277a;
+  --color-sky-800: #3a1d60;
+  --color-sky-900: #2b1548;
+  --color-sky-950: #1d0e33;
+  --color-cyan-50: #f6f2fb;
+  --color-cyan-100: #efeaf5;
+  --color-cyan-200: #ddd2ec;
+  --color-cyan-300: #cbb2ee;
+  --color-cyan-400: #a98bd6;
+  --color-cyan-500: #6b41a3;
+  --color-cyan-600: #5c3590;
+  --color-cyan-700: #4b277a;
+  --color-cyan-800: #3a1d60;
+  --color-cyan-900: #2b1548;
+  --color-cyan-950: #1d0e33;
+  --color-teal-50: #f6f2fb;
+  --color-teal-100: #efeaf5;
+  --color-teal-200: #ddd2ec;
+  --color-teal-300: #cbb2ee;
+  --color-teal-400: #a98bd6;
+  --color-teal-500: #6b41a3;
+  --color-teal-600: #5c3590;
+  --color-teal-700: #4b277a;
+  --color-teal-800: #3a1d60;
+  --color-teal-900: #2b1548;
+  --color-teal-950: #1d0e33;
+  --color-emerald-50: #f6f2fb;
+  --color-emerald-100: #efeaf5;
+  --color-emerald-200: #ddd2ec;
+  --color-emerald-300: #cbb2ee;
+  --color-emerald-400: #a98bd6;
+  --color-emerald-500: #6b41a3;
+  --color-emerald-600: #5c3590;
+  --color-emerald-700: #4b277a;
+  --color-emerald-800: #3a1d60;
+  --color-emerald-900: #2b1548;
+  --color-emerald-950: #1d0e33;
+  --color-pink-50: #fbf1fa;
+  --color-pink-100: #f5e0f3;
+  --color-pink-200: #eac1e6;
+  --color-pink-300: #d98ad2;
+  --color-pink-400: #c163b8;
+  --color-pink-500: #97288e;
+  --color-pink-600: #86227e;
+  --color-pink-700: #711b6a;
+  --color-pink-800: #591453;
+  --color-pink-900: #420f3e;
+  --color-pink-950: #2c0a29;
+  --color-rose-50: #fbf1fa;
+  --color-rose-100: #f5e0f3;
+  --color-rose-200: #eac1e6;
+  --color-rose-300: #d98ad2;
+  --color-rose-400: #c163b8;
+  --color-rose-500: #97288e;
+  --color-rose-600: #86227e;
+  --color-rose-700: #711b6a;
+  --color-rose-800: #591453;
+  --color-rose-900: #420f3e;
+  --color-rose-950: #2c0a29;
+  --color-fuchsia-50: #fbf1fa;
+  --color-fuchsia-100: #f5e0f3;
+  --color-fuchsia-200: #eac1e6;
+  --color-fuchsia-300: #d98ad2;
+  --color-fuchsia-400: #c163b8;
+  --color-fuchsia-500: #97288e;
+  --color-fuchsia-600: #86227e;
+  --color-fuchsia-700: #711b6a;
+  --color-fuchsia-800: #591453;
+  --color-fuchsia-900: #420f3e;
+  --color-fuchsia-950: #2c0a29;
+  --color-orange-50: #fbf1fa;
+  --color-orange-100: #f5e0f3;
+  --color-orange-200: #eac1e6;
+  --color-orange-300: #d98ad2;
+  --color-orange-400: #c163b8;
+  --color-orange-500: #97288e;
+  --color-orange-600: #86227e;
+  --color-orange-700: #711b6a;
+  --color-orange-800: #591453;
+  --color-orange-900: #420f3e;
+  --color-orange-950: #2c0a29;
+}
+
 
 /* Put global tokens & body styles in Tailwind's base layer */
 @layer base {
   :root {
     /* Brand Colors */
     --brand-black: #000000;
-    --brand-yellow: #e7b00a;
-    --brand-purple: #bc3feb;
-    --brand-cyan: #00efd6;
-    --brand-blue: #008ac1;
-    --brand-orange: #ee6500;
-    --brand-teal: #00b5ca;
-    --brand-chatbot: #4e51d2;
-    --brand-seo: #6db75c;
+    --brand-yellow: #97288e;
+    --brand-purple: #4b277a;
+    --brand-cyan: #6b41a3;
+    --brand-blue: #4b277a;
+    --brand-orange: #97288e;
+    --brand-teal: #6b41a3;
+    --brand-chatbot: #4b277a;
+    --brand-seo: #6b41a3;
 
     /* Accessible text-on-surface variants (WCAG AA >=4.5:1). The vivid brand
        colors above stay for backgrounds/fills (with white text); these darker
        variants are for colored TEXT sitting on light surfaces. Dark-mode values
        are overridden in [data-theme="dark"] below. */
-    --brand-blue-text: #006d97;
-    --brand-purple-text: #a21caf;
+    --brand-blue-text: #4b277a;
+    --brand-purple-text: #4b277a;
 
     /* Accessible SOLID-button backgrounds — white text hits >=4.5:1.
        Theme-independent (a button's bg vs its own white text doesn't change
        with page theme), so intentionally not overridden in dark mode. */
-    --brand-blue-btn: #006d97;
-    --brand-purple-btn: #9333ea;
-    --accent-teal-btn: #0f766e;
+    --brand-blue-btn: #4b277a;
+    --brand-purple-btn: #4b277a;
+    --accent-teal-btn: #4b277a;
     /* Per-hue solid-button backgrounds for the service pages' step accents.
        The vivid step hues (#3b82f6/#ec4899/#f97316/#6366f1/#10b981) only reach
        2.3-4.5:1 against white label text; these darkened variants clear 4.5:1. */
-    --accent-sky-btn: #2563eb;
-    --accent-pink-btn: #be185d;
-    --accent-orange-btn: #c2410c;
-    --accent-indigo-btn: #4338ca;
-    --accent-green-btn: #047857;
+    --accent-sky-btn: #4b277a;
+    --accent-pink-btn: #97288e;
+    --accent-orange-btn: #97288e;
+    --accent-indigo-btn: #4b277a;
+    --accent-green-btn: #6b41a3;
 
     /* Accessible per-hue TEXT tokens for the service pages' theme accents
        (teal/violet/indigo). Light values pass on white; dark values below
        pass on the dark card/background. */
-    --accent-teal-text: #115e59;
-    --accent-violet-text: #6d28d9;
-    --accent-indigo-text: #4338ca;
+    --accent-teal-text: #4b277a;
+    --accent-violet-text: #4b277a;
+    --accent-indigo-text: #4b277a;
     /* Batch 4 service-page accents: cyan (React), lime (Shopify), green (Node) */
-    --accent-cyan-text: #155e75;
-    --accent-lime-text: #3f6212;
-    --accent-green-text: #166534;
+    --accent-cyan-text: #4b277a;
+    --accent-lime-text: #97288e;
+    --accent-green-text: #4b277a;
     /* Batch 3 Process-card + fintech accents */
-    --accent-sky-text: #0369a1;
-    --accent-pink-text: #be185d;
-    --accent-orange-text: #9a3412;
-    --accent-amber-text: #92400e;
+    --accent-sky-text: #4b277a;
+    --accent-pink-text: #97288e;
+    --accent-orange-text: #97288e;
+    --accent-amber-text: #97288e;
     --accent-chime-text: #a86500;
     --accent-red-text: #b91c1c;
     /* Platform-brand FAQ accents. The raw brand hexes are passed to
@@ -58,69 +201,77 @@
        fail AA in one theme or the other: #3DDC84 Android, #96bf48 Shopify,
        #FF0000 YouTube, #E1306C Instagram, #0A66C2 LinkedIn, #0073AA WordPress.
        These keep each brand's hue and saturation and move only lightness. */
-    --accent-android-text: #188649;
-    --accent-shopify-text: #627f2c;
-    --accent-youtube-text: #cc0000; /* was #ed0000 (4.0:1 on #f0f0f0); 5.2:1 */
-    --accent-instagram-text: #c2185b; /* was #e02766 (4.0:1 on #f0f0f0); 5.2:1 */
-    --accent-linkedin-text: #0a65c0;
+    --accent-android-text: #97288e;
+    --accent-shopify-text: #97288e;
+    --accent-youtube-text: #97288e;
+    --accent-instagram-text: #97288e;
+    --accent-linkedin-text: #4b277a;
     /* Logo blues for the paid-ads pages (1 Dec 2026), deepened for text on light (>= 5.6:1 on #f0f0f0). */
-    --accent-google-text: #1a56c4;
-    --accent-meta-text: #0a58ca;
-    --accent-microsoft-text: #005a9e;
-    --accent-wordpress-text: #0071a7;
-    --accent-facebook-text: #0b5cd5; /* Facebook blue #1877F2 darkened: 5.3:1 on #f0f0f0, 6.0:1 on #fff */
-    --accent-pinterest-text: #c8001e; /* Pinterest red #E60023 darkened: 5.3:1 on #f0f0f0 */
+    --accent-google-text: #4b277a;
+    --accent-meta-text: #4b277a;
+    --accent-microsoft-text: #4b277a;
+    --accent-wordpress-text: #4b277a;
+    --accent-facebook-text: #4b277a;
+    --accent-pinterest-text: #97288e;
 
     /* Selection highlight color (overridden per page via data-page-theme) */
     --page-selection-bg: var(--brand-purple);
 
     /* Light Mode Colors */
-    --background: #f0f0f0;
-    --foreground: #000000;
+    --background: #f6f6f9;
+    --foreground: #111827;
     --card-bg: #ffffff;
-    --border-color: #cbcccf;
-    --hover-bg: #f9fafb;
-    --secondary-text: #374151;
+    --border-color: #dcdce5;
+    --hover-bg: #efeaf5;
+    --secondary-text: #4b5563;
     /* Darkened from #4b5563 for better contrast on #f0f0f0 */
   }
 
   /* Dark mode driven by [data-theme="dark"] on <html> */
   [data-theme="dark"] {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-    --card-bg: #1a1a1a;
-    --border-color: #2d2d2d;
-    --hover-bg: #262626;
-    --secondary-text: #9ca3af;
+    --background: #121016;
+    --foreground: #f1eff5;
+    --card-bg: #1b1822;
+    --border-color: #35303f;
+    --hover-bg: #2a2137;
+    --secondary-text: #b9b4c4;
     /* Lighter brand text variants for dark surfaces (WCAG AA >=4.5:1) */
-    --brand-blue-text: #38bdf8;
-    --brand-purple-text: #cd7ff5;
+    --brand-blue-text: #cbb2ee;
+    --brand-purple-text: #cbb2ee;
     /* Lighter accent text variants for dark surfaces */
-    --accent-teal-text: #5eead4;
-    --accent-violet-text: #c4b5fd;
-    --accent-indigo-text: #a5b4fc;
-    --accent-cyan-text: #67e8f9;
-    --accent-lime-text: #a3e635;
-    --accent-green-text: #4ade80;
-    --accent-sky-text: #7dd3fc;
-    --accent-pink-text: #f9a8d4;
-    --accent-orange-text: #fdba74;
-    --accent-amber-text: #fcd34d;
+    --accent-teal-text: #cbb2ee;
+    --accent-violet-text: #cbb2ee;
+    --accent-indigo-text: #cbb2ee;
+    --accent-cyan-text: #cbb2ee;
+    --accent-lime-text: #d98ad2;
+    --accent-green-text: #cbb2ee;
+    --accent-sky-text: #cbb2ee;
+    --accent-pink-text: #d98ad2;
+    --accent-orange-text: #d98ad2;
+    --accent-amber-text: #d98ad2;
     --accent-chime-text: #fc9700;
     --accent-red-text: #f87171;
     /* Platform-brand accents, lightened for the dark card */
-    --accent-android-text: #3fdc85;
-    --accent-shopify-text: #97c04a;
-    --accent-youtube-text: #ff4d4d; /* was #ff1c1c (4.50:1 on #1a1a1a); 5.3:1 */
-    --accent-instagram-text: #e4467c;
-    --accent-linkedin-text: #0f81f3;
+    --accent-android-text: #d98ad2;
+    --accent-shopify-text: #d98ad2;
+    --accent-youtube-text: #d98ad2;
+    --accent-instagram-text: #d98ad2;
+    --accent-linkedin-text: #cbb2ee;
     /* Logo blues for the paid-ads pages on dark (>= 6:1 on #1a1a1a). */
-    --accent-google-text: #8ab4f8;
-    --accent-meta-text: #4599ff;
-    --accent-microsoft-text: #4cc2ff;
-    --accent-wordpress-text: #0089cb;
-    --accent-facebook-text: #4599ff; /* Facebook blue lightened: 6.0:1 on #1a1a1a, 6.8:1 on #0a0a0a */
-    --accent-pinterest-text: #ff4d5e; /* Pinterest red lightened: 5.4:1 on #1a1a1a */
+    --accent-google-text: #cbb2ee;
+    --accent-meta-text: #cbb2ee;
+    --accent-microsoft-text: #cbb2ee;
+    --accent-wordpress-text: #cbb2ee;
+    --accent-facebook-text: #cbb2ee;
+    --accent-pinterest-text: #d98ad2;
+    --brand-purple: #7d4fc0;
+    --brand-blue: #7d4fc0;
+    --brand-chatbot: #7d4fc0;
+    --brand-teal: #7d4fc0;
+    --brand-seo: #7d4fc0;
+    --brand-orange: #b0459f;
+    --brand-yellow: #b0459f;
+    --brand-cyan: #7d4fc0;
   }
 
   body {

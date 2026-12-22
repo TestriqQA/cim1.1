@@ -18,7 +18,7 @@ export default function Hero() {
     const features = [
         { icon: Server, text: "REST APIs" },
         { icon: Network, text: "GraphQL" },
-        { icon: Boxes, text: <Link href="/services/web-design-development/saas-development-services" className="hover:text-[#339933] transition-colors">Microservices</Link> },
+        { icon: Boxes, text: <Link href="/services/web-design-development/saas-development-services" className="hover:text-(--rd-brand-text) transition-colors">Microservices</Link> },
         { icon: Zap, text: "Real-time" },
         { icon: KeyRound, text: "Authentication" },
         { icon: Cloud, text: "Cloud Native" },
@@ -41,7 +41,7 @@ export default function Hero() {
                 <div
                     className="absolute inset-0 opacity-[0.03]"
                     style={{
-                        backgroundImage: `linear-gradient(#339933 1px, transparent 1px), linear-gradient(90deg, #339933 1px, transparent 1px)`,
+                        backgroundImage: `none`,
                         backgroundSize: "60px 60px",
                     }}
                 />
@@ -66,7 +66,7 @@ export default function Hero() {
                         <div
                             className="inline-flex items-center gap-2 px-4 py-2 rounded-full border"
                             style={{
-                                background: "linear-gradient(135deg, color-mix(in srgb, #339933 10%, transparent), color-mix(in srgb, #68a063 5%, transparent))",
+                                background: "color-mix(in srgb, #6b41a3 10%, transparent)",
                                 borderColor: "color-mix(in srgb, #339933 30%, transparent)",
                             }}
                         >
@@ -137,9 +137,9 @@ export default function Hero() {
                         <div className="flex flex-wrap justify-center lg:justify-start gap-4 pt-4">
                             <Link
                                 href="/contact"
-                                className="group w-full sm:w-auto inline-flex items-center justify-center gap-2 min-h-12 sm:min-h-0 px-4 sm:px-6 py-2 sm:py-3 rounded-xl text-sm sm:text-base font-semibold transition-all duration-300 hover:scale-105 hover:shadow-xl hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-xl focus-visible:brightness-120"
+                                className="group w-full sm:w-auto inline-flex items-center justify-center gap-2 min-h-12 sm:min-h-0 px-4 sm:px-6 py-2 sm:py-3 rounded-xl text-sm sm:text-base font-semibold transition-all duration-300 hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-xl focus-visible:brightness-120 rd-cta"
                                 style={{
-                                    background: "linear-gradient(135deg, #2B7F2B, #215732)",
+                                    background: "#6b41a3",
                                     color: "#ffffff",
                                 }}
                             >
@@ -168,7 +168,7 @@ export default function Hero() {
                                 className="relative w-full max-w-lg aspect-square rounded-3xl overflow-hidden border"
                                 style={{
                                     borderColor: "color-mix(in srgb, #339933 30%, var(--border-color))",
-                                    background: "linear-gradient(135deg, color-mix(in srgb, #339933 5%, var(--card-bg)), var(--card-bg))",
+                                    background: "color-mix(in srgb, #6b41a3 5%, var(--card-bg))",
                                 }}
                             >
                                 <Image
@@ -191,7 +191,7 @@ export default function Hero() {
                                 <div className="flex items-center gap-3">
                                     <div
                                         className="w-12 h-12 rounded-xl flex items-center justify-center"
-                                        style={{ background: "linear-gradient(135deg, #339933, #215732)" }}
+                                        style={{ background: "#6b41a3" }}
                                     >
                                         <CheckCircle2 className="w-6 h-6 text-white" />
                                     </div>
@@ -217,7 +217,7 @@ export default function Hero() {
                                 <div className="flex items-center gap-3">
                                     <div
                                         className="w-12 h-12 rounded-xl flex items-center justify-center"
-                                        style={{ background: "linear-gradient(135deg, #68a063, #339933)" }}
+                                        style={{ background: "#6b41a3" }}
                                     >
                                         <Gauge className="w-6 h-6 text-white" aria-hidden="true" />
                                     </div>

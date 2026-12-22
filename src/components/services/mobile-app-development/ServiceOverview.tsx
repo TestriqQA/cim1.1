@@ -10,37 +10,37 @@ export default function ServiceOverview() {
             icon: Smartphone,
             title: "Native App Development",
             description: <span>Build high-performance <Link href="/services/mobile-app-development/ios-app-development-company" className="underline underline-offset-2 hover:text-[var(--brand-purple-text)]">iOS</Link> and <Link href="/services/mobile-app-development/android-app-development-company" className="underline underline-offset-2 hover:text-[var(--brand-purple-text)]">Android apps</Link> with Swift 6/SwiftUI and Kotlin/Jetpack Compose. Leverage 100% device capabilities and AR/VR integration.</span>,
-            gradient: "from-[#667eea] to-[#764ba2]"
+            gradient: "bg-[#4b277a] "
         },
         {
             icon: ReactLogo,
             title: "Cross-Platform Solutions",
             description: "Deploy to iOS & Android simultaneously with Flutter and React Native. Save 40% development cost while maintaining native-like performance.",
-            gradient: "from-[#f093fb] to-[#f5576c]"
+            gradient: "bg-[#4b277a] "
         },
         {
             icon: Zap,
             title: "Performance Optimization",
             description: "Achieve <2s launch time, 60 FPS animations, and extensive stability testing. Expert optimization with efficient databases, advanced caching, code splitting, and CDN integration.",
-            gradient: "from-[#4facfe] to-[#00f2fe]"
+            gradient: "bg-[#4b277a] "
         },
         {
             icon: Palette,
             title: "User-Centric Design",
             description: <span>Create conversion-optimized interfaces with higher engagement. <Link href="/blog/ui-ux-design-principles-best-practices" className="underline underline-offset-2 hover:text-[var(--brand-purple-text)]">WCAG 2.2 AA compliant designs</Link> backed by 10,000+ hours of user research and A/B testing data.</span>,
-            gradient: "from-[#43e97b] to-[#38f9d7]"
+            gradient: "bg-[#4b277a] "
         },
         {
             icon: Server,
             title: "Scalable Backend",
             description: <span>Build enterprise-grade infrastructure supporting 10,000+ concurrent users. Multi-tenant architecture with <Link href="/services/web-design-development/nodejs-backend" className="underline underline-offset-2 hover:text-[var(--brand-purple-text)]">Node.js</Link>, Python, .NET, and cloud services (<Link href="/services/web-design-development/aws-development-services" className="underline underline-offset-2 hover:text-[var(--brand-purple-text)]">AWS</Link>, Google Cloud, Azure).</span>,
-            gradient: "from-[#fa709a] to-[#fee140]"
+            gradient: "bg-[#97288e] "
         },
         {
             icon: Shield,
             title: "Enterprise Security",
             description: <span>Implement AES-256 encryption, OAuth 2.0 authentication, and OWASP Mobile Top 10 compliance. GDPR, HIPAA, PCI-DSS, and <Link href="/services/mobile-app-development/enterprise-application-development-services" className="underline underline-offset-2 hover:text-[var(--brand-purple-text)]">SOC 2-aligned practices</Link> with a strong security track record.</span>,
-            gradient: "from-[#30cfd0] to-[#330867]"
+            gradient: "bg-[#4b277a] "
         }
     ];
 
@@ -82,7 +82,7 @@ export default function ServiceOverview() {
                             >
                                 <div className="flex items-start gap-4">
                                     <div
-                                        className={`flex-shrink-0 w-12 h-12 rounded-lg p-2.5 transition-all duration-300 group-hover:scale-110 group-hover:rotate-6 bg-gradient-to-br ${service.gradient}`}
+                                        className={`flex-shrink-0 w-12 h-12 rounded-lg p-2.5 transition-all duration-300 group-hover:scale-110 group-hover:rotate-6 ${service.gradient}`}
                                     >
                                         <Icon className="w-full h-full text-white" />
                                     </div>

@@ -7,7 +7,7 @@ export default function ServiceOverview() {
             icon: Workflow,
             title: "Process Automation",
             description: <span>Streamline repetitive tasks and eliminate manual work with <Link href="/services/ai-chatbots-services" className="hover:text-[var(--brand-blue-text)] underline underline-offset-2">intelligent automation workflows</Link> that run 24/7.</span>,
-            gradient: "from-blue-500 to-cyan-500",
+            gradient: "bg-blue-500 ",
             iconBg: "bg-blue-500/10",
             iconColor: "text-blue-500",
         },
@@ -15,7 +15,7 @@ export default function ServiceOverview() {
             icon: Cpu,
             title: "Operational Efficiency",
             description: <span>Reduce operational costs by automating complex business processes and improving resource allocation with Operational Efficiency.</span>,
-            gradient: "from-purple-500 to-pink-500",
+            gradient: "bg-purple-500 ",
             iconBg: "bg-purple-500/10",
             iconColor: "text-purple-500",
         },
@@ -23,7 +23,7 @@ export default function ServiceOverview() {
             icon: TrendingUp,
             title: "Cost Reduction",
             description: <span>Achieve significant savings through reduced labor costs, fewer errors, and optimized resource utilization.</span>,
-            gradient: "from-green-500 to-emerald-500",
+            gradient: "bg-green-500 ",
             iconBg: "bg-green-500/10",
             iconColor: "text-green-500",
         },
@@ -31,7 +31,7 @@ export default function ServiceOverview() {
             icon: Sparkles,
             title: "Intelligent Decision-Making",
             description: <span>Leverage <Link href="/blog/data-analytics-insights-action" className="hover:text-[var(--accent-orange-text)] underline underline-offset-2">Intelligent Decision-Making</Link> and AI-driven insights to make data-backed decisions faster and with greater accuracy.</span>,
-            gradient: "from-orange-500 to-amber-500",
+            gradient: "bg-orange-500 ",
             iconBg: "bg-orange-500/10",
             iconColor: "text-orange-500",
         },
@@ -71,7 +71,7 @@ export default function ServiceOverview() {
                             >
                                 {/* Gradient overlay on hover */}
                                 <div
-                                    className={`absolute inset-0 bg-gradient-to-br ${benefit.gradient} opacity-0 group-hover:opacity-5 transition-opacity duration-500`}
+                                    className={`absolute inset-0 ${benefit.gradient} opacity-0 group-hover:opacity-5 transition-opacity duration-500`}
                                 />
 
                                 {/* Icon container with enhanced styling */}
@@ -99,7 +99,7 @@ export default function ServiceOverview() {
 
                                 {/* Bottom accent line */}
                                 <div
-                                    className={`absolute bottom-0 left-0 h-1 w-0 bg-gradient-to-r ${benefit.gradient} group-hover:w-full transition-all duration-500`}
+                                    className={`absolute bottom-0 left-0 h-1 w-0 ${benefit.gradient} group-hover:w-full transition-all duration-500`}
                                 />
                             </div>
                         );

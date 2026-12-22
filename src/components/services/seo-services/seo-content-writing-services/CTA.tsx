@@ -5,20 +5,20 @@ import Link from "next/link";
 
 export default function CTA() {
     // Content SEO Emerald theme color
-    const contentEmerald = "#10b981";
+    const contentEmerald = "#5c359a";
 
     return (
         <section className="py-16 md:py-20 relative overflow-hidden border-t" style={{ backgroundColor: "var(--background)", borderColor: "#555555" }}>
             {/* Background Gradient */}
             <div
-                className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-emerald-500 to-transparent opacity-50"
+                className="absolute inset-x-0 top-0 h-px bg-emerald-500 opacity-50"
             />
 
             <div className="mx-auto px-6 md:px-12 xl:px-20 relative z-10">
                 <div
                     className="relative rounded-3xl overflow-hidden border p-6 sm:p-8 md:p-12 text-center"
                     style={{
-                        background: "linear-gradient(135deg, var(--card-bg) 0%, var(--background) 100%)",
+                        background: "var(--card-bg)",
                         borderColor: "var(--border-color)"
                     }}
                 >
@@ -62,9 +62,9 @@ export default function CTA() {
                             (Technical SEO set, 1 Dec 2026). The slight grow on hover stays. */}
                         <Link
                             href="/contact"
-                            className="w-full sm:w-auto inline-flex items-center justify-center px-4 py-4 md:px-10 md:py-5 rounded-full font-bold text-sm sm:text-base md:text-lg text-white transition-all transform hover:scale-105"
+                            className="w-full sm:w-auto inline-flex items-center justify-center px-4 py-4 md:px-10 md:py-5 rounded-md font-bold text-sm sm:text-base md:text-lg text-white transition-all transform rd-cta"
                             style={{
-                                backgroundColor: "#15803d",
+                                backgroundColor: "#5c35a0",
                             }}
                         >
                             <span className="text-center">Book Your Free Content Strategy Audit Today</span>
@@ -72,7 +72,7 @@ export default function CTA() {
                         </Link>
                         <Link
                             href="/contact"
-                            className="w-full sm:w-auto inline-flex items-center justify-center px-4 py-4 md:px-10 md:py-5 rounded-full font-bold text-sm sm:text-base md:text-lg border transition-all hover:bg-accent"
+                            className="w-full sm:w-auto inline-flex items-center justify-center px-4 py-4 md:px-10 md:py-5 rounded-md font-bold text-sm sm:text-base md:text-lg border transition-all hover:bg-accent"
                             style={{
                                 borderColor: "var(--border-color)",
                                 color: "var(--foreground)"

@@ -12,12 +12,12 @@ export default function SolutionTypes() {
     // hover border, text = the site's light/dark-safe text token for the icon,
     // fill = the tile's hover fill (white icon >= 5:1).
     const palette = {
-        indigo: { color: "#6366f1", text: "var(--accent-indigo-text)", fill: "#4338ca" }, // Enterprise Sales: corporate
-        green: { color: "#22c55e", text: "var(--accent-green-text)", fill: "#15803d" }, // B2B Lead Generation: conversions
-        amber: { color: "#f59e0b", text: "var(--accent-amber-text)", fill: "#b45309" }, // Education & Training: learning
-        teal: { color: "#14b8a6", text: "var(--accent-teal-text)", fill: "#0f766e" }, // Recruitment Ads: people, talent
+        indigo: { color: "#7447b4", text: "var(--accent-indigo-text)", fill: "#7447b6" }, // Enterprise Sales: corporate
+        green: { color: "#5c359e", text: "var(--accent-green-text)", fill: "#5c35a0" }, // B2B Lead Generation: conversions
+        amber: { color: "#a93c96", text: "var(--accent-amber-text)", fill: "#a93c98" }, // Education & Training: learning
+        teal: { color: "#5c3595", text: "var(--accent-teal-text)", fill: "#5c3597" }, // Recruitment Ads: people, talent
         red: { color: "#ef4444", text: "var(--accent-red-text)", fill: "#b91c1c" }, // Account-Based Marketing: bullseye
-        violet: { color: "#8b5cf6", text: "var(--accent-violet-text)", fill: "#6d28d9" }, // Thought Leadership: ideas
+        violet: { color: "#7447b8", text: "var(--accent-violet-text)", fill: "#7447ba" }, // Thought Leadership: ideas
     };
 
     // Icons match their heading: B2B Lead Generation Magnet (was Briefcase, the

@@ -233,7 +233,7 @@ export default function BlogClient({ initialPosts, categories, popularPosts, tag
                                     <div className="flex flex-wrap gap-3">
                                         <Link
                                             href="#more-articles"
-                                            className="inline-flex items-center gap-2 px-6 py-3 rounded-xl font-semibold text-white text-sm transition-all duration-300 hover:shadow-lg hover:scale-105"
+                                            className="inline-flex items-center gap-2 px-6 py-3 rounded-xl font-semibold text-white text-sm transition-all duration-300 rd-cta"
                                             style={{ backgroundColor: "var(--brand-purple-btn)" }}
                                         >
                                             Explore All Articles
@@ -274,7 +274,7 @@ export default function BlogClient({ initialPosts, categories, popularPosts, tag
                                                 sizes="(max-width: 1024px) 100vw, 50vw"
                                                 className="object-cover transition-transform duration-500 group-hover:scale-105"
                                             />
-                                            <div className="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent" />
+                                            <div className="absolute inset-0 bg-black/40 " />
                                         </div>
 
                                         {/* Content Section - Bottom Half */}
@@ -397,7 +397,7 @@ export default function BlogClient({ initialPosts, categories, popularPosts, tag
                                                         count: visibleCount + LOAD_STEP,
                                                     })
                                                 }
-                                                className="rounded-full border px-6 py-3 text-sm font-semibold transition-colors bg-[var(--card-bg)] hover:bg-[var(--hover-bg)] border-[var(--border-color)] text-[var(--foreground)]"
+                                                className="rounded-md border px-6 py-3 text-sm font-semibold transition-colors bg-[var(--card-bg)] hover:bg-[var(--hover-bg)] border-[var(--border-color)] text-[var(--foreground)]"
                                             >
                                                 Show the next {nextBatch} {nextBatch === 1 ? "blog" : "blogs"}
                                             </button>
@@ -431,7 +431,7 @@ export default function BlogClient({ initialPosts, categories, popularPosts, tag
                                     </p>
                                     <Link
                                         href="/blog"
-                                        className="px-4 py-2 rounded-lg font-medium text-sm text-white transition-all inline-block"
+                                        className="px-4 py-2 rounded-lg font-medium text-sm text-white transition-all inline-block rd-cta"
                                         style={{ backgroundColor: "var(--brand-purple-btn)" }}
                                     >
                                         View All Posts
@@ -468,7 +468,7 @@ export default function BlogClient({ initialPosts, categories, popularPosts, tag
                         <div
                             className="absolute inset-0"
                             style={{
-                                background: "linear-gradient(135deg, color-mix(in srgb, var(--brand-purple) 10%, transparent), color-mix(in srgb, var(--brand-cyan) 10%, transparent))",
+                                background: "color-mix(in srgb, var(--brand-purple) 10%, transparent)",
                             }}
                         />
 
@@ -495,7 +495,7 @@ export default function BlogClient({ initialPosts, categories, popularPosts, tag
                             <div className="flex flex-col sm:flex-row gap-4 justify-center">
                                 <Link
                                     href="/contact"
-                                    className="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-xl font-semibold text-white transition-all duration-300 hover:shadow-xl hover:shadow-purple-500/25 hover:scale-105"
+                                    className="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-xl font-semibold text-white transition-all duration-300 rd-cta"
                                     style={{ backgroundColor: "var(--brand-purple-btn)" }}
                                 >
                                     Get Started

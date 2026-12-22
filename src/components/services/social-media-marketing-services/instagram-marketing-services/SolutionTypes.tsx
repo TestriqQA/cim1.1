@@ -12,7 +12,7 @@ import Link from "next/link";
 
 // Colour cards: each industry keeps its colour. `color` is decorative only (top line, tints, hover border);
 // text uses the theme token (`text`), and the hover icon fill is a darker shade so white stays >= 4.5:1:
-// magenta #c2185b 5.9:1, purple #9d2b6b 7.0:1, orange #c2410c 5.2:1, violet #6b2d96 8.6:1, indigo #3049c9 7.2:1.
+// magenta #c2185b 5.9:1, purple #9d2b6b 7.0:1, orange #a93c9d 5.2:1, violet #6b2d96 8.6:1, indigo #3049c9 7.2:1.
 // Icons: Fashion & Beauty = Shirt (was Palette, which the Process uses for creative work), Healthcare = HeartPulse
 // (was Heart, which means engagement in the hero), Real Estate = Home (was Shirt), B2B & Tech = Building2 (was Sparkles,
 // which means trend agility in Why Choose Us).
@@ -60,7 +60,7 @@ const solutions: Solution[] = [
         color: "#F77737",
         text: "var(--accent-orange-text)",
         hoverBorder: "hover:!border-[#F77737]",
-        hoverFill: "group-hover:!bg-[#c2410c]",
+        hoverFill: "group-hover:!bg-[#a93c9d]",
     },
     {
         icon: Home,

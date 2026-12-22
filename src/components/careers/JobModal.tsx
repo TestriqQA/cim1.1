@@ -107,7 +107,7 @@ export default function JobModal({ job, isOpen, onClose }: JobModalProps) {
                             </div>
                             <button
                                 onClick={onClose}
-                                className="px-8 py-3 rounded-full font-bold text-white transition-transform hover:scale-105 shadow-lg"
+                                className="px-8 py-3 rounded-md font-bold text-white transition-transform rd-cta"
                                 style={{ background: "var(--brand-blue)" }}
                             >
                                 Close
@@ -173,8 +173,8 @@ export default function JobModal({ job, isOpen, onClose }: JobModalProps) {
                     <div className="sticky bottom-0 p-6 border-t backdrop-blur-md bg-[var(--card-bg)]/90 flex justify-end" style={{ borderColor: "var(--border-color)" }}>
                         <button
                             onClick={() => setShowForm(true)}
-                            className="inline-flex items-center gap-2 px-8 py-3 rounded-full font-bold text-white transition-transform hover:scale-105 shadow-lg"
-                            style={{ background: "linear-gradient(90deg, var(--brand-blue), var(--brand-purple))" }}
+                            className="inline-flex items-center gap-2 px-8 py-3 rounded-md font-bold text-white transition-transform rd-cta"
+                            style={{ background: "var(--brand-blue)" }}
                         >
                             Apply for this Role
                             <ArrowRight className="w-5 h-5" />

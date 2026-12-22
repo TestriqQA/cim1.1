@@ -14,9 +14,9 @@ export default function BrandPackages() {
     // shadows keep the raw hex so `${color}NN`-style interpolation stays valid.
     const textAccent = (c: string): string => {
         const map: Record<string, string> = {
-            "#fab900": "var(--accent-amber-text)",
-            "#bc3feb": "var(--brand-purple-text)",
-            "#00b5ca": "var(--accent-teal-text)",
+            "#a93ca3": "var(--accent-amber-text)",
+            "#5c35a8": "var(--brand-purple-text)",
+            "#5c35a5": "var(--accent-teal-text)",
         };
         return map[c.toLowerCase()] ?? c;
     };
@@ -40,7 +40,7 @@ export default function BrandPackages() {
                 { text: "Full Corporate Suite", included: false },
                 { text: "Copyright Transfer", included: false },
             ],
-            color: "#00b5ca",
+            color: "#5c35a5",
             cta: "Get Custom Quote",
         },
         {
@@ -61,7 +61,7 @@ export default function BrandPackages() {
                 { text: "Full Corporate Suite", included: false },
                 { text: "Copyright Transfer", included: false },
             ],
-            color: "#fab900",
+            color: "#a93ca3",
             cta: "Get Custom Quote",
         },
         {
@@ -82,7 +82,7 @@ export default function BrandPackages() {
                 { text: "Brand Strategy Workshop", included: true },
                 { text: "Global Launch Support", included: true },
             ],
-            color: "#bc3feb",
+            color: "#5c35a8",
             cta: "Contact Us",
         },
     ];
@@ -135,7 +135,7 @@ export default function BrandPackages() {
                                 {/* Popular Badge */}
                                 {isPopular && (
                                     <div
-                                        className="absolute -top-4 left-1/2 -translate-x-1/2 px-4 py-1.5 rounded-full text-sm font-bold text-black z-10"
+                                        className="absolute -top-4 left-1/2 -translate-x-1/2 px-4 py-1.5 rounded-full text-sm font-bold text-white z-10"
                                         style={{ backgroundColor: "var(--brand-yellow)" }}
                                     >
                                         Recommended
@@ -157,7 +157,7 @@ export default function BrandPackages() {
                                         <div
                                             className="w-12 h-12 rounded-xl p-2.5 transition-all duration-300"
                                             style={{
-                                                backgroundColor: `${pkg.color}20`,
+                                                backgroundColor: "var(--rd-tint)",
                                                 transform: isHovered ? "rotate(-5deg) scale(1.1)" : "rotate(0) scale(1)",
                                             }}
                                         >
@@ -225,8 +225,8 @@ export default function BrandPackages() {
                                         href="/contact"
                                         className="flex items-center justify-center gap-2 w-full py-3 rounded-full font-semibold transition-all duration-300 hover:scale-105"
                                         style={{
-                                            backgroundColor: isPopular ? "var(--brand-yellow)" : `${pkg.color}20`,
-                                            color: isPopular ? "#000" : textAccent(pkg.color),
+                                            backgroundColor: isPopular ? "var(--brand-yellow)" : "var(--rd-tint)",
+                                            color: isPopular ? "#fff" : "var(--rd-brand-text)",
                                         }}
                                     >
                                         {pkg.cta}

@@ -18,7 +18,7 @@ export default function SolutionTypes() {
     const [activeIdx, setActiveIdx] = useState<number | null>(null);
 
     // E-commerce SEO Light Blue theme color
-    const commerceBlue = "#0EA5E9";
+    const commerceBlue = "#7447c0";
 
     // Icons by meaning (Technical SEO set, 30 Nov 2026), the same as the hero's
     // "Platforms We Optimize" tiles: Shopify = ShoppingBasket (its logo is a
@@ -68,21 +68,21 @@ export default function SolutionTypes() {
             title: "Electronics & Tech",
             description: "Ecommerce SEO for Electronics and Tech Stores: Technical spec optimization, comparison pages, and detailed product specifications that rank for high-value tech queries.",
             icon: Laptop,
-            color: "#3B82F6",
+            color: "#7447b0",
         },
         {
             id: "health",
             title: "Health & Beauty",
             description: <>Ecommerce SEO for <Link href="/services/web-design-development/healthcare-portals" className="underline underline-offset-2 hover:underline" style={{ color: "var(--accent-sky-text)" }}>Health and Beauty Products</Link>: Navigate supplement/cosmetic regulations, optimize ingredient-focused content, and build authority with scientific backing.</>,
             icon: Sparkles,
-            color: "#EC4899",
+            color: "#a93c90",
         },
         {
             id: "home",
             title: "Home & Furniture",
             description: "Ecommerce SEO for Home and Furniture Stores: Large-item optimization, room-specific categories, style guides, and visual merchandising SEO tactics.",
             icon: Sofa,
-            color: "#F59E0B",
+            color: "#a93c96",
         },
     ];
 
@@ -92,24 +92,24 @@ export default function SolutionTypes() {
         "#96bf48": "var(--accent-lime-text)",
         "#f46f25": "var(--accent-orange-text)",
         "#96588a": "var(--accent-violet-text)",
-        "#0ea5e9": "var(--accent-sky-text)",
-        "#3b82f6": "var(--brand-blue-text)",
-        "#ec4899": "var(--accent-pink-text)",
-        "#f59e0b": "var(--accent-amber-text)",
+        "#7447c0": "var(--accent-sky-text)",
+        "#7447b0": "var(--brand-blue-text)",
+        "#a93c90": "var(--accent-pink-text)",
+        "#a93c96": "var(--accent-amber-text)",
     };
     const textAccent = (color: string) => textAccentMap[color.toLowerCase()] ?? color;
 
     // Glyph colour for the ACTIVE chip, whose background is the brand fill itself.
     // White clears WCAG 1.4.11's 3:1 on the darker fills but not the paler ones
-    // (#96bf48 2.13, #0ea5e9 2.77, #f46f25 2.94, #f59e0b 2.15), so those take a
+    // (#96bf48 2.13, #7447c0 2.77, #f46f25 2.94, #a93c96 2.15), so those take a
     // dark glyph instead - the brand fill is never altered. The BigCommerce card
     // fills with var(--secondary-text), which flips between themes, so its glyph
     // tracks var(--card-bg) and stays legible in both.
     const onAccentFgMap: Record<string, string> = {
         "#96bf48": "#1c1c1c",
         "#f46f25": "#1c1c1c",
-        "#0ea5e9": "#1c1c1c",
-        "#f59e0b": "#1c1c1c",
+        "#7447c0": "#1c1c1c",
+        "#a93c96": "#1c1c1c",
         "var(--secondary-text)": "var(--card-bg)",
     };
     const onAccentFg = (color: string) => onAccentFgMap[color.toLowerCase()] ?? "white";

@@ -20,32 +20,32 @@ const industries: Industry[] = [
         title: "Media Agencies",
         description: "High-Traffic News Portals designed for breaking news cycles.",
         tags: ["High Availability", "Real-time indexing", "Ad revenue optimization"],
-        color: "from-[#a855f7] to-[#9333ea]",
-        iconColor: "#a855f7",
+        color: "bg-[#4b277a] ",
+        iconColor: "#7447bc",
     },
     {
         icon: Building2,
         title: "Corporate Brands",
         description: "Thought Leadership Blogs that establish authority and drive leads.",
         tags: ["40% Increase in B2B Leads", "Brand authority", "CRM integration"],
-        color: "from-[#8b5cf6] to-[#7c3aed]",
-        iconColor: "#8b5cf6",
+        color: "bg-[#4b277a] ",
+        iconColor: "#7447b8",
     },
     {
         icon: Laptop,
         title: "Independent Creators",
         description: "Subscription-Based Magazines with built-in paywalls and newsletters.",
         tags: ["Higher Revenue via Paywalls", "Member management", "Exclusive content"],
-        color: "from-[#ec4899] to-[#db2777]",
-        iconColor: "#ec4899",
+        color: "bg-[#97288e] ",
+        iconColor: "#a93c90",
     },
     {
         icon: Landmark,
         title: "Local Governments",
         description: "Community Info Portals for public service announcements and engagement.",
         tags: ["Improved Engagement", "Accessibility compliant", "Public notifications"],
-        color: "from-[#d946ef] to-[#c026d3]",
-        iconColor: "#d946ef",
+        color: "bg-[#4b277a] ",
+        iconColor: "#a93ca6",
     },
 ];
 
@@ -77,8 +77,8 @@ export default function UseCases() {
                     <div
                         className="inline-flex items-center gap-2 px-4 py-2 rounded-full mb-6 border"
                         style={{
-                            backgroundColor: "color-mix(in srgb, #a855f7 5%, transparent)",
-                            borderColor: "color-mix(in srgb, #a855f7 20%, transparent)",
+                            backgroundColor: "color-mix(in srgb, #7447bc 5%, transparent)",
+                            borderColor: "color-mix(in srgb, #7447bc 20%, transparent)",
                         }}
                     >
                         <Factory className="w-4 h-4" aria-hidden="true" style={{ color: "var(--brand-purple-text)" }} />
@@ -109,7 +109,7 @@ export default function UseCases() {
                                 style={{ backgroundColor: "var(--card-bg)", "--card-accent": industry.iconColor } as CSSProperties}
                             >
                                 <div className="flex items-center gap-4 mb-4">
-                                    <div className={`w-12 h-12 rounded-xl flex items-center justify-center flex-shrink-0 bg-gradient-to-br ${industry.color}`}>
+                                    <div className={`w-12 h-12 rounded-xl flex items-center justify-center flex-shrink-0 ${industry.color}`}>
                                         <Icon className="w-6 h-6 text-white" aria-hidden="true" />
                                     </div>
                                     <h3 className="text-xl font-bold" style={{ color: "var(--foreground)" }}>
@@ -168,7 +168,7 @@ export default function UseCases() {
                         )}
                         <Link
                             href={industriesCta.href ?? "/contact"}
-                            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 sm:px-8 py-4 rounded-full font-semibold text-white text-sm sm:text-lg text-center bg-gradient-to-r from-[#9333ea] to-[#7e22ce] transition-all duration-300 hover:scale-105 hover:shadow-xl hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-xl focus-visible:brightness-120"
+                            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 sm:px-8 py-4 rounded-md font-semibold text-white text-sm sm:text-lg text-center bg-[#4b277a] transition-all duration-300 hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-xl focus-visible:brightness-120 rd-cta"
                         >
                             {industriesCta.label}
                             <ArrowRight className="w-5 h-5 flex-shrink-0" aria-hidden="true" />
@@ -176,7 +176,7 @@ export default function UseCases() {
                         {industriesCta.secondary && (
                             <Link
                                 href={industriesCta.secondary.href}
-                                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 mt-4 sm:mt-0 sm:ml-4 px-4 sm:px-8 py-4 rounded-full font-semibold text-sm sm:text-lg text-center border border-[var(--border-color)] transition-colors duration-200 hover:border-[#a855f7] focus-visible:outline-none focus-visible:border-[#a855f7]"
+                                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 mt-4 sm:mt-0 sm:ml-4 px-4 sm:px-8 py-4 rounded-md font-semibold text-sm sm:text-lg text-center border border-[var(--border-color)] transition-colors duration-200 hover:border-(--rd-brand-text) focus-visible:outline-none focus-visible:border-(--rd-brand-text)"
                                 style={{ color: "var(--foreground)" }}
                             >
                                 {industriesCta.secondary.label}

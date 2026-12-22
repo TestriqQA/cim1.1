@@ -9,7 +9,7 @@ export default function ServiceOverview() {
             icon: Bot,
             title: "Automation",
             description: <span>Automate repetitive customer interactions and reduce manual workload by up to 80% with <Link href="/services/ai-workflows-automations-services" className="underline underline-offset-2 hover:text-[var(--brand-blue-text)] transition-colors">intelligent workflows</Link>.</span>,
-            gradient: "from-cyan-500 via-blue-500 to-indigo-600",
+            gradient: "bg-cyan-500 ",
             iconBg: "bg-blue-500/10",
             iconColor: "text-blue-500",
             badgeColor: "bg-blue-500",
@@ -21,7 +21,7 @@ export default function ServiceOverview() {
             icon: MessageCircle,
             title: "Customer Engagement",
             description: <span>Deliver personalized, context-aware conversations that improve <Link href="/services/social-media-marketing-services" className="underline underline-offset-2 hover:text-[var(--accent-violet-text)]">customer satisfaction</Link> and loyalty.</span>,
-            gradient: "from-purple-500 via-pink-500 to-rose-500",
+            gradient: "bg-purple-500 ",
             iconBg: "bg-purple-500/10",
             iconColor: "text-purple-500",
             badgeColor: "bg-purple-500",
@@ -33,7 +33,7 @@ export default function ServiceOverview() {
             icon: Clock,
             title: "24/7 Availability",
             description: "Provide round-the-clock support without increasing operational costs or team size.",
-            gradient: "from-emerald-500 via-teal-500 to-cyan-500",
+            gradient: "bg-emerald-500 ",
             iconBg: "bg-emerald-500/10",
             iconColor: "text-emerald-500",
             badgeColor: "bg-emerald-500",
@@ -45,7 +45,7 @@ export default function ServiceOverview() {
             icon: PiggyBank,
             title: "Cost Efficiency",
             description: "Reduce customer support costs while improving response times and resolution rates.",
-            gradient: "from-orange-500 via-amber-500 to-yellow-500",
+            gradient: "bg-orange-500 ",
             iconBg: "bg-orange-500/10",
             iconColor: "text-orange-500",
             badgeColor: "bg-orange-500",
@@ -157,7 +157,7 @@ export default function ServiceOverview() {
                                     >
                                         {/* Animated gradient overlay */}
                                         <div
-                                            className={`absolute inset-0 bg-gradient-to-br ${feature.gradient} opacity-0 group-hover:opacity-10 transition-opacity duration-500 animate-gradient-rotate`}
+                                            className={`absolute inset-0 ${feature.gradient} opacity-0 group-hover:opacity-10 transition-opacity duration-500 animate-gradient-rotate`}
                                         />
 
                                         {/* Dancing border */}
@@ -165,10 +165,10 @@ export default function ServiceOverview() {
                                             className={`absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-500`}
                                         >
                                             <div
-                                                className={`absolute inset-0 rounded-2xl bg-gradient-to-r ${feature.gradient}`}
+                                                className={`absolute inset-0 rounded-2xl ${feature.gradient}`}
                                                 style={{
                                                     padding: "2px",
-                                                    WebkitMask: "linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0)",
+                                                    WebkitMask: "#fff 0 0 content-box, #fff 0 0",
                                                     WebkitMaskComposite: "xor",
                                                     maskComposite: "exclude",
                                                 }}
@@ -212,7 +212,7 @@ export default function ServiceOverview() {
 
                                             {/* Stat label */}
                                             <div className="flex items-center gap-2 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                                                <div className={`w-1.5 h-1.5 rounded-full bg-gradient-to-r ${feature.gradient}`} />
+                                                <div className={`w-1.5 h-1.5 rounded-full ${feature.gradient}`} />
                                                 <span className="text-xs font-semibold" style={{ color: "var(--accent-indigo-text)" }}>
                                                     {feature.statLabel}
                                                 </span>
@@ -239,7 +239,7 @@ export default function ServiceOverview() {
                             }}
                         >
                             {/* Animated background gradient */}
-                            <div className="absolute inset-0 bg-gradient-to-r from-blue-500/5 via-purple-500/5 to-pink-500/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500 animate-gradient-rotate" />
+                            <div className="absolute inset-0 bg-blue-500/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500 animate-gradient-rotate" />
 
                             <div className="relative z-10 flex flex-col md:flex-row items-center justify-between gap-6">
                                 <div className="flex flex-col sm:flex-row items-center gap-4">

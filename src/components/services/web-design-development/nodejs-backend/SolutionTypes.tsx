@@ -31,7 +31,7 @@ export default function SolutionTypes() {
     const solutions = [
         {
             icon: Server,
-            title: <Link href="/services/web-design-development/headless-traditional-cms" className="hover:text-[#339933] transition-colors">REST API Development</Link>,
+            title: <Link href="/services/web-design-development/headless-traditional-cms" className="hover:text-(--rd-brand-text) transition-colors">REST API Development</Link>,
             description:
                 "Standard RESTful APIs with clean endpoints, proper HTTP methods, and comprehensive documentation.",
             features: [
@@ -59,7 +59,7 @@ export default function SolutionTypes() {
         },
         {
             icon: Boxes,
-            title: <Link href="/services/web-design-development/saas-development-services" className="hover:text-[#339933] transition-colors">Microservices</Link>,
+            title: <Link href="/services/web-design-development/saas-development-services" className="hover:text-(--rd-brand-text) transition-colors">Microservices</Link>,
             description:
                 "Distributed systems with independent services that scale and deploy separately.",
             features: [
@@ -87,7 +87,7 @@ export default function SolutionTypes() {
         },
         {
             icon: Smartphone,
-            title: <Link href="/services/mobile-app-development" className="hover:text-[#339933] transition-colors">Backend for Mobile</Link>,
+            title: <Link href="/services/mobile-app-development" className="hover:text-(--rd-brand-text) transition-colors">Backend for Mobile</Link>,
             description:
                 "APIs optimized for iOS and Android applications with push notifications and offline sync.",
             features: [
@@ -204,7 +204,7 @@ export default function SolutionTypes() {
                                 <div className="mb-6">
                                     <div
                                         className={`w-16 h-16 rounded-2xl flex items-center justify-center transition duration-[400ms] ease-in-out motion-reduce:transition-none ${isHighlighted ? "scale-110" : "scale-100"}`}
-                                        style={{ background: `linear-gradient(135deg, ${solution.accentColor}, ${solution.accentColor}cc)` }}
+                                        style={{ background: `${solution.accentColor}` }}
                                     >
                                         <Icon className="w-8 h-8 text-white" aria-hidden="true" />
                                     </div>

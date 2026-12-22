@@ -11,12 +11,12 @@ export default function BrandElements() {
     // shadows keep the raw hex so `${color}NN`-style interpolation stays valid.
     const textAccent = (c: string): string => {
         const map: Record<string, string> = {
-            "#fab900": "var(--accent-amber-text)",
-            "#ee6500": "var(--accent-orange-text)",
-            "#bc3feb": "var(--brand-purple-text)",
-            "#008ac1": "var(--brand-blue-text)",
-            "#00b5ca": "var(--accent-teal-text)",
-            "#6db75c": "var(--accent-green-text)",
+            "#a93ca3": "var(--accent-amber-text)",
+            "#a93ca2": "var(--accent-orange-text)",
+            "#5c35a8": "var(--brand-purple-text)",
+            "#7447c4": "var(--brand-blue-text)",
+            "#5c35a5": "var(--accent-teal-text)",
+            "#5c35a7": "var(--accent-green-text)",
         };
         return map[c.toLowerCase()] ?? c;
     };
@@ -27,7 +27,7 @@ export default function BrandElements() {
             title: "Strategic Logo Design",
             description: "Your logo is the cornerstone of your brand. We deliver logo and brand identity design packages that include primary marks, secondary lockups, and responsive favicons.",
             features: ["Primary marks", "Secondary lockups", "Responsive favicons", "Trademark ready"],
-            color: "#fab900",
+            color: "#a93ca3",
             preview: "logo",
         },
         {
@@ -35,7 +35,7 @@ export default function BrandElements() {
             title: "Typography Systems",
             description: <span>We select and customize typefaces that embody your brand voice, ensuring specific <Link href="/services/web-design-development" className="underline underline-offset-2 hover:text-[var(--accent-amber-text)]">readability and accessibility</Link> (WCAG 2.1 compliant).</span>,
             features: ["Modern sans-serifs", "Elegant serifs", "Readability focused", "WCAG 2.1 compliant"],
-            color: "#bc3feb",
+            color: "#5c35a8",
             preview: "type",
         },
         {
@@ -43,7 +43,7 @@ export default function BrandElements() {
             title: "Color Architecture",
             description: "Our designers act as color strategists, developing palettes that evoke the right emotions with defined HEX, RGB, CMYK, and pure codes.",
             features: ["Color psychology", "Primary & secondary", "Functional codes", "Cross-media consistent"],
-            color: "#ee6500",
+            color: "#a93ca2",
             preview: "colors",
         },
         {
@@ -51,7 +51,7 @@ export default function BrandElements() {
             title: "Brand Messaging",
             description: <span>We develop custom brand voice and visual identity guides that define how your brand speaks, from punchy <Link href="/services/seo-services/seo-content-writing-services" className="underline underline-offset-2 hover:text-[var(--accent-amber-text)]">marketing copy</Link> to technical documentation.</span>,
             features: ["Voice & Tone", "Storytelling", "Key messaging", "Content guidelines"],
-            color: "#008ac1",
+            color: "#7447c4",
             preview: "voice",
         },
         {
@@ -59,7 +59,7 @@ export default function BrandElements() {
             title: "Illustration Style",
             description: "We define unique imagery styles-custom illustrations, icon sets, and photography guidelines-that separate you from the stock-photo crowd.",
             features: ["Custom illustrations", "Icon sets", "Photo guidelines", "Premium positioning"],
-            color: "#00b5ca",
+            color: "#5c35a5",
             preview: "imagery",
         },
         {
@@ -67,7 +67,7 @@ export default function BrandElements() {
             title: "Brand Style Guide",
             description: "We deliver a detailed Brand Style Guide (30-50+ pages) covering usage rules, do's and don'ts, and grid systems to protect your brand equity.",
             features: ["Usage rules", "Do's and don'ts", "Grid systems", "Scalable rules"],
-            color: "#6db75c",
+            color: "#5c35a7",
             preview: "guidelines",
         },
     ];

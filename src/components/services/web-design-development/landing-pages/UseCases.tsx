@@ -21,8 +21,8 @@ const industries: Industry[] = [
         description: "Drive free trials, demo requests, and webinar signups for your software products. Explain complex value props simply.",
         example: "Increase in demo requests",
         tags: ["B2B SaaS", "Demos", "Trials"],
-        color: "from-[#10b981] to-[#0ea5e9]",
-        iconColor: "#10b981",
+        color: "bg-[#4b277a] ",
+        iconColor: "#5c359a",
     },
     {
         icon: ShoppingBag,
@@ -30,8 +30,8 @@ const industries: Industry[] = [
         description: "Dedicated product launch pages and seasonal promo pages that convert traffic better than standard product pages.",
         example: "Higher conversion on Black Friday",
         tags: ["Product Launch", "Promos", "DTC"],
-        color: "from-[#0ea5e9] to-[#22c55e]",
-        iconColor: "#0ea5e9",
+        color: "bg-[#4b277a] ",
+        iconColor: "#7447c0",
     },
     {
         icon: Briefcase,
@@ -39,8 +39,8 @@ const industries: Industry[] = [
         description: "Generate high-quality leads for legal, consulting, and financial services. Build trust and authority instantly.",
         example: "High-ticket client acquisition",
         tags: ["Consulting", "Legal", "Finance"],
-        color: "from-[#22c55e] to-[#10b981]",
-        iconColor: "#22c55e",
+        color: "bg-[#4b277a] ",
+        iconColor: "#5c359e",
     },
     {
         icon: Home,
@@ -48,8 +48,8 @@ const industries: Industry[] = [
         description: "Capture seller leads with home valuation pages or showcase luxury properties with immersive listing pages.",
         example: "Seller lead generation machine",
         tags: ["Listings", "Valuations", "Realtors"],
-        color: "from-[#0ea5e9] to-[#10b981]",
-        iconColor: "#0ea5e9",
+        color: "bg-[#4b277a] ",
+        iconColor: "#7447c0",
     },
     {
         icon: GraduationCap,
@@ -57,8 +57,8 @@ const industries: Industry[] = [
         description: "Fill your webinars and sell your online courses with persuasive long-form sales pages that overcome objections.",
         example: "Sold out webinar seats",
         tags: ["Courses", "Webinars", "Coaching"],
-        color: "from-[#10b981] to-[#22c55e]",
-        iconColor: "#10b981",
+        color: "bg-[#4b277a] ",
+        iconColor: "#5c359a",
     },
     {
         icon: HeartPulse,
@@ -66,8 +66,8 @@ const industries: Industry[] = [
         description: "Book more appointments for clinics, gyms, and spas. Local landing pages that rank and convert.",
         example: "New patient bookings",
         tags: ["Clinics", "Gyms", "Spas"],
-        color: "from-[#22c55e] to-[#0ea5e9]",
-        iconColor: "#22c55e",
+        color: "bg-[#4b277a] ",
+        iconColor: "#5c359e",
     },
 ];
 
@@ -104,8 +104,8 @@ export default function UseCases() {
                     <div
                         className="inline-flex items-center gap-2 px-4 py-2 rounded-full mb-6 border"
                         style={{
-                            backgroundColor: "color-mix(in srgb, #10b981 5%, transparent)",
-                            borderColor: "color-mix(in srgb, #10b981 20%, transparent)",
+                            backgroundColor: "color-mix(in srgb, #5c359a 5%, transparent)",
+                            borderColor: "color-mix(in srgb, #5c359a 20%, transparent)",
                         }}
                     >
                         <Factory className="w-4 h-4" aria-hidden="true" style={{ color: "var(--accent-green-text)" }} />
@@ -136,7 +136,7 @@ export default function UseCases() {
                                 style={{ backgroundColor: "var(--card-bg)", "--card-accent": industry.iconColor } as CSSProperties}
                             >
                                 <div className="flex items-center gap-4 mb-4">
-                                    <div className={`w-12 h-12 rounded-xl flex items-center justify-center flex-shrink-0 bg-gradient-to-br ${industry.color}`}>
+                                    <div className={`w-12 h-12 rounded-xl flex items-center justify-center flex-shrink-0 ${industry.color}`}>
                                         <Icon className="w-6 h-6 text-white" aria-hidden="true" />
                                     </div>
                                     <h3 className="text-xl font-bold" style={{ color: "var(--foreground)" }}>
@@ -195,7 +195,7 @@ export default function UseCases() {
                         )}
                         <Link
                             href={industriesCta.href ?? "/contact"}
-                            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 sm:px-8 py-4 rounded-full font-semibold text-white text-sm sm:text-lg text-center bg-gradient-to-r from-[#047857] to-[#065f46] transition-all duration-300 hover:scale-105 hover:shadow-xl hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-xl focus-visible:brightness-120"
+                            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 sm:px-8 py-4 rounded-md font-semibold text-white text-sm sm:text-lg text-center bg-[#4b277a] transition-all duration-300 hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-xl focus-visible:brightness-120 rd-cta"
                         >
                             {industriesCta.label}
                             <ArrowRight className="w-5 h-5 flex-shrink-0" aria-hidden="true" />
@@ -203,7 +203,7 @@ export default function UseCases() {
                         {industriesCta.secondary && (
                             <Link
                                 href={industriesCta.secondary.href}
-                                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 mt-4 sm:mt-0 sm:ml-4 px-4 sm:px-8 py-4 rounded-full font-semibold text-sm sm:text-lg text-center border border-[var(--border-color)] transition-colors duration-200 hover:border-[#10b981] focus-visible:outline-none focus-visible:border-[#10b981]"
+                                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 mt-4 sm:mt-0 sm:ml-4 px-4 sm:px-8 py-4 rounded-md font-semibold text-sm sm:text-lg text-center border border-[var(--border-color)] transition-colors duration-200 hover:border-(--rd-brand-text) focus-visible:outline-none focus-visible:border-(--rd-brand-text)"
                                 style={{ color: "var(--foreground)" }}
                             >
                                 {industriesCta.secondary.label}

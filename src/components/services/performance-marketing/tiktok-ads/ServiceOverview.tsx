@@ -13,7 +13,7 @@ export default function ServiceOverview() {
         c === tiktokCyan ? "var(--accent-cyan-text)" : "var(--accent-pink-text)";
 
     // "fill" is the icon tile's hover colour, a darker shade of the card's
-    // colour so the white icon stays >= 5:1 (pink #d6004a 5.3:1, cyan #0e7490
+    // colour so the white icon stays >= 5:1 (pink #d6004a 5.3:1, cyan #5c3592
     // 5.4:1). Branded Hashtag Challenge now uses Hash (was Megaphone), the same
     // icon as its hero tile.
     const services = [
@@ -31,7 +31,7 @@ export default function ServiceOverview() {
             description: "Premium placement as the first video users see when opening TikTok.",
             highlights: ["60s video", "100% SOV", "Max visibility", "Sound-on"],
             color: tiktokCyan,
-            fill: "#0e7490",
+            fill: "#5c3592",
         },
         {
             icon: Sparkles,
@@ -47,7 +47,7 @@ export default function ServiceOverview() {
             description: "Create viral challenges that encourage user-generated content with your brand.",
             highlights: ["UGC driven", "Viral potential", "Custom page", "6-day run"],
             color: tiktokCyan,
-            fill: "#0e7490",
+            fill: "#5c3592",
         },
         {
             icon: ShoppingBag,
@@ -63,7 +63,7 @@ export default function ServiceOverview() {
             description: "Capture leads directly within TikTok with native instant forms.",
             highlights: ["Instant forms", "Pre-filled data", "CRM integration", "Low friction"],
             color: tiktokCyan,
-            fill: "#0e7490",
+            fill: "#5c3592",
         },
     ];
 

@@ -34,7 +34,7 @@ export default function OpenPositions({ jobs }: OpenPositionsProps) {
                 <div
                     className="absolute inset-0 opacity-[0.03]"
                     style={{
-                        backgroundImage: `linear-gradient(#008ac1 1px, transparent 1px), linear-gradient(90deg, #008ac1 1px, transparent 1px)`,
+                        backgroundImage: `none`,
                         backgroundSize: "60px 60px",
                     }}
                 />
@@ -45,7 +45,7 @@ export default function OpenPositions({ jobs }: OpenPositionsProps) {
                     <div
                         className="inline-flex items-center gap-2 px-4 py-2 rounded-full mb-6 border transition-colors mx-auto"
                         style={{
-                            background: "linear-gradient(135deg, color-mix(in srgb, var(--brand-blue) 10%, transparent), color-mix(in srgb, var(--brand-cyan) 5%, transparent))",
+                            background: "color-mix(in srgb, var(--brand-blue) 10%, transparent)",
                             borderColor: "color-mix(in srgb, var(--brand-blue) 30%, transparent)",
                         }}
                     >
@@ -56,7 +56,7 @@ export default function OpenPositions({ jobs }: OpenPositionsProps) {
                         Open <span
                             className="bg-clip-text text-transparent"
                             style={{
-                                background: "linear-gradient(90deg, var(--brand-blue), var(--brand-cyan))",
+                                background: "var(--brand-blue)",
                                 WebkitBackgroundClip: "text",
                                 WebkitTextFillColor: "transparent",
                             }}
@@ -83,7 +83,7 @@ export default function OpenPositions({ jobs }: OpenPositionsProps) {
                             className="group relative overflow-hidden rounded-2xl border transition-all duration-300 hover:border-[var(--brand-blue)] hover:shadow-lg bg-[var(--card-bg)] cursor-pointer focus:outline-none focus:ring-2 focus:ring-[var(--brand-blue)] focus:ring-offset-2 focus:ring-offset-[var(--background)]"
                             style={{ borderColor: "var(--border-color)" }}
                         >
-                            <div className="absolute inset-0 bg-gradient-to-r from-transparent via-transparent to-[var(--brand-blue)]/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+                            <div className="absolute inset-0 bg-[var(--brand-blue)]/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
 
                             <div className="relative p-6 md:p-8 flex flex-col md:flex-row md:items-center justify-between gap-6">
                                 <div className="space-y-3 flex-1">
@@ -116,7 +116,7 @@ export default function OpenPositions({ jobs }: OpenPositionsProps) {
 
                                     {/* Mobile Button - changed to div to avoid nested interactive controls since parent is button-role */}
                                     <div
-                                        className="md:hidden w-full text-center py-3 rounded-xl font-semibold bg-[#006d97] text-white hover:bg-[#006d97]/90 transition-colors"
+                                        className="md:hidden w-full text-center py-3 rounded-xl font-semibold bg-[#4b277a] text-white hover:bg-[#4b277a]/90 transition-colors"
                                     >
                                         View Details
                                     </div>

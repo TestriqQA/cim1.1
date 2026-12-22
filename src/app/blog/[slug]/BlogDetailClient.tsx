@@ -234,7 +234,7 @@ export default function BlogDetailClient({
                             <div className="flex flex-wrap items-center gap-3 mb-5">
                                 <Link
                                     href={`/blog/category/${post.categorySlug}`}
-                                    className="px-4 py-1.5 rounded-full text-sm font-semibold text-white transition-all hover:opacity-90"
+                                    className="px-4 py-1.5 rounded-md text-sm font-semibold text-white transition-all hover:opacity-90 rd-cta"
                                     style={{ backgroundColor: "var(--brand-purple-btn)" }}
                                 >
                                     {post.category}

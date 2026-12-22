@@ -16,7 +16,7 @@ export default function ServiceOverview() {
                     <div
                         className="inline-flex items-center gap-2 px-4 py-2 rounded-full mb-6 border"
                         style={{
-                            background: "linear-gradient(90deg, color-mix(in srgb, var(--brand-yellow) 8%, transparent), color-mix(in srgb, var(--brand-orange) 8%, transparent))",
+                            background: "color-mix(in srgb, var(--brand-orange) 8%, transparent)",
                             borderColor: "color-mix(in srgb, var(--brand-yellow) 20%, transparent)",
                             color: "var(--accent-amber-text)",
                         }}
@@ -31,7 +31,7 @@ export default function ServiceOverview() {
 
                     <div
                         className="w-24 h-1.5 mx-auto mb-8 rounded-full"
-                        style={{ background: "linear-gradient(90deg, var(--brand-yellow), var(--brand-orange))" }}
+                        style={{ background: "var(--brand-orange)" }}
                     />
                 </div>
 
@@ -68,8 +68,8 @@ export default function ServiceOverview() {
                                 ].map((item, idx) => (
                                     <li key={idx} className="flex items-start gap-3">
                                         <span
-                                            className="w-3.5 h-3.5 rounded-full flex items-center justify-center flex-shrink-0 text-black text-[9px] leading-none font-bold mt-[7px]"
-                                            style={{ background: "linear-gradient(90deg, var(--brand-yellow), var(--brand-orange))" }}
+                                            className="w-3.5 h-3.5 rounded-full flex items-center justify-center flex-shrink-0 text-white text-[9px] leading-none font-bold mt-[7px]"
+                                            style={{ background: "var(--brand-orange)" }}
                                         >
                                             ✓
                                         </span>

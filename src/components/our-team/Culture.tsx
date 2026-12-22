@@ -10,7 +10,7 @@ import styles from "./team.module.css";
 // uses equal numbered pillars.
 //
 // The feature tile carries WHITE text on the solid-button brand tokens
-// (#006d97 -> #0f766e), both of which clear 4.5:1 against white — the same pair
+// (#7447c5 -> #5c3597), both of which clear 4.5:1 against white — the same pair
 // already used for every primary button on the site. A matching solid
 // `background-color` sits under the gradient so contrast tooling has a real
 // colour to measure rather than an image it has to skip.
@@ -97,8 +97,6 @@ export default function Culture() {
                 feature
                   ? {
                       backgroundColor: "var(--brand-blue-btn)",
-                      backgroundImage:
-                        "linear-gradient(140deg, var(--brand-blue-btn), var(--accent-teal-btn))",
                       borderColor: "transparent",
                     }
                   : {
@@ -161,7 +159,7 @@ export default function Culture() {
         <p className={`${styles.reveal} mt-10`}>
           <Link
             href="/careers"
-            className="inline-flex items-center gap-2 rounded-lg py-1 font-semibold underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#008ac1]"
+            className="inline-flex items-center gap-2 rounded-lg py-1 font-semibold underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--rd-brand-text)"
             style={{ color: "var(--brand-blue-text)" }}
           >
             See what it is like to work here

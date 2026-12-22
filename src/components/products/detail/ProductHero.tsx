@@ -83,7 +83,7 @@ export default function ProductHero({ product }: { product: Product }) {
     return (
         <section className="relative pt-14 pb-16 transition-colors duration-300 overflow-hidden" style={{ backgroundColor: "var(--background)" }}>
             <div className="absolute inset-0 z-0">
-                <div className="absolute inset-0 opacity-[0.03]" style={{ backgroundImage: `linear-gradient(${color} 1px, transparent 1px), linear-gradient(90deg, ${color} 1px, transparent 1px)`, backgroundSize: "40px 40px" }} />
+                <div className="absolute inset-0 opacity-[0.03]" style={{ backgroundImage: `none`, backgroundSize: "40px 40px" }} />
             </div>
             <style jsx>{`
                 @keyframes slideUp { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }

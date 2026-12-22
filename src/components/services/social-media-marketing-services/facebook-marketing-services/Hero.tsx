@@ -62,7 +62,7 @@ export default function Hero() {
                 <div
                     className="absolute inset-0 opacity-[0.03]"
                     style={{
-                        backgroundImage: `linear-gradient(${FB_BLUE} 1px, transparent 1px), linear-gradient(90deg, ${FB_BLUE} 1px, transparent 1px)`,
+                        backgroundImage: `none`,
                         backgroundSize: "40px 40px",
                     }}
                 />
@@ -135,7 +135,7 @@ export default function Hero() {
                         <div className="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3 sm:gap-4">
                             <Link
                                 href="/contact"
-                                className="w-full sm:w-auto inline-flex items-center justify-center px-6 py-3 sm:px-8 sm:py-4 rounded-full font-semibold text-white transition-all transform hover:scale-105 bg-[#0a58ca] hover:bg-[#08469f] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-[#0a58ca]"
+                                className="w-full sm:w-auto inline-flex items-center justify-center px-6 py-3 sm:px-8 sm:py-4 rounded-md font-semibold text-white transition-all transform bg-[#4b277a] hover:bg-[#4b277a] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-(--rd-brand-text) rd-cta"
                             >
                                 Get Free Audit
                                 <ArrowRight className="w-5 h-5 ml-2" />
@@ -143,7 +143,7 @@ export default function Hero() {
 
                             <Link
                                 href="#process"
-                                className="w-full sm:w-auto inline-flex items-center justify-center px-6 py-3 sm:px-8 sm:py-4 rounded-full font-semibold border transition-all hover:bg-accent"
+                                className="w-full sm:w-auto inline-flex items-center justify-center px-6 py-3 sm:px-8 sm:py-4 rounded-md font-semibold border transition-all hover:bg-accent"
                                 style={{
                                     borderColor: "var(--border-color)",
                                     color: "var(--foreground)",
@@ -197,7 +197,7 @@ export default function Hero() {
                                 onMouseLeave={() => setHovered(false)}
                                 aria-pressed={paused}
                                 aria-label={paused ? "Restart the platform orbit" : "Stop the platform orbit"}
-                                className="relative block mx-auto w-35 h-35 rounded-full cursor-default sm:cursor-pointer sm:absolute sm:inset-0 sm:m-auto sm:w-[42.5%] sm:h-[42.5%] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-4 focus-visible:ring-[#0a58ca]"
+                                className="relative block mx-auto w-35 h-35 rounded-full cursor-default sm:cursor-pointer sm:absolute sm:inset-0 sm:m-auto sm:w-[42.5%] sm:h-[42.5%] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-4 focus-visible:ring-(--rd-brand-text)"
                             >
                                 <Image
                                     src="/images/techstack_logos/facebook-hero-img.png"
@@ -226,7 +226,7 @@ export default function Hero() {
                                             onMouseEnter={() => setHovered(true)}
                                             onMouseLeave={() => setHovered(false)}
                                             aria-pressed={paused}
-                                            className={`group flex w-full flex-col items-center justify-center gap-1.5 px-1 py-2.5 rounded-2xl text-center cursor-default sm:cursor-pointer sm:animate-[spin_60s_linear_infinite_reverse] motion-reduce:!animate-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0a58ca]`}
+                                            className={`group flex w-full flex-col items-center justify-center gap-1.5 px-1 py-2.5 rounded-2xl text-center cursor-default sm:cursor-pointer sm:animate-[spin_60s_linear_infinite_reverse] motion-reduce:!animate-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-(--rd-brand-text)`}
                                             style={{ backgroundColor: "var(--card-bg)", animationPlayState: stopped ? "paused" : "running" }}
                                         >
                                             <span

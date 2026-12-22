@@ -1,13 +1,12 @@
 import type { Metadata } from "next";
-import { Inter } from "next/font/google";
 import "./globals.css";
-import Navbar from "@/components/Navbar";
-import Footer from "@/components/Footer";
+import "@/components/redesign/redesign.css";
 import ThemeProviderClient from "@/components/ThemeProviderClient"; // client wrapper
-import OldChrome from "@/components/redesign/OldChrome";
+import PageShell from "@/components/redesign/PageShell";
+import SiteHeader from "@/components/redesign/SiteHeader";
+import SiteFooter from "@/components/redesign/SiteFooter";
+import { redesignFonts } from "@/components/redesign/fonts";
 import DeferredGoogleAnalytics from "@/components/DeferredGoogleAnalytics";
-
-const inter = Inter({ subsets: ["latin"], display: "swap" });
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.cinuteinfomedia.com"),
@@ -28,13 +27,15 @@ export default function RootLayout({
     <html lang="en" className="scroll-smooth" suppressHydrationWarning>
       {/* Put ThemeProviderClient inside the <body> */}
       <body
-        className={`${inter.className} antialiased bg-white dark:bg-black text-gray-900 dark:text-white`}
+        className={`${redesignFonts} antialiased`}
         suppressHydrationWarning
       >
         <ThemeProviderClient>
-          <OldChrome><Navbar /></OldChrome>
-          {children}
-          <OldChrome><Footer /></OldChrome>
+          <PageShell>
+            <SiteHeader />
+            {children}
+            <SiteFooter />
+          </PageShell>
         </ThemeProviderClient>
         <DeferredGoogleAnalytics gaId="G-X378ZPPV30" />
       </body>

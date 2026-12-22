@@ -6,14 +6,14 @@ import { Facebook, Instagram, MessageCircle, Globe, Smartphone, ShoppingBag, Che
 export default function ServiceOverview() {
     // Meta brand colors
     const metaBlue = "#1877f2";
-    const metaPurple = "#8b5cf6";
+    const metaPurple = "#7447b8";
 
     // Theme-aware token for the brand hue when used as TEXT (backgrounds keep the raw hue)
     const textAccent = (hex: string) => ({
         "#1877f2": "var(--accent-meta-text)",
         "#0084ff": "var(--accent-meta-text)",
         "#e4405f": "var(--accent-pink-text)",
-        "#8b5cf6": "var(--accent-violet-text)",
+        "#7447b8": "var(--accent-violet-text)",
         "#00b894": "var(--accent-teal-text)",
         "#6c5ce7": "var(--accent-violet-text)",
     }[hex.toLowerCase()] ?? hex);
@@ -38,7 +38,7 @@ export default function ServiceOverview() {
             description: "Engage visual-first audiences with stunning creative formats.",
             features: ["Reels Ads", "Stories", "Feed Posts", "Explore Ads"],
             color: "#E4405F",
-            fill: "#be185d",
+            fill: "#a93c92",
         },
         {
             icon: MessageCircle,
@@ -54,7 +54,7 @@ export default function ServiceOverview() {
             description: "Extend your reach beyond Meta to thousands of partner apps and sites.",
             features: ["Native Ads", "Banner Ads", "Interstitials", "Rewarded Video"],
             color: metaPurple,
-            fill: "#6d28d9",
+            fill: "#7447ba",
         },
         {
             icon: ShoppingBag,
@@ -62,7 +62,7 @@ export default function ServiceOverview() {
             description: "AI-powered campaigns that automatically optimize for e-commerce sales.",
             features: ["Catalog Sales", "Advantage+ catalog ads", "Collection Ads", "Shop Ads"],
             color: "#00B894",
-            fill: "#0f766e",
+            fill: "#5c3597",
         },
         {
             icon: Smartphone,

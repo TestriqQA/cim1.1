@@ -87,7 +87,7 @@ export default function ServiceOverview() {
                 <div
                     className="w-12 h-12 rounded-xl flex items-center justify-center flex-shrink-0"
                     style={{
-                        background: "linear-gradient(135deg, color-mix(in srgb, #f97316 15%, transparent), color-mix(in srgb, #ea580c 15%, transparent))",
+                        background: "color-mix(in srgb, #97288e 15%, transparent)",
                     }}
                 >
                     <Icon className="w-6 h-6" aria-hidden="true" style={{ color: "var(--accent-orange-text)" }} />
@@ -142,8 +142,8 @@ export default function ServiceOverview() {
                         className="inline-flex items-center gap-2 px-4 py-2 rounded-full mb-6 border"
                         style={{
                             background:
-                                "linear-gradient(90deg, color-mix(in srgb, #f97316 8%, transparent), color-mix(in srgb, #ea580c 8%, transparent))",
-                            borderColor: "color-mix(in srgb, #f97316 20%, transparent)",
+                                "color-mix(in srgb, #97288e 8%, transparent)",
+                            borderColor: "color-mix(in srgb, #a93c9b 20%, transparent)",
                             color: "var(--accent-orange-text)",
                         }}
                     >
@@ -213,7 +213,7 @@ export default function ServiceOverview() {
                             {overview.panelNote && (
                                 <p
                                     className="px-6 md:px-8 py-4 text-sm rounded-b-2xl border-t border-[var(--border-color)]"
-                                    style={{ color: "var(--secondary-text)", backgroundColor: "color-mix(in srgb, #f97316 6%, transparent)" }}
+                                    style={{ color: "var(--secondary-text)", backgroundColor: "color-mix(in srgb, #a93c9b 6%, transparent)" }}
                                 >
                                     {overview.panelNote}
                                 </p>
@@ -266,7 +266,7 @@ export default function ServiceOverview() {
                             {overview.panelNote && (
                                 <p
                                     className="px-6 md:px-8 py-4 text-sm rounded-b-2xl"
-                                    style={{ color: "var(--secondary-text)", backgroundColor: "color-mix(in srgb, #f97316 6%, transparent)" }}
+                                    style={{ color: "var(--secondary-text)", backgroundColor: "color-mix(in srgb, #a93c9b 6%, transparent)" }}
                                 >
                                     {overview.panelNote}
                                 </p>

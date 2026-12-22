@@ -11,7 +11,7 @@ export default function Process() {
             title: "Process Analysis",
             description: <span>We start with a deep-dive audit. We map your current "happy path" and identifying edge cases to design the perfect <Link href="/services/ai-chatbots-services" className="hover:text-[var(--brand-blue-text)] underline decoration-dotted transition-colors">API-First Automation Strategy</Link>.</span>,
             icon: Search,
-            color: "from-blue-500 to-cyan-500",
+            color: "bg-blue-500 ",
             iconBg: "bg-blue-500/10",
             iconColor: "text-[var(--brand-blue-text)]",
         },
@@ -21,7 +21,7 @@ export default function Process() {
             title: <Link href="/blog/ui-ux-design-principles-best-practices" className="hover:text-[var(--accent-violet-text)] transition-colors">Workflow Design</Link>,
             description: "Our architects draft the blueprint, selecting the best-fit Machine Learning Model Deployment strategies and defining human touchpoints.",
             icon: Pencil,
-            color: "from-purple-500 to-pink-500",
+            color: "bg-purple-500 ",
             iconBg: "bg-purple-500/10",
             iconColor: "text-[var(--accent-violet-text)]",
         },
@@ -31,7 +31,7 @@ export default function Process() {
             title: "AI Model Integration",
             description: "We plug in the brains. Whether it's OpenAI, Anthropic, or open-source Llama models, we handle the fine-tuning and prompting for maximum accuracy.",
             icon: Brain,
-            color: "from-violet-500 to-purple-500",
+            color: "bg-violet-500 ",
             iconBg: "bg-violet-500/10",
             iconColor: "text-[var(--accent-violet-text)]",
         },
@@ -41,7 +41,7 @@ export default function Process() {
             title: "Automation Setup",
             description: "We build the pipes. Using tools like n8n or Make, combined with custom Python code, we construct robust, error-resistant flows.",
             icon: Zap,
-            color: "from-amber-500 to-orange-500",
+            color: "bg-amber-500 ",
             iconBg: "bg-amber-500/10",
             iconColor: "text-[var(--accent-amber-text)]",
         },
@@ -51,7 +51,7 @@ export default function Process() {
             title: "Testing & Optimization",
             description: <span>We stress-test with <Link href="/blog/ai-workflows-automating-business-processes" className="hover:text-[var(--accent-green-text)] underline decoration-dotted transition-colors">Real-time AI workflow monitoring</Link>. We run thousands of scenarios using <Link href="/blog/web-performance-optimization-speed" className="hover:text-[var(--accent-green-text)] underline decoration-dotted transition-colors">Testing & Optimization</Link> to ensure your Agentic AI Frameworks don't hallucinate.</span>,
             icon: TestTube,
-            color: "from-green-500 to-emerald-500",
+            color: "bg-green-500 ",
             iconBg: "bg-green-500/10",
             iconColor: "text-[var(--accent-green-text)]",
         },
@@ -61,7 +61,7 @@ export default function Process() {
             title: "Deployment & Monitoring",
             description: <span>Go live with confidence. We provide ROI-driven AI automation consulting post-launch to continuously improve efficiency.</span>,
             icon: Activity,
-            color: "from-rose-500 to-red-500",
+            color: "bg-rose-500 ",
             iconBg: "bg-rose-500/10",
             iconColor: "text-[var(--accent-red-text)]",
         },
@@ -103,7 +103,7 @@ export default function Process() {
                     <div className="relative max-w-6xl mx-auto">
                         {/* Central vertical line */}
                         <div className="hidden lg:block absolute left-1/2 top-0 bottom-0 w-1 transform -translate-x-1/2">
-                            <div className="w-full h-full bg-gradient-to-b from-blue-500 via-purple-500 via-orange-500 to-rose-500 opacity-20" />
+                            <div className="w-full h-full bg-blue-500 opacity-20" />
                         </div>
 
                         {steps.map((step, index) => {
@@ -134,7 +134,7 @@ export default function Process() {
                                                 }}
                                             >
                                                 {/* Gradient background */}
-                                                <div className={`absolute inset-0 bg-gradient-to-br ${step.color} opacity-0 group-hover:opacity-5 transition-opacity duration-500`} />
+                                                <div className={`absolute inset-0 ${step.color} opacity-0 group-hover:opacity-5 transition-opacity duration-500`} />
 
                                                 {/* Number badge */}
                                                 <div
@@ -203,7 +203,7 @@ export default function Process() {
                                     {/* Connecting dots on timeline */}
                                     {index < steps.length - 1 && (
                                         <div className="hidden lg:block absolute left-1/2 bottom-0 transform -translate-x-1/2 translate-y-12">
-                                            <div className="w-3 h-3 rounded-full bg-gradient-to-br from-orange-500 to-amber-500 animate-pulse-dot" />
+                                            <div className="w-3 h-3 rounded-full bg-orange-500 animate-pulse-dot" />
                                         </div>
                                     )}
                                 </div>
@@ -222,7 +222,7 @@ export default function Process() {
                     >
                         <div className="relative z-10">
                             <div className="flex flex-col sm:flex-row items-start sm:items-center gap-3 sm:gap-4 mb-8">
-                                <div className="w-14 h-14 rounded-xl bg-gradient-to-br from-orange-500 to-amber-500 flex items-center justify-center shadow-lg">
+                                <div className="w-14 h-14 rounded-xl bg-orange-500 flex items-center justify-center shadow-lg">
                                     <Rocket className="w-7 h-7 text-white" strokeWidth={2.5} />
                                 </div>
                                 <div>
@@ -239,42 +239,42 @@ export default function Process() {
                                         phase: "Discovery",
                                         duration: "1-2 weeks",
                                         deliverables: "Requirements doc, process maps, recommendations",
-                                        color: "from-blue-500 to-cyan-500",
+                                        color: "bg-blue-500 ",
                                         icon: Search,
                                     },
                                     {
                                         phase: "Design",
                                         duration: "2-3 weeks",
                                         deliverables: "Workflow diagrams, AI integration plan, architecture",
-                                        color: "from-purple-500 to-pink-500",
+                                        color: "bg-purple-500 ",
                                         icon: Pencil,
                                     },
                                     {
                                         phase: "Development",
                                         duration: "3-6 weeks",
                                         deliverables: "Workflow code, integrations, test cases",
-                                        color: "from-violet-500 to-purple-500",
+                                        color: "bg-violet-500 ",
                                         icon: Brain,
                                     },
                                     {
                                         phase: "Testing",
                                         duration: "1-2 weeks",
                                         deliverables: "Test reports, performance metrics, optimization",
-                                        color: "from-green-500 to-emerald-500",
+                                        color: "bg-green-500 ",
                                         icon: TestTube,
                                     },
                                     {
                                         phase: <Link href="/services/web-design-development" className="hover:text-[var(--accent-orange-text)] transition-colors">Deployment</Link>,
                                         duration: "1 week",
                                         deliverables: "Production setup, documentation, training",
-                                        color: "from-amber-500 to-orange-500",
+                                        color: "bg-amber-500 ",
                                         icon: Zap,
                                     },
                                     {
                                         phase: "Support",
                                         duration: "Ongoing",
                                         deliverables: "Monitoring, optimization, enhancements",
-                                        color: "from-rose-500 to-red-500",
+                                        color: "bg-rose-500 ",
                                         icon: Activity,
                                     },
                                 ].map((item, i) => {
@@ -289,11 +289,11 @@ export default function Process() {
                                             }}
                                         >
                                             {/* Gradient overlay */}
-                                            <div className={`absolute inset-0 bg-gradient-to-br ${item.color} opacity-0 group-hover:opacity-5 transition-opacity duration-500`} />
+                                            <div className={`absolute inset-0 ${item.color} opacity-0 group-hover:opacity-5 transition-opacity duration-500`} />
 
                                             {/* Icon */}
                                             <div className="relative z-10 mb-4">
-                                                <div className={`inline-flex items-center justify-center w-12 h-12 rounded-lg bg-gradient-to-br ${item.color} shadow-lg transition-transform duration-300 group-hover:scale-110 group-hover:rotate-6`}>
+                                                <div className={`inline-flex items-center justify-center w-12 h-12 rounded-lg ${item.color} shadow-lg transition-transform duration-300 group-hover:scale-110 group-hover:rotate-6`}>
                                                     <PhaseIcon className="w-6 h-6 text-white" strokeWidth={2.5} />
                                                 </div>
                                             </div>
@@ -313,7 +313,7 @@ export default function Process() {
                                             </div>
 
                                             {/* Bottom accent */}
-                                            <div className={`absolute bottom-0 left-0 h-1 w-0 bg-gradient-to-r ${item.color} group-hover:w-full transition-all duration-500`} />
+                                            <div className={`absolute bottom-0 left-0 h-1 w-0 ${item.color} group-hover:w-full transition-all duration-500`} />
                                         </div>
                                     );
                                 })}

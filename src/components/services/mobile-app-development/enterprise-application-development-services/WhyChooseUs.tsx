@@ -19,15 +19,15 @@ const reasons: Reason[] = [
         icon: Shield,
         title: "Enterprise-Grade Security",
         description: "We don't just follow standards; we set them. Our apps undergo quarterly third-party penetration tests and follow the latest Enterprise-grade mobile app security protocols.",
-        color: "from-[#3b82f6] to-[#2563eb]",
-        iconColor: "#3b82f6",
+        color: "bg-[#4b277a] ",
+        iconColor: "#7447b0",
     },
     {
         icon: Scale,
         title: "Infinite Scalability",
         description: "Our Cloud-native enterprise app development approach ensures your infrastructure scales automatically to handle millions of requests without latency.",
-        color: "from-[#6366f1] to-[#4f46e5]",
-        iconColor: "#6366f1",
+        color: "bg-[#4b277a] ",
+        iconColor: "#7447b4",
     },
     {
         icon: Sparkles,
@@ -41,8 +41,8 @@ const reasons: Reason[] = [
                 project avoids common pitfalls.
             </>
         ),
-        color: "from-[#8b5cf6] to-[#7c3aed]",
-        iconColor: "#8b5cf6",
+        color: "bg-[#4b277a] ",
+        iconColor: "#7447b8",
     },
     {
         icon: Headphones,
@@ -56,15 +56,15 @@ const reasons: Reason[] = [
                 team with clear SLAs, proactive monitoring, and rapid incident response.
             </>
         ),
-        color: "from-[#3b82f6] to-[#2563eb]",
-        iconColor: "#3b82f6",
+        color: "bg-[#4b277a] ",
+        iconColor: "#7447b0",
     },
     {
         icon: Lock,
         title: "SSO & MDM Integration",
         description: "Seamless integration with Azure AD, Okta, and enterprise MDM solutions (InTune, MobileIron) for secure global deployment.",
-        color: "from-[#6366f1] to-[#4f46e5]",
-        iconColor: "#6366f1",
+        color: "bg-[#4b277a] ",
+        iconColor: "#7447b4",
     },
     {
         icon: TrendingUp,
@@ -86,8 +86,8 @@ const reasons: Reason[] = [
                 ). We ensure your apps are localization-ready.
             </>
         ),
-        color: "from-[#8b5cf6] to-[#7c3aed]",
-        iconColor: "#8b5cf6",
+        color: "bg-[#4b277a] ",
+        iconColor: "#7447b8",
     },
 ];
 
@@ -155,8 +155,8 @@ export default function WhyChooseUs() {
                     <div
                         className="inline-flex items-center gap-2 px-4 py-2 rounded-full mb-6 border"
                         style={{
-                            backgroundColor: "color-mix(in srgb, #2563eb 5%, transparent)",
-                            borderColor: "color-mix(in srgb, #2563eb 20%, transparent)",
+                            backgroundColor: "color-mix(in srgb, #7447b1 5%, transparent)",
+                            borderColor: "color-mix(in srgb, #7447b1 20%, transparent)",
                         }}
                     >
                         <Trophy className="w-4 h-4" aria-hidden="true" style={{ color: "var(--brand-blue-text)" }} />
@@ -203,7 +203,7 @@ export default function WhyChooseUs() {
                                     "--card-accent": reason.iconColor,
                                 } as CSSProperties}
                             >
-                                <div className={`${isLead ? "w-20 h-20" : "w-16 h-16"} rounded-2xl flex items-center justify-center mb-6 bg-gradient-to-br ${reason.color}`}>
+                                <div className={`${isLead ? "w-20 h-20" : "w-16 h-16"} rounded-2xl flex items-center justify-center mb-6 ${reason.color}`}>
                                     <Icon className={`${isLead ? "w-10 h-10" : "w-8 h-8"} text-white`} aria-hidden="true" />
                                 </div>
 
@@ -299,7 +299,7 @@ export default function WhyChooseUs() {
                         )}
                         <Link
                             href={whyCta.href ?? "/contact"}
-                            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 sm:px-8 py-4 rounded-full font-semibold text-white text-sm sm:text-lg text-center bg-gradient-to-r from-[#2563eb] to-[#1d4ed8] transition-all duration-300 hover:scale-105 hover:shadow-xl hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-xl focus-visible:brightness-120"
+                            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 sm:px-8 py-4 rounded-md font-semibold text-white text-sm sm:text-lg text-center bg-[#4b277a] transition-all duration-300 hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-xl focus-visible:brightness-120 rd-cta"
                         >
                             {whyCta.label}
                             <ArrowRight className="w-5 h-5 flex-shrink-0" aria-hidden="true" />

@@ -36,14 +36,14 @@ export default function CTA() {
                         <div className="flex flex-col sm:flex-row gap-4 justify-center mb-8">
                             <Link
                                 href="/contact"
-                                className="inline-flex items-center justify-center gap-2 px-6 py-3 md:px-8 md:py-4 bg-gradient-to-r from-[var(--brand-chatbot)] to-[#006d97] hover:from-[var(--brand-chatbot)] hover:to-[var(--brand-chatbot)] text-white rounded-full text-sm md:text-lg font-semibold transition-all shadow-lg hover:shadow-xl hover:scale-105"
+                                className="inline-flex items-center justify-center gap-2 px-6 py-3 md:px-8 md:py-4 bg-[var(--brand-chatbot)] hover:bg-[var(--brand-chatbot)] text-white rounded-md text-sm md:text-lg font-semibold transition-all rd-cta"
                             >
                                 Get a Quick Quote
                                 <ArrowRight className="w-5 h-5" />
                             </Link>
                             <Link
                                 href="/contact"
-                                className="inline-flex items-center justify-center gap-2 px-6 py-3 md:px-8 md:py-4 border-2 rounded-full text-sm md:text-lg font-semibold transition-all"
+                                className="inline-flex items-center justify-center gap-2 px-6 py-3 md:px-8 md:py-4 border-2 rounded-md text-sm md:text-lg font-semibold transition-all"
                                 style={{
                                     borderColor: "var(--brand-chatbot)",
                                     color: "var(--accent-indigo-text)",
@@ -108,7 +108,7 @@ export default function CTA() {
                                     <div
                                         className="w-12 h-12 rounded-lg p-2.5 mb-4 mx-auto"
                                         style={{
-                                            background: "linear-gradient(135deg, var(--brand-chatbot), var(--brand-blue))",
+                                            background: "var(--brand-chatbot)",
                                         }}
                                     >
                                         <Icon className="w-full h-full text-white" />

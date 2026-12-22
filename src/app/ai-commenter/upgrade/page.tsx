@@ -73,7 +73,7 @@ const FAQ = [
 
 export default function UpgradePage() {
     return (
-        <main className="min-h-screen bg-gradient-to-b from-slate-950 via-slate-900 to-slate-950 text-slate-200 antialiased">
+        <main className="min-h-screen bg-slate-950 text-slate-200 antialiased">
             <div className="mx-auto w-full max-w-5xl px-5 py-6 md:py-10">
                 <SiteHeader />
                 <Hero />

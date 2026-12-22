@@ -29,7 +29,7 @@ export default function Industries() {
                         className="mx-auto mb-4 sm:mb-6 w-20 h-1 sm:w-28 sm:h-1.5 rounded-full"
                         style={{
                             background:
-                                "linear-gradient(90deg,var(--brand-yellow),var(--brand-orange))",
+                                "var(--brand-orange)",
                         }}
                     />
 
@@ -62,7 +62,7 @@ export default function Industries() {
                 `}
                                 style={{
                                     background:
-                                        "linear-gradient(135deg, var(--brand-blue), var(--brand-teal))",
+                                        "var(--brand-blue)",
                                 }}
                                 aria-hidden
                             >

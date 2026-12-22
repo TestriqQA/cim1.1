@@ -63,7 +63,7 @@ export default function ServiceOverview() {
                         Core{" "}
                         <span
                             style={{
-                                background: "linear-gradient(135deg, #96bf48, #5c8a1e)",
+                                background: "#6b41a3",
                                 WebkitBackgroundClip: "text",
                                 WebkitTextFillColor: "transparent",
                                 WebkitBoxDecorationBreak: "clone",
@@ -91,12 +91,12 @@ export default function ServiceOverview() {
                         return (
                             <div
                                 key={idx}
-                                className="p-6 md:p-8 rounded-2xl border border-[var(--border-color)] transition duration-200 ease-out hover:border-[#96bf48] hover:-translate-y-1 motion-reduce:transition-colors motion-reduce:hover:translate-y-0"
+                                className="p-6 md:p-8 rounded-2xl border border-[var(--border-color)] transition duration-200 ease-out hover:border-(--rd-brand-text) hover:-translate-y-1 motion-reduce:transition-colors motion-reduce:hover:translate-y-0"
                                 style={{ backgroundColor: "var(--card-bg)" }}
                             >
                                 <div
                                     className="w-14 h-14 rounded-xl flex items-center justify-center mb-4"
-                                    style={{ background: "linear-gradient(135deg, #96bf48, #5c8a1e)" }}
+                                    style={{ background: "#6b41a3" }}
                                 >
                                     <Icon className="w-7 h-7 text-white" aria-hidden="true" />
                                 </div>

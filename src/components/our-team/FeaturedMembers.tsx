@@ -132,7 +132,7 @@ export default function FeaturedMembers() {
                     target="_blank"
                     rel="noopener noreferrer"
                     aria-label={`${member.name} on LinkedIn (opens in a new tab)`}
-                    className="group inline-flex items-center gap-2 rounded-lg py-1.5 text-sm font-semibold transition-colors duration-300 hover:!text-[#0A66C2] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#008ac1]"
+                    className="group inline-flex items-center gap-2 rounded-lg py-1.5 text-sm font-semibold transition-colors duration-300 hover:!text-[#0A66C2] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--rd-brand-text)"
                     style={{ color: "var(--foreground)" }}
                   >
                     {/* Sized by ink, not by box. These two lucide glyphs fill

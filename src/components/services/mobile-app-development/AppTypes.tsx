@@ -21,7 +21,7 @@ export default function AppTypes() {
             title: "iOS App Development",
             description: "Native iOS apps built with Swift and SwiftUI. We create beautiful, performant apps that leverage Apple's latest technologies and frameworks.",
             features: ["Swift & SwiftUI", "App Store Optimization", "iCloud Integration", "Push Notifications"],
-            gradient: "from-[#000000] to-[#434343]",
+            gradient: "bg-[#000000] ",
             link: "/services/mobile-app-development/ios-app-development-company"
         },
         {
@@ -29,7 +29,7 @@ export default function AppTypes() {
             title: "Android App Development",
             description: "Robust Android applications using Kotlin and Jetpack. Our apps are optimized for the diverse Android ecosystem and device variations.",
             features: ["Kotlin & Jetpack", "Play Store Optimization", "Firebase Integration", "Material Design"],
-            gradient: "from-[#3ddc84] to-[#07c160]",
+            gradient: "bg-[#4b277a] ",
             link: "/services/mobile-app-development/android-app-development-company"
         },
         {
@@ -37,7 +37,7 @@ export default function AppTypes() {
             title: "Cross-Platform App Development",
             description: "React Native and Flutter solutions that work seamlessly across iOS and Android. Reduce development time while maintaining native performance.",
             features: ["React Native", "Flutter", "Code Reusability", "Faster Time-to-Market"],
-            gradient: "from-[#667eea] to-[#764ba2]",
+            gradient: "bg-[#4b277a] ",
             link: "/services/mobile-app-development/cross-platform-app-development-company"
         },
         {
@@ -45,7 +45,7 @@ export default function AppTypes() {
             title: "Hybrid App Development",
             description: "Web-based mobile apps using technologies like Ionic and Cordova. Perfect for rapid prototyping and MVP development.",
             features: ["Ionic Framework", "Cordova", "Web Technologies", "Quick Deployment"],
-            gradient: "from-[#f093fb] to-[#f5576c]",
+            gradient: "bg-[#4b277a] ",
             link: "/services/mobile-app-development/hybrid-app-development-services"
         },
         {
@@ -53,7 +53,7 @@ export default function AppTypes() {
             title: "Enterprise Mobile Applications",
             description: "Large-scale, mission-critical applications for enterprises. We handle complex requirements, security, and integration with existing systems.",
             features: ["Enterprise Security", "Legacy System Integration", "Scalability", "Compliance & Governance"],
-            gradient: "from-[#4facfe] to-[#00f2fe]",
+            gradient: "bg-[#4b277a] ",
             link: "/services/mobile-app-development/enterprise-application-development-services"
         },
         {
@@ -66,7 +66,7 @@ export default function AppTypes() {
                 "Huawei AppGallery Deployment",
                 "IoT & Multi-Device Support"
             ],
-            gradient: "from-[#ff4b4b] to-[#d6001c]",
+            gradient: "bg-[#97288e] ",
             link: "/services/mobile-app-development/harmonyos-app-development-services"
         },
         // {
@@ -138,12 +138,12 @@ export default function AppTypes() {
                                 >
                                     {/* Gradient Overlay */}
                                     <div
-                                        className={`absolute inset-0 opacity-0 group-hover:opacity-5 transition-opacity duration-300 bg-gradient-to-br ${type.gradient}`}
+                                        className={`absolute inset-0 opacity-0 group-hover:opacity-5 transition-opacity duration-300 ${type.gradient}`}
                                     />
 
                                     <div className="relative z-10">
                                         <div
-                                            className={`w-12 h-12 rounded-lg p-2.5 mb-4 transition-all duration-300 group-hover:scale-110 group-hover:rotate-6 bg-gradient-to-br ${type.gradient}`}
+                                            className={`w-12 h-12 rounded-lg p-2.5 mb-4 transition-all duration-300 group-hover:scale-110 group-hover:rotate-6 ${type.gradient}`}
                                         >
                                             <Icon className="w-full h-full text-white" />
                                         </div>
@@ -219,7 +219,7 @@ export default function AppTypes() {
                                     {
                                         approach: "Native (iOS)",
                                         icon: Apple,
-                                        gradient: "from-[#000000] to-[#434343]",
+                                        gradient: "bg-[#000000] ",
                                         best: "Premium iOS experience",
                                         time: "Moderate",
                                         cost: "Higher",
@@ -227,7 +227,7 @@ export default function AppTypes() {
                                     {
                                         approach: "Native (Android)",
                                         icon: Android,
-                                        gradient: "from-[#3ddc84] to-[#07c160]",
+                                        gradient: "bg-[#4b277a] ",
                                         best: "Android optimization",
                                         time: "Moderate",
                                         cost: "Higher",
@@ -235,7 +235,7 @@ export default function AppTypes() {
                                     {
                                         approach: "Cross-Platform",
                                         icon: GitMerge,
-                                        gradient: "from-[#667eea] to-[#764ba2]",
+                                        gradient: "bg-[#4b277a] ",
                                         best: "Multi-platform reach",
                                         time: "Fast",
                                         cost: "Moderate",
@@ -243,7 +243,7 @@ export default function AppTypes() {
                                     {
                                         approach: "Hybrid",
                                         icon: Globe,
-                                        gradient: "from-[#f093fb] to-[#f5576c]",
+                                        gradient: "bg-[#4b277a] ",
                                         best: "Rapid prototyping",
                                         time: "Very Fast",
                                         cost: "Lower",
@@ -251,7 +251,7 @@ export default function AppTypes() {
                                     {
                                         approach: "Enterprise",
                                         icon: Building2,
-                                        gradient: "from-[#4facfe] to-[#00f2fe]",
+                                        gradient: "bg-[#4b277a] ",
                                         best: "Complex & large-scale systems",
                                         time: "Variable",
                                         cost: "Higher",
@@ -273,7 +273,7 @@ export default function AppTypes() {
                                         <td className="block md:table-cell px-0 md:px-6 py-0 md:py-5 pb-3 md:pb-5">
                                             <div className="flex items-center gap-3">
                                                 <div
-                                                    className={`w-10 h-10 flex-shrink-0 rounded-xl flex items-center justify-center bg-gradient-to-br ${row.gradient}`}
+                                                    className={`w-10 h-10 flex-shrink-0 rounded-xl flex items-center justify-center ${row.gradient}`}
                                                 >
                                                     <row.icon
                                                         className="w-6 h-6 text-white"

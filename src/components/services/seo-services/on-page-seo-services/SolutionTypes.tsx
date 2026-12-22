@@ -16,7 +16,7 @@ export default function SolutionTypes() {
     const [activeCard, setActiveCard] = useState<number | null>(null);
 
     // SEO Green theme color
-    const seoGreen = "#22C55E";
+    const seoGreen = "#5c359e";
 
     const solutions = [
         {
@@ -32,21 +32,21 @@ export default function SolutionTypes() {
             description: "Strategic on-page SEO strategy for SaaS companies. We focus on feature-driven content and technical debt reduction for fast-growing software platforms.",
             // Cloud = SaaS (site-wide icon standard).
             icon: Cloud,
-            color: "#3B82F6",
+            color: "#7447b0",
         },
         {
             id: "healthcare",
             title: <Link href="/services/web-design-development/healthcare-portals" className="hover:underline">Medical Practices & Healthcare</Link>,
             description: "Ensuring YMYL (Your Money Your Life) compliance. We implement strict E-E-A-T signals to build patient trust and dominate local healthcare search.",
             icon: HeartPulse,
-            color: "#EC4899",
+            color: "#a93c90",
         },
         {
             id: "legal",
             title: "Law Firms & Legal Services",
             description: "Authoritative content optimization for high-competition legal niches. We optimize practice area pages to convert 'searchers' into 'clients.'",
             icon: Scale,
-            color: "#06B6D4",
+            color: "#5c3590",
         },
         {
             id: "realestate",
@@ -54,7 +54,7 @@ export default function SolutionTypes() {
             description: <span>Data-driven on-page SEO for <Link href="/services/web-design-development/real-estate-platforms" className="hover:underline underline underline-offset-2">real estate websites</Link>. We optimize dynamic listing pages and local map signals for hyper-local dominance.</span>,
             // House = real estate (site-wide icon standard).
             icon: House,
-            color: "#F59E0B",
+            color: "#a93c96",
         },
         {
             id: "wordpress",
@@ -62,7 +62,7 @@ export default function SolutionTypes() {
             description: "Expert on-page SEO for WordPress websites. From technical plugin configuration to content pruning, we ensure your CMS isn't holding you back.",
             // Blocks = plugins / CMS modules (site-wide icon standard).
             icon: Blocks,
-            color: "#8B5CF6",
+            color: "#7447b8",
         },
     ];
 

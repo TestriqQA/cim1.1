@@ -127,7 +127,7 @@ export default function TravelHospitalityPage() {
     );
 
     return (
-        <main style={{ "--page-selection-bg": "#0d9488" } as React.CSSProperties}>
+        <main style={{ "--page-selection-bg": "#5c3596" } as React.CSSProperties}>
             <script
                 type="application/ld+json"
                 dangerouslySetInnerHTML={{ __html: JSON.stringify(travelSchema) }}

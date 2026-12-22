@@ -39,20 +39,29 @@ export default function Testimonials() {
     <section className={`${SECTION} bg-(--rd-bg)`}>
       <div className={WRAP}>
         <SectionHead label="What Our Clients Say" title="Trusted by Industry Leaders" />
-        <div className="grid gap-y-10 lg:grid-cols-3 lg:gap-x-12">
-          {testimonials.map((t) => (
-            <figure key={t.company} className="flex h-full flex-col border-t-2 border-(--rd-brand-text) pt-6">
-              <figcaption className="mb-5 flex items-center gap-3">
-                <div className="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-(--rd-brand) font-semibold text-white">
+        <div className="grid gap-4 md:gap-6 lg:grid-cols-12">
+          {testimonials.map((t, i) => (
+            <figure
+              key={t.company}
+              className={`flex flex-col rounded-lg p-6 sm:p-9 ${
+                i === 0
+                  ? "bg-(--rd-brand) text-white lg:col-span-7 lg:row-span-2 lg:p-12"
+                  : "bg-(--rd-surface) lg:col-span-5"
+              }`}
+            >
+              <figcaption className="mb-6 flex items-center gap-3">
+                <div className={`grid h-12 w-12 shrink-0 place-items-center rounded-full text-lg font-semibold ${i === 0 ? "rd-on-cta" : "bg-(--rd-brand) text-white"}`}>
                   {t.avatar}
                 </div>
                 <div className="min-w-0 leading-snug">
                   <div className="font-semibold">{t.company}</div>
-                  <div className="text-sm text-(--rd-muted)">{t.industry}</div>
+                  <div className={`text-sm ${i === 0 ? "text-(--rd-on-brand-muted)" : "text-(--rd-muted)"}`}>{t.industry}</div>
                 </div>
               </figcaption>
-              <blockquote className="grow text-[1.0625rem]">&quot;{t.quote}&quot;</blockquote>
-              <p className="mt-5 font-semibold text-(--rd-brand-text)">{t.result}</p>
+              <blockquote className={i === 0 ? "rd-display grow text-[1.5rem] !leading-[1.3] sm:text-[1.75rem] lg:text-[2.125rem]" : "grow text-lg"}>
+                &quot;{t.quote}&quot;
+              </blockquote>
+              <p className={`mt-6 font-semibold ${i === 0 ? "text-lg text-(--rd-cta)" : "text-(--rd-brand-text)"}`}>{t.result}</p>
             </figure>
           ))}
         </div>

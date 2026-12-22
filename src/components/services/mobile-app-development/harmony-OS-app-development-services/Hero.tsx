@@ -44,14 +44,14 @@ const hero: HeroData = {
         <PhoneHomeScreen
             title="Supported Devices"
             apps={[
-                { name: "Phones", icon: Smartphone, tile: "linear-gradient(135deg, #dc2626, #b91c1c)" },
-                { name: "Tablets", icon: Tablet, tile: "linear-gradient(135deg, #e11d48, #be123c)" },
-                { name: "Wearables", icon: Watch, tile: "linear-gradient(135deg, #ea580c, #c2410c)" },
-                { name: "Smart TV", icon: Tv, tile: "linear-gradient(135deg, #dc2626, #b91c1c)" },
-                { name: "Cars", icon: Car, tile: "linear-gradient(135deg, #e11d48, #be123c)" },
-                { name: "IoT", icon: Cpu, tile: "linear-gradient(135deg, #ea580c, #c2410c)" },
+                { name: "Phones", icon: Smartphone, tile: "#97288e" },
+                { name: "Tablets", icon: Tablet, tile: "#97288e" },
+                { name: "Wearables", icon: Watch, tile: "#97288e" },
+                { name: "Smart TV", icon: Tv, tile: "#97288e" },
+                { name: "Cars", icon: Car, tile: "#97288e" },
+                { name: "IoT", icon: Cpu, tile: "#97288e" },
             ]}
-            wallpaper={["#C7000B", "#e11d48", "#ea580c"]}
+            wallpaper={["#C7000B", "#a93c95", "#a93c9c"]}
         />
     ),
 };
@@ -192,7 +192,7 @@ export default function Hero() {
                             className="inline-flex items-center gap-2 px-4 py-2 rounded-full mb-6 border transition-colors"
                             style={{
                                 background:
-                                    "linear-gradient(90deg, color-mix(in srgb, #C7000B 8%, transparent), color-mix(in srgb, #ef4444 8%, transparent))",
+                                    "color-mix(in srgb, #97288e 8%, transparent)",
                                 borderColor: "color-mix(in srgb, #C7000B 20%, transparent)",
                                 color: "var(--accent-red-text)",
                             }}
@@ -263,7 +263,7 @@ export default function Hero() {
                         <div className="flex flex-col sm:flex-row gap-4 lg:justify-start justify-center">
                             <Link
                                 href={hero.cta.href}
-                                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 py-3 sm:px-6 md:px-8 md:py-4 rounded-2xl text-sm md:text-base font-semibold text-center bg-gradient-to-r from-[#b91c1c] to-[#991b1b] text-white transition-all duration-300 hover:scale-105 hover:shadow-xl hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-xl focus-visible:brightness-120"
+                                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 py-3 sm:px-6 md:px-8 md:py-4 rounded-2xl text-sm md:text-base font-semibold text-center bg-[#97288e] text-white transition-all duration-300 hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-xl focus-visible:brightness-120 rd-cta"
                             >
                                 {hero.cta.label}
                                 <ArrowRight className="w-5 h-5 flex-shrink-0" aria-hidden="true" />
@@ -309,7 +309,7 @@ export default function Hero() {
                                         <Link
                                             key={chip.text}
                                             href={chip.href}
-                                            className="flex items-center justify-center gap-2 px-3 py-2 rounded-lg border border-[#C7000B]/30 transition-colors duration-200 hover:border-[#C7000B] focus-visible:outline-none focus-visible:border-[#C7000B]"
+                                            className="flex items-center justify-center gap-2 px-3 py-2 rounded-lg border border-(--rd-accent)/30 transition-colors duration-200 hover:border-(--rd-accent) focus-visible:outline-none focus-visible:border-(--rd-accent)"
                                             style={{ backgroundColor: "var(--card-bg)" }}
                                         >
                                             {inner}
@@ -317,7 +317,7 @@ export default function Hero() {
                                     ) : (
                                         <div
                                             key={chip.text}
-                                            className="flex items-center justify-center gap-2 px-3 py-2 rounded-lg border border-[#C7000B]/30"
+                                            className="flex items-center justify-center gap-2 px-3 py-2 rounded-lg border border-(--rd-accent)/30"
                                             style={{ backgroundColor: "var(--card-bg)" }}
                                         >
                                             {inner}

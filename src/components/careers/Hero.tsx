@@ -20,7 +20,7 @@ export default function Hero() {
                 <div
                     className="absolute inset-0 opacity-[0.03]"
                     style={{
-                        backgroundImage: `linear-gradient(#008ac1 1px, transparent 1px), linear-gradient(90deg, #008ac1 1px, transparent 1px)`,
+                        backgroundImage: `none`,
                         backgroundSize: "60px 60px",
                     }}
                 />
@@ -57,7 +57,7 @@ export default function Hero() {
                         <div
                             className="inline-flex items-center gap-2 px-4 py-2 rounded-full mb-6 border transition-colors mx-auto lg:mx-0"
                             style={{
-                                background: "linear-gradient(135deg, color-mix(in srgb, var(--brand-blue) 10%, transparent), color-mix(in srgb, var(--brand-cyan) 5%, transparent))",
+                                background: "color-mix(in srgb, var(--brand-blue) 10%, transparent)",
                                 borderColor: "color-mix(in srgb, var(--brand-blue) 30%, transparent)",
                             }}
                         >
@@ -71,7 +71,7 @@ export default function Hero() {
                                 className="bg-clip-text text-transparent"
                                 style={{
                                     background:
-                                        "linear-gradient(90deg, var(--brand-blue), var(--brand-cyan), var(--brand-teal))", WebkitBackgroundClip: "text", color: "transparent",
+                                        "var(--brand-blue)", WebkitBackgroundClip: "text", color: "transparent",
                                 }}
                             >
                                 Digital Growth
@@ -85,15 +85,15 @@ export default function Hero() {
                         <div className="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
                             <button
                                 onClick={scrollToPositions}
-                                className="px-8 py-4 rounded-full font-semibold text-white transition-all hover:scale-105 flex items-center gap-2 shadow-lg hover:shadow-xl cursor-pointer"
-                                style={{ background: "linear-gradient(90deg, var(--brand-blue), var(--brand-purple))" }}
+                                className="px-8 py-4 rounded-md font-semibold text-white transition-all flex items-center gap-2 cursor-pointer rd-cta"
+                                style={{ background: "var(--brand-blue)" }}
                             >
                                 View Open Roles
                                 <ArrowRight className="w-5 h-5" />
                             </button>
                             <Link
                                 href="/about"
-                                className="px-8 py-4 rounded-full font-semibold transition-all hover:scale-105 border hover:bg-[var(--card-bg)]"
+                                className="px-8 py-4 rounded-md font-semibold transition-all hover:scale-105 border hover:bg-[var(--card-bg)]"
                                 style={{ color: "var(--foreground)", borderColor: "var(--border-color)" }}
                             >
                                 Learn About Us

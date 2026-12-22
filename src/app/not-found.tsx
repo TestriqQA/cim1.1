@@ -18,7 +18,7 @@ export default function NotFound() {
         >
             <div className="text-center max-w-xl">
                 <div className="mb-8">
-                    <span className="text-8xl font-bold bg-gradient-to-r from-[#008ac1] to-[#00b5ca] bg-clip-text text-transparent">
+                    <span className="text-8xl font-bold text-(--rd-brand-text)">
                         404
                     </span>
                 </div>
@@ -31,27 +31,27 @@ export default function NotFound() {
                 <nav className="flex flex-wrap gap-4 justify-center" aria-label="Quick navigation">
                     <Link
                         href="/"
-                        className="px-6 py-3 bg-gradient-to-r from-[#008ac1] to-[#00b5ca] text-white rounded-full font-medium transition-all hover:scale-105 shadow-lg"
+                        className="px-6 py-3 bg-[#4b277a] text-white rounded-md font-medium transition-all rd-cta"
                     >
                         Go Home
                     </Link>
                     <Link
                         href="/services"
-                        className="px-6 py-3 border rounded-full font-medium transition-all hover:scale-105"
+                        className="px-6 py-3 border rounded-md font-medium transition-all hover:scale-105"
                         style={{ borderColor: 'var(--border-color)', color: 'var(--foreground)' }}
                     >
                         Our Services
                     </Link>
                     <Link
                         href="/blog"
-                        className="px-6 py-3 border rounded-full font-medium transition-all hover:scale-105"
+                        className="px-6 py-3 border rounded-md font-medium transition-all hover:scale-105"
                         style={{ borderColor: 'var(--border-color)', color: 'var(--foreground)' }}
                     >
                         Blog
                     </Link>
                     <Link
                         href="/contact"
-                        className="px-6 py-3 border rounded-full font-medium transition-all hover:scale-105"
+                        className="px-6 py-3 border rounded-md font-medium transition-all hover:scale-105"
                         style={{ borderColor: 'var(--border-color)', color: 'var(--foreground)' }}
                     >
                         Contact Us
@@ -63,15 +63,15 @@ export default function NotFound() {
                         Popular pages you might be looking for:
                     </p>
                     <div className="flex flex-wrap gap-3 justify-center text-sm">
-                        <Link href="/services/web-design-development" className="hover:underline" style={{ color: 'var(--brand-blue)' }}>Web Development</Link>
+                        <Link href="/services/web-design-development" className="hover:underline" style={{ color: 'var(--rd-brand-text)' }}>Web Development</Link>
                         <span style={{ color: 'var(--secondary-text)' }}>•</span>
-                        <Link href="/services/seo-services" className="hover:underline" style={{ color: 'var(--brand-blue)' }}>SEO Services</Link>
+                        <Link href="/services/seo-services" className="hover:underline" style={{ color: 'var(--rd-brand-text)' }}>SEO Services</Link>
                         <span style={{ color: 'var(--secondary-text)' }}>•</span>
-                        <Link href="/services/performance-marketing" className="hover:underline" style={{ color: 'var(--brand-blue)' }}>Performance Marketing</Link>
+                        <Link href="/services/performance-marketing" className="hover:underline" style={{ color: 'var(--rd-brand-text)' }}>Performance Marketing</Link>
                         <span style={{ color: 'var(--secondary-text)' }}>•</span>
-                        <Link href="/about" className="hover:underline" style={{ color: 'var(--brand-blue)' }}>About Us</Link>
+                        <Link href="/about" className="hover:underline" style={{ color: 'var(--rd-brand-text)' }}>About Us</Link>
                         <span style={{ color: 'var(--secondary-text)' }}>•</span>
-                        <Link href="/careers" className="hover:underline" style={{ color: 'var(--brand-blue)' }}>Careers</Link>
+                        <Link href="/careers" className="hover:underline" style={{ color: 'var(--rd-brand-text)' }}>Careers</Link>
                     </div>
                 </div>
             </div>

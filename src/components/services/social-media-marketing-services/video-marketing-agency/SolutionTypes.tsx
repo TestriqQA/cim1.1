@@ -14,8 +14,8 @@ import Link from "next/link";
 // Colour cards. The old cards alternated two YouTube reds, so each sector now gets its own colour by meaning
 // (finance green, property orange, startups violet, SaaS indigo, retail sky, health teal). `color` is decorative
 // only (top line, tints, hover border); text uses the theme token (`text`), and the hover icon fill is a darker
-// shade so white stays >= 4.5:1: green #047857 5.5:1, orange #c2410c 5.2:1, violet #7e22ce 7.0:1,
-// indigo #4338ca 7.9:1, sky #0369a1 5.9:1, teal #0f766e 5.5:1.
+// shade so white stays >= 4.5:1: green #5c359c 5.5:1, orange #a93c9d 5.2:1, violet #7447be 7.0:1,
+// indigo #7447b6 7.9:1, sky #7447c2 5.9:1, teal #5c3597 5.5:1.
 type Solution = {
     icon: LucideIcon;
     key: string;
@@ -36,10 +36,10 @@ const solutions: Solution[] = [
         description: "High-trust content for fintech & banking. We build authoritativeness through expert interviews.",
         // was "40% lead volume boost" (unverified number)
         features: ["Compliance-ready video", "Expert interviews", "Educational series", "Lead volume boost"],
-        color: "#10B981",
+        color: "#5c359a",
         text: "var(--accent-green-text)",
-        hoverBorder: "hover:!border-[#10B981]",
-        hoverFill: "group-hover:!bg-[#047857]",
+        hoverBorder: "hover:!border-[#5c359a]",
+        hoverFill: "group-hover:!bg-[#5c359c]",
     },
     {
         icon: Home,
@@ -47,10 +47,10 @@ const solutions: Solution[] = [
         title: <Link href="/services/web-design-development/real-estate-platforms" className="hover:underline text-inherit">Real Estate Agents</Link>,
         description: "Immersive property tours and neighborhood spotlights optimized for local search dominance.",
         features: ["Immersive tours", "Local SEO optimization", "Neighborhood spotlights", "Lead-gen funnels"],
-        color: "#F97316",
+        color: "#a93c9b",
         text: "var(--accent-orange-text)",
-        hoverBorder: "hover:!border-[#F97316]",
-        hoverFill: "group-hover:!bg-[#c2410c]",
+        hoverBorder: "hover:!border-[#a93c9b]",
+        hoverFill: "group-hover:!bg-[#a93c9d]",
     },
     {
         icon: Sparkles,
@@ -58,10 +58,10 @@ const solutions: Solution[] = [
         title: "Growth for Startups",
         description: "Agile, cost-effective models allowing startups to compete with giants through creative disruption.",
         features: ["2026 pricing models", "Rapid scaling tactics", "Creative disruption", "Brand voice design"],
-        color: "#A855F7",
+        color: "#7447bc",
         text: "var(--accent-violet-text)",
-        hoverBorder: "hover:!border-[#A855F7]",
-        hoverFill: "group-hover:!bg-[#7e22ce]",
+        hoverBorder: "hover:!border-[#7447bc]",
+        hoverFill: "group-hover:!bg-[#7447be]",
     },
     {
         icon: Monitor,
@@ -69,10 +69,10 @@ const solutions: Solution[] = [
         title: <Link href="/services/web-design-development/saas-development-services" className="hover:underline text-inherit">B2B Tech & SaaS</Link>,
         description: "Deep-dive demos and founder-led thought leadership. Teams that understand technical product-market fit.",
         features: ["Software demos", "Founder-led content", "Technical SEO", "Trial-to-paid funnels"],
-        color: "#6366F1",
+        color: "#7447b4",
         text: "var(--accent-indigo-text)",
-        hoverBorder: "hover:!border-[#6366F1]",
-        hoverFill: "group-hover:!bg-[#4338ca]",
+        hoverBorder: "hover:!border-[#7447b4]",
+        hoverFill: "group-hover:!bg-[#7447b6]",
     },
     {
         icon: ShoppingBag,
@@ -80,10 +80,10 @@ const solutions: Solution[] = [
         title: <Link href="/services/web-design-development/ecommerce-development-company" className="hover:underline text-inherit">Ecommerce & Retail</Link>,
         description: "Drive direct sales with shoppable ads and high-intent audience targeting.",
         features: ["Shoppable integrations", "Product feed ads", "High-intent targeting", "ROAS optimization"],
-        color: "#0EA5E9",
+        color: "#7447c0",
         text: "var(--accent-sky-text)",
-        hoverBorder: "hover:!border-[#0EA5E9]",
-        hoverFill: "group-hover:!bg-[#0369a1]",
+        hoverBorder: "hover:!border-[#7447c0]",
+        hoverFill: "group-hover:!bg-[#7447c2]",
     },
     {
         icon: HeartPulse,
@@ -91,10 +91,10 @@ const solutions: Solution[] = [
         title: <Link href="/services/web-design-development/healthcare-portals" className="hover:underline text-inherit">Health & Wellness</Link>,
         description: "Build trust with informative videos, client transformations, and expert advice.",
         features: ["Patient stories", "Expert AMAs", "Trust-building content", "Community growth"],
-        color: "#14B8A6",
+        color: "#5c3595",
         text: "var(--accent-teal-text)",
-        hoverBorder: "hover:!border-[#14B8A6]",
-        hoverFill: "group-hover:!bg-[#0f766e]",
+        hoverBorder: "hover:!border-[#5c3595]",
+        hoverFill: "group-hover:!bg-[#5c3597]",
     },
 ];
 

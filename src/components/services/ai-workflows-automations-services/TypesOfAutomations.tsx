@@ -10,7 +10,7 @@ export default function TypesOfAutomations() {
             title: <Link href="/blog/ai-workflows-automating-business-processes" className="hover:text-[var(--accent-orange-text)] transition-colors">Business Process Automation (BPA)</Link>,
             description: "Revolutionize your back office. We automate end-to-end cycles - from procurement to payroll - reducing cycle times by up to 70%.",
             features: ["Workflow Orchestration", "Multi-step Automation", "Conditional Logic", "Error Handling"],
-            gradient: "from-blue-600 to-cyan-500",
+            gradient: "bg-blue-600 ",
             iconBg: "bg-blue-500/10",
             iconColor: "text-blue-500",
             logos: ["zapier", "nodedotjs", "ifttt"],
@@ -20,7 +20,7 @@ export default function TypesOfAutomations() {
             title: <Link href="/services/ai-chatbots-services" className="hover:text-[var(--accent-orange-text)] transition-colors">AI-Powered Chatbots & Assistants</Link>,
             description: "Deploy next-gen support. Unlike basic bots, our agents understand context, sentiment, and intent, resolving 80% of queries instantly.",
             features: ["Natural Language Processing", "Multi-language Support", "Context Awareness", "Escalation Handling"],
-            gradient: "from-purple-600 to-pink-500",
+            gradient: "bg-purple-600 ",
             iconBg: "bg-purple-500/10",
             iconColor: "text-purple-500",
             logos: ["openai", "dialogflow", "microsoftazure"],
@@ -30,7 +30,7 @@ export default function TypesOfAutomations() {
             title: "Data & Reporting Automation",
             description: <span>Stop copy-pasting Excel sheets. We create pipelines that pull from 50+ sources to build live, self-updating <Link href="/blog/ai-workflows-automating-business-processes" className="hover:text-[var(--accent-green-text)] underline decoration-dotted transition-colors">BI dashboards</Link>.</span>,
             features: ["Data Extraction", "Real-time Dashboards", "Scheduled Reports", "Data Validation"],
-            gradient: "from-emerald-600 to-teal-500",
+            gradient: "bg-emerald-600 ",
             iconBg: "bg-emerald-500/10",
             iconColor: "text-emerald-500",
             logos: ["tableau", "powerbi", "looker"],
@@ -40,7 +40,7 @@ export default function TypesOfAutomations() {
             title: "Content & Marketing Automation",
             description: <span>Multiply your reach. Automatically turn one webinar into blog posts, <Link href="/services/social-media-marketing-services/linkedin-marketing-services" className="hover:text-[var(--accent-red-text)] underline decoration-dotted transition-colors">LinkedIn carousels</Link>, and tweets with AI-powered <Link href="/services/social-media-marketing-services/linkedin-marketing-services" className="hover:text-[var(--accent-red-text)] underline decoration-dotted transition-colors">LinkedIn marketing</Link> and outreach automation using proven <Link href="/blog/content-marketing-strategies-work" className="hover:text-[var(--accent-red-text)] underline decoration-dotted transition-colors">Content Repurposing</Link> strategies.</span>,
             features: ["Content Repurposing", "Social Media Scheduling", "SEO Optimization", "Sentiment Analysis"],
-            gradient: "from-rose-600 to-pink-500",
+            gradient: "bg-rose-600 ",
             iconBg: "bg-rose-500/10",
             iconColor: "text-rose-500",
             logos: ["hubspot", "salesforce", "mailchimp"],
@@ -50,7 +50,7 @@ export default function TypesOfAutomations() {
             title: <Link href="/services/web-design-development/fintech-solutions" className="hover:text-[var(--accent-orange-text)] transition-colors">Document Processing & OCR</Link>,
             description: "Unlock trapped data. Our Topical Authority & Entity Extraction systems read invoices, contracts, and IDs with high accuracy.",
             features: ["OCR Technology", "Document Classification", "Data Extraction", "Compliance Validation"],
-            gradient: "from-indigo-600 to-blue-500",
+            gradient: "bg-indigo-600 ",
             iconBg: "bg-indigo-500/10",
             iconColor: "text-indigo-500",
             logos: ["adobe", "docusign", "googlecloud"],
@@ -60,7 +60,7 @@ export default function TypesOfAutomations() {
             title: "Custom AI Workflow Solutions",
             description: <span>Need something unique? We build bespoke <Link href="/services/ai-chatbots-services" className="hover:text-[var(--accent-violet-text)] underline decoration-dotted transition-colors">Custom AI agents</Link> for business operations tailored to your exact edge cases.</span>,
             features: ["Custom Development", "API Integrations", "Predictive Models", "Scalable Architecture"],
-            gradient: "from-violet-600 to-purple-500",
+            gradient: "bg-violet-600 ",
             iconBg: "bg-violet-500/10",
             iconColor: "text-violet-500",
             logos: ["tensorflow", "pytorch", "openai"],
@@ -153,7 +153,7 @@ export default function TypesOfAutomations() {
                                 >
                                     {/* Animated gradient background */}
                                     <div
-                                        className={`absolute inset-0 bg-gradient-to-br ${type.gradient} opacity-0 group-hover:opacity-5 transition-opacity duration-500 animate-gradient`}
+                                        className={`absolute inset-0 ${type.gradient} opacity-0 group-hover:opacity-5 transition-opacity duration-500 animate-gradient`}
                                     />
 
                                     {/* Animated particles */}
@@ -165,8 +165,8 @@ export default function TypesOfAutomations() {
 
                                     {/* Corner decoration */}
                                     <div className="absolute top-0 right-0 w-24 h-24 opacity-0 group-hover:opacity-100 transition-opacity duration-500">
-                                        <div className={`absolute top-0 right-0 w-1 h-full bg-gradient-to-b ${type.gradient} opacity-30`} />
-                                        <div className={`absolute top-0 right-0 w-full h-1 bg-gradient-to-l ${type.gradient} opacity-30`} />
+                                        <div className={`absolute top-0 right-0 w-1 h-full ${type.gradient} opacity-30`} />
+                                        <div className={`absolute top-0 right-0 w-full h-1 ${type.gradient} opacity-30`} />
                                     </div>
 
                                     {/* Icon container with unique animation */}
@@ -235,7 +235,7 @@ export default function TypesOfAutomations() {
 
                                     {/* Animated bottom border */}
                                     <div
-                                        className={`absolute bottom-0 left-0 h-1 w-0 bg-gradient-to-r ${type.gradient} group-hover:w-full transition-all duration-700 ease-out`}
+                                        className={`absolute bottom-0 left-0 h-1 w-0 ${type.gradient} group-hover:w-full transition-all duration-700 ease-out`}
                                     />
 
                                     {/* Large background icon */}

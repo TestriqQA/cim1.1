@@ -78,7 +78,7 @@ export default function Technologies() {
                                 <div
                                     className="w-14 h-14 sm:w-16 sm:h-16 rounded-xl p-3 mb-5 sm:mb-6 group-hover:scale-110 transition-transform"
                                     style={{
-                                        background: "linear-gradient(135deg, var(--brand-chatbot), var(--brand-blue))",
+                                        background: "var(--brand-chatbot)",
                                     }}
                                 >
                                     <Icon className="w-full h-full text-white" />

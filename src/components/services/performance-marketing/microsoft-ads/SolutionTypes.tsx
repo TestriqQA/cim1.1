@@ -13,9 +13,9 @@ export default function SolutionTypes() {
     // fill (white icon >= 4.5:1).
     const palette = {
         linkedin: { color: "#0077B5", text: "var(--accent-linkedin-text)", fill: "#005e93" }, // B2B Targeting: LinkedIn data
-        violet: { color: "#8b5cf6", text: "var(--accent-violet-text)", fill: "#6d28d9" }, // Audience Intelligence: insight
+        violet: { color: "#7447b8", text: "var(--accent-violet-text)", fill: "#7447ba" }, // Audience Intelligence: insight
         amber: { color: "#FFB900", text: "var(--accent-amber-text)", fill: "#8a5a00" }, // Desktop Dominance: leading share
-        teal: { color: "#14b8a6", text: "var(--accent-teal-text)", fill: "#0f766e" }, // Cross-Channel: connecting channels
+        teal: { color: "#5c3595", text: "var(--accent-teal-text)", fill: "#5c3597" }, // Cross-Channel: connecting channels
     };
 
     // Flip cards removed: the front and back text are both shown, and the

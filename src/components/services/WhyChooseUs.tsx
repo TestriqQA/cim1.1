@@ -9,37 +9,37 @@ const reasons = [
         icon: Shield,
         title: "Trusted Expertise",
         description: <span>Proven experience delivering successful <Link href="/services/web-design-development" className="hover:text-[var(--brand-purple-text)] transition-colors">digital solutions</Link> across industries.</span>,
-        gradient: "linear-gradient(135deg, var(--brand-purple), var(--brand-blue))",
+        gradient: "var(--brand-purple)",
     },
     {
         icon: Zap,
         title: "Fast Delivery",
         description: "Agile methodology ensures rapid development without compromising quality.",
-        gradient: "linear-gradient(135deg, var(--brand-cyan), var(--brand-teal))",
+        gradient: "var(--brand-teal)",
     },
     {
         icon: Users,
         title: "Dedicated Team",
         description: "Expert designers, developers, and strategists working on your project.",
-        gradient: "linear-gradient(135deg, var(--brand-orange), var(--brand-purple))",
+        gradient: "var(--brand-orange)",
     },
     {
         icon: Award,
         title: "Quality Assured",
         description: "Rigorous testing and quality checks at every stage of development.",
-        gradient: "linear-gradient(135deg, var(--brand-yellow), var(--brand-orange))",
+        gradient: "var(--brand-orange)",
     },
     {
         icon: Headphones,
         title: "24/7 Support",
         description: "Round-the-clock support to address your concerns whenever you need us.",
-        gradient: "linear-gradient(135deg, var(--brand-blue), var(--brand-cyan))",
+        gradient: "var(--brand-blue)",
     },
     {
         icon: TrendingUp,
         title: "Results-Driven",
         description: "Data-backed strategies that deliver measurable business outcomes.",
-        gradient: "linear-gradient(135deg, var(--brand-teal), var(--brand-purple))",
+        gradient: "var(--brand-teal)",
     },
 ];
 
@@ -76,7 +76,7 @@ export default function WhyChooseUs() {
                             Your Success is Our{" "}
                             <span
                                 style={{
-                                    background: "linear-gradient(135deg, var(--brand-purple), var(--brand-cyan))",
+                                    background: "var(--brand-purple)",
                                     WebkitBackgroundClip: "text",
                                     color: "transparent",
                                 }}
@@ -116,7 +116,7 @@ export default function WhyChooseUs() {
                                     <div
                                         className="text-2xl md:text-3xl font-black mb-1"
                                         style={{
-                                            background: "linear-gradient(135deg, var(--brand-purple), var(--brand-cyan))",
+                                            background: "var(--brand-purple)",
                                             WebkitBackgroundClip: "text",
                                             color: "transparent",
                                         }}
@@ -156,7 +156,7 @@ export default function WhyChooseUs() {
                             <div className="flex items-center gap-3">
                                 <div
                                     className="w-10 h-10 rounded-full flex items-center justify-center text-white font-bold text-sm"
-                                    style={{ background: "linear-gradient(135deg, var(--brand-purple), var(--brand-cyan))" }}
+                                    style={{ background: "var(--brand-purple)" }}
                                 >
                                     RK
                                 </div>

@@ -21,36 +21,36 @@ const reasons: Reason[] = [
         icon: Share2,
         title: "Distributed Expertise",
         description: "Deep expertise in HarmonyOS distributed capabilities. Build apps that seamlessly work across phones, tablets, wearables, and IoT.",
-        color: "from-[#dc2626] to-[#b91c1c]",
+        color: "bg-[#97288e] ",
         iconColor: "#dc2626",
     },
     {
         icon: Blocks,
         title: "HMS Core Specialists",
         description: "Full integration with HMS Core services including Push Kit, Map Kit, ML Kit, Account Kit, and more.",
-        color: "from-[#e11d48] to-[#be123c]",
-        iconColor: "#e11d48",
+        color: "bg-[#97288e] ",
+        iconColor: "#a93c95",
     },
     {
         icon: Code2,
         title: "ArkTS & ArkUI Experts",
         description: "Proficient in HarmonyOS's modern development framework. Clean, performant, and maintainable code.",
-        color: "from-[#ea580c] to-[#c2410c]",
-        iconColor: "#ea580c",
+        color: "bg-[#97288e] ",
+        iconColor: "#a93c9c",
     },
     {
         icon: Users,
         title: "700M+ User Reach",
         description: "Access to Huawei's massive global user base through AppGallery. Optimized for discoverability and engagement.",
-        color: "from-[#dc2626] to-[#b91c1c]",
+        color: "bg-[#97288e] ",
         iconColor: "#dc2626",
     },
     {
         icon: Award,
         title: "Huawei Partner",
         description: "Official Huawei developer partner with early access to new HarmonyOS features and dedicated support channels.",
-        color: "from-[#e11d48] to-[#be123c]",
-        iconColor: "#e11d48",
+        color: "bg-[#97288e] ",
+        iconColor: "#a93c95",
     },
     {
         icon: Headphones,
@@ -63,8 +63,8 @@ const reasons: Reason[] = [
                 , AppGallery optimization, and feature updates to keep your app competitive.
             </>
         ),
-        color: "from-[#ea580c] to-[#c2410c]",
-        iconColor: "#ea580c",
+        color: "bg-[#97288e] ",
+        iconColor: "#a93c9c",
     },
 ];
 
@@ -180,7 +180,7 @@ export default function WhyChooseUs() {
                                     "--card-accent": reason.iconColor,
                                 } as CSSProperties}
                             >
-                                <div className={`${isLead ? "w-20 h-20" : "w-16 h-16"} rounded-2xl flex items-center justify-center mb-6 bg-gradient-to-br ${reason.color}`}>
+                                <div className={`${isLead ? "w-20 h-20" : "w-16 h-16"} rounded-2xl flex items-center justify-center mb-6 ${reason.color}`}>
                                     <Icon className={`${isLead ? "w-10 h-10" : "w-8 h-8"} text-white`} aria-hidden="true" />
                                 </div>
 
@@ -276,7 +276,7 @@ export default function WhyChooseUs() {
                         )}
                         <Link
                             href={whyCta.href ?? "/contact"}
-                            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 sm:px-8 py-4 rounded-full font-semibold text-white text-sm sm:text-lg text-center bg-gradient-to-r from-[#b91c1c] to-[#991b1b] transition-all duration-300 hover:scale-105 hover:shadow-xl hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-xl focus-visible:brightness-120"
+                            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 sm:px-8 py-4 rounded-md font-semibold text-white text-sm sm:text-lg text-center bg-[#97288e] transition-all duration-300 hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-xl focus-visible:brightness-120 rd-cta"
                         >
                             {whyCta.label}
                             <ArrowRight className="w-5 h-5 flex-shrink-0" aria-hidden="true" />

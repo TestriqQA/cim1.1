@@ -61,7 +61,7 @@ export default function Hero() {
                             className="inline-flex items-center gap-2 px-3.5 py-1.5 sm:px-4 sm:py-2 rounded-full mb-5 sm:mb-6 border transition-colors"
                             style={{
                                 background:
-                                    "linear-gradient(90deg, color-mix(in srgb, var(--brand-blue) 8%, transparent), color-mix(in srgb, var(--brand-teal) 8%, transparent))",
+                                    "color-mix(in srgb, var(--brand-blue) 8%, transparent)",
                                 borderColor: "color-mix(in srgb, var(--brand-blue) 20%, transparent)",
                                 color: "var(--brand-blue-text)",
                             }}
@@ -82,7 +82,7 @@ export default function Hero() {
                             className="w-24 sm:w-32 h-1.5 mb-6 sm:mb-8 rounded-full lg:mx-0 mx-auto mt-5 sm:mt-6"
                             style={{
                                 background:
-                                    "linear-gradient(90deg, var(--brand-blue), var(--brand-teal))",
+                                    "var(--brand-blue)",
                             }}
                         />
 
@@ -167,7 +167,7 @@ export default function Hero() {
                         <div className="flex flex-col sm:flex-row gap-4 lg:justify-start justify-center">
                             <Link
                                 href="/contact"
-                                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 sm:px-8 py-3.5 sm:py-4 rounded-2xl text-sm sm:text-base font-bold bg-gradient-to-r from-[#008ac1] to-[#00b5ca] text-white hover:shadow-xl hover:scale-105 transition-all duration-300"
+                                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 sm:px-8 py-3.5 sm:py-4 rounded-2xl text-sm sm:text-base font-bold bg-[#4b277a] text-white transition-all duration-300 rd-cta"
                             >
                                 Get Your Free Website Audit
                                 <ArrowRight className="w-5 h-5 shrink-0" />
@@ -210,7 +210,7 @@ export default function Hero() {
                             <div className="grid grid-cols-2 gap-2 sm:flex sm:flex-wrap sm:justify-center lg:justify-start">
                                 <Link
                                     href="/services/web-design-development/nextjs-development-services"
-                                    className="px-3 py-1.5 sm:py-1 rounded-full text-xs font-semibold text-center text-[var(--brand-blue-text)] hover:text-[var(--brand-blue-text)] hover:underline transition-colors"
+                                    className="px-3 py-1.5 sm:py-1 rounded-md text-xs font-semibold text-center text-[var(--brand-blue-text)] hover:text-[var(--brand-blue-text)] hover:underline transition-colors"
                                     style={{
                                         backgroundColor: "color-mix(in srgb, var(--brand-blue) 15%, transparent)",
                                     }}
@@ -219,7 +219,7 @@ export default function Hero() {
                                 </Link>
                                 <Link
                                     href="/blog/future-web-development-nextjs"
-                                    className="px-3 py-1.5 sm:py-1 rounded-full text-xs font-semibold text-center text-[var(--brand-blue-text)] hover:text-[var(--brand-blue-text)] hover:underline transition-colors"
+                                    className="px-3 py-1.5 sm:py-1 rounded-md text-xs font-semibold text-center text-[var(--brand-blue-text)] hover:text-[var(--brand-blue-text)] hover:underline transition-colors"
                                     style={{
                                         backgroundColor: "color-mix(in srgb, var(--brand-blue) 15%, transparent)",
                                     }}
@@ -228,7 +228,7 @@ export default function Hero() {
                                 </Link>
                                 <Link
                                     href="/services/seo-services/technical-seo-services"
-                                    className="px-3 py-1.5 sm:py-1 rounded-full text-xs font-semibold text-center text-[var(--brand-blue-text)] hover:text-[var(--brand-blue-text)] hover:underline transition-colors"
+                                    className="px-3 py-1.5 sm:py-1 rounded-md text-xs font-semibold text-center text-[var(--brand-blue-text)] hover:text-[var(--brand-blue-text)] hover:underline transition-colors"
                                     style={{
                                         backgroundColor: "color-mix(in srgb, var(--brand-blue) 15%, transparent)",
                                     }}

@@ -20,32 +20,32 @@ const reasons: Reason[] = [
         title: "EdTech Expertise",
         description: "Deep understanding of learning science, instructional design, and what makes digital education effective.",
         features: ["Learning science", "Instructional design", "Student success"],
-        color: "from-[#a855f7] to-[#9333ea]",
-        iconColor: "#a855f7",
+        color: "bg-[#4b277a] ",
+        iconColor: "#7447bc",
     },
     {
         icon: Video,
         title: "Video Streaming Mastery",
         description: <>HD video delivery with adaptive bitrate streaming, DRM protection, and seamless playback across devices.</>,
         features: ["4K streaming", "DRM protection", "Fast loading"],
-        color: "from-[#ec4899] to-[#db2777]",
-        iconColor: "#ec4899",
+        color: "bg-[#97288e] ",
+        iconColor: "#a93c90",
     },
     {
         icon: Users,
         title: "Engaging User Experience",
         description: <>Intuitive interfaces that keep learners motivated with <Link href="/blog/ui-ux-design-principles-best-practices" className="underline underline-offset-2 hover:underline" style={{ color: "var(--brand-purple-text)" }}>gamification</Link>, progress tracking, and social features.</>,
         features: ["Gamification", "Progress tracking", "Social learning"],
-        color: "from-[#ea580c] to-[#c2410c]",
-        iconColor: "#ea580c",
+        color: "bg-[#97288e] ",
+        iconColor: "#a93c9c",
     },
     {
         icon: BarChart3,
         title: "Data-Driven Insights",
         description: <>Comprehensive <Link href="/services/seo-services" className="underline underline-offset-2 hover:underline" style={{ color: "var(--brand-purple-text)" }}>analytics dashboards</Link> that track learner engagement, course completion, and learning outcomes.</>,
         features: ["Learning analytics", "Completion tracking", "Performance reports"],
-        color: "from-[#a855f7] to-[#9333ea]",
-        iconColor: "#a855f7",
+        color: "bg-[#4b277a] ",
+        iconColor: "#7447bc",
     },
 ];
 
@@ -115,8 +115,8 @@ export default function WhyChooseUs() {
                     <div
                         className="inline-flex items-center gap-2 px-4 py-2 rounded-full mb-6 border"
                         style={{
-                            backgroundColor: "color-mix(in srgb, #a855f7 5%, transparent)",
-                            borderColor: "color-mix(in srgb, #a855f7 20%, transparent)",
+                            backgroundColor: "color-mix(in srgb, #7447bc 5%, transparent)",
+                            borderColor: "color-mix(in srgb, #7447bc 20%, transparent)",
                         }}
                     >
                         <Trophy className="w-4 h-4" aria-hidden="true" style={{ color: "var(--brand-purple-text)" }} />
@@ -163,7 +163,7 @@ export default function WhyChooseUs() {
                                     "--card-accent": reason.iconColor,
                                 } as CSSProperties}
                             >
-                                <div className={`${isLead ? "w-20 h-20" : "w-16 h-16"} rounded-2xl flex items-center justify-center mb-6 bg-gradient-to-br ${reason.color}`}>
+                                <div className={`${isLead ? "w-20 h-20" : "w-16 h-16"} rounded-2xl flex items-center justify-center mb-6 ${reason.color}`}>
                                     <Icon className={`${isLead ? "w-10 h-10" : "w-8 h-8"} text-white`} aria-hidden="true" />
                                 </div>
 
@@ -259,7 +259,7 @@ export default function WhyChooseUs() {
                         )}
                         <Link
                             href={whyCta.href ?? "/contact"}
-                            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 sm:px-8 py-4 rounded-full font-semibold text-white text-sm sm:text-lg text-center bg-gradient-to-r from-[#9333ea] to-[#7e22ce] transition-all duration-300 hover:scale-105 hover:shadow-xl hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-xl focus-visible:brightness-120"
+                            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 sm:px-8 py-4 rounded-md font-semibold text-white text-sm sm:text-lg text-center bg-[#4b277a] transition-all duration-300 hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-xl focus-visible:brightness-120 rd-cta"
                         >
                             {whyCta.label}
                             <ArrowRight className="w-5 h-5 flex-shrink-0" aria-hidden="true" />

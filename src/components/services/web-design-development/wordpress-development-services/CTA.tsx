@@ -30,7 +30,7 @@ export default function CTA() {
                             <span style={{ color: "var(--foreground)" }}>Ready to </span>{" "}
                             <span
                                 style={{
-                                    background: "linear-gradient(135deg, #0073AA, #0096D6)",
+                                    background: "#4b277a",
                                     WebkitBackgroundClip: "text",
                                     WebkitTextFillColor: "transparent",
                                 }}
@@ -46,9 +46,9 @@ export default function CTA() {
                         <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
                             <Link
                                 href="/contact"
-                                className="w-full sm:w-auto inline-flex items-center justify-center px-4 py-4 md:px-10 md:py-5 rounded-full font-bold text-sm sm:text-base md:text-lg text-white transition-all transform hover:scale-105 hover:shadow-xl hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-xl focus-visible:brightness-120"
+                                className="w-full sm:w-auto inline-flex items-center justify-center px-4 py-4 md:px-10 md:py-5 rounded-md font-bold text-sm sm:text-base md:text-lg text-white transition-all transform hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-xl focus-visible:brightness-120 rd-cta"
                                 style={{
-                                    background: "linear-gradient(135deg, #0073AA, #0096D6)",
+                                    background: "#4b277a",
                                 }}
                             >
                                 Get a Quick Quote

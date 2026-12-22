@@ -17,7 +17,7 @@ export default function ServiceOverview() {
                         className="inline-flex items-center gap-2 px-3.5 py-1.5 sm:px-4 sm:py-2 rounded-full mb-5 sm:mb-6 border"
                         style={{
                             background:
-                                "linear-gradient(90deg, color-mix(in srgb, var(--brand-blue) 8%, transparent), color-mix(in srgb, var(--brand-teal) 8%, transparent))",
+                                "color-mix(in srgb, var(--brand-blue) 8%, transparent)",
                             borderColor: "color-mix(in srgb, var(--brand-blue) 20%, transparent)",
                             color: "var(--brand-blue-text)",
                         }}
@@ -33,7 +33,7 @@ export default function ServiceOverview() {
                     <div
                         className="w-24 h-1.5 mx-auto mb-6 sm:mb-8 rounded-full"
                         style={{
-                            background: "linear-gradient(90deg, var(--brand-blue), var(--brand-teal))",
+                            background: "var(--brand-blue)",
                         }}
                     />
                 </div>
@@ -69,7 +69,7 @@ export default function ServiceOverview() {
                                         <span
                                             className="w-4 h-4 rounded-full flex items-center justify-center shrink-0 text-white mt-0.5 shadow-sm"
                                             style={{
-                                                background: "linear-gradient(90deg, var(--brand-blue), var(--brand-teal))",
+                                                background: "var(--brand-blue)",
                                             }}
                                         >
                                             <Check className="w-2.5 h-2.5" strokeWidth={3.5} aria-hidden="true" />
@@ -89,7 +89,7 @@ export default function ServiceOverview() {
                             <div
                                 className="px-3 py-1.5 rounded-full text-xs font-bold text-white shadow-lg animate-bounce"
                                 style={{
-                                    background: "linear-gradient(135deg, #61DAFB, #00D4FF)",
+                                    background: "#4b277a",
                                     animationDuration: "3s",
                                 }}
                             >
@@ -100,7 +100,7 @@ export default function ServiceOverview() {
                             <div
                                 className="px-3 py-1.5 rounded-full text-xs font-bold text-white shadow-lg animate-bounce"
                                 style={{
-                                    background: "linear-gradient(135deg, #000000, #333333)",
+                                    background: "#000000",
                                     animationDuration: "3.5s",
                                     animationDelay: "0.5s",
                                 }}
@@ -112,7 +112,7 @@ export default function ServiceOverview() {
                             <div
                                 className="px-3 py-1.5 rounded-full text-xs font-bold text-white shadow-lg animate-bounce"
                                 style={{
-                                    background: "linear-gradient(135deg, #3178C6, #235A97)",
+                                    background: "#4b277a",
                                     animationDuration: "4s",
                                     animationDelay: "1s",
                                 }}
@@ -124,7 +124,7 @@ export default function ServiceOverview() {
                             <div
                                 className="px-3 py-1.5 rounded-full text-xs font-bold text-white shadow-lg animate-bounce"
                                 style={{
-                                    background: "linear-gradient(135deg, #38BDF8, #0EA5E9)",
+                                    background: "#4b277a",
                                     animationDuration: "3.2s",
                                     animationDelay: "0.8s",
                                 }}

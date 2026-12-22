@@ -19,48 +19,48 @@ const industries: Industry[] = [
         title: "Photographers",
         description: "Visual storytellers who need a platform as powerful as their lenses to sell prints and book sessions.",
         tags: ["Sell prints", "Book sessions", "Global exposure"],
-        color: "from-[#0891b2] to-[#0e7490]",
-        iconColor: "#06b6d4",
+        color: "bg-[#4b277a] ",
+        iconColor: "#5c3590",
     },
     {
         icon: Code2,
         title: "Developers",
         description: "Tech talent looking to skip the queue. Bypass HR filters by proving skills through live demos.",
         tags: ["Bypass filters", "Prove skills", "Live demos"],
-        color: "from-[#0d9488] to-[#0f766e]",
-        iconColor: "#14b8a6",
+        color: "bg-[#4b277a] ",
+        iconColor: "#5c3595",
     },
     {
         icon: Palette,
         title: "Designers",
         description: "Creative visionaries seeking better clients. Attract premium projects by framing work as strategic solutions.",
         tags: ["Premium projects", "Strategic framing", "High-value clients"],
-        color: "from-[#0e7490] to-[#155e75]",
-        iconColor: "#0891b2",
+        color: "bg-[#4b277a] ",
+        iconColor: "#5c3591",
     },
     {
         icon: Briefcase,
         title: "Freelancers",
         description: "Independent experts building a business of one. Legitimize your practice and command higher rates.",
         tags: ["Legitimize practice", "Command higher rates", "Professional positioning"],
-        color: "from-[#0891b2] to-[#0e7490]",
-        iconColor: "#06b6d4",
+        color: "bg-[#4b277a] ",
+        iconColor: "#5c3590",
     },
     {
         icon: Mic,
         title: "Speakers & Coaches",
         description: "Thought leaders needing a stage. Build platforms to highlight keynotes, sell books, and grow applications.",
         tags: ["Highlight keynotes", "Sell books", "Grow applications"],
-        color: "from-[#0d9488] to-[#0f766e]",
-        iconColor: "#14b8a6",
+        color: "bg-[#4b277a] ",
+        iconColor: "#5c3595",
     },
     {
         icon: UserRoundSearch,
         title: "Job Seekers",
         description: "Ambitious professionals aiming for the C-suite. Control Google results with a curated professional narrative.",
         tags: ["C-suite focus", "Control Google results", "Curated narrative"],
-        color: "from-[#0e7490] to-[#155e75]",
-        iconColor: "#0891b2",
+        color: "bg-[#4b277a] ",
+        iconColor: "#5c3591",
     },
 ];
 
@@ -92,8 +92,8 @@ export default function UseCases() {
                     <div
                         className="inline-flex items-center gap-2 px-4 py-2 rounded-full mb-6 border"
                         style={{
-                            backgroundColor: "color-mix(in srgb, #06b6d4 5%, transparent)",
-                            borderColor: "color-mix(in srgb, #06b6d4 20%, transparent)",
+                            backgroundColor: "color-mix(in srgb, #5c3590 5%, transparent)",
+                            borderColor: "color-mix(in srgb, #5c3590 20%, transparent)",
                         }}
                     >
                         <Factory className="w-4 h-4" aria-hidden="true" style={{ color: "var(--accent-cyan-text)" }} />
@@ -124,7 +124,7 @@ export default function UseCases() {
                                 style={{ backgroundColor: "var(--card-bg)", "--card-accent": industry.iconColor } as CSSProperties}
                             >
                                 <div className="flex items-center gap-4 mb-4">
-                                    <div className={`w-12 h-12 rounded-xl flex items-center justify-center flex-shrink-0 bg-gradient-to-br ${industry.color}`}>
+                                    <div className={`w-12 h-12 rounded-xl flex items-center justify-center flex-shrink-0 ${industry.color}`}>
                                         <Icon className="w-6 h-6 text-white" aria-hidden="true" />
                                     </div>
                                     <h3 className="text-xl font-bold" style={{ color: "var(--foreground)" }}>
@@ -183,7 +183,7 @@ export default function UseCases() {
                         )}
                         <Link
                             href={industriesCta.href ?? "/contact"}
-                            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 sm:px-8 py-4 rounded-full font-semibold text-white text-sm sm:text-lg text-center bg-gradient-to-r from-[#0e7490] to-[#155e75] transition-all duration-300 hover:scale-105 hover:shadow-xl hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-xl focus-visible:brightness-120"
+                            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 sm:px-8 py-4 rounded-md font-semibold text-white text-sm sm:text-lg text-center bg-[#4b277a] transition-all duration-300 hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-xl focus-visible:brightness-120 rd-cta"
                         >
                             {industriesCta.label}
                             <ArrowRight className="w-5 h-5 flex-shrink-0" aria-hidden="true" />
@@ -191,7 +191,7 @@ export default function UseCases() {
                         {industriesCta.secondary && (
                             <Link
                                 href={industriesCta.secondary.href}
-                                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 mt-4 sm:mt-0 sm:ml-4 px-4 sm:px-8 py-4 rounded-full font-semibold text-sm sm:text-lg text-center border border-[var(--border-color)] transition-colors duration-200 hover:border-[#06b6d4] focus-visible:outline-none focus-visible:border-[#06b6d4]"
+                                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 mt-4 sm:mt-0 sm:ml-4 px-4 sm:px-8 py-4 rounded-md font-semibold text-sm sm:text-lg text-center border border-[var(--border-color)] transition-colors duration-200 hover:border-(--rd-brand-text) focus-visible:outline-none focus-visible:border-(--rd-brand-text)"
                                 style={{ color: "var(--foreground)" }}
                             >
                                 {industriesCta.secondary.label}

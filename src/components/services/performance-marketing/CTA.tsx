@@ -18,7 +18,7 @@ export default function CTA() {
                 <div
                     className="text-center px-6 py-6 sm:px-10 sm:py-8 md:px-16 md:py-10 rounded-2xl sm:rounded-3xl border relative overflow-hidden"
                     style={{
-                        background: "linear-gradient(135deg, color-mix(in srgb, var(--brand-orange) 10%, var(--card-bg)), var(--card-bg))",
+                        background: "color-mix(in srgb, var(--brand-orange) 10%, var(--card-bg))",
                         borderColor: "color-mix(in srgb, var(--brand-orange) 30%, var(--border-color))",
                     }}
                 >
@@ -65,15 +65,15 @@ export default function CTA() {
                     <div className="flex flex-col sm:flex-row flex-wrap gap-3 sm:gap-4 justify-center items-center">
                         <Link
                             href="/contact"
-                            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 sm:px-8 py-3 rounded-full text-white font-semibold hover:scale-105 transition-transform shadow-lg text-sm sm:text-base md:text-lg"
-                            style={{ backgroundColor: "#c2410c" }}
+                            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 sm:px-8 py-3 rounded-md text-white font-semibold transition-transform text-sm sm:text-base md:text-lg rd-cta"
+                            style={{ backgroundColor: "#a93c9d" }}
                         >
                             Get Your Proposal
                             <ArrowRight className="w-5 h-5 flex-shrink-0" />
                         </Link>
                         <Link
                             href="/contact"
-                            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 sm:px-8 py-3 rounded-full border-2 font-semibold hover:scale-105 transition-transform text-sm sm:text-base md:text-lg"
+                            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 sm:px-8 py-3 rounded-md border-2 font-semibold hover:scale-105 transition-transform text-sm sm:text-base md:text-lg"
                             style={{ borderColor: "var(--brand-orange)", color: "var(--accent-orange-text)" }}
                         >
                             <Phone className="w-5 h-5 flex-shrink-0" />

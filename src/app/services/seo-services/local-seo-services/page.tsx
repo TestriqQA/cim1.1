@@ -164,7 +164,7 @@ export default function LocalSEOPage() {
                     })
                 }}
             />
-            <main style={{ "--page-selection-bg": "#F59E0B" } as React.CSSProperties}>
+            <main style={{ "--page-selection-bg": "#a93c96" } as React.CSSProperties}>
                 <Hero />
                 <ServiceOverview />
                 <SolutionTypes />

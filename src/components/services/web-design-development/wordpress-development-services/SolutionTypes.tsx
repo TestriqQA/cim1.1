@@ -44,7 +44,7 @@ export default function SolutionTypes() {
                 <Link href="/services/seo-services/seo-content-writing-services" className="underline underline-offset-2 hover:text-[var(--brand-blue-text)] transition-colors">Content marketing optimization</Link>,
                 "Lightning-fast performance",
             ],
-            gradient: "from-[#0073AA] to-[#005177]",
+            gradient: "bg-[#4b277a] ",
         },
         {
             icon: ShoppingCart,
@@ -56,7 +56,7 @@ export default function SolutionTypes() {
                 "Seamless API integrations",
                 "Scalable infrastructure",
             ],
-            gradient: "from-[#0096D6] to-[#0073AA]",
+            gradient: "bg-[#4b277a] ",
         },
         {
             icon: GraduationCap,
@@ -68,7 +68,7 @@ export default function SolutionTypes() {
                 "Gated content systems",
                 "Advanced user roles",
             ],
-            gradient: "from-[#0073AA] to-[#004863]",
+            gradient: "bg-[#4b277a] ",
         },
         {
             icon: Building2,
@@ -80,7 +80,7 @@ export default function SolutionTypes() {
                 "Stable corporate portals",
                 "Accessible design systems",
             ],
-            gradient: "from-[#005177] to-[#0096D6]",
+            gradient: "bg-[#4b277a] ",
         },
         {
             icon: Network,
@@ -92,7 +92,7 @@ export default function SolutionTypes() {
                 "Franchise & global brand support",
                 "Network-wide deployments",
             ],
-            gradient: "from-[#0073AA] to-[#0096D6]",
+            gradient: "bg-[#4b277a] ",
         },
         {
             icon: Zap,
@@ -104,7 +104,7 @@ export default function SolutionTypes() {
                 "Unmatched loading speeds",
                 "Enhanced security layers",
             ],
-            gradient: "from-[#0096D6] to-[#005177]",
+            gradient: "bg-[#4b277a] ",
         },
     ];
 
@@ -130,7 +130,7 @@ export default function SolutionTypes() {
                         <span style={{ color: "var(--foreground)" }}>Solutions We</span>{" "}
                         <span
                             style={{
-                                background: "linear-gradient(135deg, #0073AA, #0096D6)",
+                                background: "#4b277a",
                                 WebkitBackgroundClip: "text",
                                 WebkitTextFillColor: "transparent",
                             }}
@@ -180,7 +180,7 @@ export default function SolutionTypes() {
                                 {/* Light tint on the highlighted card */}
                                 <div
                                     className={`absolute inset-0 pointer-events-none transition-opacity duration-[400ms] ease-in-out motion-reduce:transition-none ${isHighlighted ? "opacity-5" : "opacity-0"}`}
-                                    style={{ background: "linear-gradient(135deg, #0073AA, #0096D6)" }}
+                                    style={{ background: "#4b277a" }}
                                 />
 
                                 {/* Icon: the blue fill fades in rather than switching */}
@@ -190,7 +190,7 @@ export default function SolutionTypes() {
                                 >
                                     <div
                                         className={`absolute inset-0 rounded-xl transition-opacity duration-[400ms] ease-in-out motion-reduce:transition-none ${isHighlighted ? "opacity-100" : "opacity-0"}`}
-                                        style={{ background: "linear-gradient(135deg, #0073AA, #0096D6)" }}
+                                        style={{ background: "#4b277a" }}
                                     />
                                     <Icon
                                         aria-hidden="true"

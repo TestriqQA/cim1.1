@@ -47,7 +47,7 @@ export default function SolutionTypes() {
                 "Advanced reporting dashboards",
                 "Multi-department integration",
             ],
-            gradient: "from-[#FF2D20] to-[#E0261A]",
+            gradient: "bg-[#97288e] ",
         },
         {
             icon: ShoppingCart,
@@ -59,7 +59,7 @@ export default function SolutionTypes() {
                 "Inventory management",
                 "Payment gateway integration",
             ],
-            gradient: "from-[#F05340] to-[#FF2D20]",
+            gradient: "bg-[#97288e] ",
         },
         {
             icon: LayoutDashboard,
@@ -71,7 +71,7 @@ export default function SolutionTypes() {
                 "Team management",
                 "API-first architecture",
             ],
-            gradient: "from-[#FF2D20] to-[#C92218]",
+            gradient: "bg-[#97288e] ",
         },
         {
             icon: Users,
@@ -83,7 +83,7 @@ export default function SolutionTypes() {
                 "Support ticketing",
                 "Personalized dashboards",
             ],
-            gradient: "from-[#E0261A] to-[#F05340]",
+            gradient: "bg-[#97288e] ",
         },
         {
             icon: Briefcase,
@@ -95,7 +95,7 @@ export default function SolutionTypes() {
                 "Escrow payments",
                 "User verification",
             ],
-            gradient: "from-[#FF2D20] to-[#E0261A]",
+            gradient: "bg-[#97288e] ",
         },
         {
             icon: Server,
@@ -107,7 +107,7 @@ export default function SolutionTypes() {
                 "Rate limiting",
                 "Secure authentication (Passport/Sanctum)",
             ],
-            gradient: "from-[#F05340] to-[#FF2D20]",
+            gradient: "bg-[#97288e] ",
         },
     ];
 
@@ -133,7 +133,7 @@ export default function SolutionTypes() {
                         <span style={{ color: "var(--foreground)" }}>Solutions We</span>{" "}
                         <span
                             style={{
-                                background: "linear-gradient(135deg, #FF2D20, #F05340)",
+                                background: "#97288e",
                                 WebkitBackgroundClip: "text",
                                 WebkitTextFillColor: "transparent",
                             }}
@@ -183,7 +183,7 @@ export default function SolutionTypes() {
                                 {/* Light tint on the highlighted card */}
                                 <div
                                     className={`absolute inset-0 pointer-events-none transition-opacity duration-[400ms] ease-in-out motion-reduce:transition-none ${isHighlighted ? "opacity-5" : "opacity-0"}`}
-                                    style={{ background: "linear-gradient(135deg, #FF2D20, #F05340)" }}
+                                    style={{ background: "#97288e" }}
                                 />
 
                                 {/* Icon: the red fill fades in rather than switching */}
@@ -193,7 +193,7 @@ export default function SolutionTypes() {
                                 >
                                     <div
                                         className={`absolute inset-0 rounded-xl transition-opacity duration-[400ms] ease-in-out motion-reduce:transition-none ${isHighlighted ? "opacity-100" : "opacity-0"}`}
-                                        style={{ background: "linear-gradient(135deg, #FF2D20, #F05340)" }}
+                                        style={{ background: "#97288e" }}
                                     />
                                     <Icon
                                         aria-hidden="true"

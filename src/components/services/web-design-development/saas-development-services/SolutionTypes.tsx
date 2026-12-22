@@ -24,7 +24,7 @@ const solutions: Solution[] = [
         href: "/services/web-design-development",
         description: "Bespoke SaaS web app development solutions built from scratch to address unique business challenges that off-the-shelf software can't solve. From workflow automation to legacy system modernization.",
         features: ["Custom business logic & workflow engines", "Third-party API integrations", "Legacy system modernization", "Proprietary algorithm implementation"],
-        color: "from-[#008ac1] to-[#00b5ca]",
+        color: "bg-[#4b277a] ",
         meta: ["Most Flexible", "Timeline: 3-6 months", "React · Node.js · PostgreSQL · AWS"],
     },
     {
@@ -32,7 +32,7 @@ const solutions: Solution[] = [
         title: "SaaS Platforms (Multi-Tenant)",
         description: "Build production-ready SaaS platforms with multi-tenant architecture, subscription billing, user provisioning, and white-label capabilities. Designed for recurring revenue models.",
         features: ["Database-per-tenant or schema isolation", "Subscription billing integration", "User provisioning (SSO, SCIM)", "White-label custom branding"],
-        color: "from-[#bc3feb] to-[#fab900]",
+        color: "bg-[#4b277a] ",
         meta: ["Scalable", "Timeline: 6-12 months", "Next.js · FastAPI · PostgreSQL · Redis"],
     },
     {
@@ -40,7 +40,7 @@ const solutions: Solution[] = [
         title: "SaaS MVP Development",
         description: "Rapid prototyping and MVP development to validate your idea with real users before committing to full-scale engineering. Launch in 4-8 weeks with core features only.",
         features: ["Core value proposition features", "User authentication & onboarding", "Basic analytics & instrumentation", "Iteration-ready architecture"],
-        color: "from-[#fab900] to-[#ee6500]",
+        color: "bg-[#97288e] ",
         meta: ["Fastest Launch", "Timeline: 4-8 weeks", "Vite · Supabase · Vercel · Stripe"],
     },
     {
@@ -49,7 +49,7 @@ const solutions: Solution[] = [
         href: "/services/web-design-development/nextjs-development-services",
         description: "Data visualization dashboards, admin interfaces, and internal tools that empower operations teams to manage users, analyze metrics, and configure systems without engineering support.",
         features: ["Real-time data visualization", "Custom reports & data exports", "Role-based access control (RBAC)", "Audit logs & activity tracking"],
-        color: "from-[#00efd6] to-[#00b5ca]",
+        color: "bg-[#4b277a] ",
         meta: ["Data-Driven", "Timeline: 2-4 months", "React Admin · Recharts · Node.js · TimescaleDB"],
     },
     {
@@ -58,7 +58,7 @@ const solutions: Solution[] = [
         href: "/services/web-design-development/ecommerce-development-company",
         description: "Complex billing logic including usage-based pricing, tiered plans, free trials, annual contracts, and enterprise custom pricing. Automated invoicing and revenue analytics.",
         features: ["Stripe/Paddle gateway integration", "Usage tracking & metered billing", "Automated invoice generation", "Churn reduction & dunning"],
-        color: "from-[#008ac1] to-[#bc3feb]",
+        color: "bg-[#4b277a] ",
         meta: ["Revenue-Ready", "Timeline: 2-3 months", "Stripe Billing · Chargebee · Node.js webhooks"],
     },
     {
@@ -67,7 +67,7 @@ const solutions: Solution[] = [
         href: "/services/web-design-development/nodejs-backend",
         description: <>Backend services and RESTful/GraphQL APIs that power <Link href="/blog/category/mobile-apps" className="underline underline-offset-2 hover:underline" style={{ color: "var(--brand-blue-text)" }}>mobile apps</Link>, third-party integrations, and headless frontend experiences. SDK generation and comprehensive documentation.</>,
         features: ["REST & GraphQL API development", "Webhook systems for events", "SDK generation (JS, Python)", "OpenAPI/Swagger documentation"],
-        color: "from-[#ee6500] to-[#fab900]",
+        color: "bg-[#97288e] ",
         meta: ["Integration-First", "Timeline: 2-4 months", "Node.js · FastAPI · GraphQL · Kong Gateway"],
     },
 ];
@@ -213,11 +213,11 @@ export default function SolutionTypes() {
                                     tabIndex={isActive ? 0 : -1}
                                     onClick={() => select(idx)}
                                     className={`flex items-center justify-center gap-3 ${tabSizeClass} p-1.5 sm:flex-col sm:gap-2 sm:p-3 sm:min-h-[104px] rounded-xl border transition-colors duration-[400ms] ease-in-out motion-reduce:transition-none focus-visible:outline-none ${isActive
-                                        ? "bg-[#006d97] border-[#006d97] text-white focus-visible:brightness-120"
-                                        : "bg-[var(--card-bg)] border-[var(--border-color)] text-[var(--foreground)] hover:border-[#008ac1] focus-visible:border-[#008ac1]"
-                                        }`}
+ ? "bg-(--rd-brand) border-(--rd-brand) text-white focus-visible:brightness-120"
+ : "bg-[var(--card-bg)] border-[var(--border-color)] text-[var(--foreground)] hover:border-(--rd-brand-text) focus-visible:border-[#7447c4]"
+ }`}
                                 >
-                                    <span className={`w-8 h-8 lg:w-10 lg:h-10 rounded-lg flex items-center justify-center flex-shrink-0 bg-gradient-to-br ${solution.color}`}>
+                                    <span className={`w-8 h-8 lg:w-10 lg:h-10 rounded-lg flex items-center justify-center flex-shrink-0 ${solution.color}`}>
                                         <Icon className="w-4 h-4 lg:w-5 lg:h-5 text-white" aria-hidden="true" />
                                     </span>
                                     <span className="sr-only sm:not-sr-only text-xs sm:text-center lg:text-sm font-semibold leading-tight">
@@ -290,7 +290,7 @@ export default function SolutionTypes() {
                                                 1536px so the text lines don't get too long */}
                                             <div
                                                 aria-hidden="true"
-                                                className={`hidden lg:flex self-stretch min-h-56 rounded-2xl items-center justify-center bg-gradient-to-br ${solution.color}`}
+                                                className={`hidden lg:flex self-stretch min-h-56 rounded-2xl items-center justify-center ${solution.color}`}
                                             >
                                                 <Icon className="w-20 h-20 text-white" />
                                             </div>
@@ -316,7 +316,7 @@ export default function SolutionTypes() {
                         )}
                         <Link
                             href={solutionsCta.href ?? "/contact"}
-                            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 sm:px-8 py-4 rounded-full font-semibold text-white text-sm sm:text-lg text-center bg-gradient-to-r from-[#006d97] to-[#00557a] transition-all duration-300 hover:scale-105 hover:shadow-xl hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-xl focus-visible:brightness-120"
+                            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 sm:px-8 py-4 rounded-md font-semibold text-white text-sm sm:text-lg text-center bg-[#4b277a] transition-all duration-300 hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-xl focus-visible:brightness-120 rd-cta"
                         >
                             {solutionsCta.label}
                             <ArrowRight className="w-5 h-5 flex-shrink-0" aria-hidden="true" />

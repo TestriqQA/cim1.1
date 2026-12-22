@@ -19,21 +19,21 @@ export default function SolutionTypes() {
     const [activeIdx, setActiveIdx] = useState<number | null>(null);
 
     // Local SEO Amber theme color
-    const localAmber = "#F59E0B";
+    const localAmber = "#a93c96";
 
     // Theme-aware TEXT variants of the per-industry accent hues below.
     // The raw hues stay in the data (they drive borders/tints/indicators/icons);
     // this map is applied ONLY where a hue colors text.
     const accentTextMap: Record<string, string> = {
-        "#F59E0B": "var(--accent-amber-text)",
+        "#a93c96": "var(--accent-amber-text)",
         "#EF4444": "var(--accent-red-text)",
         "#1E40AF": "var(--brand-blue-text)",
-        "#EA580C": "var(--accent-orange-text)",
-        "#DB2777": "var(--accent-pink-text)",
-        "#059669": "var(--accent-green-text)",
-        "#06B6D4": "var(--accent-cyan-text)",
-        "#8B5CF6": "var(--accent-violet-text)",
-        "#F97316": "var(--accent-orange-text)",
+        "#a93c9c": "var(--accent-orange-text)",
+        "#a93c91": "var(--accent-pink-text)",
+        "#5c359b": "var(--accent-green-text)",
+        "#5c3590": "var(--accent-cyan-text)",
+        "#7447b8": "var(--accent-violet-text)",
+        "#a93c9b": "var(--accent-orange-text)",
     };
     const textAccent = (hex: string) => accentTextMap[hex] ?? hex;
 
@@ -64,14 +64,14 @@ export default function SolutionTypes() {
             title: <Link href="/services/seo-services" className="hover:text-[var(--accent-orange-text)] transition-colors">Home Services</Link>,
             description: "Rank for 'emergency plumber,' 'HVAC repair' - Service area business (SAB) optimization with radius targeting. Our contractors average more service calls from Maps.",
             icon: Hammer,
-            color: "#EA580C",
+            color: "#a93c9c",
         },
         {
             id: "retail",
             title: <Link href="/services/web-design-development/ecommerce-development-company" className="hover:text-[var(--accent-pink-text)] transition-colors">Local Retail</Link>,
             description: "Drive foot traffic from online searches - Product inventory feeds synced to GBP. Brick-and-mortar stores see increase in store visits tracked via Google's foot traffic analytics.",
             icon: ShoppingBag,
-            color: "#DB2777",
+            color: "#a93c91",
         },
         {
             id: "realestate",
@@ -79,7 +79,7 @@ export default function SolutionTypes() {
             description: "Become the go-to expert in your market - Hyperlocal content targeting neighborhood names, MLS integration for property listings. Realtors gain more buyer/seller inquiries.",
             // House = real estate (site standard).
             icon: House,
-            color: "#059669",
+            color: "#5c359b",
         },
         {
             id: "dental",
@@ -87,7 +87,7 @@ export default function SolutionTypes() {
             description: "Top rankings for 'dentist near me' - We optimize appointment booking systems, dental procedure schema, insurance information. Practices achieve more new patient appointments.",
             // Smile = dentistry (was a second Stethoscope, same as Medical).
             icon: Smile,
-            color: "#06B6D4",
+            color: "#5c3590",
         },
         {
             id: "automotive",
@@ -95,14 +95,14 @@ export default function SolutionTypes() {
             description: "Rank for 'car dealerships near me' - Inventory feed optimization (auto schema markup), service department promotion. Dealerships report more test drive bookings.",
             // Car = automotive and Umbrella = insurance (both used Building2).
             icon: Car,
-            color: "#8B5CF6",
+            color: "#7447b8",
         },
         {
             id: "insurance",
             title: <Link href="/services/web-design-development/fintech-solutions" className="hover:text-[var(--accent-orange-text)] transition-colors">Insurance</Link>,
             description: "Top 3 for 'insurance agent near me' - We create location-based landing pages for each insurance type, optimize agent bios with local expertise.",
             icon: Umbrella,
-            color: "#F97316",
+            color: "#a93c9b",
         },
     ];
 

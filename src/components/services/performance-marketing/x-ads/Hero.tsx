@@ -55,7 +55,7 @@ export default function Hero() {
                 <div
                     className="absolute inset-0 opacity-[0.03]"
                     style={{
-                        backgroundImage: `linear-gradient(var(--foreground) 1px, transparent 1px), linear-gradient(90deg, var(--foreground) 1px, transparent 1px)`,
+                        backgroundImage: `none`,
                         backgroundSize: "40px 40px",
                     }}
                 />
@@ -126,14 +126,14 @@ export default function Hero() {
                         <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
                             <Link
                                 href="/contact"
-                                className="inline-flex items-center justify-center w-full sm:w-auto px-8 py-4 rounded-full font-bold text-base md:text-lg text-[var(--background)] bg-[var(--foreground)] border border-transparent transition-all transform hover:scale-105 focus-visible:outline-none focus-visible:scale-105"
+                                className="inline-flex items-center justify-center w-full sm:w-auto px-8 py-4 rounded-md font-bold text-base md:text-lg text-[var(--background)] bg-[var(--foreground)] border border-transparent transition-all transform hover:scale-105 focus-visible:outline-none focus-visible:scale-105"
                             >
                                 Start Trending
                                 <TrendingUp aria-hidden="true" className="w-5 h-5 ml-2" />
                             </Link>
                             <Link
                                 href="#process"
-                                className="inline-flex items-center justify-center w-full sm:w-auto px-8 py-4 rounded-full font-semibold text-base md:text-lg border transition-all hover:bg-accent"
+                                className="inline-flex items-center justify-center w-full sm:w-auto px-8 py-4 rounded-md font-semibold text-base md:text-lg border transition-all hover:bg-accent"
                                 style={{
                                     borderColor: "var(--border-color)",
                                     color: "var(--foreground)"

@@ -92,7 +92,7 @@ const breadcrumbLd = {
 
 export default function ContentSEOPage() {
     return (
-        <main style={{ "--page-selection-bg": "#10b981" } as React.CSSProperties}>
+        <main style={{ "--page-selection-bg": "#5c359a" } as React.CSSProperties}>
             <script
                 type="application/ld+json"
                 dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbLd) }}

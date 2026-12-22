@@ -9,7 +9,7 @@ import Link from "next/link";
 // purple and the icon tile fills in; no lift, shadow or glow.
 export default function WhyChooseUs() {
     // Technical SEO Purple theme color
-    const techPurple = "#8B5CF6";
+    const techPurple = "#7447b8";
 
     // Icons by meaning (they used to be CheckCircle, TrendingUp, Target, Award,
     // Clock, Users, which mostly didn't match the titles): global = Globe,
@@ -87,10 +87,10 @@ export default function WhyChooseUs() {
                         return (
                             <div
                                 key={benefit.title}
-                                className="group h-full p-6 md:p-8 rounded-2xl border border-[var(--border-color)] transition-colors duration-300 motion-reduce:transition-none hover:border-[#8B5CF6]/60"
+                                className="group h-full p-6 md:p-8 rounded-2xl border border-[var(--border-color)] transition-colors duration-300 motion-reduce:transition-none hover:border-(--rd-brand-text)/60"
                                 style={{ backgroundColor: "var(--card-bg)" }}
                             >
-                                <div className="w-12 h-12 rounded-xl flex items-center justify-center mb-5 bg-[#8B5CF6]/15 text-[#8B5CF6] transition-colors duration-300 motion-reduce:transition-none group-hover:bg-[#8B5CF6] group-hover:text-white">
+                                <div className="w-12 h-12 rounded-xl flex items-center justify-center mb-5 bg-[#4b277a]/15 text-(--rd-brand-text) transition-colors duration-300 motion-reduce:transition-none group-hover:bg-[#4b277a] group-hover:text-white">
                                     <Icon className="w-6 h-6" aria-hidden="true" />
                                 </div>
                                 <h3 className="text-lg md:text-xl font-bold mb-2" style={{ color: "var(--foreground)" }}>

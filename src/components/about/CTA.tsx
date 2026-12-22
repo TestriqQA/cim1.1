@@ -8,7 +8,7 @@ export default function CTA() {
         <div
           className="
             relative rounded-3xl p-6 sm:p-8 md:p-16 shadow-2xl overflow-hidden
-            bg-[linear-gradient(135deg,var(--brand-blue),var(--brand-teal))]
+            bg-(--rd-brand)
             text-center
           "
         >
@@ -42,7 +42,7 @@ export default function CTA() {
               <Link
                 href="/contact"
                 className="
-                  group inline-flex items-center justify-center gap-2 px-6 py-3 md:px-8 md:py-4 border-2 border-transparent 
+                  rd-cta group inline-flex items-center justify-center gap-2 px-6 py-3 md:px-8 md:py-4 border-2 border-transparent 
                   bg-white dark:bg-[var(--card-bg)] 
                   text-[var(--brand-blue-text)] dark:text-[var(--accent-teal-text)]
                   rounded-2xl text-sm md:text-lg font-semibold 

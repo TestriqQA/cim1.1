@@ -13,7 +13,7 @@ import { type ClientProject } from "@/data/portfolio";
 // not exist can never be emitted.
 
 const focusRing =
-  "focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#008ac1]";
+  "focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--rd-brand-text)";
 
 export default function ProjectFacts({ project }: { project: ClientProject }) {
   const rows = [

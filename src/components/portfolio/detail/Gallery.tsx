@@ -23,7 +23,7 @@ interface GalleryProps {
 }
 
 const focusRing =
-  "focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#008ac1]";
+  "focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--rd-brand-text)";
 
 export default function Gallery({ media, projectTitle }: GalleryProps) {
   const [index, setIndex] = useState<number | null>(null);

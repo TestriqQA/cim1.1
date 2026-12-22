@@ -8,48 +8,48 @@ export default function UseCases() {
             title: "Fashion & Apparel",
             description: "Clothing, accessories, and footwear brands needing size guides, color swatches, virtual try-on, and high-impact visual merchandising.",
             example: "D2C fashion brand with 200% YoY growth",
-            color: "from-[#008ac1] to-[#00b5ca]",
-            iconColor: "#008ac1",
+            color: "bg-[#4b277a] ",
+            iconColor: "#7447c4",
         },
         {
             icon: Sparkles,
             title: "Beauty & Cosmetics",
             description: "Skincare and makeup brands with shade finders, ingredient transparency, subscription boxes, and influencer integration.",
             example: "Clean beauty brand with subscription model",
-            color: "from-[#fab900] to-[#ee6500]",
-            iconColor: "#fab900",
+            color: "bg-[#97288e] ",
+            iconColor: "#a93ca3",
         },
         {
             icon: UtensilsCrossed,
             title: "Food & Beverage",
             description: "Specialty food, wine, and beverage companies with age verification, temperature-controlled shipping, and subscription clubs.",
             example: "Artisan coffee brand with weekly subscriptions",
-            color: "from-[#00efd6] to-[#00b5ca]",
-            iconColor: "#00efd6",
+            color: "bg-[#4b277a] ",
+            iconColor: "#5c35a6",
         },
         {
             icon: Sofa,
             title: "Home & Lifestyle",
             description: "Furniture, décor, and home goods with 3D visualization, room planners, and white-glove delivery coordination.",
             example: "Furniture D2C with augmented reality preview",
-            color: "from-[#bc3feb] to-[#fab900]",
-            iconColor: "#bc3feb",
+            color: "bg-[#4b277a] ",
+            iconColor: "#5c35a8",
         },
         {
             icon: HeartPulse,
             title: "Health & Wellness",
             description: "Supplements, fitness equipment, and wellness products with ingredient databases, subscription refills, and community features.",
             example: "Supplement brand with auto-ship program",
-            color: "from-[#008ac1] to-[#bc3feb]",
-            iconColor: "#008ac1",
+            color: "bg-[#4b277a] ",
+            iconColor: "#7447c4",
         },
         {
             icon: Gift,
             title: "Gifts & Specialty",
             description: "Curated gift retailers, artisan goods, and specialty products with gift wrapping, personalization, and corporate gifting programs.",
             example: "Gourmet gift retailer with B2B program",
-            color: "from-[#ee6500] to-[#fab900]",
-            iconColor: "#ee6500",
+            color: "bg-[#97288e] ",
+            iconColor: "#a93ca2",
         },
     ];
 
@@ -99,7 +99,7 @@ export default function UseCases() {
                                 style={{ backgroundColor: "var(--card-bg)", "--card-accent": industry.iconColor } as CSSProperties}
                             >
                                 <div className="flex items-center gap-4 mb-4">
-                                    <div className={`w-12 h-12 rounded-xl flex items-center justify-center flex-shrink-0 bg-gradient-to-br ${industry.color}`}>
+                                    <div className={`w-12 h-12 rounded-xl flex items-center justify-center flex-shrink-0 ${industry.color}`}>
                                         <Icon className="w-6 h-6 text-white" aria-hidden="true" />
                                     </div>
                                     <h3 className="text-xl font-bold" style={{ color: "var(--foreground)" }}>

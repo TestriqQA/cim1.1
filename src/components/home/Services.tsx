@@ -1,7 +1,7 @@
 import React from "react";
 import Link from "next/link";
 import { SECTION, SectionHead, WRAP } from "@/components/redesign/Section";
-import { ArrowRight, Check } from "lucide-react";
+import { ArrowRight, Plus } from "lucide-react";
 
 export default function Services() {
   const services = [
@@ -255,49 +255,42 @@ export default function Services() {
     },
   ];
 
+  // Native details with a shared name: one service is open at a time, and all
+  // text stays in the served HTML.
   return (
-    <section className={`${SECTION} border-y border-(--rd-line) bg-(--rd-surface)`}>
+    <section className={`${SECTION} bg-(--rd-surface)`}>
       <div className={WRAP}>
         <SectionHead
           label="Full-Stack Digital Presence Services"
           title="Comprehensive Web Development Services & Digital Marketing Solutions"
           intro="From corporate website development to enterprise mobile apps and AI-driven marketing, our professional web development company offers full-spectrum services designed to accelerate your digital transformation."
         />
-        <div className="grid gap-4 md:grid-cols-2 md:gap-5 xl:grid-cols-4">
-          {services.map((service) => (
-            <article
-              key={service.title}
-              className="flex flex-col rounded-lg border border-(--rd-line) bg-(--rd-bg) p-5 transition-colors hover:border-(--rd-brand-text) sm:p-6"
-            >
-              <h3 className="text-[1.375rem]">{service.title}</h3>
-              <ul className="mt-4 grow space-y-2 text-[0.9375rem] text-(--rd-muted)">
-                {service.bullets.map((bullet, i) =>
-                  i === service.bullets.length - 1 ? (
-                    <li key={i} className="pt-2 font-semibold text-(--rd-ink)">{bullet}</li>
-                  ) : (
-                    <li key={i} className="flex gap-2.5">
-                      <Check size={18} aria-hidden="true" className="mt-[3px] shrink-0 text-(--rd-brand-text)" />
-                      <span>{bullet}</span>
-                    </li>
-                  ),
-                )}
-              </ul>
-              <div className="mt-5 flex items-center justify-between border-t border-(--rd-line) pt-3">
-                <Link
-                  href={`/services/${service.slug}`}
-                  className="inline-flex min-h-11 items-center gap-1.5 font-semibold text-(--rd-brand-text) underline-offset-4 hover:underline"
-                >
-                  Learn more <span className="sr-only">about {service.title}</span>
-                  <ArrowRight size={17} aria-hidden="true" />
-                </Link>
-                <Link
-                  href="/contact"
-                  className="inline-flex min-h-11 items-center text-(--rd-muted) underline-offset-4 hover:text-(--rd-ink) hover:underline"
-                >
-                  Get quote <span className="sr-only">for {service.title}</span>
-                </Link>
+        <div className="border-t border-(--rd-line)">
+          {services.map((service, index) => (
+            <details key={service.title} name="home-services" open={index === 0} className="rd-service rd-block group">
+              <summary className="flex list-none items-center justify-between gap-5 px-3 py-4 sm:px-6 md:py-5 [&::-webkit-details-marker]:hidden">
+                <h3 className="text-[1.5rem] sm:text-[2.25rem] lg:text-[3rem]">{service.title}</h3>
+                <Plus aria-hidden="true" className="size-8 shrink-0 transition-transform duration-200 group-open:rotate-45 sm:size-10" />
+              </summary>
+              <div className="px-3 pb-7 sm:px-6 md:pb-9">
+                <ul className="grid gap-x-8 gap-y-4 border-t border-current/30 pt-5 sm:grid-cols-2 lg:grid-cols-4">
+                  {service.bullets.map((bullet, i) => (
+                    <li key={i} className={i === service.bullets.length - 1 ? "font-semibold" : ""}>{bullet}</li>
+                  ))}
+                </ul>
+                <div className="mt-7 flex flex-wrap items-center gap-x-6 gap-y-3">
+                  <Link href={`/services/${service.slug}`} className="rd-btn rd-btn-brand">
+                    <span>
+                      Learn more<span className="sr-only"> about {service.title}</span>
+                    </span>
+                    <ArrowRight size={18} aria-hidden="true" />
+                  </Link>
+                  <Link href="/contact" className="inline-flex min-h-11 items-center font-semibold underline underline-offset-4">
+                    Get quote <span className="sr-only">for {service.title}</span>
+                  </Link>
+                </div>
               </div>
-            </article>
+            </details>
           ))}
         </div>
       </div>

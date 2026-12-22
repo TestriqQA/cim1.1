@@ -40,19 +40,19 @@ const hero: HeroData = {
             title="Apple Ecosystem Expertise"
             apps={[
                 { name: "Swift", logo: "/images/techstack_logos/swift-logo.svg" },
-                { name: "SwiftUI", icon: LayoutTemplate, tile: "linear-gradient(135deg, #007AFF, #0055D4)" },
+                { name: "SwiftUI", icon: LayoutTemplate, tile: "#4b277a" },
                 // Apple's UIKit has no logo (UIKit-logo.svg is UIkit, a web CSS framework)
-                { name: "UIKit", icon: AppWindow, tile: "linear-gradient(135deg, #5856D6, #4240B0)" },
+                { name: "UIKit", icon: AppWindow, tile: "#4b277a" },
                 { name: "Xcode", logo: "/images/techstack_logos/Xcode-logo.webp", logoScale: 1.25 },
                 { name: "TestFlight", logo: "/images/techstack_logos/TestFlight-logo.webp", logoScale: 1.25 },
-                { name: "Core Data", icon: Database, tile: "linear-gradient(135deg, #AF52DE, #8E3DBF)" },
+                { name: "Core Data", icon: Database, tile: "#4b277a" },
             ]}
             dockLabel="Platforms"
             dock={[
-                { name: "iPhone", icon: Smartphone, tile: "linear-gradient(135deg, #007AFF, #0055D4)" },
-                { name: "iPad", icon: Tablet, tile: "linear-gradient(135deg, #5856D6, #4240B0)" },
-                { name: "Apple Watch", icon: Watch, tile: "linear-gradient(135deg, #AF52DE, #8E3DBF)" },
-                { name: "Apple TV", icon: Tv, tile: "linear-gradient(135deg, #0066CC, #004C99)" },
+                { name: "iPhone", icon: Smartphone, tile: "#4b277a" },
+                { name: "iPad", icon: Tablet, tile: "#4b277a" },
+                { name: "Apple Watch", icon: Watch, tile: "#4b277a" },
+                { name: "Apple TV", icon: Tv, tile: "#4b277a" },
             ]}
         />
     ),
@@ -194,7 +194,7 @@ export default function Hero() {
                             className="inline-flex items-center gap-2 px-4 py-2 rounded-full mb-6 border transition-colors"
                             style={{
                                 background:
-                                    "linear-gradient(90deg, color-mix(in srgb, #007AFF 8%, transparent), color-mix(in srgb, #5AC8FA 8%, transparent))",
+                                    "color-mix(in srgb, #4b277a 8%, transparent)",
                                 borderColor: "color-mix(in srgb, #007AFF 20%, transparent)",
                                 color: "var(--brand-blue-text)",
                             }}
@@ -265,7 +265,7 @@ export default function Hero() {
                         <div className="flex flex-col sm:flex-row gap-4 lg:justify-start justify-center">
                             <Link
                                 href={hero.cta.href}
-                                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 py-3 sm:px-6 md:px-8 md:py-4 rounded-2xl text-sm md:text-base font-semibold text-center bg-gradient-to-r from-[#0066CC] to-[#0055D4] text-white transition-all duration-300 hover:scale-105 hover:shadow-xl hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-xl focus-visible:brightness-120"
+                                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 py-3 sm:px-6 md:px-8 md:py-4 rounded-2xl text-sm md:text-base font-semibold text-center bg-[#4b277a] text-white transition-all duration-300 hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-xl focus-visible:brightness-120 rd-cta"
                             >
                                 {hero.cta.label}
                                 <ArrowRight className="w-5 h-5 flex-shrink-0" aria-hidden="true" />
@@ -311,7 +311,7 @@ export default function Hero() {
                                         <Link
                                             key={chip.text}
                                             href={chip.href}
-                                            className="flex items-center justify-center gap-2 px-3 py-2 rounded-lg border border-[#007AFF]/30 transition-colors duration-200 hover:border-[#007AFF] focus-visible:outline-none focus-visible:border-[#007AFF]"
+                                            className="flex items-center justify-center gap-2 px-3 py-2 rounded-lg border border-(--rd-brand-text)/30 transition-colors duration-200 hover:border-(--rd-brand-text) focus-visible:outline-none focus-visible:border-(--rd-brand-text)"
                                             style={{ backgroundColor: "var(--card-bg)" }}
                                         >
                                             {inner}
@@ -319,7 +319,7 @@ export default function Hero() {
                                     ) : (
                                         <div
                                             key={chip.text}
-                                            className="flex items-center justify-center gap-2 px-3 py-2 rounded-lg border border-[#007AFF]/30"
+                                            className="flex items-center justify-center gap-2 px-3 py-2 rounded-lg border border-(--rd-brand-text)/30"
                                             style={{ backgroundColor: "var(--card-bg)" }}
                                         >
                                             {inner}

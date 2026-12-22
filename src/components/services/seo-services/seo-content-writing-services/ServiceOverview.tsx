@@ -16,7 +16,7 @@ export default function ServiceOverview() {
     const [hoveredCard, setHoveredCard] = useState<number | null>(null);
 
     // Content SEO Emerald theme color
-    const contentEmerald = "#10b981";
+    const contentEmerald = "#5c359a";
 
     const services = [
         // Icons by meaning (Technical SEO set, 1 Dec 2026): strategy / topic
@@ -34,31 +34,31 @@ export default function ServiceOverview() {
             icon: PenLine,
             title: "SEO Content Writing Services",
             description: "High-EEAT, long-form articles with data-driven insights driving sustained traffic growth.",
-            color: "#3B82F6",
+            color: "#7447b0",
         },
         {
             icon: SlidersHorizontal,
             title: <Link href="/services/seo-services/on-page-seo-services" className="hover:underline">Content Optimization Services</Link>,
             description: "Metadata refresh, internal link audits, and LSI integration for 50%+ rank recovery.",
-            color: "#F59E0B",
+            color: "#a93c96",
         },
         {
             icon: MousePointerClick,
             title: "SEO Copywriting Agency",
             description: <>Conversion-focused <Link href="/services/web-design-development/landing-pages" className="underline underline-offset-2 hover:text-[var(--accent-violet-text)] transition-colors">landing pages</Link> elevating CTR by 20% and conversion by 15%.</>,
-            color: "#8B5CF6",
+            color: "#7447b8",
         },
         {
             icon: ClipboardCheck,
             title: <Link href="/services/seo-services/technical-seo-services" className="hover:underline">SEO Content Audit</Link>,
             description: "Technical readiness and EEAT scoring to identify high-ROI low-hanging fruits.",
-            color: "#EC4899",
+            color: "#a93c90",
         },
         {
             icon: RefreshCw,
             title: <Link href="/services/seo-services/on-page-seo-services" className="hover:underline">SEO Content Refresh</Link>,
             description: "Post-2025 algorithm alignment and stat updates to maintain AI-overview leadership.",
-            color: "#06B6D4",
+            color: "#5c3590",
         },
     ];
 

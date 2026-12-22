@@ -9,7 +9,7 @@ export default function WhyChooseUs() {
             icon: Clock,
             title: "Faster Execution & ROI",
             description: <span>Accelerate delivery times significantly. Our AI automation for <Link href="/services/performance-marketing/google-ads" className="hover:text-[var(--brand-blue-text)] underline decoration-dotted transition-colors">lead generation</Link> and sales ensures you never miss an opportunity, instantly qualifying and routing prospects while your team sleeps. Achieve faster <Link href="/services/performance-marketing" className="hover:text-[var(--brand-blue-text)] underline decoration-dotted transition-colors">ROI</Link> with precision targeting.</span>,
-            gradient: "from-blue-500 to-cyan-500",
+            gradient: "bg-blue-500 ",
             iconBg: "bg-blue-500/10",
             iconColor: "text-blue-500",
             animation: "float",
@@ -18,7 +18,7 @@ export default function WhyChooseUs() {
             icon: Target,
             title: "Reduced Human Error",
             description: "Eliminate expensive mistakes. We implement Human-in-the-Loop (HITL) AI Systems that ensure precision in critical tasks like financial auditing and legal document analysis.",
-            gradient: "from-red-500 to-pink-500",
+            gradient: "bg-red-500 ",
             iconBg: "bg-red-500/10",
             iconColor: "text-red-500",
             animation: "pulse",
@@ -27,7 +27,7 @@ export default function WhyChooseUs() {
             icon: Layers,
             title: <>Scalable Workflows</>,
             description: "Grow without the growing pains. Our architectures are designed for infinite scale, handling everything from AI-powered email triage and response automation for startups to complex ERP synchronizations for large enterprises.",
-            gradient: "from-purple-500 to-indigo-500",
+            gradient: "bg-purple-500 ",
             iconBg: "bg-purple-500/10",
             iconColor: "text-purple-500",
             animation: "slide",
@@ -36,7 +36,7 @@ export default function WhyChooseUs() {
             icon: BarChart3,
             title: "AI-Driven Insights",
             description: "Turn raw data into gold. We integrate Predictive Analytics & Decision Support directly into your dashboard, offering real-time intelligence for AI-powered financial forecasting and audit automation.",
-            gradient: "from-green-500 to-emerald-500",
+            gradient: "bg-green-500 ",
             iconBg: "bg-green-500/10",
             iconColor: "text-green-500",
             animation: "bounce",
@@ -45,7 +45,7 @@ export default function WhyChooseUs() {
             icon: Link2,
             title: "Seamless Integrations (API-First)",
             description: <span>No silos. We specialize in <Link href="/blog/ai-workflows-automating-business-processes" className="hover:text-[var(--accent-amber-text)] underline decoration-dotted transition-colors">AI workflow integration</Link> for CRM and ERP systems (Salesforce, HubSpot, SAP), ensuring your Large Language Model (LLM) Integration speaks fluent data with your existing stack.</span>,
-            gradient: "from-amber-500 to-orange-500",
+            gradient: "bg-amber-500 ",
             iconBg: "bg-amber-500/10",
             iconColor: "text-amber-500",
             animation: "rotate",
@@ -54,7 +54,7 @@ export default function WhyChooseUs() {
             icon: Lock,
             title: "Enterprise-Grade Security",
             description: <span>Sleep soundly. We deploy Secure Data Pipelines with end-to-end encryption, ensuring your Automated legal document analysis workflows and sensitive customer data remain compliant with <Link href="/blog/cybersecurity-small-businesses" className="hover:text-[var(--foreground)] underline decoration-dotted transition-colors">GDPR/SOC2</Link> standards.</span>,
-            gradient: "from-slate-600 to-slate-800",
+            gradient: "bg-slate-600 ",
             iconBg: "bg-slate-500/10",
             iconColor: "text-slate-600",
             animation: "shake",
@@ -114,7 +114,7 @@ export default function WhyChooseUs() {
                     100% { background-position: 1000px 0; }
                 }
                 .shimmer-effect {
-                    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.1), transparent);
+                    background: rgba(255, 255, 255, 0.1);
                     background-size: 1000px 100%;
                     animation: shimmer 3s infinite;
                 }
@@ -156,7 +156,7 @@ export default function WhyChooseUs() {
                                 >
                                     {/* Animated gradient background */}
                                     <div
-                                        className={`absolute inset-0 bg-gradient-to-br ${reason.gradient} opacity-0 group-hover:opacity-5 transition-opacity duration-500`}
+                                        className={`absolute inset-0 ${reason.gradient} opacity-0 group-hover:opacity-5 transition-opacity duration-500`}
                                     />
 
                                     {/* Shimmer effect on hover */}
@@ -164,8 +164,8 @@ export default function WhyChooseUs() {
 
                                     {/* Animated corner accents */}
                                     <div className="absolute top-0 right-0 w-20 h-20 opacity-0 group-hover:opacity-100 transition-opacity duration-500">
-                                        <div className={`absolute top-0 right-0 w-2 h-full bg-gradient-to-b ${reason.gradient}`} />
-                                        <div className={`absolute top-0 right-0 w-full h-2 bg-gradient-to-r ${reason.gradient}`} />
+                                        <div className={`absolute top-0 right-0 w-2 h-full ${reason.gradient}`} />
+                                        <div className={`absolute top-0 right-0 w-full h-2 ${reason.gradient}`} />
                                     </div>
 
                                     {/* Icon container with unique animation */}
@@ -195,7 +195,7 @@ export default function WhyChooseUs() {
 
                                     {/* Animated bottom border */}
                                     <div
-                                        className={`absolute bottom-0 left-0 h-1 w-0 bg-gradient-to-r ${reason.gradient} group-hover:w-full transition-all duration-700 ease-out`}
+                                        className={`absolute bottom-0 left-0 h-1 w-0 ${reason.gradient} group-hover:w-full transition-all duration-700 ease-out`}
                                     />
 
                                     {/* Corner decoration */}
@@ -248,7 +248,7 @@ export default function WhyChooseUs() {
                             }}
                         >
                             {/* Animated background gradient */}
-                            <div className="absolute inset-0 bg-gradient-to-br from-orange-500/5 to-amber-500/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+                            <div className="absolute inset-0 bg-orange-500/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
 
                             <div className="relative z-10">
                                 <div className="flex items-center gap-3 mb-6">
@@ -280,14 +280,14 @@ export default function WhyChooseUs() {
                                                 style={{ backgroundColor: "var(--border-color)" }}
                                             >
                                                 <div
-                                                    className="bg-gradient-to-r from-[#fab900] to-[#ee6500] h-3 rounded-full transition-all duration-1000 ease-out relative overflow-hidden"
+                                                    className=" bg-[#97288e] h-3 rounded-full transition-all duration-1000 ease-out relative overflow-hidden"
                                                     style={{
                                                         width: metric.width,
                                                         animationDelay: `${i * 0.2}s`
                                                     }}
                                                 >
                                                     {/* Shine effect */}
-                                                    <div className="absolute inset-0 bg-gradient-to-r from-transparent via-white/30 to-transparent shimmer-effect" />
+                                                    <div className="absolute inset-0 bg-white/30 shimmer-effect" />
                                                 </div>
                                             </div>
                                         </div>

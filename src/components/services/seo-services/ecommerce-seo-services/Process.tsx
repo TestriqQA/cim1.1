@@ -12,9 +12,9 @@ import Link from "next/link";
 // Replaces the zig-zag timeline (pings, glows, floating icons, watermarks).
 export default function Process() {
     // E-commerce SEO Light Blue theme color
-    const commerceBlue = "#0EA5E9";
-    // Filled dots use the dark sky #0369a1 (the page's button colour) so their
-    // white numbers stay readable (5.9:1; white on #0EA5E9 would be 2.8:1).
+    const commerceBlue = "#7447c0";
+    // Filled dots use the dark sky #7447c2 (the page's button colour) so their
+    // white numbers stay readable (5.9:1; white on #7447c0 would be 2.8:1).
 
     const [active, setActive] = useState(0);
     const tabRefs = useRef<(HTMLButtonElement | null)[]>([]);
@@ -152,12 +152,12 @@ export default function Process() {
                                     {/* Passed steps: solid dark sky. Current: sky ring on a
                                         soft tint. Ahead: grey ring, sky on hover. */}
                                     <span
-                                        className={`w-9 h-9 sm:w-12 sm:h-12 rounded-full border-2 flex items-center justify-center text-xs sm:text-sm font-bold transition-colors duration-300 motion-reduce:transition-none group-focus-visible:ring-2 group-focus-visible:ring-[#0EA5E9] group-focus-visible:ring-offset-2 group-focus-visible:ring-offset-[var(--background)] ${isDone
-                                            ? "bg-[#0369a1] border-[#0369a1] text-white"
-                                            : isCurrent
-                                                ? "bg-[color-mix(in_srgb,#0EA5E9_10%,var(--background))] border-[#0EA5E9] text-[var(--accent-sky-text)]"
-                                                : "bg-[var(--background)] border-[var(--border-color)] text-[var(--secondary-text)] group-hover:border-[#0EA5E9]/60"
-                                            }`}
+                                        className={`w-9 h-9 sm:w-12 sm:h-12 rounded-full border-2 flex items-center justify-center text-xs sm:text-sm font-bold transition-colors duration-300 motion-reduce:transition-none group-focus-visible:ring-2 group-focus-visible:ring-(--rd-brand-text) group-focus-visible:ring-offset-2 group-focus-visible:ring-offset-[var(--background)] ${isDone
+ ? "bg-(--rd-brand) border-(--rd-brand) text-white"
+ : isCurrent
+ ? "bg-[color-mix(in_srgb,#0EA5E9_10%,var(--background))] border-(--rd-brand-text) text-[var(--accent-sky-text)]"
+ : "bg-[var(--background)] border-[var(--border-color)] text-[var(--secondary-text)] group-hover:border-[#7447c0]/60"
+ }`}
                                     >
                                         {num(idx)}
                                     </span>
@@ -217,7 +217,7 @@ export default function Process() {
                                         onClick={() => select(idx - 1)}
                                         aria-label={idx > 0 ? `Previous step: ${steps[idx - 1].short}` : undefined}
                                         tabIndex={isCurrent && idx > 0 ? 0 : -1}
-                                        className={`inline-flex items-center gap-1.5 px-3 py-2 rounded-lg border text-sm font-medium whitespace-nowrap border-[var(--border-color)] text-[var(--foreground)] transition-colors duration-300 motion-reduce:transition-none hover:border-[#0EA5E9]/60 focus-visible:outline-none focus-visible:border-[#0EA5E9] ${idx === 0 ? "invisible" : ""}`}
+                                        className={`inline-flex items-center gap-1.5 px-3 py-2 rounded-lg border text-sm font-medium whitespace-nowrap border-[var(--border-color)] text-[var(--foreground)] transition-colors duration-300 motion-reduce:transition-none hover:border-(--rd-brand-text)/60 focus-visible:outline-none focus-visible:border-(--rd-brand-text) ${idx === 0 ? "invisible" : ""}`}
                                     >
                                         <ChevronLeft className="w-4 h-4 flex-shrink-0" aria-hidden="true" />
                                         {/* Phones show "Back"/"Next"; step names from 640px.
@@ -230,7 +230,7 @@ export default function Process() {
                                         onClick={() => select(idx + 1)}
                                         aria-label={idx < last ? `Next step: ${steps[idx + 1].short}` : undefined}
                                         tabIndex={isCurrent && idx < last ? 0 : -1}
-                                        className={`inline-flex items-center gap-1.5 px-3 py-2 rounded-lg border text-sm font-medium whitespace-nowrap border-[var(--border-color)] text-[var(--foreground)] transition-colors duration-300 motion-reduce:transition-none hover:border-[#0EA5E9]/60 focus-visible:outline-none focus-visible:border-[#0EA5E9] ${idx === last ? "invisible" : ""}`}
+                                        className={`inline-flex items-center gap-1.5 px-3 py-2 rounded-lg border text-sm font-medium whitespace-nowrap border-[var(--border-color)] text-[var(--foreground)] transition-colors duration-300 motion-reduce:transition-none hover:border-(--rd-brand-text)/60 focus-visible:outline-none focus-visible:border-(--rd-brand-text) ${idx === last ? "invisible" : ""}`}
                                     >
                                         <span className="sm:hidden">Next</span>
                                         <span className="hidden sm:inline">{idx < last ? steps[idx + 1].short : steps[last].short}</span>

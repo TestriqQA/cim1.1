@@ -115,7 +115,7 @@ export default function CaseStudies() {
             {/* Background */}
             <div className="absolute inset-0 overflow-hidden pointer-events-none opacity-20">
                 <div className="absolute inset-0" style={{
-                    backgroundImage: `linear-gradient(135deg, var(--brand-orange) 0%, transparent 50%)`,
+                    backgroundColor: `var(--brand-orange)`,
                     opacity: 0.1,
                 }} />
             </div>

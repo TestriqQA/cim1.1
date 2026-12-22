@@ -11,12 +11,12 @@ export default function SolutionTypes() {
     // color = tile tint and hover border, text = the site's light/dark-safe text
     // token for the icon, fill = the tile's hover fill (white icon >= 5:1).
     const palette = {
-        violet: { color: "#8b5cf6", text: "var(--accent-violet-text)", fill: "#6d28d9" }, // Awareness: brand
-        sky: { color: "#0ea5e9", text: "var(--accent-sky-text)", fill: "#0369a1" }, // Consideration: engagement, clicks
-        green: { color: "#22c55e", text: "var(--accent-green-text)", fill: "#15803d" }, // Conversions: sales
-        indigo: { color: "#6366f1", text: "var(--accent-indigo-text)", fill: "#4338ca" }, // App Promotion: apps
+        violet: { color: "#7447b8", text: "var(--accent-violet-text)", fill: "#7447ba" }, // Awareness: brand
+        sky: { color: "#7447c0", text: "var(--accent-sky-text)", fill: "#7447c2" }, // Consideration: engagement, clicks
+        green: { color: "#5c359e", text: "var(--accent-green-text)", fill: "#5c35a0" }, // Conversions: sales
+        indigo: { color: "#7447b4", text: "var(--accent-indigo-text)", fill: "#7447b6" }, // App Promotion: apps
         red: { color: "#ef4444", text: "var(--accent-red-text)", fill: "#b91c1c" }, // Video Marketing: video
-        teal: { color: "#14b8a6", text: "var(--accent-teal-text)", fill: "#0f766e" }, // Remarketing: coming back
+        teal: { color: "#5c3595", text: "var(--accent-teal-text)", fill: "#5c3597" }, // Remarketing: coming back
     };
 
     // Icons match their heading: Awareness Megaphone (was Users), Consideration

@@ -11,7 +11,7 @@ const steps = [
         icon: MessageSquare,
         title: "Discovery & Consultation",
         description: <span>We start by understanding your <Link href="/services/web-design-development/business-corporate" className="hover:text-[var(--brand-blue-text)] transition-colors">business</Link>, goals, and challenges through in-depth discussions.</span>,
-        gradient: "linear-gradient(135deg, var(--brand-purple), var(--brand-blue))",
+        gradient: "var(--brand-purple)",
     },
     {
         anchor: "step-strategy",
@@ -19,7 +19,7 @@ const steps = [
         icon: Lightbulb,
         title: "Strategy & Planning",
         description: <span>Our team develops a comprehensive strategy and roadmap tailored to your specific needs.</span>,
-        gradient: "linear-gradient(135deg, var(--brand-cyan), var(--brand-teal))",
+        gradient: "var(--brand-teal)",
     },
     {
         anchor: "step-design",
@@ -27,7 +27,7 @@ const steps = [
         icon: Rocket,
         title: "Design & Development",
         description: <span>We bring your vision to life with cutting-edge <Link href="/services/brand-identity-design" className="hover:text-[var(--accent-orange-text)] transition-colors">design</Link> and <Link href="/services/web-design-development" className="hover:text-[var(--accent-orange-text)] transition-colors">development</Link> practices.</span>,
-        gradient: "linear-gradient(135deg, var(--brand-orange), var(--brand-purple))",
+        gradient: "var(--brand-orange)",
     },
     {
         anchor: "step-launch",
@@ -35,7 +35,7 @@ const steps = [
         icon: BarChart3,
         title: "Launch & Optimize",
         description: <span>After launch, we continuously monitor, analyze, and <Link href="/services/seo-services" className="hover:text-[var(--accent-amber-text)] transition-colors">optimize</Link> for maximum results.</span>,
-        gradient: "linear-gradient(135deg, var(--brand-yellow), var(--brand-orange))",
+        gradient: "var(--brand-orange)",
     },
 ];
 
@@ -62,7 +62,7 @@ export default function Process() {
                         How We{" "}
                         <span
                             style={{
-                                background: "linear-gradient(135deg, var(--brand-purple), var(--brand-cyan))",
+                                background: "var(--brand-purple)",
                                 WebkitBackgroundClip: "text",
                                 color: "transparent",
                             }}
@@ -95,7 +95,7 @@ export default function Process() {
                                     <div
                                         className="hidden lg:block absolute top-12 left-[calc(50%+40px)] w-[calc(100%-32px)] h-0.5"
                                         style={{
-                                            background: "linear-gradient(90deg, var(--border-color), transparent)",
+                                            background: "var(--border-color)",
                                         }}
                                     />
                                 )}

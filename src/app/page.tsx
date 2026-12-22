@@ -1,5 +1,4 @@
 import { Metadata } from "next";
-import { getHeroCaseStudies } from "@/data/portfolio";
 import { listedProducts } from "@/data/products";
 import Hero from "@/components/home/Hero";
 import Stats from "@/components/home/Stats";
@@ -13,10 +12,6 @@ import Testimonials from "@/components/home/Testimonials";
 import Services from "@/components/home/Services";
 import FAQ from "@/components/home/FAQ";
 import CTA from "@/components/home/CTA";
-import "@/components/redesign/redesign.css";
-import { redesignFonts } from "@/components/redesign/fonts";
-import SiteHeader from "@/components/redesign/SiteHeader";
-import SiteFooter from "@/components/redesign/SiteFooter";
 import { getPageMetadata } from "@/lib/metadata";
 import {
   generateGraphSchema,
@@ -231,24 +226,20 @@ export default async function Home() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(homePageSchema) }}
       />
-      <div className={`rd ${redesignFonts}`}>
-        <SiteHeader />
-        <main>
-          <Hero caseStudies={getHeroCaseStudies()} />
-          <Stats />
-          <div className="cv-auto"><CoreValues /></div>
-          <div className="cv-auto"><Services /></div>
-          <div className="cv-auto"><Products /></div>
-          <div className="cv-auto"><Process /></div>
-          <div className="cv-auto"><CaseStudies /></div>
-          <div className="cv-auto"><Industries /></div>
-          <div className="cv-auto"><BlogInsights posts={latestPosts} /></div>
-          <div className="cv-auto"><Testimonials /></div>
-          <div className="cv-auto"><FAQ /></div>
-          <div className="cv-auto"><CTA /></div>
-        </main>
-        <SiteFooter />
-      </div>
+      <main>
+        <Hero />
+        <Stats />
+        <CoreValues />
+        <div className="cv-auto"><Services /></div>
+        <div className="cv-auto"><Products /></div>
+        <div className="cv-auto"><Process /></div>
+        <div className="cv-auto"><CaseStudies /></div>
+        <div className="cv-auto"><Industries /></div>
+        <div className="cv-auto"><BlogInsights posts={latestPosts} /></div>
+        <div className="cv-auto"><Testimonials /></div>
+        <div className="cv-auto"><FAQ /></div>
+        <div className="cv-auto"><CTA /></div>
+      </main>
     </>
   );
 }

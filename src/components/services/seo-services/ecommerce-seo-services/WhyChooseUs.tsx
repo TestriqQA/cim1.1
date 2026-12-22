@@ -10,7 +10,7 @@ import Link from "next/link";
 // left column + 2-column grid.
 export default function WhyChooseUs() {
     // E-commerce SEO Light Blue theme color
-    const commerceBlue = "#0EA5E9";
+    const commerceBlue = "#7447c0";
 
     // Icons by meaning (they were DollarSign, Search, Zap, Globe, Users and
     // TrendingUp): revenue = DollarSign (kept), programmatic / automation at
@@ -104,13 +104,13 @@ export default function WhyChooseUs() {
                         return (
                             <div
                                 key={reason.title}
-                                className="group h-full p-6 md:p-8 rounded-2xl border border-[var(--border-color)] transition-colors duration-300 motion-reduce:transition-none hover:border-[#0EA5E9]/60"
+                                className="group h-full p-6 md:p-8 rounded-2xl border border-[var(--border-color)] transition-colors duration-300 motion-reduce:transition-none hover:border-(--rd-brand-text)/60"
                                 style={{ backgroundColor: "var(--card-bg)" }}
                             >
                                 {/* Tile: sky tint with the darker sky text token (the bright
-                                    #0EA5E9 glyph is under 3:1); fills #0369a1 with a white
+                                    #7447c0 glyph is under 3:1); fills #7447c2 with a white
                                     icon (5.9:1) on hover. */}
-                                <div className="w-12 h-12 rounded-xl flex items-center justify-center mb-5 bg-[#0EA5E9]/15 text-[var(--accent-sky-text)] transition-colors duration-300 motion-reduce:transition-none group-hover:bg-[#0369a1] group-hover:text-white">
+                                <div className="w-12 h-12 rounded-xl flex items-center justify-center mb-5 bg-[#4b277a]/15 text-[var(--accent-sky-text)] transition-colors duration-300 motion-reduce:transition-none group-hover:bg-[#4b277a] group-hover:text-white">
                                     <Icon className="w-6 h-6" aria-hidden="true" />
                                 </div>
                                 <h3 className="text-lg md:text-xl font-bold mb-2" style={{ color: "var(--foreground)" }}>

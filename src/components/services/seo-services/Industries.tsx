@@ -32,8 +32,8 @@ export default function Industries() {
             accentIcon: Target,
             title: "Organic SEO for SaaS Companies",
             description: <span>We understand B2B cycles. We reduce CAC and increase LTV by targeting decision-makers searching for <Link href="/services/web-design-development/saas-development-services" className="underline underline-offset-2 hover:text-[var(--accent-green-text)] transition-colors">software solutions</Link>.</span>,
-            color: "#14b8a6",
-            gradient: "from-emerald-500 to-teal-600",
+            color: "#5c3595",
+            gradient: "bg-emerald-500 ",
             stats: "High LTV",
         },
         {
@@ -42,8 +42,8 @@ export default function Industries() {
             accentIcon: Star,
             title: <span><Link href="/services/seo-services/ecommerce-seo-services" className="hover:text-[var(--accent-green-text)] transition-colors">Organic Growth SEO for Ecommerce</Link></span>,
             description: "Scale your store. We optimize thousands of SKUs programmatically to capture traffic from every product search.",
-            color: "#06b6d4",
-            gradient: "from-teal-500 to-cyan-600",
+            color: "#5c3590",
+            gradient: "bg-teal-500 ",
             stats: "Scale SKUs",
         },
         {
@@ -52,8 +52,8 @@ export default function Industries() {
             accentIcon: Zap,
             title: "Organic SEO for Startups",
             description: "Growth hacks for search. We help effortless Organic SEO for high-growth companies to gain traction fast with aggressive, safe strategies.",
-            color: "#10b981",
-            gradient: "from-green-500 to-emerald-600",
+            color: "#5c359a",
+            gradient: "bg-green-500 ",
             stats: "Fast Traction",
         },
         {
@@ -62,8 +62,8 @@ export default function Industries() {
             accentIcon: Sparkles,
             title: "Organic SEO for B2B",
             description: "Lead gen on autopilot. We position your firm as the thought leader, driving qualified inquiries from C-suite executives.",
-            color: "#6366f1",
-            gradient: "from-blue-500 to-indigo-600",
+            color: "#7447b4",
+            gradient: "bg-blue-500 ",
             stats: "Quality Leads",
         },
     ];
@@ -71,10 +71,10 @@ export default function Industries() {
     // Map per-card brand hue (used for borders/gradients/icons) to an AA-contrast
     // theme-aware token when the same hue is applied as TEXT.
     const textColorMap: Record<string, string> = {
-        "#14b8a6": "var(--accent-teal-text)",
-        "#06b6d4": "var(--accent-cyan-text)",
-        "#10b981": "var(--accent-green-text)",
-        "#6366f1": "var(--accent-indigo-text)",
+        "#5c3595": "var(--accent-teal-text)",
+        "#5c3590": "var(--accent-cyan-text)",
+        "#5c359a": "var(--accent-green-text)",
+        "#7447b4": "var(--accent-indigo-text)",
     };
 
     return (

@@ -16,43 +16,43 @@ export default function ServiceOverview() {
             icon: Code2,
             title: "Custom Drupal Development",
             description: "Bespoke Drupal websites tailored to your specific business needs with custom themes and functionality.",
-            gradient: "from-blue-600 to-cyan-400",
-            accent: "var(--color-blue-600, #2563eb)",
+            gradient: "bg-blue-600 ",
+            accent: "var(--color-blue-600, #7447b1)",
         },
         {
             icon: Blocks,
             title: "Module & Theme Development",
             description: "Custom modules for unique functionality and beautifully designed themes that match your brand identity.",
-            gradient: "from-sky-500 to-blue-400",
-            accent: "var(--color-sky-500, #0ea5e9)",
+            gradient: "bg-sky-500 ",
+            accent: "var(--color-sky-500, #7447c0)",
         },
         {
             icon: ArrowRightLeft,
             title: "Migration & Upgrades",
             description: "Seamless migration from Drupal 7/8/9 to Drupal 10/11 or from other CMS platforms to Drupal.",
-            gradient: "from-indigo-500 to-blue-400",
-            accent: "var(--color-indigo-500, #6366f1)",
+            gradient: "bg-indigo-500 ",
+            accent: "var(--color-indigo-500, #7447b4)",
         },
         {
             icon: Network,
             title: <Link href="/services/web-design-development/business-corporate" className="hover:text-[var(--accent-sky-text)] transition-colors">Multisite Management</Link>,
             description: "Centralized management of multiple Drupal sites from a single codebase with consistent branding.",
-            gradient: "from-purple-500 to-indigo-400",
-            accent: "var(--color-purple-500, #a855f7)",
+            gradient: "bg-purple-500 ",
+            accent: "var(--color-purple-500, #7447bc)",
         },
         {
             icon: Plug,
             title: "API & Integration",
             description: "Connect Drupal with CRM, ERP, marketing tools, and third-party services through REST and GraphQL APIs.",
-            gradient: "from-teal-500 to-cyan-400",
-            accent: "var(--color-teal-500, #14b8a6)",
+            gradient: "bg-teal-500 ",
+            accent: "var(--color-teal-500, #5c3595)",
         },
         {
             icon: Headphones,
             title: <Link href="/services/additional-support-services" className="hover:text-[var(--accent-sky-text)] transition-colors">Support & Maintenance</Link>,
             description: <><span className="text-inherit">Ongoing security updates, </span><Link href="/blog/web-performance-optimization-speed" className="text-[var(--accent-teal-text)] hover:underline underline underline-offset-2">performance optimization</Link>, and 24/7 technical support for your Drupal site.</>,
-            gradient: "from-emerald-500 to-teal-400",
-            accent: "var(--color-emerald-500, #10b981)",
+            gradient: "bg-emerald-500 ",
+            accent: "var(--color-emerald-500, #5c359a)",
         },
     ];
 
@@ -70,7 +70,7 @@ export default function ServiceOverview() {
                         <span
                             className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-semibold leading-none"
                             style={{
-                                background: "linear-gradient(135deg, rgba(6, 120, 190, 0.1), rgba(5, 74, 145, 0.1))",
+                                background: "rgba(6, 120, 190, 0.1)",
                                 color: "var(--accent-sky-text)",
                             }}
                         >
@@ -110,7 +110,7 @@ export default function ServiceOverview() {
                                 style={{ "--card-accent": service.accent } as CSSProperties}
                             >
                                 <div className="mb-6">
-                                    <div className={`w-16 h-16 rounded-2xl flex items-center justify-center bg-gradient-to-br ${service.gradient}`}>
+                                    <div className={`w-16 h-16 rounded-2xl flex items-center justify-center ${service.gradient}`}>
                                         <Icon className="w-8 h-8 text-white" aria-hidden="true" />
                                     </div>
                                 </div>

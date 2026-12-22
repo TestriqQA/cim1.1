@@ -31,8 +31,8 @@ export default function Techniques() {
             description: "We optimize every pixel. From H1 tags to semantic HTML, we ensure your content speaks the language of search engines.",
             features: ["Search Intent Optimization", "Generative Engine Optimization (GEO)", "Schema Markup Implementation"],
             badge: "Foundation",
-            color: "#3b82f6",
-            gradient: "from-blue-500 to-cyan-500",
+            color: "#7447b0",
+            gradient: "bg-blue-500 ",
             link: "/services/seo-services/on-page-seo-services",
         },
         {
@@ -42,8 +42,8 @@ export default function Techniques() {
             description: "The foundation of growth. We fix crawl errors, optimize site speed, and ensure mobile-first indexing compliance.",
             features: ["Technical SEO Audit & Remediation", "Core Web Vitals Optimization", "JavaScript SEO for Next.js/React"],
             badge: "Technical",
-            color: "#8b5cf6",
-            gradient: "from-purple-500 to-pink-500",
+            color: "#7447b8",
+            gradient: "bg-purple-500 ",
             link: "/services/seo-services/technical-seo-services",
         },
         {
@@ -53,8 +53,8 @@ export default function Techniques() {
             description: "Content is King, but Context is Queen. Our Organic SEO content marketing strategy builds topical authority through expert-led articles, whitepapers, and guides.",
             features: ["Topical Authority Mapping", "E-E-A-T Content Updates", "Video & Visual SEO"],
             badge: "Content",
-            color: "#10b981",
-            gradient: "from-green-500 to-emerald-500",
+            color: "#5c359a",
+            gradient: "bg-green-500 ",
             link: "/services/seo-services/seo-content-writing-services",
         },
         {
@@ -64,8 +64,8 @@ export default function Techniques() {
             description: "Dominate your neighborhood. Our Organic SEO for local business growth puts you on the map—literally.",
             features: ["Google Business Profile Optimization", "Localized Content & Citations", "Reviews Management"],
             badge: "Local",
-            color: "#f59e0b",
-            gradient: "from-amber-500 to-orange-500",
+            color: "#a93c96",
+            gradient: "bg-amber-500 ",
             link: "/services/seo-services/local-seo-services",
         },
         {
@@ -75,8 +75,8 @@ export default function Techniques() {
             description: "Turn browsers into buyers. Our Organic growth SEO for ecommerce optimizes product pages and category architecture for maximum conversion.",
             features: ["Product Schema & Structured Data", "Faceted Navigation Optimization", "Seasonal Campaign SEO"],
             badge: "E-commerce",
-            color: "#0EA5E9",
-            gradient: "from-sky-400 to-cyan-500",
+            color: "#7447c0",
+            gradient: "bg-sky-400 ",
             link: "/services/seo-services/ecommerce-seo-services",
         },
         {
@@ -86,8 +86,8 @@ export default function Techniques() {
             description: "Vote of confidence. We secure high-quality backlinks from authoritative domains to boost your site's trustworthiness.",
             features: ["Backlink Profile Analysis", "Digital PR & Outreach", "Guest Posting on Industry Hubs"],
             badge: "Authority",
-            color: "#06b6d4",
-            gradient: "from-cyan-500 to-blue-500",
+            color: "#5c3590",
+            gradient: "bg-cyan-500 ",
             link: "/services/seo-services/link-building",
         },
     ];
@@ -95,12 +95,12 @@ export default function Techniques() {
     // Map per-card brand hue (used for borders/gradients/icons) to an AA-contrast
     // theme-aware token when the same hue is applied as TEXT.
     const textColorMap: Record<string, string> = {
-        "#3b82f6": "var(--brand-blue-text)",
-        "#8b5cf6": "var(--accent-violet-text)",
-        "#10b981": "var(--accent-green-text)",
-        "#f59e0b": "var(--accent-amber-text)",
-        "#0EA5E9": "var(--accent-sky-text)",
-        "#06b6d4": "var(--accent-cyan-text)",
+        "#7447b0": "var(--brand-blue-text)",
+        "#7447b8": "var(--accent-violet-text)",
+        "#5c359a": "var(--accent-green-text)",
+        "#a93c96": "var(--accent-amber-text)",
+        "#7447c0": "var(--accent-sky-text)",
+        "#5c3590": "var(--accent-cyan-text)",
     };
 
     return (
@@ -108,7 +108,7 @@ export default function Techniques() {
             {/* Animated Grid Background */}
             <div className="absolute inset-0 overflow-hidden pointer-events-none opacity-20">
                 <div className="absolute inset-0" style={{
-                    backgroundImage: `radial-gradient(circle at 1px 1px, var(--brand-seo) 1px, transparent 0)`,
+                    backgroundImage: `none`,
                     backgroundSize: '40px 40px',
                     animation: 'gridMove 20s linear infinite'
                 }}></div>

@@ -162,9 +162,9 @@ export default function Process() {
                                     <div className="w-full lg:w-5/12">
                                         <div
                                             className={`
-                                                p-6 md:p-8 rounded-3xl border transition-all duration-300
-                                                ${isHovered ? "shadow-xl border-[#306998]/50 -translate-y-2" : ""}
-                                            `}
+ p-6 md:p-8 rounded-3xl border transition-all duration-300
+ ${isHovered ? "shadow-xl border-(--rd-brand-text)/50 -translate-y-2" : ""}
+ `}
                                             style={{
                                                 backgroundColor: "var(--card-bg)",
                                                 borderColor: isHovered ? "" : "var(--border-color)",
@@ -173,7 +173,7 @@ export default function Process() {
                                             <div className="flex items-center gap-4 mb-4">
                                                 <div
                                                     className="w-12 h-12 rounded-xl flex items-center justify-center text-white flex-shrink-0"
-                                                    style={{ background: "linear-gradient(135deg, #306998, #1E4D7A)" }}
+                                                    style={{ background: "#4b277a" }}
                                                 >
                                                     <Icon className="w-6 h-6" aria-hidden="true" />
                                                 </div>
@@ -211,13 +211,13 @@ export default function Process() {
                                     <div className="absolute left-1/2 transform -translate-x-1/2 hidden lg:flex items-center justify-center z-10">
                                         <div
                                             className={`
-                                                w-12 h-12 rounded-full border-4 transition-all duration-300 flex items-center justify-center
-                                                ${isHovered ? "border-[#306998] bg-background scale-125" : "border-muted bg-background"}
-                                            `}
+ w-12 h-12 rounded-full border-4 transition-all duration-300 flex items-center justify-center
+ ${isHovered ? "border-[#306998] bg-background scale-125" : "border-muted bg-background"}
+ `}
                                         >
                                             <div
                                                 className={`w-3 h-3 rounded-full transition-colors duration-300 ${isHovered ? "bg-[#306998]" : "bg-muted-foreground"
-                                                    }`}
+ }`}
                                             />
                                         </div>
                                     </div>
@@ -237,7 +237,7 @@ export default function Process() {
 
                                     {/* Mobile Connector: 8 + 32 + 8 = 48px between cards; none after the last step */}
                                     {idx < steps.length - 1 && (
-                                        <div className="lg:hidden h-8 w-0.5 bg-gradient-to-b from-[#306998] to-transparent opacity-30 my-2" />
+                                        <div className="lg:hidden h-8 w-0.5 bg-[#4b277a] opacity-30 my-2" />
                                     )}
                                 </div>
                             );

@@ -12,7 +12,7 @@ import { getCategoryMeta, logoPlate, type ClientProject } from "@/data/portfolio
 
 const container = "mx-auto px-6 md:px-12 xl:px-20";
 const focusRing =
-  "focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#008ac1]";
+  "focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--rd-brand-text)";
 
 export default function ProjectHero({ project }: { project: ClientProject }) {
   const cat = getCategoryMeta(project.category);
@@ -83,7 +83,7 @@ export default function ProjectHero({ project }: { project: ClientProject }) {
                   href={project.liveUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className={`${focusRing} inline-flex items-center gap-2 rounded-lg px-5 py-3 text-sm font-semibold text-white transition-opacity duration-300 hover:opacity-90`}
+                  className={`rd-cta ${focusRing} inline-flex items-center gap-2 rounded-lg px-5 py-3 text-sm font-semibold text-white transition-opacity duration-300 hover:opacity-90`}
                   style={{ backgroundColor: "var(--brand-blue-btn)" }}
                 >
                   Visit the live site

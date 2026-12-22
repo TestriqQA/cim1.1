@@ -16,43 +16,43 @@ export default function ServiceOverview() {
             icon: Shapes,
             title: "Content Modeling",
             description: "Design flexible, reusable content types with structured fields, references, and rich text for omnichannel delivery.",
-            gradient: "from-blue-600 to-cyan-400",
-            accent: "var(--color-blue-600, #2563eb)",
+            gradient: "bg-blue-600 ",
+            accent: "var(--color-blue-600, #7447b1)",
         },
         {
             icon: Server,
             title: <Link href="/services/web-design-development/nodejs-backend" className="hover:text-[var(--accent-sky-text)] transition-colors">API Development</Link>,
             description: "Build custom integrations with Contentful's GraphQL and REST APIs, webhooks, and content management SDK.",
-            gradient: "from-cyan-500 to-blue-400",
-            accent: "var(--color-cyan-500, #06b6d4)",
+            gradient: "bg-cyan-500 ",
+            accent: "var(--color-cyan-500, #5c3590)",
         },
         {
             icon: Blocks,
             title: "App Framework Development",
             description: "Extend Contentful's web app with custom apps, field editors, and sidebar widgets using App Framework.",
-            gradient: "from-blue-500 to-indigo-400",
-            accent: "var(--color-blue-500, #3b82f6)",
+            gradient: "bg-blue-500 ",
+            accent: "var(--color-blue-500, #7447b0)",
         },
         {
             icon: Plug,
             title: "Frontend Integration",
             description: <><span className="text-inherit">Connect Contentful with React, </span><Link href="/services/web-design-development/nextjs-development-services" className="underline underline-offset-2 text-[var(--accent-indigo-text)] hover:underline">Next.js</Link>, Gatsby, <Link href="/services/web-design-development/vuejs-development-services" className="underline underline-offset-2 text-[var(--accent-indigo-text)] hover:underline">Vue</Link>, or any frontend framework for blazing-fast sites.</>,
-            gradient: "from-indigo-500 to-blue-400",
-            accent: "var(--color-indigo-500, #6366f1)",
+            gradient: "bg-indigo-500 ",
+            accent: "var(--color-indigo-500, #7447b4)",
         },
         {
             icon: ArrowRightLeft,
             title: "Migration Services",
             description: <><span className="text-inherit">Seamlessly migrate from </span><Link href="/services/web-design-development/wordpress-development-services" className="underline underline-offset-2 text-[var(--accent-sky-text)] hover:underline">legacy CMS platforms</Link> to Contentful with zero content loss and minimal downtime.</>,
-            gradient: "from-sky-500 to-cyan-400",
-            accent: "var(--color-sky-500, #0ea5e9)",
+            gradient: "bg-sky-500 ",
+            accent: "var(--color-sky-500, #7447c0)",
         },
         {
             icon: Headphones,
             title: <Link href="/services/additional-support-services" className="hover:text-[var(--accent-sky-text)] transition-colors">Support & Training</Link>,
             description: "Comprehensive support with editor training, documentation, and ongoing maintenance for your Contentful implementation.",
-            gradient: "from-blue-500 to-sky-400",
-            accent: "var(--color-blue-500, #3b82f6)",
+            gradient: "bg-blue-500 ",
+            accent: "var(--color-blue-500, #7447b0)",
         },
     ];
 
@@ -70,7 +70,7 @@ export default function ServiceOverview() {
                         <span
                             className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-semibold leading-none"
                             style={{
-                                background: "linear-gradient(135deg, rgba(2, 134, 255, 0.1), rgba(0, 89, 200, 0.1))",
+                                background: "rgba(2, 134, 255, 0.1)",
                                 color: "var(--accent-sky-text)",
                             }}
                         >
@@ -109,7 +109,7 @@ export default function ServiceOverview() {
                                 style={{ "--card-accent": service.accent } as CSSProperties}
                             >
                                 <div className="mb-6">
-                                    <div className={`w-16 h-16 rounded-2xl flex items-center justify-center bg-gradient-to-br ${service.gradient}`}>
+                                    <div className={`w-16 h-16 rounded-2xl flex items-center justify-center ${service.gradient}`}>
                                         <Icon className="w-8 h-8 text-white" aria-hidden="true" />
                                     </div>
                                 </div>

@@ -3,9 +3,10 @@
 import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { useTheme } from "next-themes";
 import { ChevronDown, Menu, Monitor, Moon, Sun, X } from "lucide-react";
-import { getServiceSlug, products, services } from "@/components/Navbar";
+import { getServiceSlug, products, services } from "@/components/navLinks";
 
 const LINKS = {
   home: { name: "Home", href: "/" },
@@ -33,6 +34,7 @@ const panel =
 type Panel = "services" | "products" | "theme" | null;
 
 export default function SiteHeader() {
+  const pathname = usePathname();
   const { theme, setTheme } = useTheme();
   const [open, setOpen] = useState<Panel>(null);
   const [menuOpen, setMenuOpen] = useState(false);
@@ -98,7 +100,7 @@ export default function SiteHeader() {
     <Link
       key={link.href}
       href={link.href}
-      aria-current={link.href === "/" ? "page" : undefined}
+      aria-current={link.href === pathname ? "page" : undefined}
       className={`${item} aria-[current]:text-(--rd-brand-text)`}
     >
       {link.name}

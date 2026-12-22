@@ -110,7 +110,7 @@ export default function EntertainmentMediaPage() {
     );
 
     return (
-        <main style={{ "--page-selection-bg": "#8b5cf6" } as React.CSSProperties}>
+        <main style={{ "--page-selection-bg": "#7447b8" } as React.CSSProperties}>
             <script
                 type="application/ld+json"
                 dangerouslySetInnerHTML={{ __html: JSON.stringify(entertainmentSchema) }}

@@ -53,7 +53,7 @@ export default function Hero() {
                 <div
                     className="absolute inset-0 opacity-[0.03]"
                     style={{
-                        backgroundImage: `linear-gradient(${msBlue} 1px, transparent 1px), linear-gradient(90deg, ${msBlue} 1px, transparent 1px)`,
+                        backgroundImage: `none`,
                         backgroundSize: '40px 40px'
                     }}
                 />
@@ -124,7 +124,7 @@ export default function Hero() {
                         <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
                             <Link
                                 href="/contact"
-                                className="inline-flex items-center justify-center w-full sm:w-auto px-6 py-3 md:px-8 md:py-4 rounded-lg font-bold text-base md:text-lg text-white bg-[#005A9E] transition-all transform hover:scale-105 focus-visible:outline-none focus-visible:scale-105"
+                                className="inline-flex items-center justify-center w-full sm:w-auto px-6 py-3 md:px-8 md:py-4 rounded-lg font-bold text-base md:text-lg text-white bg-[#4b277a] transition-all transform focus-visible:outline-none focus-visible:scale-105 rd-cta"
                             >
                                 Start Advertising
                                 <ArrowRight className="w-5 h-5 ml-2" />
@@ -187,7 +187,7 @@ export default function Hero() {
                                 return (
                                     <li key={format.label}>
                                         {format.href ? (
-                                            <Link href={format.href} className={`${tileClass} focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0078D4]`} style={{ backgroundColor: "var(--background)" }}>
+                                            <Link href={format.href} className={`${tileClass} focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-(--rd-brand-text)`} style={{ backgroundColor: "var(--background)" }}>
                                                 {inner}
                                             </Link>
                                         ) : (

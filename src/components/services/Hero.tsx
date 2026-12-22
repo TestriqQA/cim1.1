@@ -39,7 +39,7 @@ export default function Hero() {
                     <span
                         className="bg-clip-text text-transparent"
                         style={{
-                            background: "linear-gradient(135deg, var(--brand-blue), var(--brand-purple))",
+                            background: "var(--brand-blue)",
                             WebkitBackgroundClip: "text",
                             color: "transparent",
                         }}

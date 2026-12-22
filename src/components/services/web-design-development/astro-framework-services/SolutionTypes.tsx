@@ -44,7 +44,7 @@ export default function SolutionTypes() {
                 "High conversion rate",
                 "Advanced analytics",
             ],
-            gradient: "from-[#FF5D01] to-[#FF8534]",
+            gradient: "bg-[#97288e] ",
         },
         {
             icon: Building2,
@@ -56,7 +56,7 @@ export default function SolutionTypes() {
                 "Investor relations",
                 "Career portals",
             ],
-            gradient: "from-[#FF5D01] to-[#FF8534]",
+            gradient: "bg-[#97288e] ",
         },
         {
             icon: Briefcase,
@@ -68,7 +68,7 @@ export default function SolutionTypes() {
                 "Client testimonials",
                 "Creative focus",
             ],
-            gradient: "from-[#FF5D01] to-[#E14F00]",
+            gradient: "bg-[#97288e] ",
         },
         {
             icon: BookOpenCheck,
@@ -80,7 +80,7 @@ export default function SolutionTypes() {
                 "API references",
                 "Developer portals",
             ],
-            gradient: "from-[#FF8534] to-[#FF5D01]",
+            gradient: "bg-[#97288e] ",
         },
         {
             icon: ShoppingCart,
@@ -92,7 +92,7 @@ export default function SolutionTypes() {
                 "Cart integration",
                 "B2B catalogs",
             ],
-            gradient: "from-[#FF5D01] to-[#E14F00]",
+            gradient: "bg-[#97288e] ",
         },
         {
             icon: PenLine,
@@ -104,7 +104,7 @@ export default function SolutionTypes() {
                 "RSS & Newsletters",
                 "SEO excellence",
             ],
-            gradient: "from-[#FF5D01] to-[#E14F00]",
+            gradient: "bg-[#97288e] ",
         },
     ];
 
@@ -176,7 +176,7 @@ export default function SolutionTypes() {
                                 {/* Light tint on the highlighted card */}
                                 <div
                                     className={`absolute inset-0 pointer-events-none transition-opacity duration-[400ms] ease-in-out motion-reduce:transition-none ${isHighlighted ? "opacity-5" : "opacity-0"}`}
-                                    style={{ background: "linear-gradient(135deg, #FF5D01, #FF8534)" }}
+                                    style={{ background: "#97288e" }}
                                 />
 
                                 {/* Icon: the accent fill fades in rather than switching */}
@@ -186,7 +186,7 @@ export default function SolutionTypes() {
                                 >
                                     <div
                                         className={`absolute inset-0 rounded-xl transition-opacity duration-[400ms] ease-in-out motion-reduce:transition-none ${isHighlighted ? "opacity-100" : "opacity-0"}`}
-                                        style={{ background: "linear-gradient(135deg, #C94600, #B33E00)" }}
+                                        style={{ background: "#97288e" }}
                                     />
                                     <Icon
                                         aria-hidden="true"

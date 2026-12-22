@@ -24,7 +24,7 @@ export default function CTA() {
                     <div
                         className="absolute inset-0 opacity-5"
                         style={{
-                            background: "linear-gradient(135deg, var(--brand-purple), var(--brand-yellow))",
+                            background: "var(--brand-purple)",
                         }}
                     />
 
@@ -73,9 +73,9 @@ export default function CTA() {
                         <div className="flex flex-col sm:flex-row gap-4 justify-center items-center mb-8 md:mb-10">
                             <Link
                                 href="/contact"
-                                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-4 rounded-full text-sm md:text-base font-semibold transition-all shadow-lg hover:shadow-xl hover:scale-105"
+                                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-4 rounded-md text-sm md:text-base font-semibold transition-all rd-cta"
                                 style={{
-                                    background: "linear-gradient(135deg, var(--brand-purple), var(--brand-yellow))",
+                                    background: "var(--brand-purple)",
                                     color: "white",
                                 }}
                             >
@@ -84,7 +84,7 @@ export default function CTA() {
                             </Link>
                             <Link
                                 href="/contact"
-                                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-4 rounded-full text-sm md:text-base font-semibold border transition-all hover:scale-105"
+                                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-4 rounded-md text-sm md:text-base font-semibold border transition-all hover:scale-105"
                                 style={{
                                     borderColor: "var(--border-color)",
                                     color: "var(--foreground)",
@@ -173,7 +173,7 @@ export default function CTA() {
                                 <div
                                     className="w-12 h-12 rounded-full flex items-center justify-center mx-auto mb-4 font-bold text-lg"
                                     style={{
-                                        background: "linear-gradient(135deg, var(--brand-purple), var(--brand-yellow))",
+                                        background: "var(--brand-purple)",
                                         color: "white",
                                     }}
                                 >

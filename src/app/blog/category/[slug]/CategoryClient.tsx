@@ -97,7 +97,7 @@ export default function CategoryClient({
                         <div
                             className="absolute inset-0"
                             style={{
-                                background: `linear-gradient(135deg, color-mix(in srgb, ${categoryInfo.color} 10%, transparent), transparent 70%)`,
+                                background: `color-mix(in srgb, ${categoryInfo.color} 10%, transparent)`,
                             }}
                         />
 

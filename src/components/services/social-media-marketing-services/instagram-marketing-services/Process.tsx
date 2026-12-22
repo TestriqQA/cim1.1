@@ -14,7 +14,7 @@ import Link from "next/link";
 // Vertical timeline. A line runs down the left on phones and down the middle from lg, where the steps
 // alternate left / right and are staggered: each card spans 2 grid rows starting one row below the last,
 // so it begins halfway down its neighbour instead of leaving half of every row empty. Each step's dot holds its icon on a dark shade of the step colour
-// (white icon: magenta #c2185b 5.9:1, purple #9d2b6b 7.0:1, violet #6b2d96 8.6:1, orange #c2410c 5.2:1,
+// (white icon: magenta #c2185b 5.9:1, purple #9d2b6b 7.0:1, violet #6b2d96 8.6:1, orange #a93c9d 5.2:1,
 // indigo #3049c9 7.2:1, red #b91c1c 6.5:1). `color` is decorative (tints, hover border); text uses `text`.
 // Step 6 icon: ChartPie = reporting (was RefreshCw, too close to the retargeting icon in Our Services).
 type Step = {
@@ -94,7 +94,7 @@ const steps: Step[] = [
         ],
         duration: "Growth",
         color: "#F77737",
-        fill: "#c2410c",
+        fill: "#a93c9d",
         text: "var(--accent-orange-text)",
         hoverBorder: "hover:!border-[#F77737]",
     },

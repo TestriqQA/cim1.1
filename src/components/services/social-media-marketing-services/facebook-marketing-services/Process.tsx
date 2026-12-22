@@ -15,8 +15,8 @@ import Link from "next/link";
 // Vertical timeline. A line runs down the left on phones and down the middle from lg, where the steps
 // alternate left / right and are staggered: each card spans 2 grid rows starting one row below the last,
 // so it begins halfway down its neighbour instead of leaving half of every row empty. Each step's dot holds its icon on a dark shade of the step colour
-// (white icon: Facebook blue #0a58ca 6.4:1, violet #6d28d9 7.1:1, pink #be185d 6.0:1, amber #b45309 5.0:1,
-// green #047857 5.5:1, cyan #0e7490 5.4:1). `color` is decorative (tints, hover border); text uses `text`.
+// (white icon: Facebook blue #0a58ca 6.4:1, violet #7447ba 7.1:1, pink #a93c92 6.0:1, amber #a93c98 5.0:1,
+// green #5c359c 5.5:1, cyan #5c3592 5.4:1). `color` is decorative (tints, hover border); text uses `text`.
 type Step = {
     icon: LucideIcon;
     title: string;
@@ -59,10 +59,10 @@ const steps: Step[] = [
             "Budget scaling strategy",
         ],
         duration: "Phase 2",
-        color: "#8B5CF6",
-        fill: "#6d28d9",
+        color: "#7447b8",
+        fill: "#7447ba",
         text: "var(--accent-violet-text)",
-        hoverBorder: "hover:!border-[#8B5CF6]",
+        hoverBorder: "hover:!border-[#7447b8]",
     },
     {
         icon: Palette,
@@ -76,10 +76,10 @@ const steps: Step[] = [
             "Mobile-first design focus",
         ],
         duration: "Phase 3",
-        color: "#EC4899",
-        fill: "#be185d",
+        color: "#a93c90",
+        fill: "#a93c92",
         text: "var(--accent-pink-text)",
-        hoverBorder: "hover:!border-[#EC4899]",
+        hoverBorder: "hover:!border-[#a93c90]",
     },
     {
         icon: Rocket,
@@ -93,10 +93,10 @@ const steps: Step[] = [
             "Data accuracy verification",
         ],
         duration: "Phase 4",
-        color: "#F59E0B",
-        fill: "#b45309",
+        color: "#a93c96",
+        fill: "#a93c98",
         text: "var(--accent-amber-text)",
-        hoverBorder: "hover:!border-[#F59E0B]",
+        hoverBorder: "hover:!border-[#a93c96]",
     },
     {
         // TrendingUp = scaling winners (BarChart3 already means "Advanced Analytics" in the hero).
@@ -111,10 +111,10 @@ const steps: Step[] = [
             "ROAS maximization",
         ],
         duration: "Phase 5",
-        color: "#10B981",
-        fill: "#047857",
+        color: "#5c359a",
+        fill: "#5c359c",
         text: "var(--accent-green-text)",
-        hoverBorder: "hover:!border-[#10B981]",
+        hoverBorder: "hover:!border-[#5c359a]",
     },
     {
         // ChartPie = reporting, same as the Reporting row in the Tech Stack.
@@ -129,10 +129,10 @@ const steps: Step[] = [
             "Meta algorithm alignment",
         ],
         duration: "Ongoing",
-        color: "#06B6D4",
-        fill: "#0e7490",
+        color: "#5c3590",
+        fill: "#5c3592",
         text: "var(--accent-cyan-text)",
-        hoverBorder: "hover:!border-[#06B6D4]",
+        hoverBorder: "hover:!border-[#5c3590]",
     },
 ];
 

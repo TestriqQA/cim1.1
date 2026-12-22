@@ -5,7 +5,7 @@ import Link from "next/link";
 // TypeScript page colours: two TypeScript-like blues that both stay above 3.9:1 on the light and dark
 // backgrounds (#235A97 was only 2.8:1 on dark); text that must meet
 // contrast in both themes uses the shared --brand-blue-text token (serviceAccents.ts).
-export const TS_GRADIENT = "linear-gradient(135deg, #2F74C0, #3B82D6)";
+export const TS_GRADIENT = "#4b277a";
 export const ACCENT_TEXT = "var(--brand-blue-text)";
 export const ACCENT_HEX = "#3178C6";
 // Wider card sections, as approved on the React page (11 Dec 2026).
@@ -68,7 +68,7 @@ export function CtaButtons({ primary, secondary, align = "center" }: { primary: 
         <div className={`flex flex-col sm:flex-row flex-wrap items-center gap-4 ${align === "center" ? "justify-center" : "justify-center lg:justify-start"}`}>
             <Link
                 href="/contact"
-                className="w-full sm:w-auto inline-flex items-center justify-center px-6 sm:px-8 py-3 sm:py-4 rounded-full font-semibold text-white transition-all transform hover:scale-105 hover:shadow-lg hover:brightness-110 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-lg"
+                className="rd-cta w-full sm:w-auto inline-flex items-center justify-center px-6 sm:px-8 py-3 sm:py-4 rounded-md font-semibold text-white transition-all transform hover:scale-105 hover:shadow-lg hover:brightness-110 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-lg"
                 style={{ background: TS_GRADIENT }}
             >
                 {primary}
@@ -76,7 +76,7 @@ export function CtaButtons({ primary, secondary, align = "center" }: { primary: 
             {secondary && (
                 <Link
                     href="/contact"
-                    className="w-full sm:w-auto inline-flex items-center justify-center px-6 sm:px-8 py-3 sm:py-4 rounded-full font-semibold border transition-colors hover:border-[#3178C6] focus-visible:outline-none focus-visible:border-[#3178C6]"
+                    className="w-full sm:w-auto inline-flex items-center justify-center px-6 sm:px-8 py-3 sm:py-4 rounded-md font-semibold border transition-colors hover:border-(--rd-brand-text) focus-visible:outline-none focus-visible:border-(--rd-brand-text)"
                     style={{ borderColor: "var(--border-color)", color: "var(--foreground)", backgroundColor: "var(--card-bg)" }}
                 >
                     {secondary}

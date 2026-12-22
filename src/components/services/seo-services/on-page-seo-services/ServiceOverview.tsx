@@ -16,7 +16,7 @@ export default function ServiceOverview() {
     const [hoveredCard, setHoveredCard] = useState<number | null>(null);
 
     // SEO Green theme color
-    const seoGreen = "#22C55E";
+    const seoGreen = "#5c359e";
 
     const services = [
         {
@@ -29,32 +29,32 @@ export default function ServiceOverview() {
             icon: FileText,
             title: <Link href="/services/seo-services/seo-content-writing-services" className="hover:underline">Meta Description & Snippet Engineering</Link>,
             description: "Maximize your real estate on the SERP. We craft persuasive descriptions that improve CTR by 20%+ while naturally integrating on-page SEO variants.",
-            color: "#3B82F6",
+            color: "#7447b0",
         },
         {
             icon: ImageIcon,
             title: <Link href="/services/web-design-development" className="hover:underline">Performance-First Image Optimization</Link>,
             description: "Speed is a ranking factor. Our On-page SEO image optimization services include WebP conversion, lazy loading, and accessibility-rich alt text for visual search dominance.",
-            color: "#F59E0B",
+            color: "#a93c96",
         },
         {
             icon: Link2,
             title: <Link href="/services/seo-services/link-building" className="hover:underline">Advanced Internal Linking Strategy</Link>,
             description: "Build a topic cluster that search engines love. We use semantic silos to distribute link equity, ensuring your priority pages rank faster.",
-            color: "#8B5CF6",
+            color: "#7447b8",
         },
         {
             icon: Gauge,
             title: <Link href="/services/web-design-development" className="hover:underline">Core Web Vitals & Page Speed</Link>,
             description: "2026 updates demand speed. We optimize LCP, FID, and CLS, ensuring a seamless user experience SEO that keeps visitors engaged.",
-            color: "#EC4899",
+            color: "#a93c90",
         },
         {
             // Braces = structured data / JSON-LD (site-wide icon standard).
             icon: Braces,
             title: <Link href="/services/seo-services" className="hover:underline">High-E-E-A-T Schema Markup Implementation</Link>,
             description: "Speak Google's language. We implement custom on-page SEO schema markup implementation (JSON-LD) for rich snippets, FAQs, and organization authority.",
-            color: "#06B6D4",
+            color: "#5c3590",
         },
     ];
 

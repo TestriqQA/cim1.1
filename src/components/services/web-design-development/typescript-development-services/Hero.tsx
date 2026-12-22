@@ -12,7 +12,7 @@ export default function Hero() {
             <div
                 className="absolute inset-0 z-0 opacity-[0.03]"
                 style={{
-                    backgroundImage: "linear-gradient(#3178C6 1px, transparent 1px), linear-gradient(90deg, #3178C6 1px, transparent 1px)",
+                    backgroundImage: "none",
                     backgroundSize: "40px 40px",
                 }}
             />
@@ -56,7 +56,7 @@ export default function Hero() {
                         <div className="relative flex items-center justify-center">
                             <div
                                 className="relative w-full max-w-lg aspect-square rounded-3xl overflow-hidden border flex items-center justify-center"
-                                style={{ borderColor: "rgba(49, 120, 198, 0.2)", background: "linear-gradient(135deg, rgba(49, 120, 198, 0.06), var(--card-bg))" }}
+                                style={{ borderColor: "rgba(49, 120, 198, 0.2)", background: "rgba(49, 120, 198, 0.06)" }}
                             >
                                 <div className="w-40 h-40 md:w-48 md:h-48 relative drop-shadow-xl">
                                     <Image src="/images/techstack_logos/typescript-logo-hero.svg" alt="TypeScript logo" fill className="object-contain" priority />

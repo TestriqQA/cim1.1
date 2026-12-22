@@ -24,21 +24,21 @@ const solutions: Solution[] = [
         title: "Video Streaming Platforms",
         description: "Netflix-style VOD platforms with content libraries, watchlists, personalized recommendations, and subscription management.",
         features: ["Adaptive Bitrate Streaming", "Content Recommendations", "Multi-Profile Support", "Offline Downloads"],
-        color: "from-[#8b5cf6] to-[#7c3aed]",
+        color: "bg-[#4b277a] ",
     },
     {
         icon: Music,
         title: "Music & Audio Platforms",
         description: "Spotify-style music streaming with playlists, artist pages, social sharing, and high-fidelity audio support.",
         features: ["Curated Playlists", "Artist Profiles", "Lyrics Integration", "Cross-device Sync"],
-        color: "from-[#ec4899] to-[#db2777]",
+        color: "bg-[#97288e] ",
     },
     {
         icon: Radio,
         title: "Live Streaming Solutions",
         description: "Twitch-style live broadcasting with real-time chat, donations, subscriptions, and interactive features.",
         features: ["Low-latency Streaming", "Live Chat & Reactions", "Channel Subscriptions", "Stream Monetization"],
-        color: "from-[#7c3aed] to-[#6d28d9]",
+        color: "bg-[#4b277a] ",
     },
     {
         icon: Newspaper,
@@ -46,21 +46,21 @@ const solutions: Solution[] = [
         href: "/services/web-design-development/wordpress-development-services",
         description: "Digital publication platforms with paywalls, newsletter integration, and dynamic content delivery.",
         features: ["Paywall Integration", "Newsletter System", "Content Scheduling", "Multi-author Support"],
-        color: "from-[#3b82f6] to-[#2563eb]",
+        color: "bg-[#4b277a] ",
     },
     {
         icon: Headphones,
         title: "Podcast Platforms",
         description: "Audio content hubs with episode management, RSS feeds, analytics, and monetization options.",
         features: ["Episode Management", "RSS Feed Generation", "Listener Analytics", "Sponsorship Tools"],
-        color: "from-[#d946ef] to-[#c026d3]",
+        color: "bg-[#4b277a] ",
     },
     {
         icon: Gamepad2,
         title: "Gaming & Esports Sites",
         description: "Interactive gaming platforms with leaderboards, tournaments, team profiles, and community features.",
         features: ["Tournament Brackets", "Team Management", "Live Match Tracking", "Player Statistics"],
-        color: "from-[#6366f1] to-[#4f46e5]",
+        color: "bg-[#4b277a] ",
     },
 ];
 
@@ -201,11 +201,11 @@ export default function SolutionTypes() {
                                     tabIndex={isActive ? 0 : -1}
                                     onClick={() => select(idx)}
                                     className={`flex items-center justify-center gap-3 ${tabSizeClass} p-1.5 sm:flex-col sm:gap-2 sm:p-3 sm:min-h-[104px] rounded-xl border transition-colors duration-[400ms] ease-in-out motion-reduce:transition-none focus-visible:outline-none ${isActive
-                                        ? "bg-[#7c3aed] border-[#7c3aed] text-white focus-visible:brightness-120"
-                                        : "bg-[var(--card-bg)] border-[var(--border-color)] text-[var(--foreground)] hover:border-[#8b5cf6] focus-visible:border-[#8b5cf6]"
-                                        }`}
+ ? "bg-(--rd-brand) border-(--rd-brand) text-white focus-visible:brightness-120"
+ : "bg-[var(--card-bg)] border-[var(--border-color)] text-[var(--foreground)] hover:border-(--rd-brand-text) focus-visible:border-[#7447b8]"
+ }`}
                                 >
-                                    <span className={`w-8 h-8 lg:w-10 lg:h-10 rounded-lg flex items-center justify-center flex-shrink-0 bg-gradient-to-br ${solution.color}`}>
+                                    <span className={`w-8 h-8 lg:w-10 lg:h-10 rounded-lg flex items-center justify-center flex-shrink-0 ${solution.color}`}>
                                         <Icon className="w-4 h-4 lg:w-5 lg:h-5 text-white" aria-hidden="true" />
                                     </span>
                                     <span className="sr-only sm:not-sr-only text-xs sm:text-center lg:text-sm font-semibold leading-tight">
@@ -278,7 +278,7 @@ export default function SolutionTypes() {
                                                 1536px so the text lines don't get too long */}
                                             <div
                                                 aria-hidden="true"
-                                                className={`hidden lg:flex self-stretch min-h-56 rounded-2xl items-center justify-center bg-gradient-to-br ${solution.color}`}
+                                                className={`hidden lg:flex self-stretch min-h-56 rounded-2xl items-center justify-center ${solution.color}`}
                                             >
                                                 <Icon className="w-20 h-20 text-white" />
                                             </div>
@@ -304,7 +304,7 @@ export default function SolutionTypes() {
                         )}
                         <Link
                             href={solutionsCta.href ?? "/contact"}
-                            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 sm:px-8 py-4 rounded-full font-semibold text-white text-sm sm:text-lg text-center bg-gradient-to-r from-[#7c3aed] to-[#6d28d9] transition-all duration-300 hover:scale-105 hover:shadow-xl hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-xl focus-visible:brightness-120"
+                            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 sm:px-8 py-4 rounded-md font-semibold text-white text-sm sm:text-lg text-center bg-[#4b277a] transition-all duration-300 hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-xl focus-visible:brightness-120 rd-cta"
                         >
                             {solutionsCta.label}
                             <ArrowRight className="w-5 h-5 flex-shrink-0" aria-hidden="true" />

@@ -18,7 +18,7 @@ export const metadata = getPageMetadata({
 
 export default function LinkBuildingPage() {
     return (
-        <main style={{ "--page-selection-bg": "#06b6d4" } as React.CSSProperties}>
+        <main style={{ "--page-selection-bg": "#5c3590" } as React.CSSProperties}>
             <script
                 type="application/ld+json"
                 dangerouslySetInnerHTML={{

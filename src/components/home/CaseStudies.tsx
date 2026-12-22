@@ -36,17 +36,24 @@ export default function CaseStudies() {
     <section className={`${SECTION} bg-(--rd-surface)`}>
       <div className={WRAP}>
         <SectionHead label="Client Success" title="Real projects, measurable outcomes" />
-        <div className="grid gap-4 md:gap-5 lg:grid-cols-3">
+        <div className="border-t-2 border-(--rd-ink)">
           {caseStudies.map((cs) => (
-            <article key={cs.company} className="flex flex-col rounded-lg bg-(--rd-tint) p-6 md:p-8">
-              <p className="font-semibold">{cs.company}</p>
-              <p className="text-sm text-(--rd-muted)">{cs.industry}</p>
-              <h3 className="mt-5 text-2xl">{cs.title}</h3>
-              <p className="mt-3 grow text-(--rd-muted)">{cs.description}</p>
-              <p className="mt-6 flex flex-wrap items-baseline gap-x-2 border-t border-(--rd-field) pt-4">
-                <span className="rd-display text-2xl text-(--rd-brand-text)">{cs.metric}</span>
-                <span className="text-(--rd-muted)">{cs.metricLabel}</span>
-              </p>
+            <article
+              key={cs.company}
+              className="grid gap-x-10 gap-y-4 border-b border-(--rd-line) py-8 md:py-10 lg:grid-cols-12"
+            >
+              <div className="lg:col-span-4">
+                <p className="rd-display text-[2.75rem] text-(--rd-brand-text) lg:text-[3.5rem]">{cs.metric}</p>
+                <p className="mt-1 text-lg">{cs.metricLabel}</p>
+              </div>
+              <div className="lg:col-span-6">
+                <h3 className="text-[1.625rem] lg:text-[2rem]">{cs.title}</h3>
+                <p className="mt-3 max-w-[64ch] text-(--rd-muted)">{cs.description}</p>
+              </div>
+              <div className="lg:col-span-2 lg:text-right">
+                <p className="font-semibold">{cs.company}</p>
+                <p className="text-(--rd-muted)">{cs.industry}</p>
+              </div>
             </article>
           ))}
         </div>

@@ -56,7 +56,7 @@ export default function Hero() {
                             className="inline-flex items-center gap-2 px-4 py-2 rounded-full mb-6 border transition-colors"
                             style={{
                                 background:
-                                    "linear-gradient(90deg, color-mix(in srgb, var(--brand-orange) 8%, transparent), color-mix(in srgb, var(--brand-orange) 8%, transparent))",
+                                    "color-mix(in srgb, var(--brand-orange) 8%, transparent)",
                                 borderColor: "color-mix(in srgb, var(--brand-orange) 20%, transparent)",
                                 color: "var(--accent-orange-text)",
                             }}
@@ -79,7 +79,7 @@ export default function Hero() {
                             className="w-32 h-1.5 mb-8 rounded-full lg:mx-0 mx-auto mt-4"
                             style={{
                                 background:
-                                    "linear-gradient(90deg, var(--brand-orange), var(--brand-orange))",
+                                    "var(--brand-orange)",
                             }}
                         />
 
@@ -163,7 +163,7 @@ export default function Hero() {
                             <div className="text-center">
                                 <div className="text-2xl md:text-3xl font-bold mb-1"
                                     style={{
-                                        background: "linear-gradient(90deg, var(--brand-orange), var(--brand-orange))",
+                                        background: "var(--brand-orange)",
                                         WebkitBackgroundClip: "text",
                                         color: "transparent",
                                     }}
@@ -177,7 +177,7 @@ export default function Hero() {
                             <div className="text-center">
                                 <div className="text-2xl md:text-3xl font-bold mb-1"
                                     style={{
-                                        background: "linear-gradient(90deg, var(--brand-orange), var(--brand-orange))",
+                                        background: "var(--brand-orange)",
                                         WebkitBackgroundClip: "text",
                                         color: "transparent",
                                     }}
@@ -191,7 +191,7 @@ export default function Hero() {
                             <div className="text-center">
                                 <div className="text-2xl md:text-3xl font-bold mb-1"
                                     style={{
-                                        background: "linear-gradient(90deg, var(--brand-orange), var(--brand-orange))",
+                                        background: "var(--brand-orange)",
                                         WebkitBackgroundClip: "text",
                                         color: "transparent",
                                     }}
@@ -208,7 +208,7 @@ export default function Hero() {
                         <div className="flex flex-col sm:flex-row items-center gap-4">
                             <Link
                                 href="/contact"
-                                className="inline-flex items-center gap-2 px-4 sm:px-6 py-3 md:px-8 md:py-4 bg-gradient-to-r from-[#fab900] to-[#ee6500] hover:from-[#fab900] hover:to-[#fab900] text-black rounded-full text-sm md:text-lg font-bold transition-all shadow-lg hover:shadow-xl hover:scale-105"
+                                className="inline-flex items-center gap-2 px-4 sm:px-6 py-3 md:px-8 md:py-4 bg-[#a93ca3] hover:bg-[#a93ca3] text-white rounded-md text-sm md:text-lg font-bold transition-all rd-cta"
                             >
                                 Book Your Free AI Audit
                                 <ArrowRight className="w-5 h-5" />

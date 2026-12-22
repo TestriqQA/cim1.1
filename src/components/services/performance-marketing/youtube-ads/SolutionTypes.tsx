@@ -11,12 +11,12 @@ export default function SolutionTypes() {
     // color = tile tint and hover border, text = the site's light/dark-safe text
     // token for the icon, fill = the tile's hover fill (white icon >= 5:1).
     const palette = {
-        violet: { color: "#8b5cf6", text: "var(--accent-violet-text)", fill: "#6d28d9" }, // Brand Awareness: creative, brand
-        green: { color: "#22c55e", text: "var(--accent-green-text)", fill: "#15803d" }, // Lead Generation: conversions
-        orange: { color: "#f97316", text: "var(--accent-orange-text)", fill: "#c2410c" }, // E-commerce Sales: shopping
-        indigo: { color: "#6366f1", text: "var(--accent-indigo-text)", fill: "#4338ca" }, // App Installs: tech, devices
-        sky: { color: "#0ea5e9", text: "var(--accent-sky-text)", fill: "#0369a1" }, // Website Traffic: the web, clicks
-        amber: { color: "#f59e0b", text: "var(--accent-amber-text)", fill: "#b45309" }, // Product Launch: attention, buzz
+        violet: { color: "#7447b8", text: "var(--accent-violet-text)", fill: "#7447ba" }, // Brand Awareness: creative, brand
+        green: { color: "#5c359e", text: "var(--accent-green-text)", fill: "#5c35a0" }, // Lead Generation: conversions
+        orange: { color: "#a93c9b", text: "var(--accent-orange-text)", fill: "#a93c9d" }, // E-commerce Sales: shopping
+        indigo: { color: "#7447b4", text: "var(--accent-indigo-text)", fill: "#7447b6" }, // App Installs: tech, devices
+        sky: { color: "#7447c0", text: "var(--accent-sky-text)", fill: "#7447c2" }, // Website Traffic: the web, clicks
+        amber: { color: "#a93c96", text: "var(--accent-amber-text)", fill: "#a93c98" }, // Product Launch: attention, buzz
     };
 
     // The metric badges became one chip on the bottom line. Two unverifiable
@@ -92,7 +92,7 @@ export default function SolutionTypes() {
                         Drive Real{" "}
                         <span
                             className="text-transparent bg-clip-text"
-                            style={{ backgroundImage: `linear-gradient(to right, ${youtubeRed}, #ff4444)` }}
+                            style={{ backgroundColor: `${youtubeRed}` }}
                         >
                             Business Results
                         </span>

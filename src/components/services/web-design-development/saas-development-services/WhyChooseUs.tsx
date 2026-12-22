@@ -23,44 +23,44 @@ const reasons: Reason[] = [
             label: "Real-world expertise",
             text: "Our React & Next.js architecture reduced code complexity by 40% for a fintech SaaS client managing high-volume monthly transactions.",
         },
-        color: "from-[#008ac1] to-[#00b5ca]",
-        iconColor: "#008ac1",
+        color: "bg-[#4b277a] ",
+        iconColor: "#7447c4",
     },
     {
         icon: Network,
         title: "Scalable Architecture for Cloud-Based SaaS Development",
         href: "/services/web-design-development/nextjs-development-services",
         description: "Microservices architecture, serverless functions, or modular monolith - we select the optimal pattern for your current scale and future growth trajectory. Our scalable SaaS app development company approach ensures your infrastructure handles significant user growth without rewrites. Horizontal scaling with Kubernetes orchestration, database sharding for multi-tenant isolation, CDN edge caching for global performance, and event-driven architecture for decoupled services.",
-        color: "from-[#fab900] to-[#ee6500]",
-        iconColor: "#fab900",
+        color: "bg-[#97288e] ",
+        iconColor: "#a93ca3",
     },
     {
         icon: Rocket,
         title: "MVP to Enterprise Roadmap",
         description: "Launch fast with a lean MVP, then iteratively add features based on user feedback, analytics, and market validation. Our SaaS MVP development services follow agile methodologies with 2-week sprints, continuous delivery, and data-driven prioritization. Case study: Delivered production-ready MVPs in 6-8 weeks for early-stage startups, several of which went on to raise.",
-        color: "from-[#00efd6] to-[#00b5ca]",
-        iconColor: "#00efd6",
+        color: "bg-[#4b277a] ",
+        iconColor: "#5c35a6",
     },
     {
         icon: ShieldCheck,
         title: "Security-First Development",
         description: "OWASP Top 10 compliance, penetration testing, SOC 2 audit preparation, and security reviews built into every sprint. Your SaaS application development adheres to zero-trust architecture with role-based access control (RBAC) and encrypted data at rest and in transit. OAuth 2.0 / SAML authentication, SQL injection & XSS prevention, GDPR & CCPA compliance frameworks, and regular security audits & vulnerability scanning.",
-        color: "from-[#bc3feb] to-[#fab900]",
-        iconColor: "#bc3feb",
+        color: "bg-[#4b277a] ",
+        iconColor: "#5c35a8",
     },
     {
         icon: Users,
         title: "Product & Engineering Combined",
         description: "We don't just write code - we contribute to product strategy, UX decisions, technical architecture, and growth experiments. Our full-stack SaaS development teams include product managers, designers, and engineers collaborating to maximize business value.",
-        color: "from-[#008ac1] to-[#bc3feb]",
-        iconColor: "#008ac1",
+        color: "bg-[#4b277a] ",
+        iconColor: "#7447c4",
     },
     {
         icon: RefreshCw,
         title: "DevOps & CI/CD for Reliable SaaS Delivery",
         description: "Automated testing pipelines, infrastructure-as-code with Terraform, and zero-downtime deployments ensure your users experience high availability. Continuous integration via GitHub Actions, monitoring with Datadog/Sentry, and rollback capabilities protect your MRR growth.",
-        color: "from-[#ee6500] to-[#fab900]",
-        iconColor: "#ee6500",
+        color: "bg-[#97288e] ",
+        iconColor: "#a93ca2",
     },
 ];
 
@@ -128,8 +128,8 @@ export default function WhyChooseUs() {
                     <div
                         className="inline-flex items-center gap-2 px-4 py-2 rounded-full mb-6 border"
                         style={{
-                            backgroundColor: "color-mix(in srgb, #008ac1 5%, transparent)",
-                            borderColor: "color-mix(in srgb, #008ac1 20%, transparent)",
+                            backgroundColor: "color-mix(in srgb, #7447c4 5%, transparent)",
+                            borderColor: "color-mix(in srgb, #7447c4 20%, transparent)",
                         }}
                     >
                         <Trophy className="w-4 h-4" aria-hidden="true" style={{ color: "var(--brand-blue-text)" }} />
@@ -176,7 +176,7 @@ export default function WhyChooseUs() {
                                     "--card-accent": reason.iconColor,
                                 } as CSSProperties}
                             >
-                                <div className={`${isLead ? "w-20 h-20" : "w-16 h-16"} rounded-2xl flex items-center justify-center mb-6 bg-gradient-to-br ${reason.color}`}>
+                                <div className={`${isLead ? "w-20 h-20" : "w-16 h-16"} rounded-2xl flex items-center justify-center mb-6 ${reason.color}`}>
                                     <Icon className={`${isLead ? "w-10 h-10" : "w-8 h-8"} text-white`} aria-hidden="true" />
                                 </div>
 
@@ -272,7 +272,7 @@ export default function WhyChooseUs() {
                         )}
                         <Link
                             href={whyCta.href ?? "/contact"}
-                            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 sm:px-8 py-4 rounded-full font-semibold text-white text-sm sm:text-lg text-center bg-gradient-to-r from-[#006d97] to-[#00557a] transition-all duration-300 hover:scale-105 hover:shadow-xl hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-xl focus-visible:brightness-120"
+                            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 sm:px-8 py-4 rounded-md font-semibold text-white text-sm sm:text-lg text-center bg-[#4b277a] transition-all duration-300 hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-xl focus-visible:brightness-120 rd-cta"
                         >
                             {whyCta.label}
                             <ArrowRight className="w-5 h-5 flex-shrink-0" aria-hidden="true" />

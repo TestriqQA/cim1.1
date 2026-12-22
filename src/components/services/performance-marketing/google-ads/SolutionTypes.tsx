@@ -12,12 +12,12 @@ export default function SolutionTypes() {
     // color = tile tint and hover border, text = the site's light/dark-safe text
     // token for the icon, fill = the tile's hover fill (white icon >= 5:1).
     const palette = {
-        orange: { color: "#f97316", text: "var(--accent-orange-text)", fill: "#c2410c" }, // E-commerce: shopping
-        green: { color: "#22c55e", text: "var(--accent-green-text)", fill: "#15803d" }, // Lead Generation: conversions
-        violet: { color: "#8b5cf6", text: "var(--accent-violet-text)", fill: "#6d28d9" }, // Brand Awareness: creative
-        indigo: { color: "#6366f1", text: "var(--accent-indigo-text)", fill: "#4338ca" }, // B2B: corporate
+        orange: { color: "#a93c9b", text: "var(--accent-orange-text)", fill: "#a93c9d" }, // E-commerce: shopping
+        green: { color: "#5c359e", text: "var(--accent-green-text)", fill: "#5c35a0" }, // Lead Generation: conversions
+        violet: { color: "#7447b8", text: "var(--accent-violet-text)", fill: "#7447ba" }, // Brand Awareness: creative
+        indigo: { color: "#7447b4", text: "var(--accent-indigo-text)", fill: "#7447b6" }, // B2B: corporate
         red: { color: "#ef4444", text: "var(--accent-red-text)", fill: "#b91c1c" }, // Local Business: map pin
-        teal: { color: "#14b8a6", text: "var(--accent-teal-text)", fill: "#0f766e" }, // Remarketing: coming back
+        teal: { color: "#5c3595", text: "var(--accent-teal-text)", fill: "#5c3597" }, // Remarketing: coming back
     };
 
     // Details renamed to Google's current features (user, 1 Dec 2026):

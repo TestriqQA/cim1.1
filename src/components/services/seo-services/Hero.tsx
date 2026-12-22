@@ -178,9 +178,9 @@ export default function Hero() {
                         {/* CTA Button */}
                         <Link
                             href="/contact"
-                            className="inline-flex items-center gap-2 px-6 py-3 md:px-8 md:py-4 text-white rounded-full text-sm md:text-lg font-semibold transition-all shadow-lg hover:shadow-xl hover:scale-105"
+                            className="inline-flex items-center gap-2 px-6 py-3 md:px-8 md:py-4 text-white rounded-md text-sm md:text-lg font-semibold transition-all rd-cta"
                             style={{
-                                backgroundColor: "#166534",
+                                backgroundColor: "#5c35a1",
                             }}
                         >
                             Book Free Audit Today

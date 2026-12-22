@@ -9,7 +9,7 @@ import Link from "next/link";
 // amber and the icon tile fills in; no lift, shadow or glow.
 export default function WhyChooseUs() {
     // Local SEO Amber theme color
-    const localAmber = "#F59E0B";
+    const localAmber = "#a93c96";
 
     // Icons by meaning (they were MapPin, Search, Users, Phone, BarChart and
     // Check): proximity = LocateFixed, Map Pack = Map (as on Our Service),
@@ -87,10 +87,10 @@ export default function WhyChooseUs() {
                         return (
                             <div
                                 key={benefit.title}
-                                className="group h-full p-6 md:p-8 rounded-2xl border border-[var(--border-color)] transition-colors duration-300 motion-reduce:transition-none hover:border-[#F59E0B]/60"
+                                className="group h-full p-6 md:p-8 rounded-2xl border border-[var(--border-color)] transition-colors duration-300 motion-reduce:transition-none hover:border-(--rd-accent)/60"
                                 style={{ backgroundColor: "var(--card-bg)" }}
                             >
-                                <div className="w-12 h-12 rounded-xl flex items-center justify-center mb-5 bg-[#F59E0B]/15 text-[#F59E0B] transition-colors duration-300 motion-reduce:transition-none group-hover:bg-[#b45309] group-hover:text-white">
+                                <div className="w-12 h-12 rounded-xl flex items-center justify-center mb-5 bg-[#97288e]/15 text-(--rd-accent) transition-colors duration-300 motion-reduce:transition-none group-hover:bg-[#97288e] group-hover:text-white">
                                     <Icon className="w-6 h-6" aria-hidden="true" />
                                 </div>
                                 <h3 className="text-lg md:text-xl font-bold mb-2" style={{ color: "var(--foreground)" }}>

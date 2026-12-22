@@ -5,12 +5,12 @@ export default function ServiceOverview() {
     const highlights = [
         {
             icon: Code2,
-            title: <Link href="/services/web-design-development/headless-traditional-cms" className="hover:text-[#339933] transition-colors">Custom API Development</Link>,
+            title: <Link href="/services/web-design-development/headless-traditional-cms" className="hover:text-(--rd-brand-text) transition-colors">Custom API Development</Link>,
             description: "RESTful and GraphQL APIs designed for performance, security, and seamless integration.",
         },
         {
             icon: Boxes,
-            title: <Link href="/services/web-design-development/saas-development-services" className="hover:text-[#339933] transition-colors">Microservices Architecture</Link>,
+            title: <Link href="/services/web-design-development/saas-development-services" className="hover:text-(--rd-brand-text) transition-colors">Microservices Architecture</Link>,
             description: "Scalable, independent services that can be deployed, updated, and scaled individually.",
         },
         {
@@ -31,7 +31,7 @@ export default function ServiceOverview() {
         {
             icon: Cloud,
             title: "Cloud Integration",
-            description: <><Link href="/services/web-design-development/aws-development-services" className="underline underline-offset-2 hover:text-[#339933] transition-colors">AWS</Link>, Azure, and GCP deployment with auto-scaling, load balancing, and monitoring.</>,
+            description: <><Link href="/services/web-design-development/aws-development-services" className="underline underline-offset-2 hover:text-(--rd-brand-text) transition-colors">AWS</Link>, Azure, and GCP deployment with auto-scaling, load balancing, and monitoring.</>,
         },
     ];
 
@@ -45,7 +45,7 @@ export default function ServiceOverview() {
                 <div
                     className="absolute inset-0"
                     style={{
-                        backgroundImage: `radial-gradient(circle at 2px 2px, #339933 1px, transparent 0)`,
+                        backgroundImage: `none`,
                         backgroundSize: "48px 48px",
                     }}
                 />
@@ -94,12 +94,12 @@ export default function ServiceOverview() {
                         return (
                             <div
                                 key={idx}
-                                className="p-6 md:p-8 rounded-2xl border border-[var(--border-color)] transition duration-200 ease-out hover:border-[#339933] hover:-translate-y-1 motion-reduce:transition-colors motion-reduce:hover:translate-y-0"
+                                className="p-6 md:p-8 rounded-2xl border border-[var(--border-color)] transition duration-200 ease-out hover:border-(--rd-brand-text) hover:-translate-y-1 motion-reduce:transition-colors motion-reduce:hover:translate-y-0"
                                 style={{ backgroundColor: "var(--card-bg)" }}
                             >
                                 <div
                                     className="w-14 h-14 rounded-xl flex items-center justify-center mb-4"
-                                    style={{ background: "linear-gradient(135deg, #339933, #215732)" }}
+                                    style={{ background: "#6b41a3" }}
                                 >
                                     <Icon className="w-7 h-7 text-white" aria-hidden="true" />
                                 </div>

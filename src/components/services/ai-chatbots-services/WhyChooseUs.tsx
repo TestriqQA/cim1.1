@@ -9,7 +9,7 @@ export default function WhyChooseUs() {
             icon: TrendingUp,
             title: "Proven Track Record",
             description: <span>Sustained Traffic Growth via <Link href="/services/seo-services" className="underline underline-offset-2 hover:text-[var(--accent-violet-text)] transition-colors">SEO-optimized</Link> conversational flows. Rigorously tested apps delivered for Fintech & Healthcare clients.</span>,
-            gradient: "from-violet-500 via-purple-500 to-indigo-500",
+            gradient: "bg-violet-500 ",
             iconBg: "bg-violet-500/10",
             iconColor: "text-violet-500",
 
@@ -19,7 +19,7 @@ export default function WhyChooseUs() {
             icon: Shield,
             title: "2026 Future Proofing",
             description: "Our solutions are built with Human-in-the-Loop (HITL) Support protocols and strict data privacy standards, ensuring your specific implementation is safe, ethical, and aligned with the latest core algorithm signals.",
-            gradient: "from-blue-500 via-cyan-500 to-teal-500",
+            gradient: "bg-blue-500 ",
             iconBg: "bg-blue-500/10",
             iconColor: "text-blue-500",
 
@@ -29,7 +29,7 @@ export default function WhyChooseUs() {
             icon: Languages,
             title: "Global Reach, Local Feel",
             description: <span>We build Multilingual AI chatbots that speak your customers' language-literally. Target audiences in the US, EU, India, and APAC with seamless <Link href="/services/ai-workflows-automations-services" className="underline underline-offset-2 hover:text-[var(--accent-green-text)] transition-colors">Natural Language Understanding (NLU)</Link> in 100+ languages.</span>,
-            gradient: "from-emerald-500 via-green-500 to-teal-500",
+            gradient: "bg-emerald-500 ",
             iconBg: "bg-emerald-500/10",
             iconColor: "text-emerald-500",
 
@@ -119,7 +119,7 @@ export default function WhyChooseUs() {
                                     >
                                         {/* Animated gradient overlay */}
                                         <div
-                                            className={`absolute inset-0 bg-gradient-to-br ${benefit.gradient} opacity-0 group-hover:opacity-10 transition-opacity duration-500 animate-gradient-wave`}
+                                            className={`absolute inset-0 ${benefit.gradient} opacity-0 group-hover:opacity-10 transition-opacity duration-500 animate-gradient-wave`}
                                         />
 
                                         {/* Icon container with ripple effect */}
@@ -190,9 +190,9 @@ export default function WhyChooseUs() {
                     {/* Bottom Stats Section */}
                     <div className="mt-10 sm:mt-14 md:mt-16 grid sm:grid-cols-3 gap-4 sm:gap-6">
                         {[
-                            { label: "Accuracy Rate", value: "98%", gradient: "from-violet-500 to-purple-500" },
-                            { label: "Response Time", value: "<1s", gradient: "from-blue-500 to-cyan-500" },
-                            { label: "Customer Satisfaction", value: "4.9/5", gradient: "from-emerald-500 to-teal-500" },
+                            { label: "Accuracy Rate", value: "98%", gradient: "bg-violet-500 " },
+                            { label: "Response Time", value: "<1s", gradient: "bg-blue-500 " },
+                            { label: "Customer Satisfaction", value: "4.9/5", gradient: "bg-emerald-500 " },
                         ].map((stat, i) => (
                             <div
                                 key={i}
@@ -202,10 +202,10 @@ export default function WhyChooseUs() {
                                     borderColor: "var(--border-color)",
                                 }}
                             >
-                                <div className={`absolute inset-0 bg-gradient-to-br ${stat.gradient} opacity-0 group-hover:opacity-10 transition-opacity duration-500`} />
+                                <div className={`absolute inset-0 ${stat.gradient} opacity-0 group-hover:opacity-10 transition-opacity duration-500`} />
                                 <div className="relative z-10 text-center">
                                     <div
-                                        className={`text-4xl font-bold mb-2 bg-gradient-to-r ${stat.gradient} bg-clip-text text-transparent`}
+                                        className={`text-4xl font-bold mb-2 ${stat.gradient} bg-clip-text text-transparent`}
                                     >
                                         {stat.value}
                                     </div>

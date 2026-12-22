@@ -17,43 +17,43 @@ const reasons: Reason[] = [
         icon: TrendingUp,
         title: "Conversion-Focused Strategy",
         description: "We don't just design; we strategize. We analyze your target audience and goals to build pages that drive specific actions.",
-        color: "from-[#10b981] to-[#0ea5e9]",
-        iconColor: "#10b981",
+        color: "bg-[#4b277a] ",
+        iconColor: "#5c359a",
     },
     {
         icon: Zap,
         title: "Rapid Turnaround",
         description: "Launch your campaigns faster. Our streamlined process ensures your landing pages are live and generating leads in days, not weeks.",
-        color: "from-[#0ea5e9] to-[#22c55e]",
-        iconColor: "#0ea5e9",
+        color: "bg-[#4b277a] ",
+        iconColor: "#7447c0",
     },
     {
         icon: Smartphone,
         title: "Mobile-First Design",
         description: "With over 60% of traffic coming from mobile, we ensure your landing pages look and perform perfectly on every device.",
-        color: "from-[#22c55e] to-[#10b981]",
-        iconColor: "#22c55e",
+        color: "bg-[#4b277a] ",
+        iconColor: "#5c359e",
     },
     {
         icon: Split,
         title: "A/B Testing Ready",
         description: "Our pages are built to be tested. We set up variants and tracking so you can continuously optimize for better results.",
-        color: "from-[#0ea5e9] to-[#10b981]",
-        iconColor: "#0ea5e9",
+        color: "bg-[#4b277a] ",
+        iconColor: "#7447c0",
     },
     {
         icon: PenTool,
         title: "Copywriting That Sells",
         description: "Design captures attention, but copy converts. We can help craft headlines and CTAs that speak directly to your audience's pain points.",
-        color: "from-[#10b981] to-[#22c55e]",
-        iconColor: "#10b981",
+        color: "bg-[#4b277a] ",
+        iconColor: "#5c359a",
     },
     {
         icon: BarChart3,
         title: "Deep Analytics Integration",
         description: "Know exactly what's working. We integrate with GA4, GTM, Hotjar, and your CRM to track every click, scroll, and conversion.",
-        color: "from-[#22c55e] to-[#0ea5e9]",
-        iconColor: "#22c55e",
+        color: "bg-[#4b277a] ",
+        iconColor: "#5c359e",
     },
 ];
 
@@ -121,8 +121,8 @@ export default function WhyChooseUs() {
                     <div
                         className="inline-flex items-center gap-2 px-4 py-2 rounded-full mb-6 border"
                         style={{
-                            backgroundColor: "color-mix(in srgb, #10b981 5%, transparent)",
-                            borderColor: "color-mix(in srgb, #10b981 20%, transparent)",
+                            backgroundColor: "color-mix(in srgb, #5c359a 5%, transparent)",
+                            borderColor: "color-mix(in srgb, #5c359a 20%, transparent)",
                         }}
                     >
                         <Trophy className="w-4 h-4" aria-hidden="true" style={{ color: "var(--accent-green-text)" }} />
@@ -169,7 +169,7 @@ export default function WhyChooseUs() {
                                     "--card-accent": reason.iconColor,
                                 } as CSSProperties}
                             >
-                                <div className={`${isLead ? "w-20 h-20" : "w-16 h-16"} rounded-2xl flex items-center justify-center mb-6 bg-gradient-to-br ${reason.color}`}>
+                                <div className={`${isLead ? "w-20 h-20" : "w-16 h-16"} rounded-2xl flex items-center justify-center mb-6 ${reason.color}`}>
                                     <Icon className={`${isLead ? "w-10 h-10" : "w-8 h-8"} text-white`} aria-hidden="true" />
                                 </div>
 
@@ -265,7 +265,7 @@ export default function WhyChooseUs() {
                         )}
                         <Link
                             href={whyCta.href ?? "/contact"}
-                            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 sm:px-8 py-4 rounded-full font-semibold text-white text-sm sm:text-lg text-center bg-gradient-to-r from-[#047857] to-[#065f46] transition-all duration-300 hover:scale-105 hover:shadow-xl hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-xl focus-visible:brightness-120"
+                            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 sm:px-8 py-4 rounded-md font-semibold text-white text-sm sm:text-lg text-center bg-[#4b277a] transition-all duration-300 hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-xl focus-visible:brightness-120 rd-cta"
                         >
                             {whyCta.label}
                             <ArrowRight className="w-5 h-5 flex-shrink-0" aria-hidden="true" />

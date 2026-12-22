@@ -18,16 +18,16 @@ const reasons: Reason[] = [
         title: "Enterprise Security Standards",
         href: "/blog/cybersecurity-small-businesses",
         description: "SOC 2-aligned development practices with enterprise-grade security protocols protecting your corporate data and reputation.",
-        color: "from-[#008ac1] to-[#00b5ca]",
-        iconColor: "#008ac1",
+        color: "bg-[#4b277a] ",
+        iconColor: "#7447c4",
         features: ["SOC 2-Aligned", "End-to-End Encryption", "Regular Security Audits"],
     },
     {
         icon: Award,
         title: "Enterprise Experience",
         description: "Proven track record with multinational corporations, understanding the unique requirements of large-scale enterprise websites.",
-        color: "from-[#f97316] to-[#ea580c]",
-        iconColor: "#f97316",
+        color: "bg-[#97288e] ",
+        iconColor: "#a93c9b",
         features: ["Enterprise Clients", "Global Scale", "Industry Leaders"],
     },
     {
@@ -35,32 +35,32 @@ const reasons: Reason[] = [
         title: "Performance Excellence",
         href: "/services/web-design-development/nextjs-development-services",
         description: "Sub-second load times and high availability ensure your corporate presence is always available and lightning fast.",
-        color: "from-[#00efd6] to-[#00b5ca]",
-        iconColor: "#00efd6",
+        color: "bg-[#4b277a] ",
+        iconColor: "#5c35a6",
         features: ["<1s Load Time", "High Availability", "CDN Optimized"],
     },
     {
         icon: Clock,
         title: "On-Time Delivery",
         description: "Rigorous project management with milestone-based delivery ensuring your corporate website launches when stakeholders expect it.",
-        color: "from-[#bc3feb] to-[#f97316]",
-        iconColor: "#bc3feb",
+        color: "bg-[#4b277a] ",
+        iconColor: "#5c35a8",
         features: ["Milestone Tracking", "Agile Methodology", "100% On-Time Rate"],
     },
     {
         icon: Headphones,
         title: "Dedicated Account Management",
         description: "A single point of contact who understands your business, ensuring seamless communication throughout the project lifecycle.",
-        color: "from-[#008ac1] to-[#bc3feb]",
-        iconColor: "#008ac1",
+        color: "bg-[#4b277a] ",
+        iconColor: "#7447c4",
         features: ["24/7 Support", "Personal Account Manager", "Proactive Communication"],
     },
     {
         icon: ClipboardCheck,
         title: "Regulatory Compliance",
         description: "WCAG 2.1 accessibility, GDPR data handling, and industry-specific compliance built into every corporate website we deliver.",
-        color: "from-[#ea580c] to-[#f97316]",
-        iconColor: "#ea580c",
+        color: "bg-[#97288e] ",
+        iconColor: "#a93c9c",
         features: ["WCAG 2.1 AA", "GDPR Ready", "Industry Standards"],
     },
 ];
@@ -132,8 +132,8 @@ export default function WhyChooseUs() {
                     <div
                         className="inline-flex items-center gap-2 px-4 py-2 rounded-full mb-6 border"
                         style={{
-                            backgroundColor: "color-mix(in srgb, #f97316 5%, transparent)",
-                            borderColor: "color-mix(in srgb, #f97316 20%, transparent)",
+                            backgroundColor: "color-mix(in srgb, #a93c9b 5%, transparent)",
+                            borderColor: "color-mix(in srgb, #a93c9b 20%, transparent)",
                         }}
                     >
                         <Trophy className="w-4 h-4" aria-hidden="true" style={{ color: "var(--accent-orange-text)" }} />
@@ -180,7 +180,7 @@ export default function WhyChooseUs() {
                                     "--card-accent": reason.iconColor,
                                 } as CSSProperties}
                             >
-                                <div className={`${isLead ? "w-20 h-20" : "w-16 h-16"} rounded-2xl flex items-center justify-center mb-6 bg-gradient-to-br ${reason.color}`}>
+                                <div className={`${isLead ? "w-20 h-20" : "w-16 h-16"} rounded-2xl flex items-center justify-center mb-6 ${reason.color}`}>
                                     <Icon className={`${isLead ? "w-10 h-10" : "w-8 h-8"} text-white`} aria-hidden="true" />
                                 </div>
 
@@ -276,7 +276,7 @@ export default function WhyChooseUs() {
                         )}
                         <Link
                             href={whyCta.href ?? "/contact"}
-                            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 sm:px-8 py-4 rounded-full font-semibold text-white text-sm sm:text-lg text-center bg-gradient-to-r from-[#c2410c] to-[#9a3412] transition-all duration-300 hover:scale-105 hover:shadow-xl hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-xl focus-visible:brightness-120"
+                            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 sm:px-8 py-4 rounded-md font-semibold text-white text-sm sm:text-lg text-center bg-[#97288e] transition-all duration-300 hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-xl focus-visible:brightness-120 rd-cta"
                         >
                             {whyCta.label}
                             <ArrowRight className="w-5 h-5 flex-shrink-0" aria-hidden="true" />

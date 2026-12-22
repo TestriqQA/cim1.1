@@ -41,7 +41,7 @@ export default function Hero() {
                 <div
                     className="absolute inset-0 opacity-[0.03]"
                     style={{
-                        backgroundImage: `linear-gradient(#9333ea 1px, transparent 1px), linear-gradient(90deg, #9333ea 1px, transparent 1px)`,
+                        backgroundImage: `none`,
                         backgroundSize: "60px 60px",
                     }}
                 />
@@ -66,11 +66,11 @@ export default function Hero() {
                         <div
                             className="inline-flex items-center gap-2 px-4 py-2 rounded-full border"
                             style={{
-                                background: "linear-gradient(135deg, color-mix(in srgb, #9333ea 10%, transparent), color-mix(in srgb, #a855f7 5%, transparent))",
-                                borderColor: "color-mix(in srgb, #9333ea 30%, transparent)",
+                                background: "color-mix(in srgb, #4b277a 10%, transparent)",
+                                borderColor: "color-mix(in srgb, #7447bd 30%, transparent)",
                             }}
                         >
-                            <Code2 className="w-4 h-4" style={{ color: "#9333ea" }} />
+                            <Code2 className="w-4 h-4" style={{ color: "#7447bd" }} />
                             <span className="text-sm font-semibold" style={{ color: "var(--accent-violet-text)" }}>
                                 CMS Development Experts
                             </span>
@@ -106,7 +106,7 @@ export default function Hero() {
                                             borderColor: "var(--border-color)",
                                         }}
                                     >
-                                        <Icon className="w-4 h-4 flex-shrink-0" aria-hidden="true" style={{ color: "#9333ea" }} />
+                                        <Icon className="w-4 h-4 flex-shrink-0" aria-hidden="true" style={{ color: "#7447bd" }} />
                                         <span className="text-xs sm:text-sm font-medium leading-tight" style={{ color: "var(--foreground)" }}>
                                             {feature.text}
                                         </span>
@@ -136,9 +136,9 @@ export default function Hero() {
                         <div className="flex flex-wrap justify-center lg:justify-start gap-4 pt-4">
                             <Link
                                 href="/contact"
-                                className="group w-full sm:w-auto inline-flex items-center justify-center gap-2 min-h-12 sm:min-h-0 px-4 sm:px-6 py-2 sm:py-3 rounded-xl text-sm sm:text-base font-semibold transition-all duration-300 hover:scale-105 hover:shadow-xl hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-xl focus-visible:brightness-120"
+                                className="group w-full sm:w-auto inline-flex items-center justify-center gap-2 min-h-12 sm:min-h-0 px-4 sm:px-6 py-2 sm:py-3 rounded-xl text-sm sm:text-base font-semibold transition-all duration-300 hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-xl focus-visible:brightness-120 rd-cta"
                                 style={{
-                                    background: "linear-gradient(135deg, #9333ea, #7e22ce)",
+                                    background: "#4b277a",
                                     color: "#ffffff",
                                 }}
                             >
@@ -166,8 +166,8 @@ export default function Hero() {
                             <div
                                 className="relative w-full max-w-lg aspect-square rounded-3xl overflow-hidden border"
                                 style={{
-                                    borderColor: "color-mix(in srgb, #9333ea 30%, var(--border-color))",
-                                    background: "linear-gradient(135deg, color-mix(in srgb, #9333ea 5%, var(--card-bg)), var(--card-bg))",
+                                    borderColor: "color-mix(in srgb, #7447bd 30%, var(--border-color))",
+                                    background: "color-mix(in srgb, #4b277a 5%, var(--card-bg))",
                                 }}
                             >
                                 <Image
@@ -184,13 +184,13 @@ export default function Hero() {
                                 className="absolute -bottom-4 -left-4 p-4 rounded-2xl border shadow-xl"
                                 style={{
                                     backgroundColor: "var(--card-bg)",
-                                    borderColor: "color-mix(in srgb, #9333ea 30%, var(--border-color))",
+                                    borderColor: "color-mix(in srgb, #7447bd 30%, var(--border-color))",
                                 }}
                             >
                                 <div className="flex items-center gap-3">
                                     <div
                                         className="w-12 h-12 rounded-xl flex items-center justify-center"
-                                        style={{ background: "linear-gradient(135deg, #9333ea, #a855f7)" }}
+                                        style={{ background: "#4b277a" }}
                                     >
                                         <CheckCircle2 className="w-6 h-6 text-white" />
                                     </div>
@@ -210,13 +210,13 @@ export default function Hero() {
                                 className="absolute -top-4 -right-4 p-4 rounded-2xl border shadow-xl"
                                 style={{
                                     backgroundColor: "var(--card-bg)",
-                                    borderColor: "color-mix(in srgb, #a855f7 30%, var(--border-color))",
+                                    borderColor: "color-mix(in srgb, #7447bc 30%, var(--border-color))",
                                 }}
                             >
                                 <div className="flex items-center gap-3">
                                     <div
                                         className="w-12 h-12 rounded-xl flex items-center justify-center"
-                                        style={{ background: "linear-gradient(135deg, #a855f7, #c084fc)" }}
+                                        style={{ background: "#4b277a" }}
                                     >
                                         <Globe className="w-6 h-6 text-white" aria-hidden="true" />
                                     </div>
@@ -249,8 +249,8 @@ export default function Hero() {
                                         key={idx}
                                         className="px-3 py-1.5 rounded-full text-xs font-medium border"
                                         style={{
-                                            backgroundColor: "color-mix(in srgb, #9333ea 8%, transparent)",
-                                            borderColor: "color-mix(in srgb, #9333ea 20%, transparent)",
+                                            backgroundColor: "color-mix(in srgb, #7447bd 8%, transparent)",
+                                            borderColor: "color-mix(in srgb, #7447bd 20%, transparent)",
                                             color: "var(--foreground)",
                                         }}
                                     >

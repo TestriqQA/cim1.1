@@ -49,7 +49,7 @@ const formats: { icon: LucideIcon; name: string; pos: string; href?: string }[] 
 ];
 
 const chipClass =
-    "group flex w-full flex-col items-center justify-center gap-1.5 px-1 py-2.5 rounded-2xl text-center sm:animate-[spin_60s_linear_infinite_reverse] motion-reduce:!animate-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#cc0000]";
+    "group flex w-full flex-col items-center justify-center gap-1.5 px-1 py-2.5 rounded-2xl text-center sm:animate-[spin_60s_linear_infinite_reverse] motion-reduce:!animate-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-(--rd-accent)";
 
 export default function Hero() {
     // paused: stopped by a click (sticky, a second click restarts). hovered: the pointer is on the logo or a chip.
@@ -67,7 +67,7 @@ export default function Hero() {
                 <div
                     className="absolute inset-0 opacity-[0.03]"
                     style={{
-                        backgroundImage: `linear-gradient(${YT_RED} 1px, transparent 1px), linear-gradient(90deg, ${YT_RED} 1px, transparent 1px)`,
+                        backgroundImage: `none`,
                         backgroundSize: "40px 40px",
                     }}
                 />
@@ -142,7 +142,7 @@ export default function Hero() {
                         <div className="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3 sm:gap-4">
                             <Link
                                 href="/contact"
-                                className="w-full sm:w-auto inline-flex items-center justify-center px-6 py-3 sm:px-8 sm:py-4 rounded-full font-semibold text-white transition-colors bg-[#cc0000] hover:bg-[#a30000] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-[#cc0000]"
+                                className="w-full sm:w-auto inline-flex items-center justify-center px-6 py-3 sm:px-8 sm:py-4 rounded-md font-semibold text-white transition-colors bg-[#97288e] hover:bg-[#97288e] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-(--rd-accent) rd-cta"
                             >
                                 Book Your Free Audit Today
                                 <ArrowRight className="w-5 h-5 ml-2" />
@@ -192,7 +192,7 @@ export default function Hero() {
                                 onMouseLeave={() => setHovered(false)}
                                 aria-pressed={paused}
                                 aria-label={paused ? "Restart the ad format orbit" : "Stop the ad format orbit"}
-                                className="relative block mx-auto w-35 h-35 rounded-full cursor-default sm:cursor-pointer sm:absolute sm:inset-0 sm:m-auto sm:w-[38%] sm:h-[38%] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-4 focus-visible:ring-[#cc0000]"
+                                className="relative block mx-auto w-35 h-35 rounded-full cursor-default sm:cursor-pointer sm:absolute sm:inset-0 sm:m-auto sm:w-[38%] sm:h-[38%] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-4 focus-visible:ring-(--rd-accent)"
                             >
                                 <Image
                                     src="/images/techstack_logos/Youtube-logo-hero-image.png"

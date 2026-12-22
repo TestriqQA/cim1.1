@@ -28,42 +28,42 @@ const solutions: Solution[] = [
         title: "Hotel & Resort Websites",
         description: <>Immersive digital experiences with Travel Agency Website Design and <Link href="/services/seo-services" className="underline underline-offset-2 hover:underline" style={{ color: "var(--accent-teal-text)" }}>SEO</Link>. Stunning, fast-loading sites for luxury resorts that integrate seamlessly with Hotel Property Management System (PMS).</>,
         features: ["Virtual Tours & Visualizers", "Direct Booking Incentives", "PMS Integration", "Luxury Amenity Showcases"],
-        color: "from-[#0d9488] to-[#0f766e]",
+        color: "bg-[#4b277a] ",
     },
     {
         icon: Compass,
         title: "Tour & Activity Platforms",
         description: "Scalable Travel Software Development Services for tour operators. Dynamic platforms supporting itinerary builders, group bookings, and automated guide assignment.",
         features: ["Itinerary Builder", "DMO Services Support", "Multi-location Management", "Automated Guide Assignment"],
-        color: "from-[#3b82f6] to-[#2563eb]",
+        color: "bg-[#4b277a] ",
     },
     {
         icon: Briefcase,
         title: "Travel Agency Portals",
         description: "Robust Travel Technology Solutions for agencies. Custom portals featuring comprehensive supplier management, agent commission tracking, and white-label capabilities.",
         features: ["B2B/B2C Booking Flows", "Supplier Management", "Commission Tracking", "White-label Capabilities"],
-        color: "from-[#a855f7] to-[#9333ea]",
+        color: "bg-[#4b277a] ",
     },
     {
         icon: House,
         title: "Vacation Rental Management",
         description: <>End-to-end platforms for managing property portfolios. Incorporate <Link href="/services/social-media-marketing-services" className="underline underline-offset-2 hover:underline" style={{ color: "var(--accent-teal-text)" }}>Hospitality Social Media Management Services</Link>, smart lock sync, and owner reporting portals.</>,
         features: ["Automated Scheduling", "Smart Lock Sync", "Owner Reporting", "Social Media Integration"],
-        color: "from-[#ea580c] to-[#c2410c]",
+        color: "bg-[#97288e] ",
     },
     {
         icon: UtensilsCrossed,
         title: "Restaurant & Dining Systems",
         description: "Digital solutions for the F&B sector. Table reservation systems, digital menu apps with QR integration, and kitchen display systems (KDS).",
         features: ["Table Reservations", "QR Digital Menus", "Kitchen Display Systems", "Dining Personalization"],
-        color: "from-[#059669] to-[#047857]",
+        color: "bg-[#4b277a] ",
     },
     {
         icon: CarFront,
         title: "Transport & Logistics Booking",
         description: <>Fleet management and transfer solutions. <Link href="/services/mobile-app-development" className="underline underline-offset-2 hover:underline" style={{ color: "var(--accent-teal-text)" }}>Mobile App Development for Travel Agencies</Link> ensures real-time tracking and seamless customer communication.</>,
         features: ["Fleet Management", "Driver Assignment", "Real-time Tracking", "Transfer Booking"],
-        color: "from-[#d97706] to-[#b45309]",
+        color: "bg-[#97288e] ",
     },
 ];
 
@@ -204,11 +204,11 @@ export default function SolutionTypes() {
                                     tabIndex={isActive ? 0 : -1}
                                     onClick={() => select(idx)}
                                     className={`flex items-center justify-center gap-3 ${tabSizeClass} p-1.5 sm:flex-col sm:gap-2 sm:p-3 sm:min-h-[104px] rounded-xl border transition-colors duration-[400ms] ease-in-out motion-reduce:transition-none focus-visible:outline-none ${isActive
-                                        ? "bg-[#0f766e] border-[#0f766e] text-white focus-visible:brightness-120"
-                                        : "bg-[var(--card-bg)] border-[var(--border-color)] text-[var(--foreground)] hover:border-[#0d9488] focus-visible:border-[#0d9488]"
-                                        }`}
+ ? "bg-(--rd-brand) border-(--rd-brand) text-white focus-visible:brightness-120"
+ : "bg-[var(--card-bg)] border-[var(--border-color)] text-[var(--foreground)] hover:border-(--rd-brand-text) focus-visible:border-[#5c3596]"
+ }`}
                                 >
-                                    <span className={`w-8 h-8 lg:w-10 lg:h-10 rounded-lg flex items-center justify-center flex-shrink-0 bg-gradient-to-br ${solution.color}`}>
+                                    <span className={`w-8 h-8 lg:w-10 lg:h-10 rounded-lg flex items-center justify-center flex-shrink-0 ${solution.color}`}>
                                         <Icon className="w-4 h-4 lg:w-5 lg:h-5 text-white" aria-hidden="true" />
                                     </span>
                                     <span className="sr-only sm:not-sr-only text-xs sm:text-center lg:text-sm font-semibold leading-tight">
@@ -281,7 +281,7 @@ export default function SolutionTypes() {
                                                 1536px so the text lines don't get too long */}
                                             <div
                                                 aria-hidden="true"
-                                                className={`hidden lg:flex self-stretch min-h-56 rounded-2xl items-center justify-center bg-gradient-to-br ${solution.color}`}
+                                                className={`hidden lg:flex self-stretch min-h-56 rounded-2xl items-center justify-center ${solution.color}`}
                                             >
                                                 <Icon className="w-20 h-20 text-white" />
                                             </div>
@@ -307,7 +307,7 @@ export default function SolutionTypes() {
                         )}
                         <Link
                             href={solutionsCta.href ?? "/contact"}
-                            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 sm:px-8 py-4 rounded-full font-semibold text-white text-sm sm:text-lg text-center bg-gradient-to-r from-[#0f766e] to-[#115e59] transition-all duration-300 hover:scale-105 hover:shadow-xl hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-xl focus-visible:brightness-120"
+                            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 sm:px-8 py-4 rounded-md font-semibold text-white text-sm sm:text-lg text-center bg-[#4b277a] transition-all duration-300 hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-xl focus-visible:brightness-120 rd-cta"
                         >
                             {solutionsCta.label}
                             <ArrowRight className="w-5 h-5 flex-shrink-0" aria-hidden="true" />

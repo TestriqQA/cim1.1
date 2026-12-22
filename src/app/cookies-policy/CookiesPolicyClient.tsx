@@ -279,7 +279,7 @@ const CookiesPolicyClient: React.FC = () => {
                 <div className="space-y-8">
                     {sections.map((section, index) => (
                         <div key={index} className="p-6 rounded-lg transition-all duration-700" style={{ backgroundColor: "var(--card-bg)", borderColor: "var(--border-color)", borderWidth: "1px", boxShadow: "0 6px 20px rgba(0,0,0,0.03)" }}>
-                            <h2 className="text-2xl font-bold mb-4 bg-clip-text text-transparent" style={{ background: "linear-gradient(90deg,var(--brand-purple),var(--brand-cyan))", WebkitBackgroundClip: "text" }}>
+                            <h2 className="text-2xl font-bold mb-4 bg-clip-text text-transparent" style={{ background: "var(--brand-purple)", WebkitBackgroundClip: "text" }}>
                                 {section.title}
                             </h2>
 

@@ -45,7 +45,7 @@ export default function Services() {
       title: "Websites & Web Apps",
       description:
         "Fast, conversion-ready, and responsive digital experiences built with cutting-edge technology and global performance standards",
-      badgeGrad: "from-[var(--brand-blue)] to-[var(--brand-teal)]",
+      badgeGrad: "bg-[var(--brand-blue)] ",
       brandText: "var(--brand-blue)",
       href: "/services/web-design-development",
       details: [
@@ -76,7 +76,7 @@ export default function Services() {
       title: "Mobile App Development",
       description:
         "High-performance native and cross-platform mobile applications that drive business growth and user engagement",
-      badgeGrad: "from-[var(--brand-teal)] to-[var(--brand-cyan)]",
+      badgeGrad: "bg-[var(--brand-teal)] ",
       brandText: "var(--brand-teal)",
       href: "/services/mobile-app-development",
       details: [
@@ -121,7 +121,7 @@ export default function Services() {
       title: "Brand Identity & Creative Design",
       description:
         "Strategic designs that help brands stand out, communicate value, and build recognition",
-      badgeGrad: "from-[var(--brand-purple)] to-[var(--brand-yellow)]",
+      badgeGrad: "bg-[var(--brand-purple)] ",
       brandText: "var(--brand-purple)",
       href: "/services/brand-identity-design",
       details: [
@@ -138,7 +138,7 @@ export default function Services() {
       title: "Social Media Marketing",
       description:
         "Platform-specific strategies focused on content, community-building, and measurable brand growth",
-      badgeGrad: "from-[var(--brand-cyan)] to-[var(--brand-teal)]",
+      badgeGrad: "bg-[var(--brand-teal)] ",
       brandText: "var(--brand-cyan)",
       href: "/services/social-media-marketing-services",
       details: [
@@ -155,7 +155,7 @@ export default function Services() {
       title: "Organic Growth & SEO",
       description:
         "Data-driven strategies designed for sustainable traffic growth and improved search visibility aligned with 2026 algorithms",
-      badgeGrad: "from-[var(--brand-blue)] to-[var(--brand-purple)]",
+      badgeGrad: "bg-[var(--brand-blue)] ",
       brandText: "var(--brand-blue)",
       href: "/services/seo-services",
       details: [
@@ -200,7 +200,7 @@ export default function Services() {
       title: "Performance Marketing & Ads",
       description:
         "ROI-focused paid advertising campaigns across Meta, Google, LinkedIn and other major platforms",
-      badgeGrad: "from-[var(--brand-orange)] to-[var(--brand-yellow)]",
+      badgeGrad: "bg-[var(--brand-orange)] ",
       brandText: "var(--brand-orange)",
       href: "/services/performance-marketing",
       details: [
@@ -217,7 +217,7 @@ export default function Services() {
       title: "AI Workflows & Automations",
       description:
         "Intelligent automation solutions that streamline operations, reduce errors, and unlock new productivity levels",
-      badgeGrad: "from-[var(--brand-yellow)] to-[var(--brand-orange)]",
+      badgeGrad: "bg-[var(--brand-orange)] ",
       brandText: "var(--brand-yellow)",
       href: "/services/ai-workflows-automations-services",
       details: [
@@ -241,7 +241,7 @@ export default function Services() {
       title: "AI-Powered Chatbots",
       description:
         "24/7 intelligent conversational agents for customer support, lead generation, and engagement at scale",
-      badgeGrad: "from-[var(--brand-teal)] to-[var(--brand-cyan)]",
+      badgeGrad: "bg-[var(--brand-teal)] ",
       brandText: "var(--brand-teal)",
       href: "/services/ai-chatbots-services",
       details: [
@@ -258,7 +258,7 @@ export default function Services() {
       title: "Additional Support Services",
       description:
         "Comprehensive business support solutions including analytics, virtual assistance, and backend operations",
-      badgeGrad: "from-[var(--brand-cyan)] to-[var(--brand-purple)]",
+      badgeGrad: "bg-[var(--brand-purple)] ",
       brandText: "var(--brand-cyan)",
       href: "/services/additional-support-services",
       details: [
@@ -284,7 +284,7 @@ export default function Services() {
           <div
             className="
               inline-flex items-center gap-2 px-3 py-1.5 sm:px-4 sm:py-2 rounded-full mb-6 border
-              bg-[linear-gradient(90deg,rgba(188,63,235,0.08),rgba(250,185,0,0.06))]
+              bg-(--rd-tint)
               border-[rgba(188,63,235,0.12)]
               text-[var(--brand-purple-text)]
             "
@@ -297,7 +297,7 @@ export default function Services() {
             What We Do
           </h2>
 
-          <div className="w-20 sm:w-28 h-1 sm:h-1.5 mx-auto mb-6 rounded-full bg-[linear-gradient(90deg,var(--brand-purple),var(--brand-yellow))]" />
+          <div className="w-20 sm:w-28 h-1 sm:h-1.5 mx-auto mb-6 rounded-full bg-[var(--brand-purple)]" />
 
           <p className="text-base sm:text-lg md:text-xl text-[var(--secondary-text)] max-w-3xl mx-auto">
             Full-spectrum marketing and technology services under one roof
@@ -350,7 +350,7 @@ export default function Services() {
               >
                 {/* subtle color glow on hover/expanded */}
                 <div
-                  className={`absolute inset-0 pointer-events-none transition-opacity duration-500 ${isExpanded ? "opacity-12" : "opacity-0"} bg-gradient-to-br ${badgeGrad}`}
+                  className={`absolute inset-0 pointer-events-none transition-opacity duration-500 ${isExpanded ? "opacity-12" : "opacity-0"} ${badgeGrad}`}
                 />
 
                 {/* Card content */}
@@ -358,7 +358,7 @@ export default function Services() {
                   {/* icon + title */}
                   <div className="flex items-start gap-3 sm:gap-4">
                     <div
-                      className={`w-12 h-12 sm:w-14 sm:h-14 rounded-2xl flex items-center justify-center p-3 flex-shrink-0 bg-gradient-to-br ${badgeGrad} shadow`}
+                      className={`w-12 h-12 sm:w-14 sm:h-14 rounded-2xl flex items-center justify-center p-3 flex-shrink-0 ${badgeGrad} shadow`}
                     >
                       <Icon className="w-5 h-5 sm:w-6 sm:h-6 text-white" />
                     </div>
@@ -391,7 +391,7 @@ export default function Services() {
                             className="flex items-start gap-2.5 text-sm text-[var(--secondary-text)]"
                           >
                             <span
-                              className={`mt-0.5 w-4 h-4 rounded-full flex items-center justify-center text-white bg-gradient-to-br ${badgeGrad} flex-shrink-0`}
+                              className={`mt-0.5 w-4 h-4 rounded-full flex items-center justify-center text-white ${badgeGrad} flex-shrink-0`}
                             >
                               <Check className="w-2.5 h-2.5" />
                             </span>
@@ -403,7 +403,7 @@ export default function Services() {
                       <div className="mt-4">
                         <Link
                           href={href}
-                          className={`w-full py-2.5 px-4 rounded-xl text-white font-semibold text-sm bg-gradient-to-r ${badgeGrad} hover:shadow-lg transition-all duration-300 flex items-center justify-center gap-2`}
+                          className={`w-full py-2.5 px-4 rounded-xl text-white font-semibold text-sm ${badgeGrad} hover:shadow-lg transition-all duration-300 flex items-center justify-center gap-2`}
                         >
                           View Details
                           <ArrowRight className="w-4 h-4" />
@@ -426,7 +426,7 @@ export default function Services() {
 
           <Link
             href="/contact"
-            className="inline-flex items-center gap-2 px-6 py-3 md:px-8 md:py-4 rounded-2xl text-sm md:text-base font-semibold bg-[linear-gradient(90deg,var(--brand-blue),var(--brand-teal))] text-white hover:shadow-xl transform hover:scale-105 transition-all duration-300"
+            className="inline-flex items-center gap-2 px-6 py-3 md:px-8 md:py-4 rounded-2xl text-sm md:text-base font-semibold bg-[var(--brand-blue)] text-white transform transition-all duration-300 rd-cta"
           >
             Get Started
             <ArrowRight className="w-5 h-5" />

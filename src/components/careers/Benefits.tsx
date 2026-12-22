@@ -9,37 +9,37 @@ const benefits = [
         icon: Globe,
         title: "Remote First",
         description: "Work from anywhere in the world. We believe in output over hours.",
-        color: "14, 165, 233" // brand-blue rgb-like
+        color: "107, 65, 163" // brand-blue rgb-like
     },
     {
         icon: Zap,
         title: "Fast-Paced Growth",
         description: "Accelerate your career with challenging projects and rapid learning curves.",
-        color: "231, 176, 10" // brand-yellow
+        color: "151, 40, 142" // brand-yellow
     },
     {
         icon: Heart,
         title: "Comprehensive Health",
         description: "Standard health coverage for you and your family.",
-        color: "188, 63, 235" // brand-purple
+        color: "107, 65, 163" // brand-purple
     },
     {
         icon: Laptop,
         title: "Top-Tier Equipment",
         description: "We provide the latest MacBook Pros and accessories for your home office.",
-        color: "0, 239, 214" // brand-cyan
+        color: "107, 65, 163" // brand-cyan
     },
     {
         icon: Coffee,
         title: "Flexible Hours",
         description: "Set your own schedule. We respect your time and work-life balance.",
-        color: "238, 101, 0" // brand-orange
+        color: "151, 40, 142" // brand-orange
     },
     {
         icon: Trophy,
         title: "Performance Bonuses",
         description: "Competitive salary with performance-based bonuses and equity options.",
-        color: "0, 181, 202" // brand-teal
+        color: "107, 65, 163" // brand-teal
     }
 ];
 
@@ -63,11 +63,7 @@ function Card({ benefit }: { benefit: typeof benefits[0] }) {
                 className="pointer-events-none absolute -inset-px rounded-3xl opacity-0 transition duration-300 group-hover:opacity-100"
                 style={{
                     background: useMotionTemplate`
-                        radial-gradient(
-                          650px circle at ${mouseX}px ${mouseY}px,
-                          rgba(${benefit.color}, 0.15),
-                          transparent 80%
-                        )
+                        none
                     `
                 }}
             />
@@ -77,14 +73,10 @@ function Card({ benefit }: { benefit: typeof benefits[0] }) {
                 className="pointer-events-none absolute -inset-px rounded-3xl opacity-0 transition duration-300 group-hover:opacity-100"
                 style={{
                     background: useMotionTemplate`
-                        radial-gradient(
-                          600px circle at ${mouseX}px ${mouseY}px,
-                          rgba(${benefit.color}, 0.4),
-                          transparent 40%
-                        )
+                        none
                     `,
-                    maskImage: "linear-gradient(black, black)",
-                    WebkitMaskImage: "linear-gradient(black, black)",
+                    maskImage: "black",
+                    WebkitMaskImage: "black",
                     maskComposite: "exclude",
                     WebkitMaskComposite: "xor",
                     padding: "1px", // This padding simulates the border width
@@ -126,8 +118,7 @@ export default function Benefits() {
             {/* Global Grid Pattern */}
             <div className="absolute inset-0 pointer-events-none opacity-[0.03]"
                 style={{
-                    backgroundImage: `linear-gradient(to right, var(--foreground) 1px, transparent 1px),
-                    linear-gradient(to bottom, var(--foreground) 1px, transparent 1px)`,
+                    backgroundImage: `none`,
                     backgroundSize: '64px 64px'
                 }}
             />
@@ -140,7 +131,7 @@ export default function Benefits() {
                     </div>
 
                     <h2 className="text-4xl md:text-5xl font-bold mb-6 tracking-tight text-[var(--foreground)]">
-                        Why Join <span className="bg-gradient-to-r from-[var(--brand-blue)] to-[var(--brand-purple)] bg-clip-text text-transparent">CIM?</span>
+                        Why Join <span className=" bg-[var(--brand-blue)] bg-clip-text text-transparent">CIM?</span>
                     </h2>
                     <p className="text-[var(--secondary-text)] text-lg max-w-2xl mx-auto leading-relaxed">
                         We don&apos;t just offer a job, we offer a platform to launch your career.

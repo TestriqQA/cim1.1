@@ -9,25 +9,25 @@ export default function SecurityAndSEO() {
             icon: Shield,
             title: <Link href="/services/mobile-app-development/enterprise-application-development-services" className="hover:text-[var(--brand-purple-text)] transition-colors">Data Protection (AES-256, TLS 1.3)</Link>,
             description: "End-to-end AES-256 encryption for data at rest, TLS 1.3 for data in transit, certificate pinning, and secure key storage in Keychain/KeyStore.",
-            gradient: "from-[#667eea] to-[#764ba2]"
+            gradient: "bg-[#4b277a] "
         },
         {
             icon: Fingerprint,
             title: "Authentication (OAuth 2.0, MFA)",
             description: "OAuth 2.0/OpenID Connect, biometric authentication (Face ID, Touch ID), multi-factor authentication (MFA), and secure session management.",
-            gradient: "from-[#f093fb] to-[#f5576c]"
+            gradient: "bg-[#4b277a] "
         },
         {
             icon: ShieldCheck,
             title: "Code Security (OWASP Top 10)",
             description: "Code obfuscation, reverse engineering protection, root/jailbreak detection, and regular SAST/DAST scans against OWASP Mobile Top 10.",
-            gradient: "from-[#4facfe] to-[#00f2fe]"
+            gradient: "bg-[#4b277a] "
         },
         {
             icon: UserCheck,
             title: "Security-First Engineering",
             description: "Regular penetration testing, security audits, vulnerability assessments, and 24/7 monitoring. GDPR, HIPAA, PCI-DSS, and SOC 2-aligned security practices.",
-            gradient: "from-[#43e97b] to-[#38f9d7]"
+            gradient: "bg-[#4b277a] "
         }
     ];
 
@@ -36,25 +36,25 @@ export default function SecurityAndSEO() {
             icon: Search,
             title: <Link href="/services/seo-services" className="hover:text-[var(--brand-purple-text)] transition-colors">ASO (Strong Organic Growth)</Link>,
             description: <span>Keyword research, competitor analysis, search volume data, and A/B tested descriptions. Average increase in <Link href="/blog/mastering-seo-organic-growth" className="underline underline-offset-2 hover:text-[var(--brand-purple-text)] transition-colors">organic installs</Link> with top 10 rankings in 90 days.</span>,
-            gradient: "from-[#fa709a] to-[#fee140]"
+            gradient: "bg-[#97288e] "
         },
         {
             icon: Gauge,
             title: "Performance (<2s, 60 FPS)",
             description: "<2s app launch time, 60 FPS animations, <50 MB optimized app size, extensive stability testing. Image optimization (WebP), code splitting, CDN integration.",
-            gradient: "from-[#30cfd0] to-[#330867]"
+            gradient: "bg-[#4b277a] "
         },
         {
             icon: Store,
             title: "Store Listing (40% Higher CVR)",
             description: "High-quality screenshots (5-8 optimized images), demo video (30-60 sec), compelling descriptions, and localization (10+ languages). higher conversion rate.",
-            gradient: "from-[#43e97b] to-[#38f9d7]"
+            gradient: "bg-[#4b277a] "
         },
         {
             icon: ShieldCheck,
             title: "Compliance & Approval",
             description: "Full adherence to Apple App Store and Google Play Store review guidelines. We handle all submissions, compliance docs, and approval processes.",
-            gradient: "from-[#667eea] to-[#764ba2]"
+            gradient: "bg-[#4b277a] "
         }
     ];
 
@@ -102,12 +102,12 @@ export default function SecurityAndSEO() {
                                     >
                                         {/* Gradient overlay */}
                                         <div
-                                            className={`absolute inset-0 opacity-0 group-hover:opacity-10 transition-opacity duration-500 bg-gradient-to-br ${practice.gradient}`}
+                                            className={`absolute inset-0 opacity-0 group-hover:opacity-10 transition-opacity duration-500 ${practice.gradient}`}
                                         />
 
                                         <div className="relative z-10 flex items-start gap-4">
                                             <div
-                                                className={`flex-shrink-0 w-10 h-10 rounded-lg p-2 mt-1 transition-all duration-300 group-hover:scale-110 group-hover:rotate-6 bg-gradient-to-br ${practice.gradient}`}
+                                                className={`flex-shrink-0 w-10 h-10 rounded-lg p-2 mt-1 transition-all duration-300 group-hover:scale-110 group-hover:rotate-6 ${practice.gradient}`}
                                             >
                                                 <Icon className="w-full h-full text-white" />
                                             </div>
@@ -145,12 +145,12 @@ export default function SecurityAndSEO() {
                                     >
                                         {/* Gradient overlay */}
                                         <div
-                                            className={`absolute inset-0 opacity-0 group-hover:opacity-10 transition-opacity duration-500 bg-gradient-to-br ${item.gradient}`}
+                                            className={`absolute inset-0 opacity-0 group-hover:opacity-10 transition-opacity duration-500 ${item.gradient}`}
                                         />
 
                                         <div className="relative z-10 flex items-start gap-4">
                                             <div
-                                                className={`flex-shrink-0 w-10 h-10 rounded-lg p-2 mt-1 transition-all duration-300 group-hover:scale-110 group-hover:rotate-6 bg-gradient-to-br ${item.gradient}`}
+                                                className={`flex-shrink-0 w-10 h-10 rounded-lg p-2 mt-1 transition-all duration-300 group-hover:scale-110 group-hover:rotate-6 ${item.gradient}`}
                                             >
                                                 <Icon className="w-full h-full text-white" />
                                             </div>
@@ -210,10 +210,10 @@ export default function SecurityAndSEO() {
                 {/* Performance Metrics */}
                 <div className="mt-12 grid grid-cols-2 md:grid-cols-4 gap-6">
                     {[
-                        { metric: "< 2s", label: "App Launch Time", gradient: "from-[#667eea] to-[#764ba2]" },
-                        { metric: "High", label: "Uptime SLA", gradient: "from-[#f093fb] to-[#f5576c]" },
-                        { metric: "< 50MB", label: "Typical App Size", gradient: "from-[#4facfe] to-[#00f2fe]" },
-                        { metric: "A+", label: "Security Rating", gradient: "from-[#43e97b] to-[#38f9d7]" }
+                        { metric: "< 2s", label: "App Launch Time", gradient: "bg-[#4b277a] " },
+                        { metric: "High", label: "Uptime SLA", gradient: "bg-[#4b277a] " },
+                        { metric: "< 50MB", label: "Typical App Size", gradient: "bg-[#4b277a] " },
+                        { metric: "A+", label: "Security Rating", gradient: "bg-[#4b277a] " }
                     ].map((item, index) => (
                         <div
                             key={index}
@@ -228,7 +228,7 @@ export default function SecurityAndSEO() {
                                 <div
                                     className="text-3xl font-bold mb-2 transition-all duration-300"
                                     style={{
-                                        background: `linear-gradient(to right, var(--brand-purple), var(--brand-yellow))`,
+                                        background: `var(--brand-purple)`,
                                         WebkitBackgroundClip: "text",
                                         WebkitTextFillColor: "transparent",
                                     }}

@@ -8,43 +8,43 @@ export default function WhyChooseUs() {
             icon: Gauge,
             title: "Lightning-Fast Performance",
             description: "Sub-2-second load times are non-negotiable. Our mobile-responsive ecommerce website design ensures your store passes Core Web Vitals with flying colors. We optimize every script and image, delivering speed that boosts SEO rankings and keeps customers engaged.",
-            color: "from-[#008ac1] to-[#00b5ca]",
-            iconColor: "#008ac1",
+            color: "bg-[#4b277a] ",
+            iconColor: "#7447c4",
         },
         {
             icon: TrendingUp,
             title: "Proven CRO Expertise",
             description: <>Stop leaving money on the table. Our <Link href="/services/performance-marketing" className="underline underline-offset-2 hover:underline text-[var(--accent-amber-text)]">Ecommerce conversion rate optimization</Link> (CRO) specialists analyze user behavior to craft friction-free paths to purchase. We’ve helped fintech and retail clients achieve 40%+ lifts in checkout completion through data-driven design.</>,
-            color: "from-[#fab900] to-[#ee6500]",
-            iconColor: "#fab900",
+            color: "bg-[#97288e] ",
+            iconColor: "#a93ca3",
         },
         {
             icon: ShieldCheck,
             title: "PCI-DSS Compliance & Security",
             description: "Security is our top priority. We implement bank-grade encryption and specific Ecommerce security and performance tuning. Your customers' data is protected by rigorous compliance standards, building the Trustworthiness essential for modern transactions.",
-            color: "from-[#00efd6] to-[#00b5ca]",
-            iconColor: "#00efd6",
+            color: "bg-[#4b277a] ",
+            iconColor: "#5c35a6",
         },
         {
             icon: Smartphone,
             title: "Mobile-First Commerce",
             description: "With 73% of sales happening on mobile, we adopt a mobile-first approach. We build thumb-friendly interfaces and User experience (UX) design for online stores that function flawlessly on any device, ensuring you never miss a sale on the go.",
-            color: "from-[#bc3feb] to-[#fab900]",
-            iconColor: "#bc3feb",
+            color: "bg-[#4b277a] ",
+            iconColor: "#5c35a8",
         },
         {
             icon: Network,
             title: "Scalable Architecture",
             description: "Prepare for your next big launch. Our Ecommerce Scalability solutions are built to handle Black Friday traffic spikes without a glitch. We use cloud-native architectures that grow with your business, from startup to enterprise.",
-            color: "from-[#008ac1] to-[#bc3feb]",
-            iconColor: "#008ac1",
+            color: "bg-[#4b277a] ",
+            iconColor: "#7447c4",
         },
         {
             icon: BarChart3,
             title: "Revenue Analytics",
             description: <>Make informed decisions with custom <Link href="/services/performance-marketing" className="underline underline-offset-2 hover:underline text-[var(--accent-orange-text)]">Ecommerce analytics</Link> and reporting services. We integrate advanced dashboards that track CLTV, AOV, and Product Information Management (PIM) metrics, giving you full visibility into your store’s financial health.</>,
-            color: "from-[#ee6500] to-[#fab900]",
-            iconColor: "#ee6500",
+            color: "bg-[#97288e] ",
+            iconColor: "#a93ca2",
         },
     ];
 
@@ -116,7 +116,7 @@ export default function WhyChooseUs() {
                                     "--card-accent": reason.iconColor,
                                 } as CSSProperties}
                             >
-                                <div className={`${isLead ? "w-20 h-20" : "w-16 h-16"} rounded-2xl flex items-center justify-center mb-6 bg-gradient-to-br ${reason.color}`}>
+                                <div className={`${isLead ? "w-20 h-20" : "w-16 h-16"} rounded-2xl flex items-center justify-center mb-6 ${reason.color}`}>
                                     <Icon className={`${isLead ? "w-10 h-10" : "w-8 h-8"} text-white`} aria-hidden="true" />
                                 </div>
 

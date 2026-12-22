@@ -9,7 +9,7 @@ export default function ServiceOverview() {
     const amazonBlue = "#232F3E";
 
     // Per-card colours, theme-safe. Orange cards: orange tint, the orange text
-    // token, hover fill #c2410c (white icon 5.2:1). Navy cards: Amazon's navy is
+    // token, hover fill #a93c9d (white icon 5.2:1). Navy cards: Amazon's navy is
     // invisible on the dark theme, so the tint and icon follow --foreground and
     // the hover fill is the navy itself (white icon 13:1).
     const tones = {
@@ -17,7 +17,7 @@ export default function ServiceOverview() {
             tint: `${amazonOrange}15`,
             text: "var(--accent-orange-text)",
             border: `${amazonOrange}99`,
-            fill: "#c2410c",
+            fill: "#a93c9d",
         },
         navy: {
             tint: "color-mix(in srgb, var(--foreground) 8%, transparent)",

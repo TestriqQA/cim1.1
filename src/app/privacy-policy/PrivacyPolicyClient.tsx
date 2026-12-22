@@ -313,7 +313,7 @@ const PrivacyPolicyClient: React.FC = () => {
                         >
                             <h2
                                 className="text-2xl font-bold mb-4 bg-clip-text text-transparent"
-                                style={{ background: "linear-gradient(90deg,var(--brand-purple),var(--brand-cyan))", WebkitBackgroundClip: "text", color: "transparent", }}
+                                style={{ background: "var(--brand-purple)", WebkitBackgroundClip: "text", color: "transparent", }}
                             >
                                 {section.title}
                             </h2>
@@ -349,7 +349,7 @@ const PrivacyPolicyClient: React.FC = () => {
                     <h3 className="text-2xl font-bold mb-6 text-center">
                         <span
                             className="bg-clip-text text-transparent"
-                            style={{ background: "linear-gradient(90deg,var(--brand-orange),var(--brand-yellow))", WebkitBackgroundClip: "text", color: "transparent", }}
+                            style={{ background: "var(--brand-orange)", WebkitBackgroundClip: "text", color: "transparent", }}
                         >
                             Get In Touch
                         </span>

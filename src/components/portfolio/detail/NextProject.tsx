@@ -7,7 +7,7 @@ import { getCategoryMeta, getNextProject, type ClientProject } from "@/data/port
 
 const container = "mx-auto px-6 md:px-12 xl:px-20";
 const focusRing =
-  "focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#008ac1]";
+  "focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--rd-brand-text)";
 
 export default function NextProject({ project }: { project: ClientProject }) {
   const next = getNextProject(project.slug);

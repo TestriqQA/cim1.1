@@ -16,7 +16,7 @@ export default function ServiceOverview() {
     const [hoveredCard, setHoveredCard] = useState<number | null>(null);
 
     // Technical SEO Purple theme color
-    const techPurple = "#8B5CF6";
+    const techPurple = "#7447b8";
 
     const services = [
         {
@@ -29,7 +29,7 @@ export default function ServiceOverview() {
             icon: Smartphone,
             title: "Mobile-First Indexing Optimization Services",
             description: <>With Google's mobile-first approach, your mobile site is your primary site. We conduct a thorough <Link href="/services/web-design-development/wordpress-development-services" className="underline underline-offset-2 hover:text-[var(--accent-violet-text)] transition-colors">technical SEO audit for WordPress</Link> sites and custom builds to ensure 100% mobile parity and responsiveness.</>,
-            color: "#3B82F6",
+            color: "#7447b0",
         },
         {
             // ShieldCheck = security (site-wide icon standard), a verified
@@ -37,7 +37,7 @@ export default function ServiceOverview() {
             icon: ShieldCheck,
             title: "HTTPS, SSL & Security for SEO",
             description: <>Security is a core trust signal. We implement advanced <Link href="/services/web-design-development" className="underline underline-offset-2 hover:text-[var(--accent-violet-text)] transition-colors">HTTPS and SSL security for SEO</Link>, including security headers (HSTS) and malware protection, to build ultimate E-E-A-T.</>,
-            color: "#22C55E",
+            color: "#5c359e",
         },
         {
             // ListTree = sitemap (same as the hero's "XML Sitemaps" tag): a
@@ -45,13 +45,13 @@ export default function ServiceOverview() {
             icon: ListTree,
             title: "XML Sitemap & Robots.txt Optimization",
             description: <>Guide search engines to your most valuable content. We provide expert <Link href="/services/seo-services" className="underline underline-offset-2 hover:text-[var(--accent-violet-text)] transition-colors">XML sitemap and robots.txt optimization</Link> to prevent crawl waste and ensure your priority pages are indexed instantly.</>,
-            color: "#F59E0B",
+            color: "#a93c96",
         },
         {
             icon: Globe,
             title: <Link href="/services/seo-services/local-seo-services" className="hover:underline">Technical SEO for International Websites</Link>,
             description: <>Scaling globally? Our <Link href="/services/seo-services" className="underline underline-offset-2 hover:text-[var(--accent-violet-text)] transition-colors">technical SEO for international websites</Link> includes precise hreflang tag implementation and geo-targeting strategies to capture audiences in the US, EU, and APAC markets.</>,
-            color: "#EC4899",
+            color: "#a93c90",
         },
         {
             // Network = scalable architecture (site-wide icon standard);
@@ -59,7 +59,7 @@ export default function ServiceOverview() {
             icon: Network,
             title: "Scalable Website Architecture",
             description: <>Structure is everything. We optimize your website structure and <Link href="/services/seo-services/link-building" className="underline underline-offset-2 hover:text-[var(--accent-violet-text)] transition-colors">internal link structure optimization</Link> to distribute authority efficiently, ensuring even the deepest pages find their way to the top of SERPs.</>,
-            color: "#06B6D4",
+            color: "#5c3590",
         },
     ];
 

@@ -11,48 +11,48 @@ export default function UseCases() {
             industry: "SaaS",
             title: "React and Next.js front ends",
             body: <>Typed props and typed API responses, so a screen cannot ask for data the server never sends. See our <InLink href="/services/web-design-development/react-development-services">React</InLink> and <InLink href="/services/web-design-development/nextjs-development-services">Next.js development services</InLink>.</>,
-            gradient: "from-sky-500 to-blue-500",
-            accent: "var(--color-sky-500, #0ea5e9)",
+            gradient: "bg-sky-500 ",
+            accent: "var(--color-sky-500, #7447c0)",
         },
         {
             icon: Server,
             industry: "B2B platforms",
             title: "Node.js APIs and back ends",
             body: <>Request and response shapes defined once and shared with the front end, so both sides agree. Built as part of our <InLink href="/services/web-design-development/nodejs-backend">Node.js back-end work</InLink>.</>,
-            gradient: "from-emerald-500 to-green-500",
-            accent: "var(--color-emerald-500, #10b981)",
+            gradient: "bg-emerald-500 ",
+            accent: "var(--color-emerald-500, #5c359a)",
         },
         {
             icon: Wallet,
             industry: "Fintech",
             title: "Payment and money logic",
             body: <>Separate types for amounts, currencies and payment states, so a currency mix-up or a skipped status will not compile. Part of our <InLink href="/services/web-design-development/fintech-solutions">fintech development</InLink>.</>,
-            gradient: "from-amber-500 to-orange-500",
-            accent: "var(--color-amber-500, #f59e0b)",
+            gradient: "bg-amber-500 ",
+            accent: "var(--color-amber-500, #a93c96)",
         },
         {
             icon: ClipboardList,
             industry: "Healthcare",
             title: "Long, form-heavy workflows",
             body: <>Forms with dozens of optional fields, where types make a missing or misnamed field visible before release. Common in <InLink href="/services/web-design-development/healthcare-portals">healthcare portals</InLink>.</>,
-            gradient: "from-rose-500 to-pink-500",
-            accent: "var(--color-rose-500, #f43f5e)",
+            gradient: "bg-rose-500 ",
+            accent: "var(--color-rose-500, #a93c94)",
         },
         {
             icon: Newspaper,
             industry: "Media and marketing",
             title: "Headless CMS websites",
             body: <>Content models from a <InLink href="/services/web-design-development/headless-traditional-cms">headless CMS</InLink> typed in code, so a renamed field breaks the build instead of the live page.</>,
-            gradient: "from-violet-500 to-indigo-500",
-            accent: "var(--color-violet-500, #8b5cf6)",
+            gradient: "bg-violet-500 ",
+            accent: "var(--color-violet-500, #7447b8)",
         },
         {
             icon: Hammer,
             industry: "Any industry",
             title: "Rescuing legacy JavaScript",
             body: "An older JavaScript app that the team is afraid to touch, moved to TypeScript one file at a time while it stays in use.",
-            gradient: "from-blue-600 to-indigo-600",
-            accent: "var(--color-blue-600, #2563eb)",
+            gradient: "bg-blue-600 ",
+            accent: "var(--color-blue-600, #7447b1)",
         },
     ];
 
@@ -75,7 +75,7 @@ export default function UseCases() {
                                 className="p-6 md:p-8 rounded-3xl border border-[var(--border-color)] bg-card transition duration-200 ease-out hover:border-[var(--card-accent)] hover:-translate-y-1 motion-reduce:transition-colors motion-reduce:hover:translate-y-0"
                                 style={{ "--card-accent": c.accent } as CSSProperties}
                             >
-                                <div className={`w-14 h-14 mb-5 rounded-2xl flex items-center justify-center bg-gradient-to-br ${c.gradient}`}>
+                                <div className={`w-14 h-14 mb-5 rounded-2xl flex items-center justify-center ${c.gradient}`}>
                                     <Icon className="w-7 h-7 text-white" aria-hidden="true" />
                                 </div>
                                 <p className="text-sm font-semibold mb-1" style={{ color: ACCENT_TEXT }}>{c.industry}</p>

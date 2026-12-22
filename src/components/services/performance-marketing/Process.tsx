@@ -191,8 +191,8 @@ export default function Process() {
                 <div className="mt-12 sm:mt-16 text-center">
                     <a
                         href="/contact"
-                        className="inline-flex items-center justify-center gap-2 px-6 sm:px-8 py-3 sm:py-4 rounded-full text-white font-semibold hover:scale-105 transition-transform shadow-lg text-base sm:text-lg w-full sm:w-auto"
-                        style={{ backgroundColor: "#c2410c" }}
+                        className="inline-flex items-center justify-center gap-2 px-6 sm:px-8 py-3 sm:py-4 rounded-md text-white font-semibold transition-transform text-base sm:text-lg w-full sm:w-auto rd-cta"
+                        style={{ backgroundColor: "#a93c9d" }}
                     >
                         Start Your Campaign
                         <ArrowRight className="w-5 h-5" />

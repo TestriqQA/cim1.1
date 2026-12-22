@@ -24,8 +24,8 @@ export default function Products() {
           titleId="home-products-heading"
           intro="AI software we design, build and run ourselves, made for people who manage social media every day."
         />
-        <ul className="border-t border-(--rd-line)">
-          {listedProducts.map((product) => {
+        <ul className="grid gap-4 md:gap-6 lg:grid-cols-2">
+          {listedProducts.map((product, i) => {
             const siteUrl = product.externalUrl ?? product.extensionUrl;
             const siteLabel = product.externalUrl
               ? `Visit ${product.name}`
@@ -34,33 +34,28 @@ export default function Products() {
             return (
               <li
                 key={product.slug}
-                className="flex flex-col gap-5 border-b border-(--rd-line) py-7 md:flex-row md:items-center md:gap-10 md:py-9"
+                className={`flex flex-col rounded-lg p-6 sm:p-9 lg:min-h-[30rem] lg:p-11 ${i % 2 ? "bg-(--rd-tint)" : "rd-on-brand bg-[#17121f] text-white"}`}
               >
-                <div className="flex min-w-0 flex-1 items-start gap-4 sm:gap-6">
-                  {/* Decorative: the product name is the next element. */}
-                  <Image
-                    src={product.logo}
-                    alt=""
-                    width={64}
-                    height={64}
-                    unoptimized
-                    className="h-14 w-14 shrink-0 rounded-lg sm:h-16 sm:w-16"
-                  />
-                  <div className="min-w-0">
-                    <h3 className="text-[1.375rem] lg:text-[1.75rem]">
-                      <Link href={`/products/${product.slug}`} className="underline-offset-4 hover:underline">
-                        {product.name}
-                      </Link>
-                    </h3>
-                    <p className="mt-2 max-w-[68ch] text-(--rd-muted)">
-                      {product.shortDescription ?? product.description}
-                    </p>
-                  </div>
-                </div>
-
-                <div className="flex shrink-0 flex-col gap-2 sm:flex-row md:w-56 md:flex-col">
+                {/* Decorative: the product name is the next element. */}
+                <Image
+                  src={product.logo}
+                  alt=""
+                  width={128}
+                  height={128}
+                  unoptimized
+                  className="h-24 w-24 rounded-lg lg:h-32 lg:w-32"
+                />
+                <h3 className="mt-8 text-[2rem] lg:mt-auto lg:pt-8 lg:text-[3rem]">
+                  <Link href={`/products/${product.slug}`} className="underline-offset-4 hover:underline">
+                    {product.name}
+                  </Link>
+                </h3>
+                <p className={`mt-3 max-w-[56ch] ${i % 2 ? "text-(--rd-muted)" : "text-[#d3cedd]"}`}>
+                  {product.shortDescription ?? product.description}
+                </p>
+                <div className="mt-7 flex flex-col gap-3 sm:flex-row">
                   {siteUrl && (
-                    <a href={siteUrl} target="_blank" rel="noopener noreferrer" className="rd-btn rd-btn-brand">
+                    <a href={siteUrl} target="_blank" rel="noopener noreferrer" className={`rd-btn sm:whitespace-nowrap ${i % 2 ? "rd-btn-brand" : ""}`}>
                       <span>
                         {siteLabel}
                         {!product.externalUrl && (
@@ -71,7 +66,7 @@ export default function Products() {
                       <ArrowUpRight size={17} aria-hidden="true" />
                     </a>
                   )}
-                  <Link href={`/products/${product.slug}`} className="rd-btn rd-btn-plain">
+                  <Link href={`/products/${product.slug}`} className={`rd-btn sm:whitespace-nowrap ${i % 2 ? "rd-btn-plain" : "rd-btn-line"}`}>
                     <span>
                       Learn more<span className="sr-only"> about {product.name}</span>
                     </span>

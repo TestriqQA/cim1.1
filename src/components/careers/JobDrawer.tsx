@@ -113,7 +113,7 @@ export default function JobDrawer({ job, isOpen, onClose }: JobDrawerProps) {
                             </div>
                             <button
                                 onClick={onClose}
-                                className="px-8 py-3 rounded-full font-bold text-white transition-transform hover:scale-105 shadow-lg"
+                                className="px-8 py-3 rounded-md font-bold text-white transition-transform rd-cta"
                                 style={{ background: "var(--brand-blue)" }}
                             >
                                 Close
@@ -179,8 +179,8 @@ export default function JobDrawer({ job, isOpen, onClose }: JobDrawerProps) {
                     <div className="absolute bottom-0 left-0 right-0 p-6 border-t backdrop-blur-md bg-[var(--card-bg)]/90 flex justify-end z-20" style={{ borderColor: "var(--border-color)" }}>
                         <button
                             onClick={() => setShowForm(true)}
-                            className="flex items-center justify-center gap-2 px-8 py-4 rounded-full font-bold text-white transition-transform hover:scale-105 shadow-lg w-full sm:w-auto"
-                            style={{ background: "linear-gradient(90deg, var(--brand-blue), var(--brand-purple))" }}
+                            className="flex items-center justify-center gap-2 px-8 py-4 rounded-md font-bold text-white transition-transform w-full sm:w-auto rd-cta"
+                            style={{ background: "var(--brand-blue)" }}
                         >
                             Apply for this Role
                             <ArrowRight className="w-5 h-5" />

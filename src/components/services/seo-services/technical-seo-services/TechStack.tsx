@@ -53,7 +53,7 @@ export default function TechStack() {
     }, [activeCategory]);
 
     // Technical SEO Purple theme color
-    const techPurple = "#8B5CF6";
+    const techPurple = "#7447b8";
 
     // Tab icons: Gauge = performance (site-wide standard), ScanSearch =
     // crawling a site to index it, Activity = ongoing monitoring.
@@ -141,7 +141,7 @@ export default function TechStack() {
                 </div>
 
                 {/* Category Tabs: no glow or grow, 1px border. The selected tab is
-                    #6d28d9 (white text 8.7:1); the others get a 50% purple border on
+                    #7447ba (white text 8.7:1); the others get a 50% purple border on
                     hover. Icon-only 44x44 tabs on phones. */}
                 <div className="flex flex-wrap justify-center gap-2 sm:gap-3 mb-8 sm:mb-12">
                     {categories.map((category, idx) => {
@@ -156,9 +156,9 @@ export default function TechStack() {
                                 aria-label={category.title}
                                 aria-pressed={isActive}
                                 className={`flex items-center justify-center min-h-11 min-w-11 sm:min-h-0 sm:min-w-0 gap-1.5 sm:gap-2 px-3 sm:px-5 py-2 sm:py-3 rounded-lg sm:rounded-xl font-medium text-xs sm:text-sm border transition duration-[400ms] ease-in-out motion-reduce:transition-none focus-visible:outline-none ${isActive
-                                    ? "bg-[#6d28d9] border-[#6d28d9] text-white focus-visible:brightness-120"
-                                    : "bg-[var(--card-bg)] border-[var(--border-color)] text-[var(--foreground)] hover:border-[#8B5CF6]/50 focus-visible:border-[#8B5CF6]/50"
-                                    }`}
+ ? "bg-(--rd-brand) border-(--rd-brand) text-white focus-visible:brightness-120"
+ : "bg-[var(--card-bg)] border-[var(--border-color)] text-[var(--foreground)] hover:border-(--rd-brand-text)/50 focus-visible:border-[#7447b8]/50"
+ }`}
                             >
                                 <Icon className="w-4 h-4" aria-hidden="true" />
                                 <span className="hidden sm:inline">{category.title}</span>
@@ -200,7 +200,7 @@ export default function TechStack() {
                                 {categories[activeCategory].technologies.map((tech, idx) => (
                                     <div
                                         key={tech.name}
-                                        className={`flex items-center gap-3 sm:gap-4 p-3 sm:p-4 rounded-lg sm:rounded-xl border border-[var(--border-color)] transition duration-200 ease-out hover:border-[#8B5CF6]/50 hover:-translate-y-1 motion-reduce:transition-colors motion-reduce:hover:translate-y-0 ${switched ? "tech-card-in" : ""}`}
+                                        className={`flex items-center gap-3 sm:gap-4 p-3 sm:p-4 rounded-lg sm:rounded-xl border border-[var(--border-color)] transition duration-200 ease-out hover:border-(--rd-brand-text)/50 hover:-translate-y-1 motion-reduce:transition-colors motion-reduce:hover:translate-y-0 ${switched ? "tech-card-in" : ""}`}
                                         style={{
                                             backgroundColor: "var(--background)",
                                             animationDelay: switched ? `${idx * 40}ms` : undefined,

@@ -51,7 +51,7 @@ export default function Process() {
                 "Routing architecture",
                 <Link href="/blog/ui-ux-design-principles-best-practices" className="hover:text-inherit">UI/UX system design</Link>,
             ],
-            bgColor: "#00d4ff",
+            bgColor: "#5c35a9",
         },
         {
             anchor: "step-development",
@@ -83,7 +83,7 @@ export default function Process() {
                 "Caching strategies",
                 "Speed performance tuning",
             ],
-            bgColor: "#00d4ff",
+            bgColor: "#5c35a9",
         },
         {
             anchor: "step-deployment",
@@ -115,7 +115,7 @@ export default function Process() {
                 "Sitemap & robots.txt",
                 "Metadata optimization",
             ],
-            bgColor: "#00d4ff",
+            bgColor: "#5c35a9",
         },
     ];
 
@@ -130,7 +130,7 @@ export default function Process() {
                 <div
                     className="absolute inset-0"
                     style={{
-                        backgroundImage: `radial-gradient(circle at 2px 2px, #61dafb 1px, transparent 0)`,
+                        backgroundImage: `none`,
                         backgroundSize: "48px 48px",
                     }}
                 />
@@ -207,9 +207,9 @@ export default function Process() {
                                     <div className="w-full lg:w-5/12">
                                         <div
                                             className={`
-                                                p-6 md:p-8 rounded-3xl border transition-all duration-300
-                                                ${isHovered ? "shadow-xl border-[#61dafb]/50 -translate-y-2" : ""}
-                                            `}
+ p-6 md:p-8 rounded-3xl border transition-all duration-300
+ ${isHovered ? "shadow-xl border-(--rd-brand-text)/50 -translate-y-2" : ""}
+ `}
                                             style={{
                                                 backgroundColor: "var(--card-bg)",
                                                 borderColor: isHovered ? "" : "var(--border-color)",
@@ -217,8 +217,8 @@ export default function Process() {
                                         >
                                             <div className="flex items-center gap-4 mb-4">
                                                 <div
-                                                    className="w-12 h-12 rounded-xl flex items-center justify-center text-black flex-shrink-0"
-                                                    style={{ background: "linear-gradient(135deg, #61dafb, #00d4ff)" }}
+                                                    className="w-12 h-12 rounded-xl flex items-center justify-center text-white flex-shrink-0"
+                                                    style={{ background: "#4b277a" }}
                                                 >
                                                     <Icon className="w-6 h-6" aria-hidden="true" />
                                                 </div>
@@ -243,13 +243,13 @@ export default function Process() {
                                     <div className="absolute left-1/2 transform -translate-x-1/2 hidden lg:flex items-center justify-center z-10">
                                         <div
                                             className={`
-                                                w-12 h-12 rounded-full border-4 transition-all duration-300 flex items-center justify-center
-                                                ${isHovered ? "border-[#61dafb] bg-background scale-125" : "border-muted bg-background"}
-                                            `}
+ w-12 h-12 rounded-full border-4 transition-all duration-300 flex items-center justify-center
+ ${isHovered ? "border-[#61dafb] bg-background scale-125" : "border-muted bg-background"}
+ `}
                                         >
                                             <div
                                                 className={`w-3 h-3 rounded-full transition-colors duration-300 ${isHovered ? "bg-[#61dafb]" : "bg-muted-foreground"
-                                                    }`}
+ }`}
                                             />
                                         </div>
                                     </div>
@@ -269,7 +269,7 @@ export default function Process() {
 
                                     {/* Mobile Connector: 8 + 32 + 8 = 48px between cards; none after the last step */}
                                     {idx < steps.length - 1 && (
-                                        <div className="lg:hidden h-8 w-0.5 bg-gradient-to-b from-[#61dafb] to-transparent opacity-30 my-2" />
+                                        <div className="lg:hidden h-8 w-0.5 bg-[#4b277a] opacity-30 my-2" />
                                     )}
                                 </div>
                             );
@@ -295,9 +295,9 @@ export default function Process() {
                     </p>
                     <Link
                         href="/contact"
-                        className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 sm:px-8 py-4 rounded-xl font-semibold transition-all duration-300 hover:scale-105 hover:shadow-xl hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-xl focus-visible:brightness-120"
+                        className="rd-cta w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 sm:px-8 py-4 rounded-xl font-semibold transition-all duration-300 hover:scale-105 hover:shadow-xl hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-xl focus-visible:brightness-120"
                         style={{
-                            background: "linear-gradient(135deg, #61dafb, #00d4ff)",
+                            background: "#4b277a",
                             color: "#000",
                         }}
                     >

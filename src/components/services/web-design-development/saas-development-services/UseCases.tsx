@@ -21,8 +21,8 @@ const industries: Industry[] = [
         description: "Early and growth-stage companies building their core product, needing rapid iteration and scalable architecture from day one. We've helped startups reach meaningful recurring revenue and an active user base.",
         example: "Scaled from 500 to 50K users in 18 months",
         tags: [<Link key="mvp" href="/blog/category/web-development" className="hover:underline">Rapid MVP</Link>, "Scalable", "Agile"],
-        color: "from-[#008ac1] to-[#00b5ca]",
-        iconColor: "#008ac1",
+        color: "bg-[#4b277a] ",
+        iconColor: "#7447c4",
     },
     {
         icon: Building2,
@@ -31,8 +31,8 @@ const industries: Industry[] = [
         description: "Large organizations launching internal tools, customer portals, or new digital product lines alongside existing legacy systems. Integration-ready architecture with enterprise SSO.",
         example: "Internal workflow platform for 10K employees",
         tags: ["Enterprise", "SSO", "Compliance"],
-        color: "from-[#fab900] to-[#ee6500]",
-        iconColor: "#fab900",
+        color: "bg-[#97288e] ",
+        iconColor: "#a93ca3",
     },
     {
         icon: Briefcase,
@@ -41,8 +41,8 @@ const industries: Industry[] = [
         description: "Consulting, legal, and accounting firms building client portals, collaboration tools, and proprietary software to automate manual processes and improve client experience.",
         example: "Reduced query response time by 65%",
         tags: ["Portals", <Link key="automation" href="/blog/category/ai-automation" className="hover:underline">Automation</Link>, "Secure"],
-        color: "from-[#00efd6] to-[#00b5ca]",
-        iconColor: "#00efd6",
+        color: "bg-[#4b277a] ",
+        iconColor: "#5c35a6",
     },
     {
         icon: Store,
@@ -51,8 +51,8 @@ const industries: Industry[] = [
         description: "Two-sided marketplaces connecting buyers with sellers, service providers with clients, or talent with employers. Complex matching algorithms and payment escrow.",
         example: "B2B marketplace with $2M monthly GMV",
         tags: ["Marketplace", "Payments", "Escrow"],
-        color: "from-[#bc3feb] to-[#fab900]",
-        iconColor: "#bc3feb",
+        color: "bg-[#4b277a] ",
+        iconColor: "#5c35a8",
     },
     {
         icon: Users,
@@ -61,8 +61,8 @@ const industries: Industry[] = [
         description: "Member communities, learning management systems (LMS), and real-time collaboration platforms with live chat, video conferencing (WebRTC), and content moderation.",
         example: "Platform with 50K members & 200K interactions",
         tags: ["Real-time", "WebRTC", "Community"],
-        color: "from-[#008ac1] to-[#bc3feb]",
-        iconColor: "#008ac1",
+        color: "bg-[#4b277a] ",
+        iconColor: "#7447c4",
     },
     {
         icon: Cog,
@@ -70,8 +70,8 @@ const industries: Industry[] = [
         description: "Business process automation, project management software, and operational tools that replace spreadsheets and fragmented systems - unlocking significant productivity gains.",
         example: "Consolidated 15 tools into one dashboard",
         tags: [<Link key="automation" href="/blog/category/ai-automation" className="hover:underline">Automation</Link>, "SaaS", "Dashboard"],
-        color: "from-[#ee6500] to-[#fab900]",
-        iconColor: "#ee6500",
+        color: "bg-[#97288e] ",
+        iconColor: "#a93ca2",
     },
 ];
 
@@ -107,8 +107,8 @@ export default function UseCases() {
                     <div
                         className="inline-flex items-center gap-2 px-4 py-2 rounded-full mb-6 border"
                         style={{
-                            backgroundColor: "color-mix(in srgb, #008ac1 5%, transparent)",
-                            borderColor: "color-mix(in srgb, #008ac1 20%, transparent)",
+                            backgroundColor: "color-mix(in srgb, #7447c4 5%, transparent)",
+                            borderColor: "color-mix(in srgb, #7447c4 20%, transparent)",
                         }}
                     >
                         <Factory className="w-4 h-4" aria-hidden="true" style={{ color: "var(--brand-blue-text)" }} />
@@ -139,7 +139,7 @@ export default function UseCases() {
                                 style={{ backgroundColor: "var(--card-bg)", "--card-accent": industry.iconColor } as CSSProperties}
                             >
                                 <div className="flex items-center gap-4 mb-4">
-                                    <div className={`w-12 h-12 rounded-xl flex items-center justify-center flex-shrink-0 bg-gradient-to-br ${industry.color}`}>
+                                    <div className={`w-12 h-12 rounded-xl flex items-center justify-center flex-shrink-0 ${industry.color}`}>
                                         <Icon className="w-6 h-6 text-white" aria-hidden="true" />
                                     </div>
                                     <h3 className="text-xl font-bold" style={{ color: "var(--foreground)" }}>
@@ -198,7 +198,7 @@ export default function UseCases() {
                         )}
                         <Link
                             href={industriesCta.href ?? "/contact"}
-                            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 sm:px-8 py-4 rounded-full font-semibold text-white text-sm sm:text-lg text-center bg-gradient-to-r from-[#006d97] to-[#00557a] transition-all duration-300 hover:scale-105 hover:shadow-xl hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-xl focus-visible:brightness-120"
+                            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 sm:px-8 py-4 rounded-md font-semibold text-white text-sm sm:text-lg text-center bg-[#4b277a] transition-all duration-300 hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-xl focus-visible:brightness-120 rd-cta"
                         >
                             {industriesCta.label}
                             <ArrowRight className="w-5 h-5 flex-shrink-0" aria-hidden="true" />
@@ -206,7 +206,7 @@ export default function UseCases() {
                         {industriesCta.secondary && (
                             <Link
                                 href={industriesCta.secondary.href}
-                                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 mt-4 sm:mt-0 sm:ml-4 px-4 sm:px-8 py-4 rounded-full font-semibold text-sm sm:text-lg text-center border border-[var(--border-color)] transition-colors duration-200 hover:border-[#008ac1] focus-visible:outline-none focus-visible:border-[#008ac1]"
+                                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 mt-4 sm:mt-0 sm:ml-4 px-4 sm:px-8 py-4 rounded-md font-semibold text-sm sm:text-lg text-center border border-[var(--border-color)] transition-colors duration-200 hover:border-(--rd-brand-text) focus-visible:outline-none focus-visible:border-(--rd-brand-text)"
                                 style={{ color: "var(--foreground)" }}
                             >
                                 {industriesCta.secondary.label}

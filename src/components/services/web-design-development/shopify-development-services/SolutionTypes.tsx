@@ -139,7 +139,7 @@ export default function SolutionTypes() {
                     >
                         <span
                             style={{
-                                background: "linear-gradient(135deg, #96bf48, #5c8a1e)",
+                                background: "#6b41a3",
                                 WebkitBackgroundClip: "text",
                                 WebkitTextFillColor: "transparent",
                             }}
@@ -207,7 +207,7 @@ export default function SolutionTypes() {
                                 <div className="mb-6">
                                     <div
                                         className={`w-16 h-16 rounded-2xl flex items-center justify-center transition duration-[400ms] ease-in-out motion-reduce:transition-none ${isHighlighted ? "scale-110" : "scale-100"}`}
-                                        style={{ background: `linear-gradient(135deg, ${solution.accentColor}, ${solution.accentColor}cc)` }}
+                                        style={{ background: `${solution.accentColor}` }}
                                     >
                                         <Icon className="w-8 h-8 text-white" aria-hidden="true" />
                                     </div>

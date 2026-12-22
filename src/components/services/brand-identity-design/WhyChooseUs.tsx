@@ -11,10 +11,10 @@ export default function WhyChooseUs() {
     // shadows keep the raw hex so `${color}NN`-style interpolation stays valid.
     const textAccent = (c: string): string => {
         const map: Record<string, string> = {
-            "#fab900": "var(--accent-amber-text)",
-            "#ee6500": "var(--accent-orange-text)",
-            "#bc3feb": "var(--brand-purple-text)",
-            "#00b5ca": "var(--accent-teal-text)",
+            "#a93ca3": "var(--accent-amber-text)",
+            "#a93ca2": "var(--accent-orange-text)",
+            "#5c35a8": "var(--brand-purple-text)",
+            "#5c35a5": "var(--accent-teal-text)",
         };
         return map[c.toLowerCase()] ?? c;
     };
@@ -26,7 +26,7 @@ export default function WhyChooseUs() {
             title: "95% Client Retention",
             description: "We prioritize long-term partnerships. Our professional brand guidelines ensure your brand evolves with your business, delivering consistent ROI.",
             highlight: "High Retention",
-            color: "#fab900",
+            color: "#a93ca3",
         },
         {
             icon: Target,
@@ -34,7 +34,7 @@ export default function WhyChooseUs() {
             title: "Global Expertise",
             description: <span>We understand how design translates to code. Our assets are optimized for <Link href="/services/web-design-development" className="underline underline-offset-2 hover:text-[var(--accent-orange-text)]">React</Link>, <Link href="/services/web-design-development/nextjs-development-services" className="underline underline-offset-2 hover:text-[var(--accent-orange-text)]">Next.js</Link>, and <Link href="/services/mobile-app-development" className="underline underline-offset-2 hover:text-[var(--accent-orange-text)]">mobile frameworks</Link>, ensuring 100% implementation fidelity.</span>,
             highlight: "Tech-Ready",
-            color: "#ee6500",
+            color: "#a93ca2",
         },
         {
             icon: Search,
@@ -42,7 +42,7 @@ export default function WhyChooseUs() {
             title: "SEO-First Design",
             description: <span>We integrate Graphic Design Principles with <Link href="/services/seo-services" className="underline underline-offset-2 hover:text-[var(--brand-purple-text)]">SEO visibility</Link>. Our assets are optimized for Core Web Vitals, aiding your organic ranking efforts.</span>,
             highlight: "SEO-Optimized",
-            color: "#bc3feb",
+            color: "#5c35a8",
         },
         {
             icon: Award,
@@ -50,7 +50,7 @@ export default function WhyChooseUs() {
             title: "Award-Winning",
             description: "Explore our creative brand identity design portfolio featuring work for non-profits, hospitality, and real estate firms.",
             highlight: "Top Rated",
-            color: "#00b5ca",
+            color: "#5c35a5",
         },
     ];
 

@@ -23,21 +23,21 @@ const solutions: Solution[] = [
         href: "/services/web-design-development",
         description: "Flagship digital presence for established companies, featuring brand storytelling, leadership profiles, and company milestones that communicate organizational excellence.",
         features: ["Executive profiles", "Company history timeline", "Mission & values", "News & press releases"],
-        color: "from-[#008ac1] to-[#00b5ca]",
+        color: "bg-[#4b277a] ",
     },
     {
         icon: Users,
         title: "Company Portals",
         description: "Secure internal platforms for employees, partners, and clients with role-based access, document management, and integrated communication tools.",
         features: ["Employee directories", "Document repositories", "Partner dashboards", "Secure file sharing"],
-        color: "from-[#bc3feb] to-[#f97316]",
+        color: "bg-[#4b277a] ",
     },
     {
         icon: Landmark,
         title: "Investor Relations Sites",
         description: "Dedicated platforms for stakeholder communication with financial reports, stock information, governance documents, and regulatory filings.",
         features: ["Stock ticker integration", "Annual reports library", "Earnings call archives", "ESG disclosures"],
-        color: "from-[#f97316] to-[#ea580c]",
+        color: "bg-[#97288e] ",
     },
     {
         icon: FileText,
@@ -45,7 +45,7 @@ const solutions: Solution[] = [
         href: "/services/web-design-development/branding-services",
         description: "Campaign-specific digital experiences that extend your brand for product launches, initiatives, or targeted marketing efforts.",
         features: ["Campaign landing pages", "Product showcases", "Event microsites", "Brand storytelling"],
-        color: "from-[#00efd6] to-[#00b5ca]",
+        color: "bg-[#4b277a] ",
     },
     {
         icon: ShieldCheck,
@@ -53,14 +53,14 @@ const solutions: Solution[] = [
         href: "/services/seo-services/technical-seo-services",
         description: "Regulatory-compliant platforms for industries with strict documentation requirements-healthcare, finance, legal, and government sectors.",
         features: ["WCAG accessibility", "GDPR compliance", "SOX documentation", "Audit trail logging"],
-        color: "from-[#008ac1] to-[#bc3feb]",
+        color: "bg-[#4b277a] ",
     },
     {
         icon: Globe,
         title: "Multi-Regional Platforms",
         description: "Global enterprise websites supporting multiple languages, regional content variations, and localized experiences for international audiences.",
         features: ["Multi-language CMS", "Regional content rules", "Currency localization", "Geo-targeted content"],
-        color: "from-[#ea580c] to-[#f97316]",
+        color: "bg-[#97288e] ",
     },
 ];
 
@@ -205,11 +205,11 @@ export default function SolutionTypes() {
                                     tabIndex={isActive ? 0 : -1}
                                     onClick={() => select(idx)}
                                     className={`flex items-center justify-center gap-3 ${tabSizeClass} p-1.5 sm:flex-col sm:gap-2 sm:p-3 sm:min-h-[104px] rounded-xl border transition-colors duration-[400ms] ease-in-out motion-reduce:transition-none focus-visible:outline-none ${isActive
-                                        ? "bg-[#c2410c] border-[#c2410c] text-white focus-visible:brightness-120"
-                                        : "bg-[var(--card-bg)] border-[var(--border-color)] text-[var(--foreground)] hover:border-[#f97316] focus-visible:border-[#f97316]"
-                                        }`}
+ ? "bg-(--rd-brand) border-(--rd-brand) text-white focus-visible:brightness-120"
+ : "bg-[var(--card-bg)] border-[var(--border-color)] text-[var(--foreground)] hover:border-(--rd-accent) focus-visible:border-[#a93c9b]"
+ }`}
                                 >
-                                    <span className={`w-8 h-8 lg:w-10 lg:h-10 rounded-lg flex items-center justify-center flex-shrink-0 bg-gradient-to-br ${solution.color}`}>
+                                    <span className={`w-8 h-8 lg:w-10 lg:h-10 rounded-lg flex items-center justify-center flex-shrink-0 ${solution.color}`}>
                                         <Icon className="w-4 h-4 lg:w-5 lg:h-5 text-white" aria-hidden="true" />
                                     </span>
                                     <span className="sr-only sm:not-sr-only text-xs sm:text-center lg:text-sm font-semibold leading-tight">
@@ -282,7 +282,7 @@ export default function SolutionTypes() {
                                                 1536px so the text lines don't get too long */}
                                             <div
                                                 aria-hidden="true"
-                                                className={`hidden lg:flex self-stretch min-h-56 rounded-2xl items-center justify-center bg-gradient-to-br ${solution.color}`}
+                                                className={`hidden lg:flex self-stretch min-h-56 rounded-2xl items-center justify-center ${solution.color}`}
                                             >
                                                 <Icon className="w-20 h-20 text-white" />
                                             </div>
@@ -308,7 +308,7 @@ export default function SolutionTypes() {
                         )}
                         <Link
                             href={solutionsCta.href ?? "/contact"}
-                            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 sm:px-8 py-4 rounded-full font-semibold text-white text-sm sm:text-lg text-center bg-gradient-to-r from-[#c2410c] to-[#9a3412] transition-all duration-300 hover:scale-105 hover:shadow-xl hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-xl focus-visible:brightness-120"
+                            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 sm:px-8 py-4 rounded-md font-semibold text-white text-sm sm:text-lg text-center bg-[#97288e] transition-all duration-300 hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-xl focus-visible:brightness-120 rd-cta"
                         >
                             {solutionsCta.label}
                             <ArrowRight className="w-5 h-5 flex-shrink-0" aria-hidden="true" />

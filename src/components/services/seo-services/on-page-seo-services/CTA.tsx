@@ -5,20 +5,20 @@ import Link from "next/link";
 
 export default function CTA() {
     // SEO Green theme color
-    const seoGreen = "#22C55E";
+    const seoGreen = "#5c359e";
 
     return (
         <section className="py-16 md:py-20 relative overflow-hidden border-t" style={{ backgroundColor: "var(--background)", borderColor: "#555555" }}>
             {/* Background Gradient */}
             <div
-                className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-gray-500 to-transparent opacity-50"
+                className="absolute inset-x-0 top-0 h-px bg-gray-500 opacity-50"
             />
 
             <div className="mx-auto px-6 md:px-12 xl:px-20 relative z-10">
                 <div
                     className="relative rounded-3xl overflow-hidden border p-6 sm:p-8 md:p-12 text-center"
                     style={{
-                        background: "linear-gradient(135deg, var(--card-bg) 0%, var(--background) 100%)",
+                        background: "var(--card-bg)",
                         borderColor: "var(--border-color)"
                     }}
                 >
@@ -64,9 +64,9 @@ export default function CTA() {
                             shadow are removed; the slight grow on hover stays. */}
                         <Link
                             href="/contact"
-                            className="w-full sm:w-auto inline-flex items-center justify-center px-4 py-4 md:px-10 md:py-5 rounded-full font-bold text-sm sm:text-base md:text-lg text-white transition-all transform hover:scale-105"
+                            className="w-full sm:w-auto inline-flex items-center justify-center px-4 py-4 md:px-10 md:py-5 rounded-md font-bold text-sm sm:text-base md:text-lg text-white transition-all transform rd-cta"
                             style={{
-                                backgroundColor: "#166534",
+                                backgroundColor: "#5c35a1",
                             }}
                         >
                             Claim Your Free Audit Today

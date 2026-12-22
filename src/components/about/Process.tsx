@@ -104,7 +104,7 @@ export default function Process() {
               borderColor:
                 "color-mix(in srgb, var(--brand-cyan) 12%, transparent)",
               background:
-                "linear-gradient(90deg, color-mix(in srgb,var(--brand-cyan) 8%,transparent), color-mix(in srgb,var(--brand-teal) 8%,transparent))",
+                "color-mix(in srgb,var(--brand-teal) 8%,transparent)",
             }}
           >
             <Workflow className="w-4 h-4 text-[var(--accent-teal-text)]" />
@@ -121,7 +121,7 @@ export default function Process() {
             className="mx-auto mb-6 rounded-full w-20 sm:w-28 h-1 sm:h-1.5"
             style={{
               background:
-                "linear-gradient(90deg,var(--brand-cyan),var(--brand-teal))",
+                "var(--brand-teal)",
             }}
           />
 
@@ -138,7 +138,7 @@ export default function Process() {
             className="hidden lg:block absolute left-1/2 -translate-x-1/2 top-0 bottom-0 w-px opacity-20"
             style={{
               background:
-                "linear-gradient(to bottom, var(--brand-blue), var(--brand-purple), var(--brand-cyan), var(--brand-yellow))",
+                "var(--brand-blue)",
             }}
             aria-hidden
           />
@@ -149,7 +149,7 @@ export default function Process() {
               const isLeft = idx % 2 === 0;
 
               // build gradient string for inline usages (safe small inline usage)
-              const grad = `linear-gradient(135deg, ${step.colorFrom}, ${step.colorTo})`;
+              const grad = `${step.colorFrom}`;
 
               return (
                 <div key={idx} className="relative">
@@ -255,14 +255,14 @@ export default function Process() {
                         <div
                           className="w-5 h-5 rounded-full shadow-lg transition-transform duration-300 group-hover:scale-125"
                           style={{
-                            background: `linear-gradient(135deg, ${step.colorFrom}, ${step.colorTo})`,
+                            background: `${step.colorFrom}`,
                           }}
                         />
                         <div
                           className="hidden lg:block absolute left-1/2 -translate-x-1/2 top-6 w-px h-12 opacity-20"
                           style={{
                             background:
-                              "linear-gradient(to bottom, var(--brand-blue), var(--brand-purple), var(--brand-cyan), var(--brand-yellow))",
+                              "var(--brand-blue)",
                           }}
                         />
                       </div>
@@ -368,7 +368,7 @@ export default function Process() {
                     <div
                       className="absolute -top-4 right-4 w-10 h-10 rounded-xl flex items-center justify-center text-white font-bold z-10"
                       style={{
-                        background: `linear-gradient(135deg, ${step.colorFrom}, ${step.colorTo})`,
+                        background: `${step.colorFrom}`,
                       }}
                     >
                       {idx + 1}
@@ -378,7 +378,7 @@ export default function Process() {
                       <div
                         className="w-14 h-14 flex-shrink-0 rounded-xl p-3 shadow"
                         style={{
-                          background: `linear-gradient(135deg, ${step.colorFrom}, ${step.colorTo})`,
+                          background: `${step.colorFrom}`,
                         }}
                       >
                         <Icon className="w-full h-full text-white" />
@@ -422,10 +422,10 @@ export default function Process() {
           </p>
           <Link
             href="/contact"
-            className="inline-flex items-center gap-2 px-6 py-3 md:px-8 md:py-4 rounded-2xl text-sm md:text-base font-semibold text-white transform hover:scale-105 transition-all duration-300"
+            className="inline-flex items-center gap-2 px-6 py-3 md:px-8 md:py-4 rounded-2xl text-sm md:text-base font-semibold text-white transform transition-all duration-300 rd-cta"
             style={{
               background:
-                "linear-gradient(90deg,var(--brand-blue),var(--brand-teal))",
+                "var(--brand-blue)",
             }}
           >
             Start Your Journey

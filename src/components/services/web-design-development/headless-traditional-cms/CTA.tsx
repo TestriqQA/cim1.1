@@ -20,7 +20,7 @@ export default function CTA() {
                 <div
                     className="absolute inset-0 opacity-[0.02]"
                     style={{
-                        backgroundImage: `linear-gradient(#9333ea 1px, transparent 1px), linear-gradient(90deg, #9333ea 1px, transparent 1px)`,
+                        backgroundImage: `none`,
                         backgroundSize: "80px 80px",
                     }}
                 />
@@ -35,11 +35,11 @@ export default function CTA() {
                         <div
                             className="inline-flex items-center gap-2 px-4 py-2 rounded-full mb-8 border"
                             style={{
-                                background: "linear-gradient(135deg, color-mix(in srgb, #9333ea 15%, transparent), color-mix(in srgb, #c084fc 10%, transparent))",
-                                borderColor: "color-mix(in srgb, #9333ea 40%, transparent)",
+                                background: "color-mix(in srgb, #4b277a 15%, transparent)",
+                                borderColor: "color-mix(in srgb, #7447bd 40%, transparent)",
                             }}
                         >
-                            <MessagesSquare className="w-4 h-4" aria-hidden="true" style={{ color: "#9333ea" }} />
+                            <MessagesSquare className="w-4 h-4" aria-hidden="true" style={{ color: "#7447bd" }} />
                             <span className="text-sm font-semibold" style={{ color: "var(--accent-violet-text)" }}>
                                 CMS Consultation
                             </span>
@@ -68,9 +68,9 @@ export default function CTA() {
                         <div className="flex items-center justify-center">
                             <Link
                                 href="/contact"
-                                className="w-full sm:w-auto group inline-flex items-center justify-center gap-2 px-6 py-4 rounded-xl font-bold text-sm sm:text-base md:text-lg text-white transition-all duration-300 hover:scale-105 hover:shadow-2xl hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-2xl focus-visible:brightness-120"
+                                className="w-full sm:w-auto group inline-flex items-center justify-center gap-2 px-6 py-4 rounded-xl font-bold text-sm sm:text-base md:text-lg text-white transition-all duration-300 hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-2xl focus-visible:brightness-120 rd-cta"
                                 style={{
-                                    background: "linear-gradient(135deg, #9333ea, #7e22ce)",
+                                    background: "#4b277a",
                                     color: "#ffffff",
                                 }}
                             >

@@ -17,7 +17,7 @@ export default function Platforms() {
             // Logos (user, 30 Nov 2026): the real filled marks from Icons.tsx,
             // and Facebook's current blue #0866FF (2023 rebrand; #1877F2 was
             // the old one).
-            gradient: "linear-gradient(135deg, #0866FF, #0654D6)",
+            gradient: "#4b277a",
             icon: FacebookLogo,
             accentColor: "#0866FF",
             link: "/services/social-media-marketing-services/facebook-marketing-services",
@@ -27,7 +27,7 @@ export default function Platforms() {
             description: "Visually-driven strategies focused on high-quality content, Reels, Stories, and effective use of shopping features to drive engagement and sales for ecommerce social media management agency clients.",
             // Instagram's own icon colours: yellow at the bottom-left through
             // orange and pink to purple-blue at the top-right.
-            gradient: "radial-gradient(circle at 30% 107%, #fdf497 0%, #fdf497 5%, #fd5949 45%, #d6249f 60%, #285AEB 90%)",
+            gradient: "none",
             icon: InstagramLogo,
             accentColor: "#E1306C",
             link: "/services/social-media-marketing-services/instagram-marketing-services",
@@ -36,7 +36,7 @@ export default function Platforms() {
         {
             name: "LinkedIn",
             description: "Professional LinkedIn marketing services for B2B, thought leadership content, and targeted outreach to key decision-makers and industry professionals.",
-            gradient: "linear-gradient(135deg, #0A66C2, #0A63BC)",
+            gradient: "#4b277a",
             icon: LinkedInLogo,
             accentColor: "#0A66C2",
             link: "/services/social-media-marketing-services/linkedin-marketing-services",
@@ -47,7 +47,7 @@ export default function Platforms() {
             link: "/services/social-media-marketing-services/video-marketing-agency",
             // All red, like the other tiles (user, 30 Nov 2026: the fade to
             // #282828 showed as a black patch in the bottom-right corner).
-            gradient: "linear-gradient(135deg, #FF0000, #CC0000)",
+            gradient: "#97288e",
             icon: YouTubeLogo,
             accentColor: "#FF0000",
         },
@@ -65,7 +65,7 @@ export default function Platforms() {
         {
             name: "Pinterest",
             description: "Strategy focused on visual discovery, driving traffic to e-commerce sites, and capturing users in the early stages of the buying journey.",
-            gradient: "linear-gradient(135deg, #E60023, #AD081B)",
+            gradient: "#97288e",
             icon: Pinterest,
             accentColor: "#E60023",
             link: "/services/social-media-marketing-services/pinterest-marketing",
@@ -89,7 +89,7 @@ export default function Platforms() {
                         className="inline-flex items-center gap-2 px-4 py-2 rounded-full mb-6 border backdrop-blur-sm"
                         style={{
                             background:
-                                "linear-gradient(90deg, color-mix(in srgb, var(--brand-teal) 8%, transparent), color-mix(in srgb, var(--brand-teal) 8%, transparent))",
+                                "color-mix(in srgb, var(--brand-teal) 8%, transparent)",
                             borderColor: "color-mix(in srgb, var(--brand-teal) 20%, transparent)",
                             color: "var(--accent-teal-text)",
                         }}
@@ -105,7 +105,7 @@ export default function Platforms() {
                     <div
                         className="w-24 h-1.5 mx-auto mb-8 rounded-full"
                         style={{
-                            background: "linear-gradient(90deg, var(--brand-teal), var(--brand-cyan))",
+                            background: "var(--brand-teal)",
                         }}
                     />
 

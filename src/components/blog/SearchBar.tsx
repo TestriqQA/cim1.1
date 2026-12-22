@@ -472,7 +472,7 @@ export default function SearchBar({ onSearch, placeholder = "Search articles, ta
           </p>
           <button
             onClick={handleClear}
-            className="px-4 py-2 rounded-lg font-semibold text-white text-sm transition-all duration-300 hover:shadow-lg"
+            className="px-4 py-2 rounded-lg font-semibold text-white text-sm transition-all duration-300 rd-cta"
             style={{
               backgroundColor: "var(--brand-purple-btn)",
             }}

@@ -44,7 +44,7 @@ export default function SolutionTypes() {
                 "Regulatory compliance",
                 "Fraud detection",
             ],
-            gradient: "from-[#6DB33F] to-[#5A9A32]",
+            gradient: "bg-[#4b277a] ",
         },
         {
             icon: HeartPulse,
@@ -56,7 +56,7 @@ export default function SolutionTypes() {
                 "HL7/FHIR support",
                 "Telehealth ready",
             ],
-            gradient: "from-[#F89820] to-[#E88B1C]",
+            gradient: "bg-[#97288e] ",
         },
         {
             icon: ShoppingCart,
@@ -68,7 +68,7 @@ export default function SolutionTypes() {
                 "Payment gateways",
                 "Inventory sync",
             ],
-            gradient: "from-[#6DB33F] to-[#4A8A2A]",
+            gradient: "bg-[#4b277a] ",
         },
         {
             icon: Truck,
@@ -80,7 +80,7 @@ export default function SolutionTypes() {
                 "Warehouse management",
                 "Shipping integration",
             ],
-            gradient: "from-[#5A9A32] to-[#6DB33F]",
+            gradient: "bg-[#4b277a] ",
         },
         {
             icon: BarChart3,
@@ -92,7 +92,7 @@ export default function SolutionTypes() {
                 "Predictive analytics",
                 "Report generation",
             ],
-            gradient: "from-[#6DB33F] to-[#F89820]",
+            gradient: "bg-[#4b277a] ",
         },
         {
             icon: Landmark,
@@ -104,7 +104,7 @@ export default function SolutionTypes() {
                 "Workflow automation",
                 "Audit trails",
             ],
-            gradient: "from-[#F89820] to-[#6DB33F]",
+            gradient: "bg-[#97288e] ",
         },
     ];
 
@@ -174,7 +174,7 @@ export default function SolutionTypes() {
                                 {/* Light tint on the highlighted card */}
                                 <div
                                     className={`absolute inset-0 pointer-events-none transition-opacity duration-[400ms] ease-in-out motion-reduce:transition-none ${isHighlighted ? "opacity-5" : "opacity-0"}`}
-                                    style={{ background: "linear-gradient(135deg, #6DB33F, #5A9A32)" }}
+                                    style={{ background: "#6b41a3" }}
                                 />
 
                                 {/* Icon: the green fill fades in rather than switching */}
@@ -184,7 +184,7 @@ export default function SolutionTypes() {
                                 >
                                     <div
                                         className={`absolute inset-0 rounded-xl transition-opacity duration-[400ms] ease-in-out motion-reduce:transition-none ${isHighlighted ? "opacity-100" : "opacity-0"}`}
-                                        style={{ background: "linear-gradient(135deg, #467F27, #3A6B1F)" }}
+                                        style={{ background: "#6b41a3" }}
                                     />
                                     <Icon
                                         aria-hidden="true"

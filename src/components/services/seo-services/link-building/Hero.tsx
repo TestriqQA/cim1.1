@@ -6,7 +6,7 @@ import { Link2, ArrowRight, ExternalLink, Globe, Award, Crown, CheckCircle2, Use
 
 export default function Hero() {
     // Link Building Cyan theme color
-    const linkCyan = "#06b6d4";
+    const linkCyan = "#5c3590";
 
     const features = [
         "White-Hat Strategy",
@@ -82,7 +82,7 @@ export default function Hero() {
                             <span
                                 className="bg-clip-text text-transparent"
                                 style={{
-                                    backgroundImage: `linear-gradient(135deg, ${linkCyan}, #3b82f6)`,
+                                    backgroundColor: `${linkCyan}`,
                                 }}
                             >
                                 Authority-Building Links
@@ -120,9 +120,9 @@ export default function Hero() {
                                 30 Nov 2026); phones get full-width buttons. */}
                             <Link
                                 href="/contact"
-                                className="w-full sm:w-auto inline-flex items-center justify-center px-6 sm:px-8 py-3 sm:py-4 rounded-full font-bold text-base md:text-lg text-white transition-all transform hover:scale-105"
+                                className="w-full sm:w-auto inline-flex items-center justify-center px-6 sm:px-8 py-3 sm:py-4 rounded-md font-bold text-base md:text-lg text-white transition-all transform hover:scale-105"
                                 style={{
-                                    background: `linear-gradient(135deg, ${linkCyan}, #3b82f6)`,
+                                    background: `${linkCyan}`,
                                 }}
                             >
                                 Start Link Building
@@ -130,7 +130,7 @@ export default function Hero() {
                             </Link>
                             <Link
                                 href="#process"
-                                className="w-full sm:w-auto inline-flex items-center justify-center px-6 sm:px-8 py-3 sm:py-4 rounded-full font-semibold border transition-all hover:bg-accent"
+                                className="w-full sm:w-auto inline-flex items-center justify-center px-6 sm:px-8 py-3 sm:py-4 rounded-md font-semibold border transition-all hover:bg-accent"
                                 style={{
                                     borderColor: "var(--border-color)",
                                     color: "var(--foreground)",

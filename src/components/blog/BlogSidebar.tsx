@@ -95,7 +95,7 @@ export default function BlogSidebar({ currentPostSlug, categories, popularPosts,
             <Link
               key={category.slug}
               href={`/blog/category/${category.slug}`}
-              className="px-3 py-1.5 rounded-full text-sm font-medium transition-all duration-200 border hover:border-[var(--brand-purple)]"
+              className="px-3 py-1.5 rounded-md text-sm font-medium transition-all duration-200 border hover:border-[var(--brand-purple)]"
               style={{
                 backgroundColor: "color-mix(in srgb, var(--brand-purple) 10%, transparent)",
                 color: "var(--brand-purple-text)",
@@ -112,7 +112,7 @@ export default function BlogSidebar({ currentPostSlug, categories, popularPosts,
             <button
               type="button"
               onClick={() => setVisibleCategories((n) => n + CATEGORY_STEP)}
-              className="rounded-full border px-3 py-1.5 text-xs font-semibold transition-colors bg-[var(--card-bg)] hover:bg-[var(--hover-bg)] border-[var(--border-color)] text-[var(--foreground)]"
+              className="rounded-md border px-3 py-1.5 text-xs font-semibold transition-colors bg-[var(--card-bg)] hover:bg-[var(--hover-bg)] border-[var(--border-color)] text-[var(--foreground)]"
             >
               Show the next {nextCategoryBatch}{" "}
               {nextCategoryBatch === 1 ? "category" : "categories"}
@@ -156,7 +156,7 @@ export default function BlogSidebar({ currentPostSlug, categories, popularPosts,
             <button
               key={tag}
               onClick={() => handleTagClick(tag)}
-              className="px-2.5 py-1 rounded-full text-xs font-medium transition-all duration-200 border cursor-pointer hover:bg-[color-mix(in_srgb,var(--brand-purple)_10%,transparent)] hover:text-[var(--brand-purple-text)] hover:border-[var(--brand-purple)]"
+              className="px-2.5 py-1 rounded-md text-xs font-medium transition-all duration-200 border cursor-pointer hover:bg-[color-mix(in_srgb,var(--brand-purple)_10%,transparent)] hover:text-[var(--brand-purple-text)] hover:border-[var(--brand-purple)]"
               style={{
                 backgroundColor: "transparent",
                 color: "var(--secondary-text)",
@@ -176,7 +176,7 @@ export default function BlogSidebar({ currentPostSlug, categories, popularPosts,
           borderColor: "var(--border-color)",
         }}>
         <div className="absolute inset-0" style={{
-          background: "linear-gradient(135deg, color-mix(in srgb, var(--brand-purple) 10%, transparent), color-mix(in srgb, var(--brand-cyan) 10%, transparent))",
+          background: "color-mix(in srgb, var(--brand-purple) 10%, transparent)",
         }} />
         <div className="relative z-10">
           <h3 className="text-lg font-bold mb-2">Need Help?</h3>
@@ -186,7 +186,7 @@ export default function BlogSidebar({ currentPostSlug, categories, popularPosts,
           <div className="space-y-2">
             <Link
               href="/contact"
-              className="flex items-center justify-center gap-2 w-full px-4 py-2.5 rounded-lg font-semibold text-white text-sm transition-all duration-200 hover:shadow-lg"
+              className="flex items-center justify-center gap-2 w-full px-4 py-2.5 rounded-lg font-semibold text-white text-sm transition-all duration-200 rd-cta"
               style={{
                 backgroundColor: "var(--brand-purple-btn)",
               }}

@@ -8,42 +8,42 @@ export default function SEOPerformance() {
             title: "Sub-2s Core Web Vitals",
             description: "We optimize for global performance standards (LCP, FID, CLS) ensuring lightning-fast load times across 15+ countries.",
             items: ["LCP < 2.5s", "FID < 100ms", "CLS < 0.1", "Global CDN delivery"],
-            color: "from-[#fab900] to-[#ee6500]",
+            color: "bg-[#97288e] ",
         },
         {
             icon: Eye,
             title: "Sustained Organic Growth",
             description: "Our technical SEO foundation has delivered sustained organic traffic growth for enterprise clients in competitive global markets.",
             items: ["Semantic hierarchy", "Schema.org graph", "Keyword authority", "Global indexing"],
-            color: "from-[#008ac1] to-[#bc3feb]",
+            color: "bg-[#4b277a] ",
         },
         {
             icon: Smartphone,
             title: "Responsive Web Design",
             description: "Mobile-first approach ensuring flawless display on all devices. Average conversion rate improvement post-launch.",
             items: ["Fluid grid system", "Cross-device QA", "Touch-optimized UI", "Adaptive images"],
-            color: "from-[#00efd6] to-[#00b5ca]",
+            color: "bg-[#4b277a] ",
         },
         {
             icon: Zap,
             title: "Custom Web Solutions",
             description: "Data-backed UI/UX focused on business value. Our sites are built to grow qualified leads for global brands.",
             items: ["Conversion audit", "Lead capture paths", "A/B tested layouts", "User flow mapping"],
-            color: "from-[#bc3feb] to-[#fab900]",
+            color: "bg-[#4b277a] ",
         },
         {
             icon: Accessibility,
             title: "Global Accessibility",
             description: "Adherence to WCAG 2.1 guidelines for an inclusive user experience that benefits both international users and SEO.",
             items: ["Screen reader ready", "Keyboard navigation", "High contrast UI", "ARIA standards"],
-            color: "from-[#ee6500] to-[#fab900]",
+            color: "bg-[#97288e] ",
         },
         {
             icon: Lock,
             title: "Enterprise Security",
             description: "Advanced protocols and AWS-secured architecture ensuring high availability and data protection for global operations.",
             items: ["SSL/TLS encryption", "Security headers", "Real-time monitoring", "DDoS protection"],
-            color: "from-[#008ac1] to-[#00b5ca]",
+            color: "bg-[#4b277a] ",
         },
     ];
 
@@ -85,7 +85,7 @@ export default function SEOPerformance() {
                     <div
                         className="w-24 h-1.5 mx-auto rounded-full"
                         style={{
-                            background: "linear-gradient(90deg, var(--brand-blue), var(--brand-teal))",
+                            background: "var(--brand-blue)",
                         }}
                     />
                 </div>
@@ -105,7 +105,7 @@ export default function SEOPerformance() {
                             >
                                 {/* Icon */}
                                 <div
-                                    className={`w-12 h-12 sm:w-14 sm:h-14 rounded-xl flex items-center justify-center mb-4 sm:mb-6 bg-gradient-to-br ${feature.color} shadow-lg group-hover:scale-110 transition-transform`}
+                                    className={`w-12 h-12 sm:w-14 sm:h-14 rounded-xl flex items-center justify-center mb-4 sm:mb-6 ${feature.color} shadow-lg group-hover:scale-110 transition-transform`}
                                 >
                                     <Icon className="w-6 h-6 shrink-0 text-white" />
                                 </div>
@@ -125,7 +125,7 @@ export default function SEOPerformance() {
                                     {feature.items.map((item, iidx) => (
                                         <li key={iidx} className="flex items-start gap-2 text-sm">
                                             <span
-                                                className={`w-2 h-2 rounded-full shrink-0 mt-1.5 bg-gradient-to-br ${feature.color}`}
+                                                className={`w-2 h-2 rounded-full shrink-0 mt-1.5 ${feature.color}`}
                                             />
                                             <span style={{ color: "var(--secondary-text)" }}>{item}</span>
                                         </li>
@@ -159,7 +159,7 @@ export default function SEOPerformance() {
                                 <div
                                     className="text-3xl sm:text-4xl font-bold mb-1.5 sm:mb-2"
                                     style={{
-                                        background: "linear-gradient(90deg, var(--brand-blue), var(--brand-teal))",
+                                        background: "var(--brand-blue)",
                                         backgroundClip: "text",
                                         WebkitBackgroundClip: "text",
                                         color: "transparent",
@@ -181,7 +181,7 @@ export default function SEOPerformance() {
 
                     <Link
                         href="/contact"
-                        className="inline-flex items-center justify-center gap-2 px-6 sm:px-8 py-3.5 sm:py-4 rounded-2xl text-sm sm:text-base font-bold bg-gradient-to-r from-[#008ac1] to-[#00b5ca] text-white hover:shadow-xl hover:scale-105 transition-all duration-300"
+                        className="inline-flex items-center justify-center gap-2 px-6 sm:px-8 py-3.5 sm:py-4 rounded-2xl text-sm sm:text-base font-bold bg-[#4b277a] text-white transition-all duration-300 rd-cta"
                     >
                         Get Your Free Website Audit
                         <span>→</span>

@@ -16,43 +16,43 @@ export default function WhyChooseUs() {
             icon: Blocks,
             title: "Composable Architecture",
             description: <><span className="text-inherit">Build modular, </span><Link href="/services/web-design-development/headless-traditional-cms" className="underline underline-offset-2 text-[var(--accent-sky-text)] hover:underline">reusable content</Link> structures that adapt to any channel or experience without refactoring.</>,
-            gradient: "from-blue-600 via-cyan-500 to-sky-500",
-            iconColor: "var(--color-blue-600, #2563eb)",
+            gradient: "bg-blue-600 ",
+            iconColor: "var(--color-blue-600, #7447b1)",
         },
         {
             icon: Activity,
             title: "High Availability",
             description: "Enterprise-grade reliability with global CDN, automatic failover, and high availability.",
-            gradient: "from-cyan-500 via-blue-500 to-indigo-500",
-            iconColor: "var(--color-cyan-500, #06b6d4)",
+            gradient: "bg-cyan-500 ",
+            iconColor: "var(--color-cyan-500, #5c3590)",
         },
         {
             icon: Globe,
             title: "Global CDN Delivery",
             description: <><span className="text-inherit">Content delivered at the edge with </span><Link href="/blog/web-performance-optimization-speed" className="underline underline-offset-2 text-[var(--accent-sky-text)] hover:underline">99ms average response times</Link> across 200+ points of presence worldwide.</>,
-            gradient: "from-sky-500 via-blue-500 to-cyan-500",
-            iconColor: "var(--color-sky-500, #0ea5e9)",
+            gradient: "bg-sky-500 ",
+            iconColor: "var(--color-sky-500, #7447c0)",
         },
         {
             icon: ShieldCheck,
             title: <Link href="/services/web-design-development/business-corporate" className="hover:text-[var(--accent-indigo-text)] transition-colors">Enterprise Security</Link>,
             description: "SOC 2 Type II certified, GDPR compliant, with SSO, role-based access, and comprehensive audit logs.",
-            gradient: "from-indigo-500 via-blue-500 to-violet-500",
-            iconColor: "var(--color-indigo-500, #6366f1)",
+            gradient: "bg-indigo-500 ",
+            iconColor: "var(--color-indigo-500, #7447b4)",
         },
         {
             icon: Terminal,
             title: "Developer Experience",
             description: "Robust APIs, comprehensive SDKs, and extensive documentation for rapid development.",
-            gradient: "from-blue-500 via-sky-500 to-cyan-500",
-            iconColor: "var(--color-blue-500, #3b82f6)",
+            gradient: "bg-blue-500 ",
+            iconColor: "var(--color-blue-500, #7447b0)",
         },
         {
             icon: Headphones,
             title: <Link href="/services/additional-support-services" className="hover:text-[var(--accent-teal-text)] transition-colors">Premium Support</Link>,
             description: "Dedicated success managers, 24/7 support, and professional services for enterprise customers.",
-            gradient: "from-cyan-500 via-teal-500 to-emerald-500",
-            iconColor: "var(--color-cyan-500, #06b6d4)",
+            gradient: "bg-cyan-500 ",
+            iconColor: "var(--color-cyan-500, #5c3590)",
         },
     ];
 
@@ -69,7 +69,7 @@ export default function WhyChooseUs() {
                 <div className="text-center mb-10 md:mb-12">
                     <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full mb-6"
                         style={{
-                            background: "linear-gradient(135deg, rgba(2, 134, 255, 0.1), rgba(0, 89, 200, 0.1))",
+                            background: "rgba(2, 134, 255, 0.1)",
                             border: "1px solid rgba(2, 134, 255, 0.2)",
                         }}>
                         <Trophy className="w-4 h-4" aria-hidden="true" style={{ color: "var(--accent-sky-text)" }} />
@@ -106,7 +106,7 @@ export default function WhyChooseUs() {
                                 style={{ backgroundColor: "var(--card-bg)", "--card-accent": reason.iconColor } as CSSProperties}
                             >
                                 <div className="mb-6">
-                                    <div className={`w-16 h-16 rounded-2xl flex items-center justify-center bg-gradient-to-br ${reason.gradient}`}>
+                                    <div className={`w-16 h-16 rounded-2xl flex items-center justify-center ${reason.gradient}`}>
                                         <Icon className="w-8 h-8 text-white" aria-hidden="true" />
                                     </div>
                                 </div>

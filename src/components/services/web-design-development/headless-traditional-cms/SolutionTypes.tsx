@@ -40,7 +40,7 @@ export default function SolutionTypes() {
                 "Multi-language Support",
                 "Enterprise Security",
             ],
-            accentColor: "#9333ea",
+            accentColor: "#7447bd",
             type: "headless",
         },
         {
@@ -54,7 +54,7 @@ export default function SolutionTypes() {
                 "Role-Based Access",
                 "Database Flexibility",
             ],
-            accentColor: "#a855f7",
+            accentColor: "#7447bc",
             type: "headless",
         },
         {
@@ -68,7 +68,7 @@ export default function SolutionTypes() {
                 "Portable Text",
                 "Custom Studio",
             ],
-            accentColor: "#c084fc",
+            accentColor: "#7447bf",
             type: "headless",
         },
         {
@@ -82,7 +82,7 @@ export default function SolutionTypes() {
                 "Gutenberg Blocks",
                 "WooCommerce",
             ],
-            accentColor: "#9333ea",
+            accentColor: "#7447bd",
             type: "traditional",
         },
         {
@@ -96,7 +96,7 @@ export default function SolutionTypes() {
                 "Multi-site Support",
                 "API-First Option",
             ],
-            accentColor: "#a855f7",
+            accentColor: "#7447bc",
             type: "traditional",
         },
         {
@@ -110,7 +110,7 @@ export default function SolutionTypes() {
                 "Full Ownership",
                 "Unlimited Flexibility",
             ],
-            accentColor: "#c084fc",
+            accentColor: "#7447bf",
             type: "custom",
         },
     ];
@@ -130,7 +130,7 @@ export default function SolutionTypes() {
                             borderColor: "var(--border-color)"
                         }}
                     >
-                        <Puzzle className="w-4 h-4" aria-hidden="true" style={{ color: "#9333ea" }} />
+                        <Puzzle className="w-4 h-4" aria-hidden="true" style={{ color: "#7447bd" }} />
                         <span className="text-sm font-semibold" style={{ color: "var(--accent-violet-text)" }}>
                             CMS Solutions
                         </span>
@@ -158,15 +158,15 @@ export default function SolutionTypes() {
 
                 {/* Section Labels */}
                 <div className="flex flex-wrap justify-center gap-4 mb-12">
-                    <div className="flex items-center gap-2 px-4 py-2 rounded-full" style={{ backgroundColor: "color-mix(in srgb, #9333ea 10%, transparent)" }}>
+                    <div className="flex items-center gap-2 px-4 py-2 rounded-full" style={{ backgroundColor: "color-mix(in srgb, #7447bd 10%, transparent)" }}>
                         <Cloud className="w-4 h-4" aria-hidden="true" style={{ color: "var(--accent-violet-text)" }} />
                         <span className="text-sm font-medium" style={{ color: "var(--accent-violet-text)" }}>Headless CMS</span>
                     </div>
-                    <div className="flex items-center gap-2 px-4 py-2 rounded-full" style={{ backgroundColor: "color-mix(in srgb, #a855f7 10%, transparent)" }}>
+                    <div className="flex items-center gap-2 px-4 py-2 rounded-full" style={{ backgroundColor: "color-mix(in srgb, #7447bc 10%, transparent)" }}>
                         <Globe className="w-4 h-4" aria-hidden="true" style={{ color: "var(--accent-violet-text)" }} />
                         <span className="text-sm font-medium" style={{ color: "var(--accent-violet-text)" }}>Traditional CMS</span>
                     </div>
-                    <div className="flex items-center gap-2 px-4 py-2 rounded-full" style={{ backgroundColor: "color-mix(in srgb, #c084fc 10%, transparent)" }}>
+                    <div className="flex items-center gap-2 px-4 py-2 rounded-full" style={{ backgroundColor: "color-mix(in srgb, #7447bf 10%, transparent)" }}>
                         <Code2 className="w-4 h-4" aria-hidden="true" style={{ color: "var(--accent-violet-text)" }} />
                         <span className="text-sm font-medium" style={{ color: "var(--accent-violet-text)" }}>Custom Solutions</span>
                     </div>
@@ -222,7 +222,7 @@ export default function SolutionTypes() {
                                 <div className="mb-6">
                                     <div
                                         className={`w-16 h-16 rounded-2xl flex items-center justify-center transition duration-[400ms] ease-in-out motion-reduce:transition-none ${isHighlighted ? "scale-110" : "scale-100"}`}
-                                        style={{ background: `linear-gradient(135deg, ${solution.accentColor}, ${solution.accentColor}cc)` }}
+                                        style={{ background: `${solution.accentColor}` }}
                                     >
                                         <Icon className="w-8 h-8 text-white" aria-hidden="true" />
                                     </div>
@@ -249,7 +249,7 @@ export default function SolutionTypes() {
                                                         className="w-6 h-6 rounded-full flex items-center justify-center flex-shrink-0"
                                                         style={{ backgroundColor: `${solution.accentColor}20` }}
                                                     >
-                                                        {/* The text token, not solution.accentColor: #c084fc
+                                                        {/* The text token, not solution.accentColor: #7447bf
                                                             is 2.3:1 on the light card, under the 3:1 an
                                                             icon needs. */}
                                                         <Check

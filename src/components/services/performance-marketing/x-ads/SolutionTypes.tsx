@@ -9,9 +9,9 @@ export default function SolutionTypes() {
     // color = tile tint and hover border, text = the site's light/dark-safe text
     // token for the icon, fill = the tile's hover fill (white icon >= 5:1).
     const palette = {
-        orange: { color: "#f97316", text: "var(--accent-orange-text)", fill: "#c2410c" }, // Launch & Connect: buzz, heat
-        indigo: { color: "#6366f1", text: "var(--accent-indigo-text)", fill: "#4338ca" }, // App Installs: mobile tech
-        teal: { color: "#14b8a6", text: "var(--accent-teal-text)", fill: "#0f766e" }, // Cultural Relevance: global dialogue
+        orange: { color: "#a93c9b", text: "var(--accent-orange-text)", fill: "#a93c9d" }, // Launch & Connect: buzz, heat
+        indigo: { color: "#7447b4", text: "var(--accent-indigo-text)", fill: "#7447b6" }, // App Installs: mobile tech
+        teal: { color: "#5c3595", text: "var(--accent-teal-text)", fill: "#5c3597" }, // Cultural Relevance: global dialogue
         red: { color: "#ef4444", text: "var(--accent-red-text)", fill: "#b91c1c" }, // Precision Targeting: bullseye
     };
 

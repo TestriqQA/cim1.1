@@ -36,7 +36,7 @@ export default function CTA() {
           className={`${styles.reveal} rounded-2xl p-px sm:rounded-3xl`}
           style={{
             background:
-              "linear-gradient(135deg, var(--brand-blue), var(--brand-teal) 45%, var(--brand-purple))",
+              "var(--brand-blue)",
           }}
         >
           <div
@@ -81,10 +81,10 @@ export default function CTA() {
                 <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:gap-4">
                   <Link
                     href="/contact"
-                    className={`${styles.sheen} group inline-flex w-full items-center justify-center gap-2 rounded-xl px-6 py-3.5 font-semibold text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#008ac1] sm:w-auto`}
+                    className={`rd-cta ${styles.sheen} group inline-flex w-full items-center justify-center gap-2 rounded-xl px-6 py-3.5 font-semibold text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--rd-brand-text) sm:w-auto`}
                     style={{
                       background:
-                        "linear-gradient(90deg, var(--brand-blue-btn), var(--accent-teal-btn))",
+                        "var(--brand-blue-btn)",
                     }}
                   >
                     <span className="relative z-[2]">Start a conversation</span>
@@ -96,7 +96,7 @@ export default function CTA() {
 
                   <Link
                     href="/careers"
-                    className="inline-flex w-full items-center justify-center gap-2 rounded-xl border px-6 py-3.5 font-semibold transition-colors duration-300 hover:border-[color-mix(in_srgb,var(--brand-blue)_45%,var(--border-color))] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#008ac1] sm:w-auto"
+                    className="inline-flex w-full items-center justify-center gap-2 rounded-xl border px-6 py-3.5 font-semibold transition-colors duration-300 hover:border-[color-mix(in_srgb,var(--brand-blue)_45%,var(--border-color))] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--rd-brand-text) sm:w-auto"
                     style={{
                       borderColor: "var(--border-color)",
                       backgroundColor: "var(--background)",
@@ -119,7 +119,7 @@ export default function CTA() {
                   <li key={label}>
                     <a
                       href={href}
-                      className={`${styles.indexRow} group flex min-w-0 items-start gap-3 rounded-xl px-1.5 py-2.5 sm:items-center sm:gap-4 sm:px-3 sm:py-3 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#008ac1]`}
+                      className={`${styles.indexRow} group flex min-w-0 items-start gap-3 rounded-xl px-1.5 py-2.5 sm:items-center sm:gap-4 sm:px-3 sm:py-3 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--rd-brand-text)`}
                     >
                       <span
                         className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl"

@@ -296,7 +296,7 @@ const TermsOfServiceClient: React.FC = () => {
                 <div className="space-y-8">
                     {sections.map((section, i) => (
                         <div key={i} className="p-6 rounded-lg transition-all duration-700" style={{ backgroundColor: "var(--card-bg)", borderColor: "var(--border-color)", borderWidth: "1px", boxShadow: "0 6px 20px rgba(0,0,0,0.03)" }}>
-                            <h2 className="text-2xl font-bold mb-4 bg-clip-text text-transparent" style={{ background: "linear-gradient(90deg,var(--brand-purple),var(--brand-cyan))", WebkitBackgroundClip: "text" }}>
+                            <h2 className="text-2xl font-bold mb-4 bg-clip-text text-transparent" style={{ background: "var(--brand-purple)", WebkitBackgroundClip: "text" }}>
                                 {section.title}
                             </h2>
 
@@ -320,10 +320,10 @@ const TermsOfServiceClient: React.FC = () => {
                     </div>
 
                     <div className="flex gap-3">
-                        <a href="mailto:contact@cinuteinfomedia.com" className="px-6 py-2.5 rounded-full font-semibold transition shadow-lg hover:shadow-xl hover:scale-105 flex items-center justify-center" style={{ background: "#006d97", color: "white" }}>
+                        <a href="mailto:contact@cinuteinfomedia.com" className="px-6 py-2.5 rounded-md font-semibold transition flex items-center justify-center rd-cta" style={{ background: "#006d97", color: "white" }}>
                             Email Support
                         </a>
-                        <Link href="/contact" className="px-6 py-2.5 rounded-full border font-semibold transition shadow-sm hover:shadow-md hover:scale-105 flex items-center justify-center" style={{ borderColor: "var(--border-color)", color: "var(--foreground)", background: "var(--card-bg)" }}>
+                        <Link href="/contact" className="px-6 py-2.5 rounded-md border font-semibold transition shadow-sm hover:shadow-md hover:scale-105 flex items-center justify-center" style={{ borderColor: "var(--border-color)", color: "var(--foreground)", background: "var(--card-bg)" }}>
                             Contact Sales
                         </Link>
                     </div>

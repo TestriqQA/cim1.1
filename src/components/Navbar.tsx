@@ -23,124 +23,21 @@ import {
   Monitor,
   Box,
 } from "lucide-react";
+import { getServiceSlug, products, services as serviceLinks } from "./navLinks";
 
-export const services = [
-  {
-    icon: Globe,
-    title: "Web Design & Development",
-    description: "Custom websites that drive results",
-    color: "bg-gradient-to-br from-[#008ac1] to-[#00b5ca]",
-  },
-  {
-    icon: Smartphone,
-    title: "Mobile App Development",
-    description: "Native & cross-platform solutions",
-    color: "bg-gradient-to-br from-[#6B00D7] to-[#bc3feb]",
-  },
-  {
-    icon: Share2,
-    title: "Social Media Marketing",
-    description: "Engage and grow your audience",
-    color: "bg-gradient-to-br from-[#00b5ca] to-[#00efd6]",
-  },
-  {
-    icon: Zap,
-    title: "AI Workflows & Automations",
-    description: "Streamline your operations",
-    color: "bg-gradient-to-br from-[#fab900] to-[#ee6500]",
-  },
-  {
-    icon: MessageSquare,
-    title: "AI-Powered Chatbots",
-    description: "Intelligent customer support",
-    color: "bg-gradient-to-br from-[#008ac1] to-[#bc3feb]",
-  },
-  {
-    icon: TrendingUp,
-    title: "Organic Growth & SEO",
-    description: "Rank higher, reach more",
-    color: "bg-gradient-to-br from-[#6db75c] to-[#4a9e3f]",
-  },
-  {
-    icon: Target,
-    title: "Performance Marketing",
-    description: "Data-driven ad campaigns",
-    color: "bg-gradient-to-br from-[#e53935] to-[#ff7043]",
-  },
-  {
-    icon: Palette,
-    title: "Brand Identity & Design",
-    description: "Stand out with unique branding",
-    color: "bg-gradient-to-br from-[#fab900] to-[#ee6500]",
-  },
-  {
-    icon: Headphones,
-    title: "Additional Support Services",
-    description: "Ongoing assistance & maintenance",
-    color: "bg-gradient-to-br from-[#4b277a] to-[#97288e]",
-  },
+const serviceStyles = [
+  { icon: Globe, color: "bg-gradient-to-br from-[#008ac1] to-[#00b5ca]" },
+  { icon: Smartphone, color: "bg-gradient-to-br from-[#6B00D7] to-[#bc3feb]" },
+  { icon: Share2, color: "bg-gradient-to-br from-[#00b5ca] to-[#00efd6]" },
+  { icon: Zap, color: "bg-gradient-to-br from-[#fab900] to-[#ee6500]" },
+  { icon: MessageSquare, color: "bg-gradient-to-br from-[#008ac1] to-[#bc3feb]" },
+  { icon: TrendingUp, color: "bg-gradient-to-br from-[#6db75c] to-[#4a9e3f]" },
+  { icon: Target, color: "bg-gradient-to-br from-[#e53935] to-[#ff7043]" },
+  { icon: Palette, color: "bg-gradient-to-br from-[#fab900] to-[#ee6500]" },
+  { icon: Headphones, color: "bg-gradient-to-br from-[#4b277a] to-[#97288e]" },
 ];
-
-// Helper function to get correct slug for services
-export const getServiceSlug = (title: string) => {
-  if (title === "Social Media Marketing") {
-    return "social-media-marketing-services";
-  }
-  if (title === "Facebook Marketing") {
-    return "facebook-marketing-services";
-  }
-  if (title === "AI Workflows & Automations") {
-    return "ai-workflows-automations-services";
-  }
-  if (title === "AI-Powered Chatbots") {
-    return "ai-chatbots-services";
-  }
-  if (title === "Organic Growth & SEO") {
-    return "seo-services";
-  }
-  return title.toLowerCase().replace(/[&\s]+/g, "-");
-};
-
-// Products dropdown (mirrors the `services` structure). Local to the Navbar and
-// deliberately NOT imported from data/products.ts — the dropdown needs a short
-// label and a logo, neither of which the product records carry. Feeds four
-// render sites: the desktop dropdown, the mobile accordion, the sr-only crawl
-// nav, and the pre-hydration crawl nav in the `!mounted` branch. Keep in sync
-// with data/products.ts when a product is added or removed.
-export const products = [
-  {
-    title: "ChimeGenius AI Pro",
-    description: "Smart comment & reply generator",
-    slug: "chimegenius-ai-pro",
-    logo: "/images/chimegenius-ai-pro-logo.svg",
-    logoTransparent: false,
-  },
-  {
-    title: "Massthread",
-    description: "AI social media planning & publishing",
-    slug: "massthread",
-    logo: "/images/massthread-logo.svg",
-    logoTransparent: true, // no tile behind it, so no tile shadow
-  },
-  // {
-  //   title: "Kruti.io",
-  //   description: "AI LinkedIn content platform",
-  //   slug: "kruti-io",
-  //   logo: "/images/kruti-io-logo.webp",
-  // },
-  // {
-  //   title: "AssetMon",
-  //   description: "Multi-tenant IT asset management",
-  //   slug: "assetmon",
-  //   logo: "/images/assetmon-logo.jpg",
-  // },
-  // {
-  //   title: "TopCareerLive",
-  //   description: "Job board for candidates & employers",
-  //   slug: "topcareerlive",
-  //   logo: "/images/topcareerlive-logo.jpg",
-  // },
-];
+// Same order as the shared list.
+const services = serviceLinks.map((link, i) => ({ ...link, ...serviceStyles[i] }));
 
 export default function Navbar() {
   const [isServicesOpen, setIsServicesOpen] = useState(false);

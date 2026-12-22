@@ -11,9 +11,9 @@ import Link from "next/link";
 // always as tall as the longest step and the page never jumps on a switch.
 export default function Process() {
     // Content SEO Emerald theme color
-    const contentEmerald = "#10b981";
-    // Filled dots use the page's button green #15803d so their white numbers
-    // stay readable (5.0:1; white on the bright #10b981 would be 2.5:1).
+    const contentEmerald = "#5c359a";
+    // Filled dots use the page's button green #5c35a0 so their white numbers
+    // stay readable (5.0:1; white on the bright #5c359a would be 2.5:1).
 
     const [active, setActive] = useState(0);
     const tabRefs = useRef<(HTMLButtonElement | null)[]>([]);
@@ -152,12 +152,12 @@ export default function Process() {
                                     {/* Passed steps: solid green. Current: emerald ring on
                                         a soft tint. Ahead: grey ring, emerald on hover. */}
                                     <span
-                                        className={`w-9 h-9 sm:w-12 sm:h-12 rounded-full border-2 flex items-center justify-center text-xs sm:text-sm font-bold transition-colors duration-300 motion-reduce:transition-none group-focus-visible:ring-2 group-focus-visible:ring-[#10b981] group-focus-visible:ring-offset-2 group-focus-visible:ring-offset-[var(--background)] ${isDone
-                                            ? "bg-[#15803d] border-[#15803d] text-white"
-                                            : isCurrent
-                                                ? "bg-[color-mix(in_srgb,#10b981_18%,var(--background))] border-[#10b981] text-[var(--accent-green-text)]"
-                                                : "bg-[var(--background)] border-[var(--border-color)] text-[var(--secondary-text)] group-hover:border-[#10b981]/60"
-                                            }`}
+                                        className={`w-9 h-9 sm:w-12 sm:h-12 rounded-full border-2 flex items-center justify-center text-xs sm:text-sm font-bold transition-colors duration-300 motion-reduce:transition-none group-focus-visible:ring-2 group-focus-visible:ring-(--rd-brand-text) group-focus-visible:ring-offset-2 group-focus-visible:ring-offset-[var(--background)] ${isDone
+ ? "bg-(--rd-brand) border-(--rd-brand) text-white"
+ : isCurrent
+ ? "bg-[color-mix(in_srgb,#10b981_18%,var(--background))] border-(--rd-brand-text) text-[var(--accent-green-text)]"
+ : "bg-[var(--background)] border-[var(--border-color)] text-[var(--secondary-text)] group-hover:border-[#5c359a]/60"
+ }`}
                                     >
                                         {num(idx)}
                                     </span>
@@ -217,7 +217,7 @@ export default function Process() {
                                         onClick={() => select(idx - 1)}
                                         aria-label={idx > 0 ? `Previous step: ${steps[idx - 1].short}` : undefined}
                                         tabIndex={isCurrent && idx > 0 ? 0 : -1}
-                                        className={`inline-flex items-center gap-1.5 px-3 py-2 rounded-lg border text-sm font-medium whitespace-nowrap border-[var(--border-color)] text-[var(--foreground)] transition-colors duration-300 motion-reduce:transition-none hover:border-[#10b981]/60 focus-visible:outline-none focus-visible:border-[#10b981] ${idx === 0 ? "invisible" : ""}`}
+                                        className={`inline-flex items-center gap-1.5 px-3 py-2 rounded-lg border text-sm font-medium whitespace-nowrap border-[var(--border-color)] text-[var(--foreground)] transition-colors duration-300 motion-reduce:transition-none hover:border-(--rd-brand-text)/60 focus-visible:outline-none focus-visible:border-(--rd-brand-text) ${idx === 0 ? "invisible" : ""}`}
                                     >
                                         <ChevronLeft className="w-4 h-4 flex-shrink-0" aria-hidden="true" />
                                         {/* Phones show "Back"/"Next" (step names like "Crawl &
@@ -231,7 +231,7 @@ export default function Process() {
                                         onClick={() => select(idx + 1)}
                                         aria-label={idx < last ? `Next step: ${steps[idx + 1].short}` : undefined}
                                         tabIndex={isCurrent && idx < last ? 0 : -1}
-                                        className={`inline-flex items-center gap-1.5 px-3 py-2 rounded-lg border text-sm font-medium whitespace-nowrap border-[var(--border-color)] text-[var(--foreground)] transition-colors duration-300 motion-reduce:transition-none hover:border-[#10b981]/60 focus-visible:outline-none focus-visible:border-[#10b981] ${idx === last ? "invisible" : ""}`}
+                                        className={`inline-flex items-center gap-1.5 px-3 py-2 rounded-lg border text-sm font-medium whitespace-nowrap border-[var(--border-color)] text-[var(--foreground)] transition-colors duration-300 motion-reduce:transition-none hover:border-(--rd-brand-text)/60 focus-visible:outline-none focus-visible:border-(--rd-brand-text) ${idx === last ? "invisible" : ""}`}
                                     >
                                         <span className="sm:hidden">Next</span>
                                         <span className="hidden sm:inline">{idx < last ? steps[idx + 1].short : steps[last].short}</span>

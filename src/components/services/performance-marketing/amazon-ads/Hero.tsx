@@ -57,7 +57,7 @@ export default function Hero() {
                 <div
                     className="absolute inset-0 opacity-[0.03]"
                     style={{
-                        backgroundImage: `linear-gradient(${amazonOrange} 1px, transparent 1px), linear-gradient(90deg, ${amazonOrange} 1px, transparent 1px)`,
+                        backgroundImage: `none`,
                         backgroundSize: "40px 40px",
                     }}
                 />
@@ -128,10 +128,10 @@ export default function Hero() {
                         <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
                             <Link
                                 href="/contact"
-                                className="inline-flex items-center justify-center w-full sm:w-auto px-6 py-3 md:px-8 md:py-4 rounded-full font-bold text-base md:text-lg text-white transition-all transform hover:scale-105 focus-visible:outline-none focus-visible:scale-105"
+                                className="inline-flex items-center justify-center w-full sm:w-auto px-6 py-3 md:px-8 md:py-4 rounded-md font-bold text-base md:text-lg text-white transition-all transform focus-visible:outline-none focus-visible:scale-105 rd-cta"
                                 style={{
                                     // Darker shades of the same two oranges (was #FF9900 -> #FF8800, white text 2.1:1 to 2.4:1): now 5.0:1 to 5.2:1.
-                                    background: "linear-gradient(to bottom, #b45309, #c2410c)",
+                                    background: "#97288e",
                                 }}
                             >
                                 Boost Sales Now
@@ -139,7 +139,7 @@ export default function Hero() {
                             </Link>
                             <Link
                                 href="#process"
-                                className="inline-flex items-center justify-center w-full sm:w-auto px-6 py-3 md:px-8 md:py-4 rounded-full font-semibold text-base md:text-lg border transition-all hover:bg-accent"
+                                className="inline-flex items-center justify-center w-full sm:w-auto px-6 py-3 md:px-8 md:py-4 rounded-md font-semibold text-base md:text-lg border transition-all hover:bg-accent"
                                 style={{
                                     borderColor: "var(--border-color)",
                                     color: "var(--foreground)",
@@ -184,7 +184,7 @@ export default function Hero() {
                                             style={{ backgroundColor: "var(--background)" }}
                                         >
                                             <span
-                                                className="w-8 h-8 sm:w-10 sm:h-10 md:w-12 md:h-12 rounded-lg sm:rounded-xl flex items-center justify-center flex-shrink-0 transition-colors duration-300 motion-reduce:transition-none group-hover:!bg-[#c2410c] group-hover:!text-white"
+                                                className="w-8 h-8 sm:w-10 sm:h-10 md:w-12 md:h-12 rounded-lg sm:rounded-xl flex items-center justify-center flex-shrink-0 transition-colors duration-300 motion-reduce:transition-none group-hover:!bg-[#a93c9d] group-hover:!text-white"
                                                 style={{ backgroundColor: `${amazonOrange}15`, color: "var(--accent-orange-text)" }}
                                             >
                                                 <Icon aria-hidden="true" className="w-4 h-4 sm:w-5 sm:h-5 md:w-6 md:h-6" />

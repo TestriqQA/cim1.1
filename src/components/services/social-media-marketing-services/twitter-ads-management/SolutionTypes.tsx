@@ -12,7 +12,7 @@ import Link from "next/link";
 
 // Colour cards (as on the approved Facebook page). Each card keeps its existing colour; `color` is decorative
 // only (top line, tints, hover border), text uses the theme token (`text`), and the hover icon fill is a darker
-// shade so white stays >= 4.5:1: orange #c2410c 5.2:1, green #047857 5.5:1, sky #0369a1 5.9:1,
+// shade so white stays >= 4.5:1: orange #a93c9d 5.2:1, green #5c359c 5.5:1, sky #7447c2 5.9:1,
 // gold #a16207 4.9:1, red #b91c1c 6.5:1. These cards have no point lists, so there are no chips.
 // Icons: E-commerce = ShoppingCart (was Megaphone, which is "Promoted Ads" / ads management on this page);
 // Real Estate & Professionals = Building2 (was Award, now "Proven Leadership" in Why Choose Us).
@@ -36,7 +36,7 @@ const solutions: Solution[] = [
         color: "#F7931A",
         text: "var(--accent-orange-text)",
         hoverBorder: "hover:!border-[#F7931A]",
-        hoverFill: "group-hover:!bg-[#c2410c]",
+        hoverFill: "group-hover:!bg-[#a93c9d]",
     },
     {
         icon: Laptop,
@@ -46,7 +46,7 @@ const solutions: Solution[] = [
         color: "#00E676",
         text: "var(--accent-green-text)",
         hoverBorder: "hover:!border-[#00E676]",
-        hoverFill: "group-hover:!bg-[#047857]",
+        hoverFill: "group-hover:!bg-[#5c359c]",
     },
     {
         icon: ShoppingCart,
@@ -56,7 +56,7 @@ const solutions: Solution[] = [
         color: "#1D9BF0",
         text: "var(--accent-sky-text)",
         hoverBorder: "hover:!border-[#1D9BF0]",
-        hoverFill: "group-hover:!bg-[#0369a1]",
+        hoverFill: "group-hover:!bg-[#7447c2]",
     },
     {
         icon: Building2,

@@ -65,7 +65,7 @@ export default function Hero() {
             <li>
               <Link
                 href="/"
-                className="inline-block rounded-sm px-1 py-1.5 hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#008ac1]"
+                className="inline-block rounded-sm px-1 py-1.5 hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--rd-brand-text)"
               >
                 Home
               </Link>
@@ -76,7 +76,7 @@ export default function Hero() {
             <li>
               <Link
                 href="/about"
-                className="inline-block rounded-sm px-1 py-1.5 hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#008ac1]"
+                className="inline-block rounded-sm px-1 py-1.5 hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--rd-brand-text)"
               >
                 About
               </Link>
@@ -140,7 +140,7 @@ export default function Hero() {
                   className={`${styles.markline} absolute inset-x-0 -bottom-[0.05em] h-[0.2em] rounded-full`}
                   style={{
                     background:
-                      "linear-gradient(90deg, var(--brand-blue), var(--brand-teal))",
+                      "var(--brand-blue)",
                     opacity: 0.35,
                   }}
                 />
@@ -159,10 +159,10 @@ export default function Hero() {
             <div className="mt-10 flex flex-wrap gap-4">
               <Link
                 href="/contact"
-                className={`${styles.sheen} group inline-flex items-center gap-2 rounded-xl px-6 py-3.5 font-semibold text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#008ac1]`}
+                className={`rd-cta ${styles.sheen} group inline-flex items-center gap-2 rounded-xl px-6 py-3.5 font-semibold text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--rd-brand-text)`}
                 style={{
                   background:
-                    "linear-gradient(90deg, var(--brand-blue-btn), var(--accent-teal-btn))",
+                    "var(--brand-blue-btn)",
                 }}
               >
                 <span className="relative z-[2]">Talk to the team</span>
@@ -173,7 +173,7 @@ export default function Hero() {
               </Link>
               <Link
                 href="/careers"
-                className="inline-flex items-center gap-2 rounded-xl border px-6 py-3.5 font-semibold transition-colors duration-300 hover:border-[color-mix(in_srgb,var(--brand-blue)_45%,var(--border-color))] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#008ac1]"
+                className="inline-flex items-center gap-2 rounded-xl border px-6 py-3.5 font-semibold transition-colors duration-300 hover:border-[color-mix(in_srgb,var(--brand-blue)_45%,var(--border-color))] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--rd-brand-text)"
                 style={{
                   borderColor: "var(--border-color)",
                   backgroundColor: "var(--card-bg)",

@@ -18,7 +18,7 @@ export default function Hero() {
                 <div
                     className="absolute inset-0 opacity-[0.03]"
                     style={{
-                        backgroundImage: `linear-gradient(#FF2D20 1px, transparent 1px), linear-gradient(90deg, #FF2D20 1px, transparent 1px)`,
+                        backgroundImage: `none`,
                         backgroundSize: "40px 40px",
                     }}
                 />
@@ -91,7 +91,7 @@ export default function Hero() {
                             <span
                                 className="relative inline-block"
                                 style={{
-                                    background: "linear-gradient(135deg, #FF2D20, #F05340)",
+                                    background: "#97288e",
                                     WebkitBackgroundClip: "text",
                                     WebkitTextFillColor: "transparent",
                                 }}
@@ -99,7 +99,7 @@ export default function Hero() {
                                 Laravel
                                 {/* Underline decoration */}
                                 <svg
-                                    className="absolute w-full h-3 -bottom-2 left-0 text-[#FF2D20] opacity-30"
+                                    className="absolute w-full h-3 -bottom-2 left-0 text-(--rd-accent) opacity-30"
                                     viewBox="0 0 100 10"
                                     preserveAspectRatio="none"
                                 >
@@ -140,9 +140,9 @@ export default function Hero() {
                         <div className="flex flex-wrap items-center justify-center lg:justify-start gap-4 animate-slideUp delay-300">
                             <Link
                                 href="/contact"
-                                className="w-full sm:w-auto inline-flex items-center justify-center px-6 sm:px-8 py-3 sm:py-4 rounded-full font-semibold text-white transition-all transform hover:scale-105 hover:shadow-lg hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-lg focus-visible:brightness-120"
+                                className="w-full sm:w-auto inline-flex items-center justify-center px-6 sm:px-8 py-3 sm:py-4 rounded-md font-semibold text-white transition-all transform hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-lg focus-visible:brightness-120 rd-cta"
                                 style={{
-                                    background: "linear-gradient(135deg, #E0261A, #C92218)",
+                                    background: "#97288e",
                                 }}
                             >
                                 Start Your Project
@@ -151,7 +151,7 @@ export default function Hero() {
 
                             <Link
                                 href="#process"
-                                className="w-full sm:w-auto inline-flex items-center justify-center px-6 sm:px-8 py-3 sm:py-4 rounded-full font-semibold border transition-all hover:bg-accent"
+                                className="w-full sm:w-auto inline-flex items-center justify-center px-6 sm:px-8 py-3 sm:py-4 rounded-md font-semibold border transition-all hover:bg-accent"
                                 style={{
                                     borderColor: "var(--border-color)",
                                     color: "var(--foreground)",
@@ -190,7 +190,7 @@ export default function Hero() {
                                 className="relative w-full max-w-lg aspect-square rounded-3xl overflow-hidden border"
                                 style={{
                                     borderColor: "rgba(255, 45, 32, 0.2)",
-                                    background: "linear-gradient(135deg, rgba(255, 45, 32, 0.05), var(--card-bg))",
+                                    background: "rgba(255, 45, 32, 0.05)",
                                 }}
                             >
                                 {/* Diagonal Layout */}
@@ -243,7 +243,7 @@ export default function Hero() {
                                 <div className="flex items-center gap-3">
                                     <div
                                         className="w-12 h-12 rounded-xl flex items-center justify-center"
-                                        style={{ background: "linear-gradient(135deg, #FF2D20, #F05340)" }}
+                                        style={{ background: "#97288e" }}
                                     >
                                         <ShieldCheck className="w-6 h-6 text-white" aria-hidden="true" />
                                     </div>
@@ -269,7 +269,7 @@ export default function Hero() {
                                 <div className="flex items-center gap-3">
                                     <div
                                         className="w-12 h-12 rounded-xl flex items-center justify-center"
-                                        style={{ background: "linear-gradient(135deg, #F05340, #FF2D20)" }}
+                                        style={{ background: "#97288e" }}
                                     >
                                         <Gauge className="w-6 h-6 text-white" aria-hidden="true" />
                                     </div>

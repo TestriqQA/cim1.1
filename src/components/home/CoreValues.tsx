@@ -88,6 +88,12 @@ export default function CoreValues() {
     },
   ];
 
+  const panels = [
+    { block: "bg-(--rd-brand)", shape: "bg-[#fab900]" },
+    { block: "bg-[#97288e]", shape: "bg-[#cbb2ee]" },
+    { block: "bg-[#17121f]", shape: "bg-[#97288e]" },
+  ];
+
   return (
     <section id="core-values" className={`${SECTION} bg-(--rd-bg)`}>
       <div className={WRAP}>
@@ -111,11 +117,19 @@ export default function CoreValues() {
             </>
           }
         />
-        <div className="border-t border-(--rd-line)">
-          {coreValues.map((value) => (
-            <div key={value.title} className="grid gap-x-12 gap-y-3 border-b border-(--rd-line) py-7 md:py-9 lg:grid-cols-12">
-              <h3 className="text-[1.375rem] lg:col-span-5 lg:text-[1.75rem]">{value.title}</h3>
-              <p className="max-w-[72ch] text-(--rd-muted) lg:col-span-7">{value.description}</p>
+        {/* The panels stack on top of each other while the page scrolls. */}
+        <div className="grid gap-4 md:gap-6">
+          {coreValues.map((value, i) => (
+            <div
+              key={value.title}
+              className={`rd-block sticky overflow-hidden rounded-lg p-6 text-white sm:p-9 lg:min-h-[25rem] lg:p-14 ${panels[i].block}`}
+              style={{ top: `${5.5 + i * 1.25}rem` }}
+            >
+              <div aria-hidden="true" className={`absolute -bottom-24 left-14 hidden size-48 rounded-full lg:block ${panels[i].shape}`} />
+              <div className="relative grid gap-x-16 gap-y-5 lg:grid-cols-12">
+                <h3 className="text-[1.875rem] sm:text-[2.5rem] lg:col-span-7 lg:text-[2.75rem] xl:text-[3.5rem]">{value.title}</h3>
+                <p className="max-w-[54ch] sm:text-lg lg:col-span-5 lg:pt-2">{value.description}</p>
+              </div>
             </div>
           ))}
         </div>

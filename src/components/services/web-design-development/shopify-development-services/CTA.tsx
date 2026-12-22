@@ -53,7 +53,7 @@ export default function CTA() {
                 <div
                     className="absolute inset-0 opacity-[0.02]"
                     style={{
-                        backgroundImage: `linear-gradient(#96bf48 1px, transparent 1px), linear-gradient(90deg, #96bf48 1px, transparent 1px)`,
+                        backgroundImage: `none`,
                         backgroundSize: "80px 80px",
                     }}
                 />
@@ -68,7 +68,7 @@ export default function CTA() {
                         <div
                             className="inline-flex items-center gap-2 px-4 py-2 rounded-full mb-8 border"
                             style={{
-                                background: "linear-gradient(135deg, color-mix(in srgb, #96bf48 15%, transparent), color-mix(in srgb, #5c8a1e 10%, transparent))",
+                                background: "color-mix(in srgb, #6b41a3 15%, transparent)",
                                 borderColor: "color-mix(in srgb, #96bf48 40%, transparent)",
                             }}
                         >
@@ -85,7 +85,7 @@ export default function CTA() {
                             Your Global E-commerce{" "}
                             <span
                                 style={{
-                                    background: "linear-gradient(135deg, #96bf48, #5c8a1e)",
+                                    background: "#6b41a3",
                                     WebkitBackgroundClip: "text",
                                     WebkitTextFillColor: "transparent",
                                 }}
@@ -104,10 +104,10 @@ export default function CTA() {
                         <div className="flex flex-wrap items-center justify-center gap-4">
                             <Link
                                 href="/contact"
-                                className="w-full sm:w-auto group inline-flex items-center justify-center gap-2 px-6 py-4 rounded-xl font-bold text-sm sm:text-base md:text-lg text-white transition-all duration-300 hover:scale-105 hover:shadow-2xl hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-2xl focus-visible:brightness-120"
+                                className="w-full sm:w-auto group inline-flex items-center justify-center gap-2 px-6 py-4 rounded-xl font-bold text-sm sm:text-base md:text-lg text-white transition-all duration-300 hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-2xl focus-visible:brightness-120 rd-cta"
                                 style={{
                                     // Deeper Shopify green: white text 4.9-7.1:1 (the light #96bf48 start was 2.1:1).
-                                    background: "linear-gradient(135deg, #527c1b, #3f6212)",
+                                    background: "#6b41a3",
                                     color: "#ffffff",
                                 }}
                             >

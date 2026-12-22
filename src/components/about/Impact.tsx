@@ -9,7 +9,7 @@ export default function Impact() {
   ];
 
   return (
-    <section className="py-12 sm:py-16 lg:py-20 bg-gradient-to-br from-[#008ac1] via-[#00b5ca] to-[#008ac1] relative overflow-hidden">
+    <section className="py-12 sm:py-16 lg:py-20 bg-[#4b277a] relative overflow-hidden">
       {/* Animated Background Elements */}
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">

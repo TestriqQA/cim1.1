@@ -50,8 +50,8 @@ export default function CTA() {
                         className="inline-flex items-center gap-2 px-4 py-2 rounded-full mb-6 border"
                         style={{
                             background:
-                                "linear-gradient(90deg, color-mix(in srgb, #0ea5e9 8%, transparent), color-mix(in srgb, #38bdf8 8%, transparent))",
-                            borderColor: "color-mix(in srgb, #0ea5e9 20%, transparent)",
+                                "color-mix(in srgb, #4b277a 8%, transparent)",
+                            borderColor: "color-mix(in srgb, #7447c0 20%, transparent)",
                             color: "var(--accent-sky-text)",
                         }}
                     >
@@ -84,7 +84,7 @@ export default function CTA() {
                     <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
                         <Link
                             href={cta.href}
-                            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 sm:px-6 py-4 rounded-2xl text-sm md:text-base font-bold bg-gradient-to-r from-[#006d97] to-[#00557a] text-white transition-all duration-300 hover:scale-105 hover:shadow-xl hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-xl focus-visible:brightness-120"
+                            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 sm:px-6 py-4 rounded-2xl text-sm md:text-base font-bold bg-[#4b277a] text-white transition-all duration-300 hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-xl focus-visible:brightness-120 rd-cta"
                         >
                             {cta.label}
                             <ArrowRight className="w-5 h-5 flex-shrink-0" aria-hidden="true" />

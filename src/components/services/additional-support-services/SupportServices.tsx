@@ -41,12 +41,12 @@ export default function SupportServices() {
         },
     ];
 
-    const colors = ["#4b277a", "#fab900", "#97288e"];
+    const colors = ["#4b277a", "#a93ca3", "#97288e"];
 
     // Theme-aware text equivalents. Only for TEXT sites — backgrounds/gradients/
     // shadows keep the raw hex so `${color}15`-style interpolation stays valid.
     const textAccent = (c: string) =>
-        c === "#fab900" ? "var(--accent-amber-text)" :
+        c === "#a93ca3" ? "var(--accent-amber-text)" :
             c === "#4b277a" ? "var(--accent-violet-text)" :
                 c === "#97288e" ? "var(--brand-purple-text)" : c;
 
@@ -63,7 +63,7 @@ export default function SupportServices() {
                         className="inline-flex items-center gap-2 mb-4 px-4 md:px-5 py-2 md:py-2.5 rounded-full border backdrop-blur-sm"
                         style={{
                             backgroundColor: "var(--card-bg)",
-                            borderColor: "#fab900",
+                            borderColor: "#a93ca3",
                         }}
                     >
                         <LayoutGrid className="w-4 h-4" style={{ color: "var(--accent-amber-text)" }} />
@@ -102,7 +102,7 @@ export default function SupportServices() {
                                 <div
                                     className="w-10 h-10 sm:w-12 sm:h-12 md:w-14 md:h-14 rounded-xl mb-3 sm:mb-4 md:mb-5 flex items-center justify-center transition-all duration-300"
                                     style={{
-                                        background: `linear-gradient(135deg, ${color}20, ${color}10)`,
+                                        background: `${color}20`,
                                         transform: isHovered ? "scale(1.1) rotate(-5deg)" : "scale(1) rotate(0)",
                                     }}
                                 >

@@ -79,7 +79,7 @@ export default function FAQ() {
                                         aria-expanded={open}
                                         aria-controls={panelId}
                                         onClick={() => setOpenIndex(open ? null : i)}
-                                        className="w-full flex items-start justify-between gap-4 sm:gap-6 py-5 sm:py-6 md:py-7 text-left rounded-sm focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-[#cc0000]"
+                                        className="w-full flex items-start justify-between gap-4 sm:gap-6 py-5 sm:py-6 md:py-7 text-left rounded-sm focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-(--rd-accent)"
                                     >
                                         <span
                                             className="text-base sm:text-lg md:text-xl font-bold leading-snug transition-colors duration-200"

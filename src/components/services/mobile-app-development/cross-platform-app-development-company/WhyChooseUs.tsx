@@ -21,8 +21,8 @@ const reasons: Reason[] = [
         icon: Zap,
         title: "Native-Like Performance",
         description: "Gone are the days of laggy hybrid apps. Our optimization techniques and use of native modules ensure your app performs at 60fps, indistinguishable from native apps.",
-        color: "from-[#6366f1] to-[#4f46e5]",
-        iconColor: "#6366f1",
+        color: "bg-[#4b277a] ",
+        iconColor: "#7447b4",
     },
     {
         icon: DollarSign,
@@ -36,29 +36,29 @@ const reasons: Reason[] = [
                 approach saves you up to 40% by maintaining a Unified Codebase, reducing resource requirements.
             </>
         ),
-        color: "from-[#8b5cf6] to-[#7c3aed]",
-        iconColor: "#8b5cf6",
+        color: "bg-[#4b277a] ",
+        iconColor: "#7447b8",
     },
     {
         icon: Clock,
         title: "Faster Time-to-Market",
         description: "Beat the competition. With Hot Reload and Fast Refresh, we iterate quickly. You get a market-ready product in weeks, not months.",
-        color: "from-[#764ba2] to-[#5b3a80]",
+        color: "bg-[#4b277a] ",
         iconColor: "#764ba2",
     },
     {
         icon: RefreshCw,
         title: "Code Reusability & Scalability",
         description: "We write code once and use it everywhere. High Code Reusability means easier updates and scaling. Add new features to both platforms instantly.",
-        color: "from-[#6366f1] to-[#4f46e5]",
-        iconColor: "#6366f1",
+        color: "bg-[#4b277a] ",
+        iconColor: "#7447b4",
     },
     {
         icon: Users,
         title: "Dedicated React & Flutter Experts",
         description: "Work with the best. Our team comprises senior engineers who contribute to the open-source community and stay ahead of Post-2025 core updates.",
-        color: "from-[#8b5cf6] to-[#7c3aed]",
-        iconColor: "#8b5cf6",
+        color: "bg-[#4b277a] ",
+        iconColor: "#7447b8",
     },
     {
         icon: HeartHandshake,
@@ -72,7 +72,7 @@ const reasons: Reason[] = [
                 , ensuring your app remains compatible with the latest OS versions and devices.
             </>
         ),
-        color: "from-[#764ba2] to-[#5b3a80]",
+        color: "bg-[#4b277a] ",
         iconColor: "#764ba2",
     },
 ];
@@ -189,7 +189,7 @@ export default function WhyChooseUs() {
                                     "--card-accent": reason.iconColor,
                                 } as CSSProperties}
                             >
-                                <div className={`${isLead ? "w-20 h-20" : "w-16 h-16"} rounded-2xl flex items-center justify-center mb-6 bg-gradient-to-br ${reason.color}`}>
+                                <div className={`${isLead ? "w-20 h-20" : "w-16 h-16"} rounded-2xl flex items-center justify-center mb-6 ${reason.color}`}>
                                     <Icon className={`${isLead ? "w-10 h-10" : "w-8 h-8"} text-white`} aria-hidden="true" />
                                 </div>
 
@@ -285,7 +285,7 @@ export default function WhyChooseUs() {
                         )}
                         <Link
                             href={whyCta.href ?? "/contact"}
-                            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 sm:px-8 py-4 rounded-full font-semibold text-white text-sm sm:text-lg text-center bg-gradient-to-r from-[#4f46e5] to-[#4338ca] transition-all duration-300 hover:scale-105 hover:shadow-xl hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-xl focus-visible:brightness-120"
+                            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 sm:px-8 py-4 rounded-md font-semibold text-white text-sm sm:text-lg text-center bg-[#4b277a] transition-all duration-300 hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-xl focus-visible:brightness-120 rd-cta"
                         >
                             {whyCta.label}
                             <ArrowRight className="w-5 h-5 flex-shrink-0" aria-hidden="true" />

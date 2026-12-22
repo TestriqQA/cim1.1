@@ -52,7 +52,7 @@ export default function Hero() {
                 <div
                     className="absolute inset-0 opacity-[0.03]"
                     style={{
-                        backgroundImage: `linear-gradient(${tiktokPink} 1px, transparent 1px), linear-gradient(90deg, ${tiktokPink} 1px, transparent 1px)`,
+                        backgroundImage: `none`,
                         backgroundSize: "40px 40px",
                     }}
                 />
@@ -93,7 +93,7 @@ export default function Hero() {
                             <span
                                 className="bg-clip-text text-transparent"
                                 style={{
-                                    backgroundImage: "linear-gradient(135deg, var(--accent-pink-text), var(--accent-cyan-text))",
+                                    backgroundColor: "var(--accent-pink-text)",
                                 }}
                             >
                                 TikTok Ads
@@ -128,10 +128,10 @@ export default function Hero() {
                         <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
                             <Link
                                 href="/contact"
-                                className="inline-flex items-center justify-center w-full sm:w-auto px-6 py-3 md:px-8 md:py-4 rounded-full font-bold text-base md:text-lg text-white transition-all transform hover:scale-105 focus-visible:outline-none focus-visible:scale-105"
+                                className="inline-flex items-center justify-center w-full sm:w-auto px-6 py-3 md:px-8 md:py-4 rounded-md font-bold text-base md:text-lg text-white transition-all transform focus-visible:outline-none focus-visible:scale-105 rd-cta"
                                 style={{
                                     // Darker shades of the same pink and cyan: white text 5.3:1 and 5.4:1, was 3.9:1 and 1.4:1.
-                                    background: "linear-gradient(135deg, #d6004a, #0e7490)",
+                                    background: "#97288e",
                                 }}
                             >
                                 Get Free Audit
@@ -139,7 +139,7 @@ export default function Hero() {
                             </Link>
                             <Link
                                 href="#process"
-                                className="inline-flex items-center justify-center w-full sm:w-auto px-6 py-3 md:px-8 md:py-4 rounded-full font-semibold border transition-all hover:bg-accent"
+                                className="inline-flex items-center justify-center w-full sm:w-auto px-6 py-3 md:px-8 md:py-4 rounded-md font-semibold border transition-all hover:bg-accent"
                                 style={{
                                     borderColor: "var(--border-color)",
                                     color: "var(--foreground)",

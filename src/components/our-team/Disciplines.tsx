@@ -58,7 +58,7 @@ export default function Disciplines() {
               <Link
                 href={discipline.href}
                 aria-label={`${discipline.title} — explore this service`}
-                className={`${styles.indexRow} group block px-2 py-5 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#008ac1] md:px-5 md:py-7`}
+                className={`${styles.indexRow} group block px-2 py-5 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--rd-brand-text) md:px-5 md:py-7`}
               >
                 {/* Mobile: 3 columns, skills wrap to a second row.
                     md and up: 4 columns, everything on one line. */}
@@ -116,7 +116,7 @@ export default function Disciplines() {
         <p className={`${styles.reveal} mt-8 sm:mt-10`}>
           <Link
             href="/services"
-            className="inline-flex items-center gap-2 rounded-lg py-1 font-semibold underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#008ac1]"
+            className="inline-flex items-center gap-2 rounded-lg py-1 font-semibold underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--rd-brand-text)"
             style={{ color: "var(--brand-blue-text)" }}
           >
             Browse every service in detail

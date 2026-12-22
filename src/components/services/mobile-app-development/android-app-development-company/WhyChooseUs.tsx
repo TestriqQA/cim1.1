@@ -27,8 +27,8 @@ const reasons: Reason[] = [
                 can&apos;t match.
             </>
         ),
-        color: "from-[#16a34a] to-[#15803d]",
-        iconColor: "#16a34a",
+        color: "bg-[#4b277a] ",
+        iconColor: "#5c359f",
     },
     {
         icon: Shield,
@@ -42,36 +42,36 @@ const reasons: Reason[] = [
                 .
             </>
         ),
-        color: "from-[#0d9488] to-[#0f766e]",
-        iconColor: "#0d9488",
+        color: "bg-[#4b277a] ",
+        iconColor: "#5c3596",
     },
     {
         icon: Award,
         title: "Android App Security and Data Privacy",
         description: "Security is developed in, not bolted on. We implement ProGuard, R8 shrinking, and strict permission handling to protect user data and IP.",
-        color: "from-[#65a30d] to-[#4d7c0f]",
-        iconColor: "#65a30d",
+        color: "bg-[#4b277a] ",
+        iconColor: "#5c35a4",
     },
     {
         icon: HeartHandshake,
         title: "Dedicated Android Developers",
         description: "Hire a team that lives in Android Studio. Our developers are active contributors to the GitHub community and stay ahead of the curve with Android App Bundles (AAB) and Jetpack Compose.",
-        color: "from-[#16a34a] to-[#15803d]",
-        iconColor: "#16a34a",
+        color: "bg-[#4b277a] ",
+        iconColor: "#5c359f",
     },
     {
         icon: Users,
         title: "Global Reach, Local Feel",
         description: "With multilingual hreflang potential capabilities, we localize your app for 18,000+ device models across 190 countries.",
-        color: "from-[#0d9488] to-[#0f766e]",
-        iconColor: "#0d9488",
+        color: "bg-[#4b277a] ",
+        iconColor: "#5c3596",
     },
     {
         icon: Clock,
         title: "Transparent & Agile",
         description: "Zero hidden costs. You get access to Jira/Trello boards for real-time progress tracking and weekly sprint demos.",
-        color: "from-[#65a30d] to-[#4d7c0f]",
-        iconColor: "#65a30d",
+        color: "bg-[#4b277a] ",
+        iconColor: "#5c35a4",
     },
 ];
 
@@ -187,7 +187,7 @@ export default function WhyChooseUs() {
                                     "--card-accent": reason.iconColor,
                                 } as CSSProperties}
                             >
-                                <div className={`${isLead ? "w-20 h-20" : "w-16 h-16"} rounded-2xl flex items-center justify-center mb-6 bg-gradient-to-br ${reason.color}`}>
+                                <div className={`${isLead ? "w-20 h-20" : "w-16 h-16"} rounded-2xl flex items-center justify-center mb-6 ${reason.color}`}>
                                     <Icon className={`${isLead ? "w-10 h-10" : "w-8 h-8"} text-white`} aria-hidden="true" />
                                 </div>
 
@@ -283,7 +283,7 @@ export default function WhyChooseUs() {
                         )}
                         <Link
                             href={whyCta.href ?? "/contact"}
-                            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 sm:px-8 py-4 rounded-full font-semibold text-white text-sm sm:text-lg text-center bg-gradient-to-r from-[#047857] to-[#065f46] transition-all duration-300 hover:scale-105 hover:shadow-xl hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-xl focus-visible:brightness-120"
+                            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 sm:px-8 py-4 rounded-md font-semibold text-white text-sm sm:text-lg text-center bg-[#4b277a] transition-all duration-300 hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-xl focus-visible:brightness-120 rd-cta"
                         >
                             {whyCta.label}
                             <ArrowRight className="w-5 h-5 flex-shrink-0" aria-hidden="true" />

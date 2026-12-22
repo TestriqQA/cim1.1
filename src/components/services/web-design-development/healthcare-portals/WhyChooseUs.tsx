@@ -12,7 +12,7 @@ const whyHeader: WhyHeader = {
     intro: "We bring healthcare expertise and technical excellence to every project, ensuring HIPAA compliance and patient safety.",
 };
 
-// Tiles end on deeper shades so the white icons pass 3:1 (the old #a78bfa end was 2.7:1).
+// Tiles end on deeper shades so the white icons pass 3:1 (the old #7447bb end was 2.7:1).
 // Each card's three highlights are kept (the lead's as its panel, the others as tags).
 const reasons: Reason[] = [
     {
@@ -20,16 +20,16 @@ const reasons: Reason[] = [
         title: "HIPAA Expertise",
         description: "Deep understanding of healthcare compliance requirements and security best practices to protect sensitive patient data.",
         features: ["Data encryption", "Compliance audits", "Access control"],
-        color: "from-[#3b82f6] to-[#2563eb]",
-        iconColor: "#3b82f6",
+        color: "bg-[#4b277a] ",
+        iconColor: "#7447b0",
     },
     {
         icon: Zap,
         title: "Fast Implementation",
         description: "Proven methodologies to deliver compliant solutions quickly without compromising quality or security standards.",
         features: ["Rapid deployment", "Quality assured", "Agile process"],
-        color: "from-[#6366f1] to-[#4f46e5]",
-        iconColor: "#6366f1",
+        color: "bg-[#4b277a] ",
+        iconColor: "#7447b4",
     },
     {
         icon: HeartPulse,
@@ -37,32 +37,32 @@ const reasons: Reason[] = [
         href: "/blog/ui-ux-design-principles-best-practices",
         description: "Accessible, intuitive interfaces designed for patients of all ages and abilities with empathy-driven UX.",
         features: ["Accessibility", "User-friendly", "Empathy-driven"],
-        color: "from-[#8b5cf6] to-[#7c3aed]",
-        iconColor: "#8b5cf6",
+        color: "bg-[#4b277a] ",
+        iconColor: "#7447b8",
     },
     {
         icon: Database,
         title: "EHR Integration Experts",
         description: "Seamless integration with Epic, Cerner, Meditech, and other major EHR systems with real-time data synchronization.",
         features: ["Multi-system", "Real-time sync", "Data mapping"],
-        color: "from-[#3b82f6] to-[#2563eb]",
-        iconColor: "#3b82f6",
+        color: "bg-[#4b277a] ",
+        iconColor: "#7447b0",
     },
     {
         icon: Award,
         title: "Proven Track Record",
         description: "Trusted by healthcare organizations to build secure, reliable patient platforms with high availability.",
         features: ["Proven expertise", "Trusted partner", "high availability"],
-        color: "from-[#6366f1] to-[#4f46e5]",
-        iconColor: "#6366f1",
+        color: "bg-[#4b277a] ",
+        iconColor: "#7447b4",
     },
     {
         icon: Clock,
         title: "24/7 Support",
         description: "Round-the-clock monitoring and support for mission-critical healthcare systems with immediate response times.",
         features: ["Instant alerts", "Always online", "Dedicated team"],
-        color: "from-[#8b5cf6] to-[#7c3aed]",
-        iconColor: "#8b5cf6",
+        color: "bg-[#4b277a] ",
+        iconColor: "#7447b8",
     },
 ];
 
@@ -136,8 +136,8 @@ export default function WhyChooseUs() {
                     <div
                         className="inline-flex items-center gap-2 px-4 py-2 rounded-full mb-6 border"
                         style={{
-                            backgroundColor: "color-mix(in srgb, #3b82f6 5%, transparent)",
-                            borderColor: "color-mix(in srgb, #3b82f6 20%, transparent)",
+                            backgroundColor: "color-mix(in srgb, #7447b0 5%, transparent)",
+                            borderColor: "color-mix(in srgb, #7447b0 20%, transparent)",
                         }}
                     >
                         <Trophy className="w-4 h-4" aria-hidden="true" style={{ color: "var(--brand-blue-text)" }} />
@@ -184,7 +184,7 @@ export default function WhyChooseUs() {
                                     "--card-accent": reason.iconColor,
                                 } as CSSProperties}
                             >
-                                <div className={`${isLead ? "w-20 h-20" : "w-16 h-16"} rounded-2xl flex items-center justify-center mb-6 bg-gradient-to-br ${reason.color}`}>
+                                <div className={`${isLead ? "w-20 h-20" : "w-16 h-16"} rounded-2xl flex items-center justify-center mb-6 ${reason.color}`}>
                                     <Icon className={`${isLead ? "w-10 h-10" : "w-8 h-8"} text-white`} aria-hidden="true" />
                                 </div>
 
@@ -280,7 +280,7 @@ export default function WhyChooseUs() {
                         )}
                         <Link
                             href={whyCta.href ?? "/contact"}
-                            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 sm:px-8 py-4 rounded-full font-semibold text-white text-sm sm:text-lg text-center bg-gradient-to-r from-[#2563eb] to-[#1d4ed8] transition-all duration-300 hover:scale-105 hover:shadow-xl hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-xl focus-visible:brightness-120"
+                            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 sm:px-8 py-4 rounded-md font-semibold text-white text-sm sm:text-lg text-center bg-[#4b277a] transition-all duration-300 hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-xl focus-visible:brightness-120 rd-cta"
                         >
                             {whyCta.label}
                             <ArrowRight className="w-5 h-5 flex-shrink-0" aria-hidden="true" />

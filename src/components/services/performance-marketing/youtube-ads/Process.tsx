@@ -77,7 +77,7 @@ export default function Process() {
                         Video Advertising{" "}
                         <span
                             className="text-transparent bg-clip-text"
-                            style={{ backgroundImage: `linear-gradient(to right, ${youtubeRed}, #ff4444)` }}
+                            style={{ backgroundColor: `${youtubeRed}` }}
                         >
                             Process
                         </span>
@@ -99,7 +99,7 @@ export default function Process() {
                         return (
                             <li
                                 key={step.id}
-                                className="group h-full flex flex-col p-6 md:p-8 rounded-2xl border border-[var(--border-color)] transition-colors duration-300 motion-reduce:transition-none hover:border-[#FF0000]/60"
+                                className="group h-full flex flex-col p-6 md:p-8 rounded-2xl border border-[var(--border-color)] transition-colors duration-300 motion-reduce:transition-none hover:border-(--rd-accent)/60"
                                 style={{ backgroundColor: "var(--background)" }}
                             >
                                 <div className="flex items-center justify-between mb-5">

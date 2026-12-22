@@ -36,7 +36,7 @@ export default function Proof() {
                         </ul>
                         <Link
                             href="/portfolio/youtoocanrun-race-platforms"
-                            className="mt-auto self-start inline-flex items-center gap-2 px-6 py-3 rounded-full font-semibold text-white transition-transform hover:scale-105 focus-visible:outline-none focus-visible:scale-105"
+                            className="rd-cta mt-auto self-start inline-flex items-center gap-2 px-6 py-3 rounded-md font-semibold text-white transition-transform hover:scale-105 focus-visible:outline-none focus-visible:scale-105"
                             style={{ background: REACT_GRADIENT }}
                         >
                             Read the YouTooCanRun case study

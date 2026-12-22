@@ -109,7 +109,7 @@ export default function Leaders() {
                         className="absolute -inset-3 rounded-[2.25rem]"
                         style={{
                           background:
-                            "linear-gradient(135deg, color-mix(in srgb, var(--brand-blue) 18%, transparent), color-mix(in srgb, var(--brand-teal) 10%, transparent) 60%, transparent)",
+                            "color-mix(in srgb, var(--brand-blue) 18%, transparent)",
                         }}
                       />
 
@@ -137,7 +137,7 @@ export default function Leaders() {
                           target="_blank"
                           rel="noopener noreferrer"
                           aria-label={`${leader.name} on LinkedIn (opens in a new tab)`}
-                          className="inline-flex w-full items-center justify-center gap-2 rounded-xl border px-4 py-3 text-sm font-semibold transition-colors duration-300 hover:!border-[#0A66C2] hover:!bg-[#0A66C2] hover:!text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#008ac1]"
+                          className="inline-flex w-full items-center justify-center gap-2 rounded-xl border px-4 py-3 text-sm font-semibold transition-colors duration-300 hover:!border-[#0A66C2] hover:!bg-[#0A66C2] hover:!text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--rd-brand-text)"
                           style={{
                             borderColor: "var(--border-color)",
                             color: "var(--foreground)",

@@ -139,8 +139,8 @@ export default function ServiceOverview() {
                 <div className="mt-16 text-center">
                     <Link
                         href="/contact"
-                        className="inline-flex items-center gap-2 px-8 py-4 rounded-full text-white font-semibold hover:scale-105 transition-transform shadow-lg"
-                        style={{ backgroundColor: "#c2410c" }}
+                        className="inline-flex items-center gap-2 px-8 py-4 rounded-md text-white font-semibold transition-transform rd-cta"
+                        style={{ backgroundColor: "#a93c9d" }}
                     >
                         Start Your Campaign
                         <ArrowRight className="w-5 h-5" />

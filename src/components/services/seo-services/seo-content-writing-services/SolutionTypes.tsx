@@ -16,7 +16,7 @@ export default function SolutionTypes() {
     const [activeCard, setActiveCard] = useState<number | null>(null);
 
     // Content SEO Emerald theme color
-    const contentEmerald = "#10b981";
+    const contentEmerald = "#5c359a";
 
     // Icons by meaning (Technical SEO set, 1 Dec 2026): B2B tech & SaaS = Cloud
     // (was Briefcase), real estate = House (was Laptop), the site standards.
@@ -33,35 +33,35 @@ export default function SolutionTypes() {
             title: <Link href="/services/web-design-development/ecommerce-development-company" className="hover:underline">E-commerce Brands</Link>,
             description: "Strategic SEO content for ecommerce brands including product descriptions and high-intent buying guides.",
             icon: ShoppingBag,
-            color: "#3B82F6",
+            color: "#7447b0",
         },
         {
             id: "legal",
             title: <Link href="/services/web-design-development/business-corporate" className="hover:underline">Law Firms</Link>,
             description: "Authoritative SEO content for law firms following strict legal compliance and expertise benchmarks.",
             icon: Gavel,
-            color: "#F59E0B",
+            color: "#a93c96",
         },
         {
             id: "health",
             title: <Link href="/services/web-design-development/healthcare-portals" className="hover:underline">Medical Practices</Link>,
             description: "High-trust SEO content for medical practices that meets YMYL (Your Money Your Life) standards.",
             icon: HeartPulse,
-            color: "#8B5CF6",
+            color: "#7447b8",
         },
         {
             id: "realestate",
             title: <Link href="/services/web-design-development/real-estate-platforms" className="hover:underline">Real Estate</Link>,
             description: "Hyper-local SEO content for real estate websites to dominate local property searches.",
             icon: House,
-            color: "#EC4899",
+            color: "#a93c90",
         },
         {
             id: "education",
             title: <Link href="/services/web-design-development/edtech-lms" className="hover:underline">Education & Non-Profits</Link>,
             description: "SEO content for educational institutions and purpose-driven narratives for non-profits.",
             icon: GraduationCap,
-            color: "#06B6D4",
+            color: "#5c3590",
         },
     ];
 

@@ -5,7 +5,7 @@ import Link from "next/link";
 
 export default function CTA() {
     // Link Building Cyan theme color
-    const linkCyan = "#06b6d4";
+    const linkCyan = "#5c3590";
 
     return (
         <section className="py-16 md:py-20 relative overflow-hidden border-t" style={{ backgroundColor: "var(--background)", borderColor: "#555555" }}>
@@ -15,7 +15,7 @@ export default function CTA() {
                 <div
                     className="relative rounded-3xl overflow-hidden border p-6 sm:p-8 md:p-12 text-center"
                     style={{
-                        background: "linear-gradient(180deg, var(--card-bg) 0%, var(--background) 100%)",
+                        background: "var(--card-bg)",
                         borderColor: "var(--border-color)"
                     }}
                 >
@@ -57,9 +57,9 @@ export default function CTA() {
                             (Technical SEO set, 30 Nov 2026). The slight grow on hover stays. */}
                         <Link
                             href="/contact"
-                            className="w-full sm:w-auto inline-flex items-center justify-center px-4 py-4 md:px-10 md:py-5 rounded-full font-bold text-sm sm:text-base md:text-lg text-white transition-all transform hover:scale-105"
+                            className="w-full sm:w-auto inline-flex items-center justify-center px-4 py-4 md:px-10 md:py-5 rounded-md font-bold text-sm sm:text-base md:text-lg text-white transition-all transform hover:scale-105"
                             style={{
-                                background: `linear-gradient(135deg, ${linkCyan}, #3b82f6)`,
+                                background: `${linkCyan}`,
                             }}
                         >
                             Get Free Link Audit

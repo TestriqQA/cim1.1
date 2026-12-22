@@ -9,7 +9,7 @@ import Link from "next/link";
 // that step's own description names (the steps have no detail lists).
 // Removed: the bouncing cart icon, the gradient wash, the button's shadow and
 // grow. The button was Buy Box yellow #FFD814 with dark text; it is now solid
-// dark orange #c2410c (white text 5.2:1), darker on hover/focus.
+// dark orange #a93c9d (white text 5.2:1), darker on hover/focus.
 // Phones (user, 1 Dec 2026: "fix the CTA section for small screen"): slimmer box
 // padding (px-4 py-6), tighter gaps, and a smaller audit panel (p-4, 14px items)
 // so each check fits on one line; 640px and up unchanged.
@@ -56,7 +56,7 @@ export default function CTA() {
 
                         <Link
                             href="/contact"
-                            className="w-full sm:w-auto inline-flex items-center justify-center px-6 py-3 md:px-8 md:py-4 rounded-full font-bold text-base md:text-lg text-white bg-[#c2410c] transition-colors duration-300 motion-reduce:transition-none hover:bg-[#9a3412] focus-visible:outline-none focus-visible:bg-[#9a3412] focus-visible:ring-2 focus-visible:ring-[#FF9900] focus-visible:ring-offset-2 focus-visible:ring-offset-[var(--background)]"
+                            className="w-full sm:w-auto inline-flex items-center justify-center px-6 py-3 md:px-8 md:py-4 rounded-md font-bold text-base md:text-lg text-white bg-[#97288e] transition-colors duration-300 motion-reduce:transition-none hover:bg-[#97288e] focus-visible:outline-none focus-visible:bg-[#97288e] focus-visible:ring-2 focus-visible:ring-(--rd-accent) focus-visible:ring-offset-2 focus-visible:ring-offset-[var(--background)] rd-cta"
                         >
                             Start Selling More
                             <ArrowRight aria-hidden="true" className="w-5 h-5 ml-2 flex-shrink-0" />

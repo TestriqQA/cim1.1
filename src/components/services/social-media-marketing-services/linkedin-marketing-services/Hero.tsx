@@ -55,7 +55,7 @@ export default function Hero() {
     const [hovered, setHovered] = useState(false);
     const stopped = paused || hovered;
 
-    const chipClass = "group flex w-full flex-col items-center justify-center gap-1.5 px-1 py-2.5 rounded-2xl text-center cursor-default sm:cursor-pointer sm:animate-[spin_60s_linear_infinite_reverse] motion-reduce:!animate-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0a66c2]";
+    const chipClass = "group flex w-full flex-col items-center justify-center gap-1.5 px-1 py-2.5 rounded-2xl text-center cursor-default sm:cursor-pointer sm:animate-[spin_60s_linear_infinite_reverse] motion-reduce:!animate-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-(--rd-brand-text)";
     const tileClass = "w-8 h-8 rounded-lg flex items-center justify-center transition-colors duration-200 group-hover:!bg-[#0a66c2] group-hover:!text-white";
     const tileStyle = { backgroundColor: "rgba(10, 102, 194, 0.12)", color: "var(--accent-linkedin-text)" };
     const nameClass = "text-[11px] min-[375px]:text-xs font-medium leading-tight";
@@ -70,7 +70,7 @@ export default function Hero() {
                 <div
                     className="absolute inset-0 opacity-[0.03]"
                     style={{
-                        backgroundImage: `linear-gradient(${LI_BLUE} 1px, transparent 1px), linear-gradient(90deg, ${LI_BLUE} 1px, transparent 1px)`,
+                        backgroundImage: `none`,
                         backgroundSize: "40px 40px",
                     }}
                 />
@@ -143,7 +143,7 @@ export default function Hero() {
                         <div className="flex flex-col sm:flex-row sm:flex-wrap items-center justify-center lg:justify-start gap-3 sm:gap-4">
                             <Link
                                 href="/contact"
-                                className="w-full sm:w-auto sm:whitespace-nowrap text-sm min-[400px]:text-base inline-flex items-center justify-center px-6 py-3 sm:px-8 sm:py-4 rounded-full font-semibold text-white transition-all transform hover:scale-105 bg-[#0a66c2] hover:bg-[#084e96] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-[#0a66c2]"
+                                className="w-full sm:w-auto sm:whitespace-nowrap text-sm min-[400px]:text-base inline-flex items-center justify-center px-6 py-3 sm:px-8 sm:py-4 rounded-md font-semibold text-white transition-all transform bg-[#4b277a] hover:bg-[#4b277a] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-(--rd-brand-text) rd-cta"
                             >
                                 Book Free Strategy Audit
                                 <ArrowRight className="w-5 h-5 ml-2" />
@@ -151,7 +151,7 @@ export default function Hero() {
 
                             <Link
                                 href="#process"
-                                className="w-full sm:w-auto sm:whitespace-nowrap text-sm min-[400px]:text-base inline-flex items-center justify-center px-6 py-3 sm:px-8 sm:py-4 rounded-full font-semibold border transition-all hover:bg-accent"
+                                className="w-full sm:w-auto sm:whitespace-nowrap text-sm min-[400px]:text-base inline-flex items-center justify-center px-6 py-3 sm:px-8 sm:py-4 rounded-md font-semibold border transition-all hover:bg-accent"
                                 style={{
                                     borderColor: "var(--border-color)",
                                     color: "var(--foreground)",
@@ -205,7 +205,7 @@ export default function Hero() {
                                 onMouseLeave={() => setHovered(false)}
                                 aria-pressed={paused}
                                 aria-label={paused ? "Restart the ad format orbit" : "Stop the ad format orbit"}
-                                className="relative block mx-auto w-35 h-35 rounded-full cursor-default sm:cursor-pointer sm:absolute sm:inset-0 sm:m-auto sm:w-[29%] sm:h-[29%] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-4 focus-visible:ring-[#0a66c2]"
+                                className="relative block mx-auto w-35 h-35 rounded-full cursor-default sm:cursor-pointer sm:absolute sm:inset-0 sm:m-auto sm:w-[29%] sm:h-[29%] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-4 focus-visible:ring-(--rd-brand-text)"
                             >
                                 <Image
                                     src="/images/techstack_logos/linkedin-logo-hero-image.avif"
@@ -242,7 +242,7 @@ export default function Hero() {
                                                     onClick={() => setPaused((p) => !p)}
                                                     aria-pressed={paused}
                                                     aria-label={paused ? "Restart the ad format orbit" : "Stop the ad format orbit"}
-                                                    className={`${tileClass} cursor-default sm:cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0a66c2]`}
+                                                    className={`${tileClass} cursor-default sm:cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-(--rd-brand-text)`}
                                                     style={tileStyle}
                                                 >
                                                     <Icon className="w-4 h-4" aria-hidden="true" />

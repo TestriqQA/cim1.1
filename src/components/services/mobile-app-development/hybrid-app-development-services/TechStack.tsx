@@ -200,14 +200,14 @@ export default function TechStack() {
                         return (
                             <div
                                 key={tech.category}
-                                className={`@container ${tech.layout === "wide" ? "md:col-span-2 " : ""}p-6 md:p-8 rounded-2xl border border-[var(--border-color)] transition duration-200 ease-out hover:border-[#00b4d8] hover:-translate-y-1 motion-reduce:transition-colors motion-reduce:hover:translate-y-0`}
+                                className={`@container ${tech.layout === "wide" ? "md:col-span-2 " : ""}p-6 md:p-8 rounded-2xl border border-[var(--border-color)] transition duration-200 ease-out hover:border-(--rd-brand-text) hover:-translate-y-1 motion-reduce:transition-colors motion-reduce:hover:translate-y-0`}
                                 style={{ backgroundColor: "var(--card-bg)" }}
                             >
                                 <div className={`flex items-center gap-3 ${tech.description ? "mb-2" : "mb-6"}`}>
                                     {/* The button shade, so the white icon passes 3:1 */}
                                     <div
                                         className="w-12 h-12 rounded-xl flex items-center justify-center flex-shrink-0"
-                                        style={{ background: "linear-gradient(135deg, #0e7490, #155e75)" }}
+                                        style={{ background: "#4b277a" }}
                                     >
                                         <Icon className="w-6 h-6 text-white" aria-hidden="true" />
                                     </div>
@@ -234,7 +234,7 @@ export default function TechStack() {
                                         const body = (
                                             <>
                                                 <span
-                                                    className={`${tileClass} ${href ? "group-hover:border-[#00b4d8] group-focus-visible:border-[#00b4d8]" : ""}`}
+                                                    className={`${tileClass} ${href ? "group-hover:border-(--rd-brand-text) group-focus-visible:border-[#00b4d8]" : ""}`}
                                                     aria-hidden="true"
                                                 >
                                                     {logos.length === 1 ? (
@@ -290,7 +290,7 @@ export default function TechStack() {
                             <div className="flex items-center gap-3 mb-6">
                                 <div
                                     className="w-12 h-12 rounded-xl flex items-center justify-center flex-shrink-0"
-                                    style={{ background: "linear-gradient(135deg, #0e7490, #155e75)" }}
+                                    style={{ background: "#4b277a" }}
                                 >
                                     <techStats.icon className="w-6 h-6 text-white" aria-hidden="true" />
                                 </div>

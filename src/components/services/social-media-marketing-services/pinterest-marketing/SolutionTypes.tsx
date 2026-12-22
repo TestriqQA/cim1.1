@@ -13,7 +13,7 @@ import Link from "next/link";
 
 // Colour cards: each industry keeps its old colour. `color` is decorative only (top line, tint, hover border);
 // text uses the theme token (`text`), and the hover icon fill is a darker shade so white stays >= 4.5:1:
-// Pinterest red #c8001e 6.0:1, amber #b45309 5.0:1, orange #c2410c 5.2:1, violet #7e22ce 7.0:1, pink #be185d 6.0:1, sky #0369a1 5.9:1.
+// Pinterest red #c8001e 6.0:1, amber #a93c98 5.0:1, orange #a93c9d 5.2:1, violet #7447be 7.0:1, pink #a93c92 6.0:1, sky #7447c2 5.9:1.
 // These cards have no feature points, so there is no chip row.
 type Solution = {
     icon: LucideIcon;
@@ -46,7 +46,7 @@ const solutions: Solution[] = [
         color: "#F7DC6F",
         text: "var(--accent-amber-text)",
         hoverBorder: "hover:!border-[#F7DC6F]",
-        hoverFill: "group-hover:!bg-[#b45309]",
+        hoverFill: "group-hover:!bg-[#a93c98]",
     },
     {
         icon: Utensils,
@@ -56,7 +56,7 @@ const solutions: Solution[] = [
         color: "#FF6B6B",
         text: "var(--accent-orange-text)",
         hoverBorder: "hover:!border-[#FF6B6B]",
-        hoverFill: "group-hover:!bg-[#c2410c]",
+        hoverFill: "group-hover:!bg-[#a93c9d]",
     },
     {
         icon: Shirt,
@@ -66,7 +66,7 @@ const solutions: Solution[] = [
         color: "#9B59B6",
         text: "var(--accent-violet-text)",
         hoverBorder: "hover:!border-[#9B59B6]",
-        hoverFill: "group-hover:!bg-[#7e22ce]",
+        hoverFill: "group-hover:!bg-[#7447be]",
     },
     {
         icon: Heart,
@@ -76,7 +76,7 @@ const solutions: Solution[] = [
         color: "#E91E63",
         text: "var(--accent-pink-text)",
         hoverBorder: "hover:!border-[#E91E63]",
-        hoverFill: "group-hover:!bg-[#be185d]",
+        hoverFill: "group-hover:!bg-[#a93c92]",
     },
     {
         icon: GraduationCap,
@@ -86,7 +86,7 @@ const solutions: Solution[] = [
         color: "#3498DB",
         text: "var(--accent-sky-text)",
         hoverBorder: "hover:!border-[#3498DB]",
-        hoverFill: "group-hover:!bg-[#0369a1]",
+        hoverFill: "group-hover:!bg-[#7447c2]",
     },
 ];
 

@@ -16,7 +16,7 @@ export default function SolutionTypes() {
     const [activeCard, setActiveCard] = useState<number | null>(null);
 
     // Technical SEO Purple theme color
-    const techPurple = "#8B5CF6";
+    const techPurple = "#7447b8";
 
     const solutions = [
         {
@@ -31,14 +31,14 @@ export default function SolutionTypes() {
             title: <Link href="/services/web-design-development/business-corporate" className="hover:underline">Technical SEO for Large Enterprise Websites</Link>,
             description: "Managing 100k+ pages? Our technical SEO for large enterprise websites focuses on crawl budget management and CDN configuration to maintain peak performance at scale.",
             icon: Building2,
-            color: "#3B82F6",
+            color: "#7447b0",
         },
         {
             id: "publishers",
             title: "Technical SEO for News & Media Websites",
             description: <>Timing is everything. We optimize <Link href="/services/seo-services/seo-content-writing-services" className="underline underline-offset-2 hover:text-[var(--accent-violet-text)] transition-colors">Technical SEO for news websites</Link> with accelerated indexation strategies and News-optimized schema markup for top-story placement.</>,
             icon: Newspaper,
-            color: "#F59E0B",
+            color: "#a93c96",
         },
         {
             id: "saas",
@@ -47,7 +47,7 @@ export default function SolutionTypes() {
             // Cloud = SaaS (site-wide icon standard); Layers is the Tech
             // Stack pill's icon, so no card reuses it.
             icon: Cloud,
-            color: "#22C55E",
+            color: "#5c359e",
         },
         {
             id: "international",
@@ -56,7 +56,7 @@ export default function SolutionTypes() {
             // Globe = international, the same icon as Our Service's
             // "International Websites" card (was Globe2, which shows as Earth).
             icon: Globe,
-            color: "#EC4899",
+            color: "#a93c90",
         },
         {
             id: "database",
@@ -65,7 +65,7 @@ export default function SolutionTypes() {
             // House = real estate (as on the site's other real-estate cards);
             // Database was a data-storage symbol, not the card's subject.
             icon: House,
-            color: "#06B6D4",
+            color: "#5c3590",
         },
     ];
 

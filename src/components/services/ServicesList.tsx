@@ -36,7 +36,7 @@ const services = [
         / React
       </span>,
     ],
-    gradient: "linear-gradient(135deg, var(--brand-cyan), var(--brand-blue))",
+    gradient: "var(--brand-blue)",
   },
   {
     icon: Smartphone,
@@ -63,7 +63,7 @@ const services = [
       "React Native",
       "Flutter",
     ],
-    gradient: "linear-gradient(135deg, var(--brand-purple), var(--brand-blue))",
+    gradient: "var(--brand-purple)",
   },
   {
     icon: Share2,
@@ -84,7 +84,7 @@ const services = [
       "Analytics",
     ],
     gradient:
-      "linear-gradient(135deg, var(--brand-orange), var(--brand-purple))",
+      "var(--brand-orange)",
   },
   {
     icon: Workflow,
@@ -104,7 +104,7 @@ const services = [
       "Custom Integrations",
       "n8n / Zapier",
     ],
-    gradient: "linear-gradient(135deg, var(--brand-purple), var(--brand-cyan))",
+    gradient: "var(--brand-purple)",
   },
   {
     icon: Bot,
@@ -113,7 +113,7 @@ const services = [
     description:
       "Deploy intelligent chatbots that enhance customer experience and reduce support costs.",
     features: ["24/7 Support", "Lead Qualification", "NLP Integration"],
-    gradient: "linear-gradient(135deg, var(--brand-cyan), var(--brand-teal))",
+    gradient: "var(--brand-teal)",
   },
   {
     icon: Search,
@@ -141,7 +141,7 @@ const services = [
       </span>,
     ],
     gradient:
-      "linear-gradient(135deg, var(--brand-yellow), var(--brand-orange))",
+      "var(--brand-orange)",
   },
   {
     icon: Target,
@@ -169,7 +169,7 @@ const services = [
       "Conversion Optimization",
     ],
     gradient:
-      "linear-gradient(135deg, var(--brand-orange), var(--brand-purple))",
+      "var(--brand-orange)",
   },
   {
     icon: Palette,
@@ -190,7 +190,7 @@ const services = [
       "Brand Guidelines",
     ],
     gradient:
-      "linear-gradient(135deg, var(--brand-purple), var(--brand-orange))",
+      "var(--brand-purple)",
   },
   {
     icon: Wrench,
@@ -210,7 +210,7 @@ const services = [
         </Link>
       </span>,
     ],
-    gradient: "linear-gradient(135deg, var(--brand-blue), var(--brand-teal))",
+    gradient: "var(--brand-blue)",
   },
 ];
 
@@ -234,7 +234,7 @@ export default function ServicesList() {
             <span
               style={{
                 background:
-                  "linear-gradient(135deg, var(--brand-purple), var(--brand-cyan))",
+                  "var(--brand-purple)",
                 WebkitBackgroundClip: "text",
                 color: "transparent",
               }}

@@ -173,7 +173,7 @@ export default function EcommerceSEOPage() {
                 type="application/ld+json"
                 dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
             />
-            <main style={{ "--page-selection-bg": "#0EA5E9" } as React.CSSProperties}>
+            <main style={{ "--page-selection-bg": "#7447c0" } as React.CSSProperties}>
                 <Hero />
                 <ServiceOverview />
                 <SolutionTypes />

@@ -37,7 +37,7 @@ export default function PhoneHomeScreen({ title, apps, dock, dockLabel, wallpape
                 <div
                     className="relative h-full rounded-[2.5rem] overflow-hidden flex flex-col"
                     style={{
-                        background: `linear-gradient(165deg, color-mix(in srgb, ${c1} 30%, var(--background)) 0%, color-mix(in srgb, ${c2} 24%, var(--background)) 55%, color-mix(in srgb, ${c3} 22%, var(--background)) 100%)`,
+                        background: `color-mix(in srgb, ${c1} 30%, var(--background))`,
                     }}
                 >
                     {/* Camera cut-out */}

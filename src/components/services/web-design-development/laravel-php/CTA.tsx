@@ -31,7 +31,7 @@ export default function CTA() {
                             <span style={{ color: "var(--foreground)" }}>Build Your Next </span>{" "}
                             <span
                                 style={{
-                                    background: "linear-gradient(135deg, #FF2D20, #F05340)",
+                                    background: "#97288e",
                                     WebkitBackgroundClip: "text",
                                     WebkitTextFillColor: "transparent",
                                 }}
@@ -48,9 +48,9 @@ export default function CTA() {
                         <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
                             <Link
                                 href="/contact"
-                                className="w-full sm:w-auto inline-flex items-center justify-center px-6 py-4 rounded-full font-bold text-sm sm:text-base md:text-lg text-white transition-all transform hover:scale-105 hover:shadow-xl hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-xl focus-visible:brightness-120"
+                                className="w-full sm:w-auto inline-flex items-center justify-center px-6 py-4 rounded-md font-bold text-sm sm:text-base md:text-lg text-white transition-all transform hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-xl focus-visible:brightness-120 rd-cta"
                                 style={{
-                                    background: "linear-gradient(135deg, #E0261A, #C92218)",
+                                    background: "#97288e",
                                 }}
                             >
                                 Schedule a Call

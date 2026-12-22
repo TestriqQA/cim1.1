@@ -20,16 +20,16 @@ const industries: Industry[] = [
         title: "Real Estate Brokerages",
         description: "Multi-agent platforms with listing management, lead distribution, and performance tracking for growing real estate teams.",
         tags: ["Listing management", "Lead distribution", "Performance tracking"],
-        color: "from-[#0d9488] to-[#0f766e]",
-        iconColor: "#0d9488",
+        color: "bg-[#4b277a] ",
+        iconColor: "#5c3596",
     },
     {
         icon: House,
         title: "Property Developers",
         description: "Pre-construction sales portals with virtual tours, floor plans, and buyer registration systems for new developments.",
         tags: ["Virtual tours", "Floor plans", "Buyer registration"],
-        color: "from-[#0891b2] to-[#0e7490]",
-        iconColor: "#0891b2",
+        color: "bg-[#4b277a] ",
+        iconColor: "#5c3591",
     },
     {
         icon: Store,
@@ -37,16 +37,16 @@ const industries: Industry[] = [
         href: "/services/web-design-development/ecommerce-development-company",
         description: "Multi-vendor platforms connecting buyers, sellers, agents, and property managers in one unified ecosystem.",
         tags: ["Multi-vendor", "Lead matching", "Secure transactions"],
-        color: "from-[#0f766e] to-[#115e59]",
-        iconColor: "#0f766e",
+        color: "bg-[#4b277a] ",
+        iconColor: "#5c3597",
     },
     {
         icon: Key,
         title: "Property Management",
         description: "Tenant portals, maintenance tracking, and lease management systems for streamlined property operations.",
         tags: ["Tenant portals", "Maintenance tracking", "Lease management"],
-        color: "from-[#0d9488] to-[#0f766e]",
-        iconColor: "#0d9488",
+        color: "bg-[#4b277a] ",
+        iconColor: "#5c3596",
     },
     {
         icon: Briefcase,
@@ -54,8 +54,8 @@ const industries: Industry[] = [
         href: "/services/web-design-development/business-corporate",
         description: "Office, retail, and industrial property platforms with specialized search filters and investment analytics.",
         tags: ["Advanced filters", "Investment analytics", "Property categories"],
-        color: "from-[#0891b2] to-[#0e7490]",
-        iconColor: "#0891b2",
+        color: "bg-[#4b277a] ",
+        iconColor: "#5c3591",
     },
 ];
 
@@ -91,8 +91,8 @@ export default function UseCases() {
                     <div
                         className="inline-flex items-center gap-2 px-4 py-2 rounded-full mb-6 border"
                         style={{
-                            backgroundColor: "color-mix(in srgb, #0d9488 5%, transparent)",
-                            borderColor: "color-mix(in srgb, #0d9488 20%, transparent)",
+                            backgroundColor: "color-mix(in srgb, #5c3596 5%, transparent)",
+                            borderColor: "color-mix(in srgb, #5c3596 20%, transparent)",
                         }}
                     >
                         <Factory className="w-4 h-4" aria-hidden="true" style={{ color: "var(--accent-teal-text)" }} />
@@ -123,7 +123,7 @@ export default function UseCases() {
                                 style={{ backgroundColor: "var(--card-bg)", "--card-accent": industry.iconColor } as CSSProperties}
                             >
                                 <div className="flex items-center gap-4 mb-4">
-                                    <div className={`w-12 h-12 rounded-xl flex items-center justify-center flex-shrink-0 bg-gradient-to-br ${industry.color}`}>
+                                    <div className={`w-12 h-12 rounded-xl flex items-center justify-center flex-shrink-0 ${industry.color}`}>
                                         <Icon className="w-6 h-6 text-white" aria-hidden="true" />
                                     </div>
                                     <h3 className="text-xl font-bold" style={{ color: "var(--foreground)" }}>
@@ -182,7 +182,7 @@ export default function UseCases() {
                         )}
                         <Link
                             href={industriesCta.href ?? "/contact"}
-                            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 sm:px-8 py-4 rounded-full font-semibold text-white text-sm sm:text-lg text-center bg-gradient-to-r from-[#0f766e] to-[#115e59] transition-all duration-300 hover:scale-105 hover:shadow-xl hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-xl focus-visible:brightness-120"
+                            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 sm:px-8 py-4 rounded-md font-semibold text-white text-sm sm:text-lg text-center bg-[#4b277a] transition-all duration-300 hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-xl focus-visible:brightness-120 rd-cta"
                         >
                             {industriesCta.label}
                             <ArrowRight className="w-5 h-5 flex-shrink-0" aria-hidden="true" />
@@ -190,7 +190,7 @@ export default function UseCases() {
                         {industriesCta.secondary && (
                             <Link
                                 href={industriesCta.secondary.href}
-                                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 mt-4 sm:mt-0 sm:ml-4 px-4 sm:px-8 py-4 rounded-full font-semibold text-sm sm:text-lg text-center border border-[var(--border-color)] transition-colors duration-200 hover:border-[#0d9488] focus-visible:outline-none focus-visible:border-[#0d9488]"
+                                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 mt-4 sm:mt-0 sm:ml-4 px-4 sm:px-8 py-4 rounded-md font-semibold text-sm sm:text-lg text-center border border-[var(--border-color)] transition-colors duration-200 hover:border-(--rd-brand-text) focus-visible:outline-none focus-visible:border-(--rd-brand-text)"
                                 style={{ color: "var(--foreground)" }}
                             >
                                 {industriesCta.secondary.label}

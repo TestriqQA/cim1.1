@@ -9,37 +9,37 @@ export default function WhyChooseUs() {
             icon: Zap,
             title: "Performance-First Architecture",
             description: "Average 2.1s page load time (industry avg: 5.2s). Optimized for Core Web Vitals to boost engagement and search rankings.",
-            color: "from-[#fab900] to-[#ee6500]",
+            color: "bg-[#97288e] ",
         },
         {
             icon: TrendingUp,
             title: "Global SEO Foundation",
             description: <>Built-in <Link href="/services/seo-services/technical-seo-services" className="underline underline-offset-2 hover:text-[var(--brand-blue-text)] hover:underline transition-colors">technical SEO</Link> that has delivered 300% <Link href="/services/seo-services" className="underline underline-offset-2 hover:text-[var(--brand-blue-text)] hover:underline transition-colors">organic traffic growth</Link> for enterprise clients across 15+ countries.</>,
-            color: "from-[#008ac1] to-[#bc3feb]",
+            color: "bg-[#4b277a] ",
         },
         {
             icon: Smartphone,
             title: "Responsive Web Design",
             description: <>Mobile-first approach ensuring flawless display on all devices. Average <Link href="/services/performance-marketing" className="underline underline-offset-2 hover:text-[var(--brand-blue-text)] hover:underline transition-colors">conversion rate</Link> improvement post-launch by using Responsive Web Design.</>,
-            color: "from-[#00efd6] to-[#00b5ca]",
+            color: "bg-[#4b277a] ",
         },
         {
             icon: Lock,
             title: "Enterprise-Grade Security",
             description: <>Advanced protocols and AWS-secured architecture. <Link href="/blog/enterprise-app-security-audit" className="underline underline-offset-2 hover:text-[var(--brand-blue-text)] hover:underline transition-colors">Enterprise-Grade Security</Link> ensuring rigorously tested delivery on first deployment for peace of mind.</>,
-            color: "from-[#bc3feb] to-[#fab900]",
+            color: "bg-[#4b277a] ",
         },
         {
             icon: Search,
             title: "Certified Technical Team",
             description: "Google-certified developers and AWS Solutions Architects with deep combined expertise in complex web solutions.",
-            color: "from-[#008ac1] to-[#00b5ca]",
+            color: "bg-[#4b277a] ",
         },
         {
             icon: Accessibility,
             title: "ROI-Driven UX Design",
             description: <>Data-backed <Link href="/blog/ui-ux-design-principles-best-practices" className="underline underline-offset-2 hover:text-[var(--brand-blue-text)] hover:underline transition-colors">UI/UX</Link> focused on business value. Our sites are built to grow qualified <Link href="/services/performance-marketing" className="underline underline-offset-2 hover:text-[var(--brand-blue-text)] hover:underline transition-colors">online leads</Link> for our clients.</>,
-            color: "from-[#00efd6] to-[#bc3feb]",
+            color: "bg-[#4b277a] ",
         },
     ];
 
@@ -80,7 +80,7 @@ export default function WhyChooseUs() {
                     <div
                         className="w-24 h-1.5 mx-auto rounded-full"
                         style={{
-                            background: "linear-gradient(90deg, var(--brand-blue), var(--brand-teal))",
+                            background: "var(--brand-blue)",
                         }}
                     />
                 </div>
@@ -111,7 +111,7 @@ export default function WhyChooseUs() {
 
                                             {/* Icon */}
                                             <div
-                                                className={`w-16 h-16 sm:w-20 sm:h-20 shrink-0 rounded-2xl flex items-center justify-center bg-gradient-to-br ${benefit.color} shadow-xl group-hover:scale-110 group-hover:rotate-6 transition-all duration-500`}
+                                                className={`w-16 h-16 sm:w-20 sm:h-20 shrink-0 rounded-2xl flex items-center justify-center ${benefit.color} shadow-xl group-hover:scale-110 group-hover:rotate-6 transition-all duration-500`}
                                             >
                                                 <Icon className="w-8 h-8 sm:w-10 sm:h-10 shrink-0 text-white" />
                                             </div>
@@ -153,7 +153,7 @@ export default function WhyChooseUs() {
                             <div
                                 className="text-2xl sm:text-4xl font-bold mb-1.5 sm:mb-2"
                                 style={{
-                                    background: "linear-gradient(90deg, var(--brand-blue), var(--brand-teal))",
+                                    background: "var(--brand-blue)",
                                     WebkitBackgroundClip: "text",
                                     WebkitTextFillColor: "transparent",
                                 }}
@@ -196,7 +196,7 @@ export default function WhyChooseUs() {
                             </p>
                             <Link
                                 href="/portfolio"
-                                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full text-sm sm:text-base font-semibold transition-all duration-300 hover:shadow-lg hover:-translate-y-0.5"
+                                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 rounded-md text-sm sm:text-base font-semibold transition-all duration-300 hover:-translate-y-0.5 rd-cta"
                                 style={{ backgroundColor: "var(--brand-blue)", color: "#fff" }}
                             >
                                 Browse our case studies
@@ -213,7 +213,7 @@ export default function WhyChooseUs() {
 
                     <Link
                         href="/contact"
-                        className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 sm:px-8 py-3.5 sm:py-4 rounded-2xl text-sm sm:text-base font-bold bg-gradient-to-r from-[#008ac1] to-[#00b5ca] text-white hover:shadow-xl hover:scale-105 transition-all duration-300"
+                        className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 sm:px-8 py-3.5 sm:py-4 rounded-2xl text-sm sm:text-base font-bold bg-[#4b277a] text-white transition-all duration-300 rd-cta"
                     >
                         Get Your Free Website Audit
                         <span>→</span>

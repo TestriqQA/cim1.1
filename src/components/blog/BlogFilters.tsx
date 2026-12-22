@@ -68,7 +68,7 @@ export default function BlogFilters({
             <div className="flex flex-wrap gap-2">
                 <button
                     onClick={() => onCategorySelect(null)}
-                    className="px-4 py-2 rounded-full font-medium text-sm transition-all duration-300 border"
+                    className="px-4 py-2 rounded-md font-medium text-sm transition-all duration-300 border"
                     style={{
                         backgroundColor: !selectedCategory ? "var(--brand-purple-btn)" : "transparent",
                         color: !selectedCategory ? "white" : "var(--foreground)",
@@ -96,7 +96,7 @@ export default function BlogFilters({
                     <button
                         key={cat.name}
                         onClick={() => onCategorySelect(cat.name)}
-                        className="px-4 py-2 rounded-full font-medium text-sm transition-all duration-300 border hover:border-[var(--brand-purple)]"
+                        className="px-4 py-2 rounded-md font-medium text-sm transition-all duration-300 border hover:border-[var(--brand-purple)]"
                         style={{
                             backgroundColor:
                                 selectedCategory === cat.name

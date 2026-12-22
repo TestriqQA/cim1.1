@@ -18,7 +18,7 @@ import { getHighlightMetrics } from "@/data/portfolio";
 // one column instead of the sections sprawling while the CTA stays centred.
 const container = "mx-auto w-full max-w-7xl px-4 sm:px-6 md:px-12 xl:px-20";
 const focusRing =
-  "focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#008ac1]";
+  "focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--rd-brand-text)";
 
 export default function PortfolioHero() {
   const highlights = getHighlightMetrics();
@@ -99,7 +99,7 @@ export default function PortfolioHero() {
           <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
             <a
               href="#case-studies"
-              className={`${focusRing} inline-flex w-full items-center justify-center gap-2 rounded-lg px-5 py-3 text-sm font-semibold text-white transition-opacity duration-300 hover:opacity-90 sm:w-auto`}
+              className={`rd-cta ${focusRing} inline-flex w-full items-center justify-center gap-2 rounded-lg px-5 py-3 text-sm font-semibold text-white transition-opacity duration-300 hover:opacity-90 sm:w-auto`}
               style={{ backgroundColor: "var(--brand-blue-btn)" }}
             >
               Browse the work

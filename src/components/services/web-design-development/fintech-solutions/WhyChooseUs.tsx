@@ -12,7 +12,7 @@ const whyHeader: WhyHeader = {
     intro: "We combine deep financial domain knowledge with elite engineering to build platforms that investors trust.",
 };
 
-// Every card was the same light sky blue (#0ea5e9, white icon 2.8:1); the tiles now use
+// Every card was the same light sky blue (#7447c0, white icon 2.8:1); the tiles now use
 // three deeper blues from the page's palette (4.1–8.6:1) so each card has its own colour.
 const reasons: Reason[] = [
     {
@@ -20,8 +20,8 @@ const reasons: Reason[] = [
         title: "Bank-Grade Security",
         description: "We implement defense-in-depth strategies including 256-bit encryption, MFA, and real-time threat monitoring to protect assets.",
         features: ["End-to-End Encryption", "SOC 2-Aligned", "IAM Controls"],
-        color: "from-[#0284c7] to-[#0369a1]",
-        iconColor: "#0284c7",
+        color: "bg-[#4b277a] ",
+        iconColor: "#7447c1",
     },
     {
         icon: Scale,
@@ -29,16 +29,16 @@ const reasons: Reason[] = [
         href: "/services/web-design-development/business-corporate",
         description: "Our architectures are built to meet global financial regulations including GDPR, PSD2, PCI-DSS, and local banking standards.",
         features: ["GDPR & CCPA", "PCI-DSS Level 1", "Cross-border Laws"],
-        color: "from-[#006d97] to-[#00557a]",
-        iconColor: "#006d97",
+        color: "bg-[#4b277a] ",
+        iconColor: "#7447c5",
     },
     {
         icon: Zap,
         title: "High-Frequency Performance",
         description: "Engineered for low latency and high concurrency. We ensure your platform executes transactions in milliseconds.",
         features: ["<100ms Latency", "High Throughput", "High Availability"],
-        color: "from-[#2563eb] to-[#1d4ed8]",
-        iconColor: "#2563eb",
+        color: "bg-[#4b277a] ",
+        iconColor: "#7447b1",
     },
     {
         icon: Network,
@@ -46,8 +46,8 @@ const reasons: Reason[] = [
         href: "/services/web-design-development/saas-development-services",
         description: "Microservices-ready infrastructure that grows with your AUM (Assets Under Management) and user base without downtime.",
         features: ["Auto-scaling", "Modular Codebase", "Global CDN"],
-        color: "from-[#0284c7] to-[#0369a1]",
-        iconColor: "#0284c7",
+        color: "bg-[#4b277a] ",
+        iconColor: "#7447c1",
     },
 ];
 
@@ -121,8 +121,8 @@ export default function WhyChooseUs() {
                     <div
                         className="inline-flex items-center gap-2 px-4 py-2 rounded-full mb-6 border"
                         style={{
-                            backgroundColor: "color-mix(in srgb, #0ea5e9 5%, transparent)",
-                            borderColor: "color-mix(in srgb, #0ea5e9 20%, transparent)",
+                            backgroundColor: "color-mix(in srgb, #7447c0 5%, transparent)",
+                            borderColor: "color-mix(in srgb, #7447c0 20%, transparent)",
                         }}
                     >
                         <Trophy className="w-4 h-4" aria-hidden="true" style={{ color: "var(--accent-sky-text)" }} />
@@ -169,7 +169,7 @@ export default function WhyChooseUs() {
                                     "--card-accent": reason.iconColor,
                                 } as CSSProperties}
                             >
-                                <div className={`${isLead ? "w-20 h-20" : "w-16 h-16"} rounded-2xl flex items-center justify-center mb-6 bg-gradient-to-br ${reason.color}`}>
+                                <div className={`${isLead ? "w-20 h-20" : "w-16 h-16"} rounded-2xl flex items-center justify-center mb-6 ${reason.color}`}>
                                     <Icon className={`${isLead ? "w-10 h-10" : "w-8 h-8"} text-white`} aria-hidden="true" />
                                 </div>
 
@@ -265,7 +265,7 @@ export default function WhyChooseUs() {
                         )}
                         <Link
                             href={whyCta.href ?? "/contact"}
-                            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 sm:px-8 py-4 rounded-full font-semibold text-white text-sm sm:text-lg text-center bg-gradient-to-r from-[#006d97] to-[#00557a] transition-all duration-300 hover:scale-105 hover:shadow-xl hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-xl focus-visible:brightness-120"
+                            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 sm:px-8 py-4 rounded-md font-semibold text-white text-sm sm:text-lg text-center bg-[#4b277a] transition-all duration-300 hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-xl focus-visible:brightness-120 rd-cta"
                         >
                             {whyCta.label}
                             <ArrowRight className="w-5 h-5 flex-shrink-0" aria-hidden="true" />

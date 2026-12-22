@@ -12,8 +12,8 @@ const whyHeader: WhyHeader = {
     intro: "We combine real estate industry knowledge with cutting-edge technology to deliver exceptional results.",
 };
 
-// Tiles in deeper teals of the page palette (#0d9488 / #0891b2 / #0f766e) so the white
-// icons pass 3:1; the old light ends (#2dd4bf, #5eead4) were 1.4–1.9:1. Each card's
+// Tiles in deeper teals of the page palette (#5c3596 / #5c3591 / #5c3597) so the white
+// icons pass 3:1; the old light ends (#5c3598, #5eead4) were 1.4–1.9:1. Each card's
 // three highlights are kept (the lead's as its panel, the others as tags).
 const reasons: Reason[] = [
     {
@@ -21,48 +21,48 @@ const reasons: Reason[] = [
         title: "Real Estate Expertise",
         description: <>Deep understanding of property marketing, MLS integration, and <Link href="/services/performance-marketing" className="underline underline-offset-2 hover:underline">lead generation</Link> strategies tailored for real estate professionals.</>,
         features: ["Market insights", <Link key="lead" href="/services/performance-marketing" className="underline underline-offset-2 hover:underline">Lead generation</Link>, "Analytics"],
-        color: "from-[#0d9488] to-[#0f766e]",
-        iconColor: "#0d9488",
+        color: "bg-[#4b277a] ",
+        iconColor: "#5c3596",
     },
     {
         icon: Search,
         title: "Lightning Fast Search",
         description: "Optimized search algorithms that filter thousands of listings instantly with intelligent auto-suggestions and real-time results.",
         features: ["Smart filters", "Instant results", "Auto-suggest"],
-        color: "from-[#0891b2] to-[#0e7490]",
-        iconColor: "#0891b2",
+        color: "bg-[#4b277a] ",
+        iconColor: "#5c3591",
     },
     {
         icon: ShieldCheck,
         title: "MLS/IDX Compliance",
         description: "Fully compliant integrations with major MLS systems and data standards, ensuring seamless and secure property data synchronization.",
         features: ["Certified", "Secure sync", "Standards"],
-        color: "from-[#0f766e] to-[#115e59]",
-        iconColor: "#0f766e",
+        color: "bg-[#4b277a] ",
+        iconColor: "#5c3597",
     },
     {
         icon: Target,
         title: "Lead Conversion Focus",
         description: "Every feature designed to capture and convert property seekers into clients with strategic CTAs and engagement tools.",
         features: ["Strategic CTAs", "Engagement", "Conversion"],
-        color: "from-[#0d9488] to-[#0f766e]",
-        iconColor: "#0d9488",
+        color: "bg-[#4b277a] ",
+        iconColor: "#5c3596",
     },
     {
         icon: Network,
         title: "Scalable Architecture",
         description: "Platforms that grow with your business, from startup to enterprise, with robust infrastructure and performance optimization.",
         features: ["Growth ready", <Link key="enterprise" href="/services/web-design-development/business-corporate" className="underline underline-offset-2 hover:underline">Enterprise</Link>, "Optimized"],
-        color: "from-[#0891b2] to-[#0e7490]",
-        iconColor: "#0891b2",
+        color: "bg-[#4b277a] ",
+        iconColor: "#5c3591",
     },
     {
         icon: Video,
         title: "Virtual Tour Ready",
         description: "Seamless integration with Matterport, 3D Vista, and other tour platforms for immersive property showcasing experiences.",
         features: ["3D tours", "Virtual walks", "Immersive"],
-        color: "from-[#0f766e] to-[#115e59]",
-        iconColor: "#0f766e",
+        color: "bg-[#4b277a] ",
+        iconColor: "#5c3597",
     },
 ];
 
@@ -136,8 +136,8 @@ export default function WhyChooseUs() {
                     <div
                         className="inline-flex items-center gap-2 px-4 py-2 rounded-full mb-6 border"
                         style={{
-                            backgroundColor: "color-mix(in srgb, #0d9488 5%, transparent)",
-                            borderColor: "color-mix(in srgb, #0d9488 20%, transparent)",
+                            backgroundColor: "color-mix(in srgb, #5c3596 5%, transparent)",
+                            borderColor: "color-mix(in srgb, #5c3596 20%, transparent)",
                         }}
                     >
                         <Trophy className="w-4 h-4" aria-hidden="true" style={{ color: "var(--accent-teal-text)" }} />
@@ -184,7 +184,7 @@ export default function WhyChooseUs() {
                                     "--card-accent": reason.iconColor,
                                 } as CSSProperties}
                             >
-                                <div className={`${isLead ? "w-20 h-20" : "w-16 h-16"} rounded-2xl flex items-center justify-center mb-6 bg-gradient-to-br ${reason.color}`}>
+                                <div className={`${isLead ? "w-20 h-20" : "w-16 h-16"} rounded-2xl flex items-center justify-center mb-6 ${reason.color}`}>
                                     <Icon className={`${isLead ? "w-10 h-10" : "w-8 h-8"} text-white`} aria-hidden="true" />
                                 </div>
 
@@ -280,7 +280,7 @@ export default function WhyChooseUs() {
                         )}
                         <Link
                             href={whyCta.href ?? "/contact"}
-                            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 sm:px-8 py-4 rounded-full font-semibold text-white text-sm sm:text-lg text-center bg-gradient-to-r from-[#0f766e] to-[#115e59] transition-all duration-300 hover:scale-105 hover:shadow-xl hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-xl focus-visible:brightness-120"
+                            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 sm:px-8 py-4 rounded-md font-semibold text-white text-sm sm:text-lg text-center bg-[#4b277a] transition-all duration-300 hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-xl focus-visible:brightness-120 rd-cta"
                         >
                             {whyCta.label}
                             <ArrowRight className="w-5 h-5 flex-shrink-0" aria-hidden="true" />

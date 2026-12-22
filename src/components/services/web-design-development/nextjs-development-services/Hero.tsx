@@ -40,7 +40,7 @@ export default function Hero() {
                 <div
                     className="absolute inset-0 opacity-[0.03]"
                     style={{
-                        backgroundImage: `linear-gradient(#61dafb 1px, transparent 1px), linear-gradient(90deg, #61dafb 1px, transparent 1px)`,
+                        backgroundImage: `none`,
                         backgroundSize: "60px 60px",
                     }}
                 />
@@ -65,7 +65,7 @@ export default function Hero() {
                         <div
                             className="inline-flex items-center gap-2 px-4 py-2 rounded-full border"
                             style={{
-                                background: "linear-gradient(135deg, color-mix(in srgb, #61dafb 10%, transparent), color-mix(in srgb, #000000 5%, transparent))",
+                                background: "color-mix(in srgb, #4b277a 10%, transparent)",
                                 borderColor: "color-mix(in srgb, #61dafb 30%, transparent)",
                             }}
                         >
@@ -140,9 +140,9 @@ export default function Hero() {
                         <div className="flex flex-wrap gap-4 pt-4">
                             <Link
                                 href="/contact"
-                                className="group w-full sm:w-auto inline-flex items-center justify-center gap-2 min-h-12 sm:min-h-0 px-4 sm:px-6 py-2 sm:py-3 rounded-xl text-sm sm:text-base font-semibold transition-all duration-300 hover:scale-105 hover:shadow-xl hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-xl focus-visible:brightness-120"
+                                className="rd-cta group w-full sm:w-auto inline-flex items-center justify-center gap-2 min-h-12 sm:min-h-0 px-4 sm:px-6 py-2 sm:py-3 rounded-xl text-sm sm:text-base font-semibold transition-all duration-300 hover:scale-105 hover:shadow-xl hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-xl focus-visible:brightness-120"
                                 style={{
-                                    background: "linear-gradient(135deg, #61dafb, #00d4ff)",
+                                    background: "#4b277a",
                                     color: "#000000",
                                 }}
                             >
@@ -171,7 +171,7 @@ export default function Hero() {
                                 className="relative w-full max-w-lg aspect-square rounded-3xl overflow-hidden border"
                                 style={{
                                     borderColor: "color-mix(in srgb, #61dafb 30%, var(--border-color))",
-                                    background: "linear-gradient(135deg, color-mix(in srgb, #61dafb 5%, var(--card-bg)), var(--card-bg))",
+                                    background: "color-mix(in srgb, #4b277a 5%, var(--card-bg))",
                                 }}
                             >
                                 <Image
@@ -194,9 +194,9 @@ export default function Hero() {
                                 <div className="flex items-center gap-3">
                                     <div
                                         className="w-12 h-12 rounded-xl flex items-center justify-center"
-                                        style={{ background: "linear-gradient(135deg, #61dafb, #00d4ff)" }}
+                                        style={{ background: "#4b277a" }}
                                     >
-                                        <CheckCircle2 className="w-6 h-6 text-black" />
+                                        <CheckCircle2 className="w-6 h-6 text-white" />
                                     </div>
                                     <div>
                                         <p className="font-semibold" style={{ color: "var(--foreground)" }}>
@@ -220,7 +220,7 @@ export default function Hero() {
                                 <div className="flex items-center gap-3">
                                     <div
                                         className="w-12 h-12 rounded-xl flex items-center justify-center"
-                                        style={{ background: "linear-gradient(135deg, #000000, #333333)" }}
+                                        style={{ background: "#000000" }}
                                     >
                                         <Route className="w-6 h-6 text-white" aria-hidden="true" />
                                     </div>

@@ -6,7 +6,7 @@ import Image from "next/image";
 
 export default function Hero() {
     // Content SEO Emerald theme color
-    const contentEmerald = "#10b981";
+    const contentEmerald = "#5c359a";
 
     return (
         <section
@@ -21,7 +21,7 @@ export default function Hero() {
                 <div
                     className="absolute inset-0 opacity-[0.03]"
                     style={{
-                        backgroundImage: `linear-gradient(${contentEmerald} 1px, transparent 1px), linear-gradient(90deg, ${contentEmerald} 1px, transparent 1px)`,
+                        backgroundImage: `none`,
                         backgroundSize: "40px 40px",
                     }}
                 />
@@ -136,8 +136,8 @@ export default function Hero() {
                         <div className="flex flex-wrap items-center justify-center lg:justify-start gap-4 animate-slideUp delay-300">
                             <Link
                                 href="/contact"
-                                className="w-full sm:w-auto inline-flex items-center justify-center px-6 sm:px-8 py-3 sm:py-4 rounded-full font-semibold text-white transition-all transform hover:scale-105 hover:shadow-lg"
-                                style={{ backgroundColor: "#15803d" }}
+                                className="w-full sm:w-auto inline-flex items-center justify-center px-6 sm:px-8 py-3 sm:py-4 rounded-md font-semibold text-white transition-all transform rd-cta"
+                                style={{ backgroundColor: "#5c35a0" }}
                             >
                                 Get My Free Content Audit Today
                                 <ArrowRight className="w-5 h-5 ml-2" />
@@ -145,7 +145,7 @@ export default function Hero() {
 
                             <Link
                                 href="#process"
-                                className="w-full sm:w-auto inline-flex items-center justify-center px-6 sm:px-8 py-3 sm:py-4 rounded-full font-semibold border transition-all hover:bg-accent"
+                                className="w-full sm:w-auto inline-flex items-center justify-center px-6 sm:px-8 py-3 sm:py-4 rounded-md font-semibold border transition-all hover:bg-accent"
                                 style={{
                                     borderColor: "var(--border-color)",
                                     color: "var(--foreground)"

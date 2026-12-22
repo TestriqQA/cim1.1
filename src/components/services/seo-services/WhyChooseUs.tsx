@@ -14,7 +14,7 @@ export default function WhyChooseUs() {
             title: "Data-Driven Organic Growth SEO",
             description: "We don't guess. We analyze. Using advanced tools (Semrush, Ahrefs, Python scripts), we reverse-engineer competitor success and identify gaps in the SERPs (Search Engine Results Pages) to give you a competitive edge.",
             highlight: "Analytics-First",
-            color: "#3b82f6",
+            color: "#7447b0",
         },
         {
             icon: ShieldCheck,
@@ -22,7 +22,7 @@ export default function WhyChooseUs() {
             title: "White Hat Organic SEO Services",
             description: <span>Safety first. We strictly adhere to Google's webmaster guidelines. Our ethical, White hat <Link href="/services/seo-services/link-building" className="underline underline-offset-2 hover:text-[var(--accent-green-text)] transition-colors">organic SEO services</Link> protect your site from penalties while building a "moat" around your rankings that survives core updates.</span>,
             highlight: "Google Compliant",
-            color: "#10b981",
+            color: "#5c359a",
         },
         {
             icon: Zap,
@@ -30,7 +30,7 @@ export default function WhyChooseUs() {
             title: "Technical Excellence",
             description: <span>Our team has delivered rigorously tested web architectures for clients. We speak the language of developers, ensuring your <Link href="/services/seo-services/technical-seo-services" className="underline underline-offset-2 hover:text-[var(--accent-green-text)] transition-colors">Technical SEO Audit</Link> translates into perfect code, schema, and Core Web Vitals scores.</span>,
             highlight: "Dev-Ready Code",
-            color: "#8b5cf6",
+            color: "#7447b8",
         },
         {
             icon: BarChart3,
@@ -38,17 +38,17 @@ export default function WhyChooseUs() {
             title: "Continuous Optimization",
             description: <span>SEO is a marathon, not a sprint. We provide Organic search engine optimization for growth that evolves. We monitor daily, adapting to algorithm shifts like the <Link href="/services/seo-services/seo-content-writing-services" className="underline underline-offset-2 hover:text-[var(--accent-green-text)] transition-colors">2026 Helpful Content Update</Link> to keep you ahead.</span>,
             highlight: "Always Improving",
-            color: "#f59e0b",
+            color: "#a93c96",
         },
     ];
 
     // Map per-card brand hue (used for borders/glows/icons) to an AA-contrast
     // theme-aware token when the same hue is applied as TEXT.
     const textColorMap: Record<string, string> = {
-        "#3b82f6": "var(--brand-blue-text)",
-        "#10b981": "var(--accent-green-text)",
-        "#8b5cf6": "var(--accent-violet-text)",
-        "#f59e0b": "var(--accent-amber-text)",
+        "#7447b0": "var(--brand-blue-text)",
+        "#5c359a": "var(--accent-green-text)",
+        "#7447b8": "var(--accent-violet-text)",
+        "#a93c96": "var(--accent-amber-text)",
     };
 
     return (

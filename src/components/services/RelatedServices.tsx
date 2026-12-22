@@ -28,7 +28,7 @@ import { getServiceAccent } from "@/data/serviceAccents";
  * posts on the page's topic from src/data/serviceBlogLinks.ts, in the same card
  * style, so every service page also links into the blog.
  */
-const ACCENT_TEXT = "color-mix(in srgb, var(--related-accent, var(--secondary-text)) 55%, var(--foreground))";
+const ACCENT_TEXT = "var(--rd-brand-text)";
 
 export default function RelatedServices() {
     const pathname = usePathname();

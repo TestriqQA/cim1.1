@@ -59,7 +59,7 @@ export default function Hero() {
                             className="inline-flex items-center gap-2 px-4 py-2 rounded-full mb-6 border transition-colors"
                             style={{
                                 background:
-                                    "linear-gradient(90deg, color-mix(in srgb, var(--brand-purple) 8%, transparent), color-mix(in srgb, var(--brand-yellow) 8%, transparent))",
+                                    "color-mix(in srgb, var(--brand-purple) 8%, transparent)",
                                 borderColor: "color-mix(in srgb, var(--brand-purple) 20%, transparent)",
                                 color: "var(--brand-purple-text)",
                             }}
@@ -88,7 +88,7 @@ export default function Hero() {
                             className="w-32 h-1.5 mb-8 rounded-full lg:mx-0 mx-auto mt-4"
                             style={{
                                 background:
-                                    "linear-gradient(90deg, var(--brand-purple), var(--brand-blue))",
+                                    "var(--brand-purple)",
                             }}
                         />
 
@@ -172,7 +172,7 @@ export default function Hero() {
                             <div className="text-center">
                                 <div className="text-2xl md:text-3xl font-bold mb-1"
                                     style={{
-                                        background: "linear-gradient(90deg, var(--brand-purple), var(--brand-blue))",
+                                        background: "var(--brand-purple)",
                                         WebkitBackgroundClip: "text",
                                         color: "transparent",
                                     }}
@@ -186,7 +186,7 @@ export default function Hero() {
                             <div className="text-center">
                                 <div className="text-2xl md:text-3xl font-bold mb-1"
                                     style={{
-                                        background: "linear-gradient(90deg, var(--brand-purple), var(--brand-blue))",
+                                        background: "var(--brand-purple)",
                                         WebkitBackgroundClip: "text",
                                         color: "transparent",
                                     }}
@@ -200,7 +200,7 @@ export default function Hero() {
                             <div className="text-center">
                                 <div className="text-2xl md:text-3xl font-bold mb-1"
                                     style={{
-                                        background: "linear-gradient(90deg, var(--brand-purple), var(--brand-blue))",
+                                        background: "var(--brand-purple)",
                                         WebkitBackgroundClip: "text",
                                         color: "transparent",
                                     }}
@@ -215,11 +215,11 @@ export default function Hero() {
 
                         {/* CTA Buttons */}
                         <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
-                            <Link href="/contact" className="inline-flex items-center justify-center gap-2 px-6 py-3 md:px-8 md:py-4 rounded-full text-sm md:text-base font-semibold transition-all shadow-lg hover:shadow-xl hover:scale-105" style={{ background: "linear-gradient(135deg, var(--brand-purple), var(--brand-blue))", color: "white" }}>
+                            <Link href="/contact" className="inline-flex items-center justify-center gap-2 px-6 py-3 md:px-8 md:py-4 rounded-md text-sm md:text-base font-semibold transition-all rd-cta" style={{ background: "var(--brand-purple)", color: "white" }}>
                                 Start Your App Project
                                 <ArrowRight className="w-5 h-5" />
                             </Link>
-                            <Link href="#overview" className="inline-flex items-center justify-center gap-2 px-6 py-3 md:px-8 md:py-4 rounded-full text-sm md:text-base font-semibold border transition-all hover:scale-105" style={{ borderColor: "var(--border-color)", color: "var(--foreground)" }} onMouseEnter={(e) => (e.currentTarget.style.backgroundColor = "var(--hover-bg)")} onMouseLeave={(e) => (e.currentTarget.style.backgroundColor = "transparent")}>
+                            <Link href="#overview" className="inline-flex items-center justify-center gap-2 px-6 py-3 md:px-8 md:py-4 rounded-md text-sm md:text-base font-semibold border transition-all hover:scale-105" style={{ borderColor: "var(--border-color)", color: "var(--foreground)" }} onMouseEnter={(e) => (e.currentTarget.style.backgroundColor = "var(--hover-bg)")} onMouseLeave={(e) => (e.currentTarget.style.backgroundColor = "transparent")}>
                                 Learn More
                                 <ArrowRight className="w-5 h-5" />
                             </Link>

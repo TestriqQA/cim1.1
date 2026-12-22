@@ -14,7 +14,7 @@ import Link from "next/link";
 // gets its own colour by meaning: tech = sky, professional services = indigo, healthcare = red,
 // finance = green, recruiting & HR = violet. `color` is decorative only (top line, tints, hover border);
 // text uses the theme token (`text`), and the hover icon fill is a darker shade so white stays >= 4.5:1:
-// sky #0369a1 5.9:1, indigo #4338ca 7.9:1, red #b91c1c 6.5:1, green #047857 5.5:1, violet #7e22ce 7.0:1.
+// sky #7447c2 5.9:1, indigo #7447b6 7.9:1, red #b91c1c 6.5:1, green #5c359c 5.5:1, violet #7447be 7.0:1.
 type Solution = {
     icon: LucideIcon;
     key: string;
@@ -34,10 +34,10 @@ const solutions: Solution[] = [
         title: <Link href="/services/web-design-development/saas-development-services" className="hover:underline text-inherit">Technology & SaaS</Link>,
         description: "LinkedIn ads management for SaaS tailored to reach CTOs and IT decision-makers.",
         features: ["IT decision-maker targeting", "Product demo campaigns", "Webinar promotion", "Case study distribution"],
-        color: "#0EA5E9",
+        color: "#7447c0",
         text: "var(--accent-sky-text)",
-        hoverBorder: "hover:!border-[#0EA5E9]",
-        hoverFill: "group-hover:!bg-[#0369a1]",
+        hoverBorder: "hover:!border-[#7447c0]",
+        hoverFill: "group-hover:!bg-[#7447c2]",
     },
     {
         icon: Building2,
@@ -45,10 +45,10 @@ const solutions: Solution[] = [
         title: "Professional Services",
         description: "Targeted LinkedIn lead generation services for consulting, legal, and accounting firms.",
         features: ["Thought leadership", "Service awareness", "Partner recruitment", "Industry networking"],
-        color: "#6366F1",
+        color: "#7447b4",
         text: "var(--accent-indigo-text)",
-        hoverBorder: "hover:!border-[#6366F1]",
-        hoverFill: "group-hover:!bg-[#4338ca]",
+        hoverBorder: "hover:!border-[#7447b4]",
+        hoverFill: "group-hover:!bg-[#7447b6]",
     },
     {
         icon: Stethoscope,
@@ -67,10 +67,10 @@ const solutions: Solution[] = [
         title: <Link href="/services/web-design-development/fintech-solutions" className="hover:underline text-inherit">Financial Services</Link>,
         description: "LinkedIn marketing for financial services designed to build high-level trust and authority.",
         features: ["Wealth advisors", "Corporate finance", "Investment products", "Fintech solutions"],
-        color: "#10B981",
+        color: "#5c359a",
         text: "var(--accent-green-text)",
-        hoverBorder: "hover:!border-[#10B981]",
-        hoverFill: "group-hover:!bg-[#047857]",
+        hoverBorder: "hover:!border-[#5c359a]",
+        hoverFill: "group-hover:!bg-[#5c359c]",
     },
     {
         icon: Briefcase,
@@ -78,10 +78,10 @@ const solutions: Solution[] = [
         title: <Link href="/services/web-design-development/business-corporate" className="hover:underline text-inherit">Recruiting & HR</Link>,
         description: "Dominate LinkedIn recruitment advertising services to attract top global talent.",
         features: ["Employer branding", "Job promotion", "Talent acquisition", "Company culture"],
-        color: "#A855F7",
+        color: "#7447bc",
         text: "var(--accent-violet-text)",
-        hoverBorder: "hover:!border-[#A855F7]",
-        hoverFill: "group-hover:!bg-[#7e22ce]",
+        hoverBorder: "hover:!border-[#7447bc]",
+        hoverFill: "group-hover:!bg-[#7447be]",
     },
 ];
 

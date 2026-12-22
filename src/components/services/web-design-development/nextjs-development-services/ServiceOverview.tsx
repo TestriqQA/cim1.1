@@ -45,7 +45,7 @@ export default function ServiceOverview() {
                 <div
                     className="absolute inset-0"
                     style={{
-                        backgroundImage: `radial-gradient(circle at 2px 2px, #61dafb 1px, transparent 0)`,
+                        backgroundImage: `none`,
                         backgroundSize: "48px 48px",
                     }}
                 />
@@ -95,14 +95,14 @@ export default function ServiceOverview() {
                         return (
                             <div
                                 key={idx}
-                                className="p-6 md:p-8 rounded-2xl border border-[var(--border-color)] transition duration-200 ease-out hover:border-[#61dafb] hover:-translate-y-1 motion-reduce:transition-colors motion-reduce:hover:translate-y-0"
+                                className="p-6 md:p-8 rounded-2xl border border-[var(--border-color)] transition duration-200 ease-out hover:border-(--rd-brand-text) hover:-translate-y-1 motion-reduce:transition-colors motion-reduce:hover:translate-y-0"
                                 style={{ backgroundColor: "var(--card-bg)" }}
                             >
                                 <div
                                     className="w-14 h-14 rounded-xl flex items-center justify-center mb-4"
-                                    style={{ background: "linear-gradient(135deg, #61dafb, #00d4ff)" }}
+                                    style={{ background: "#4b277a" }}
                                 >
-                                    <Icon className="w-7 h-7 text-black" aria-hidden="true" />
+                                    <Icon className="w-7 h-7 text-white" aria-hidden="true" />
                                 </div>
                                 <h3
                                     className="text-xl font-bold mb-2"

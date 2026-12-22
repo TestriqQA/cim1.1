@@ -87,7 +87,7 @@ export default function WhyChooseUs() {
                                 style={{ backgroundColor: "var(--background)" }}
                             >
                                 <div
-                                    className="w-12 h-12 rounded-xl flex items-center justify-center mb-5 transition-colors duration-300 motion-reduce:transition-none group-hover:!bg-[#c2410c]"
+                                    className="w-12 h-12 rounded-xl flex items-center justify-center mb-5 transition-colors duration-300 motion-reduce:transition-none group-hover:!bg-[#a93c9d]"
                                     style={{ backgroundColor: `${amazonOrange}15` }}
                                 >
                                     <Icon aria-hidden="true" className="w-6 h-6 transition-colors duration-300 motion-reduce:transition-none group-hover:!text-white" style={{ color: "var(--accent-orange-text)" }} />

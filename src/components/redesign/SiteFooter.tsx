@@ -32,7 +32,7 @@ export default function SiteFooter() {
   return (
     <footer className="bg-(--rd-footer) text-white">
       <div className="mx-auto px-6 md:px-12 xl:px-16">
-        <div className="grid gap-x-12 gap-y-10 py-12 md:grid-cols-2 lg:grid-cols-4 lg:py-16">
+        <div className="grid gap-x-12 gap-y-10 py-12 md:grid-cols-2 lg:grid-cols-[1fr_1fr_0.8fr_1.2fr] lg:gap-x-8 lg:py-16 xl:grid-cols-4 xl:gap-x-12">
           <div>
             <Link href="/" className="inline-block">
               <Image src="/images/CIM-LOGO-White.png" alt="CIM Logo" width={1235} height={512} sizes="180px" className="h-[70px] w-auto" />

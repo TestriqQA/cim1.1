@@ -111,7 +111,7 @@ export default function HeadlessTraditionalCMSPage() {
     );
 
     return (
-        <main style={{ "--page-selection-bg": "#9333ea" } as React.CSSProperties}>
+        <main style={{ "--page-selection-bg": "#7447bd" } as React.CSSProperties}>
             <script
                 type="application/ld+json"
                 dangerouslySetInnerHTML={{ __html: JSON.stringify(cmsSchema) }}

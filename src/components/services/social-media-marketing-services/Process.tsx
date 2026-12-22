@@ -61,7 +61,7 @@ export default function Process() {
                         className="inline-flex items-center gap-2 px-4 py-2 rounded-full mb-6 border"
                         style={{
                             background:
-                                "linear-gradient(90deg, color-mix(in srgb, var(--brand-teal) 8%, transparent), color-mix(in srgb, var(--brand-teal) 8%, transparent))",
+                                "color-mix(in srgb, var(--brand-teal) 8%, transparent)",
                             borderColor: "color-mix(in srgb, var(--brand-teal) 20%, transparent)",
                             color: "var(--accent-teal-text)",
                         }}
@@ -77,7 +77,7 @@ export default function Process() {
                     <div
                         className="w-24 h-1.5 mx-auto mb-8 rounded-full"
                         style={{
-                            background: "linear-gradient(90deg, var(--brand-teal), var(--brand-teal))",
+                            background: "var(--brand-teal)",
                         }}
                     />
                 </div>
@@ -127,9 +127,9 @@ export default function Process() {
                                     bright brand teal would not). Opaque, so the line
                                     stops at its edge. On hover it fills solid teal and
                                     the number turns very dark teal #042f2e (5.8:1 on
-                                    #00b5ca; white would be 2.5:1). Colours are classes,
+                                    #5c35a5; white would be 2.5:1). Colours are classes,
                                     not inline styles, so hover can change them. */}
-                                <div className="relative z-10 w-12 h-12 rounded-full flex items-center justify-center flex-shrink-0 border-2 text-base font-bold border-[var(--brand-teal)] bg-[color-mix(in_srgb,var(--brand-teal)_15%,var(--background))] text-[var(--accent-teal-text)] transition-[background-color,color] duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none group-hover:bg-[var(--brand-teal)] group-hover:text-[#042f2e] group-focus-within:bg-[var(--brand-teal)] group-focus-within:text-[#042f2e]">
+                                <div className="relative z-10 w-12 h-12 rounded-full flex items-center justify-center flex-shrink-0 border-2 text-base font-bold border-[var(--brand-teal)] bg-[color-mix(in_srgb,var(--brand-teal)_15%,var(--background))] text-[var(--accent-teal-text)] transition-[background-color,color] duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none group-hover:bg-[var(--brand-teal)] group-hover:text-[#17121f] group-focus-within:bg-[var(--brand-teal)] group-focus-within:text-[#17121f]">
                                     <span className="sr-only">Step </span>
                                     {step.number}
                                 </div>
@@ -144,7 +144,7 @@ export default function Process() {
                                             aria-hidden="true"
                                             className="w-12 h-12 rounded-xl flex items-center justify-center flex-shrink-0"
                                             style={{
-                                                background: "linear-gradient(135deg, var(--brand-teal), var(--brand-teal))",
+                                                background: "var(--brand-teal)",
                                             }}
                                         >
                                             <Icon className="w-6 h-6 text-white" />

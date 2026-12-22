@@ -159,8 +159,8 @@ export default function Hero() {
                             className="inline-flex items-center gap-2 px-4 py-2 rounded-full mb-6 border transition-colors"
                             style={{
                                 background:
-                                    "linear-gradient(90deg, color-mix(in srgb, #3b82f6 8%, transparent), color-mix(in srgb, #6366f1 8%, transparent))",
-                                borderColor: "color-mix(in srgb, #3b82f6 20%, transparent)",
+                                    "color-mix(in srgb, #4b277a 8%, transparent)",
+                                borderColor: "color-mix(in srgb, #7447b0 20%, transparent)",
                                 color: "var(--brand-blue-text)",
                             }}
                         >
@@ -230,7 +230,7 @@ export default function Hero() {
                         <div className="flex flex-col sm:flex-row gap-4 lg:justify-start justify-center">
                             <Link
                                 href={hero.cta.href}
-                                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 py-3 sm:px-6 md:px-8 md:py-4 rounded-2xl text-sm md:text-base font-semibold text-center bg-gradient-to-r from-[#2563eb] to-[#1d4ed8] text-white transition-all duration-300 hover:scale-105 hover:shadow-xl hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-xl focus-visible:brightness-120"
+                                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 py-3 sm:px-6 md:px-8 md:py-4 rounded-2xl text-sm md:text-base font-semibold text-center bg-[#4b277a] text-white transition-all duration-300 hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-xl focus-visible:brightness-120 rd-cta"
                             >
                                 {hero.cta.label}
                                 <ArrowRight className="w-5 h-5 flex-shrink-0" aria-hidden="true" />
@@ -267,7 +267,7 @@ export default function Hero() {
                                         <Link
                                             key={chip.text}
                                             href={chip.href}
-                                            className="flex items-center gap-2 px-3 py-2 rounded-lg border border-[#3b82f6]/30 transition-colors duration-200 hover:border-[#3b82f6] focus-visible:outline-none focus-visible:border-[#3b82f6]"
+                                            className="flex items-center gap-2 px-3 py-2 rounded-lg border border-(--rd-brand-text)/30 transition-colors duration-200 hover:border-(--rd-brand-text) focus-visible:outline-none focus-visible:border-(--rd-brand-text)"
                                             style={{ backgroundColor: "var(--card-bg)" }}
                                         >
                                             {inner}
@@ -275,7 +275,7 @@ export default function Hero() {
                                     ) : (
                                         <div
                                             key={chip.text}
-                                            className="flex items-center gap-2 px-3 py-2 rounded-lg border border-[#3b82f6]/30"
+                                            className="flex items-center gap-2 px-3 py-2 rounded-lg border border-(--rd-brand-text)/30"
                                             style={{ backgroundColor: "var(--card-bg)" }}
                                         >
                                             {inner}
@@ -298,7 +298,7 @@ export default function Hero() {
                                             <div
                                                 key={item.label}
                                                 className="flex flex-col items-center px-3 py-2 rounded-lg"
-                                                style={{ backgroundColor: "color-mix(in srgb, #3b82f6 10%, transparent)" }}
+                                                style={{ backgroundColor: "color-mix(in srgb, #7447b0 10%, transparent)" }}
                                             >
                                                 {ItemIcon ? (
                                                     <ItemIcon className="w-5 h-5 my-1" aria-hidden="true" style={{ color: "var(--brand-blue-text)" }} />

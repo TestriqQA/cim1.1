@@ -25,7 +25,7 @@ const solutions: Solution[] = [
         href: "/services/web-design-development",
         description: "Feature-rich property listing websites with advanced search, filtering, and MLS/IDX integration for real-time listing updates.",
         features: ["Advanced property search", "Interactive map views", "MLS/IDX integration", "Market analytics"],
-        color: "from-[#0d9488] to-[#0f766e]",
+        color: "bg-[#4b277a] ",
     },
     {
         icon: Users,
@@ -33,7 +33,7 @@ const solutions: Solution[] = [
         href: "/services/web-design-development/business-corporate",
         description: "Multi-agent management systems with individual agent profiles, commission tracking, and performance dashboards.",
         features: ["Agent profiles", "Commission tracking", "Lead distribution", "Role-based access"],
-        color: "from-[#0891b2] to-[#0e7490]",
+        color: "bg-[#4b277a] ",
     },
     {
         icon: Store,
@@ -41,21 +41,21 @@ const solutions: Solution[] = [
         href: "/services/web-design-development/ecommerce-development-company",
         description: "Multi-vendor platforms connecting buyers, sellers, agents, and developers with listing management and transaction tools.",
         features: ["Multi-vendor support", "Listing management", "Buyer/seller matching", "Secure transactions"],
-        color: "from-[#0f766e] to-[#115e59]",
+        color: "bg-[#4b277a] ",
     },
     {
         icon: House,
         title: "Property Management Systems",
         description: "Comprehensive systems for property managers with tenant portals, lease tracking, maintenance requests, and accounting.",
         features: ["Tenant portals", "Lease management", "Maintenance tracking", "Financial reporting"],
-        color: "from-[#0d9488] to-[#0f766e]",
+        color: "bg-[#4b277a] ",
     },
     {
         icon: Rotate3d,
         title: "Virtual Tours & 3D Showcase",
         description: "Immersive property experiences with 360° virtual tours, 3D walkthroughs, and interactive floor plans.",
         features: ["360° virtual tours", "Interactive floor plans", "Matterport integration", "Engagement analytics"],
-        color: "from-[#0891b2] to-[#0e7490]",
+        color: "bg-[#4b277a] ",
     },
 ];
 
@@ -199,11 +199,11 @@ export default function SolutionTypes() {
                                     tabIndex={isActive ? 0 : -1}
                                     onClick={() => select(idx)}
                                     className={`flex items-center justify-center gap-3 ${tabSizeClass} p-1.5 sm:flex-col sm:gap-2 sm:p-3 sm:min-h-[104px] rounded-xl border transition-colors duration-[400ms] ease-in-out motion-reduce:transition-none focus-visible:outline-none ${isActive
-                                        ? "bg-[#0f766e] border-[#0f766e] text-white focus-visible:brightness-120"
-                                        : "bg-[var(--card-bg)] border-[var(--border-color)] text-[var(--foreground)] hover:border-[#0d9488] focus-visible:border-[#0d9488]"
-                                        }`}
+ ? "bg-(--rd-brand) border-(--rd-brand) text-white focus-visible:brightness-120"
+ : "bg-[var(--card-bg)] border-[var(--border-color)] text-[var(--foreground)] hover:border-(--rd-brand-text) focus-visible:border-[#5c3596]"
+ }`}
                                 >
-                                    <span className={`w-8 h-8 lg:w-10 lg:h-10 rounded-lg flex items-center justify-center flex-shrink-0 bg-gradient-to-br ${solution.color}`}>
+                                    <span className={`w-8 h-8 lg:w-10 lg:h-10 rounded-lg flex items-center justify-center flex-shrink-0 ${solution.color}`}>
                                         <Icon className="w-4 h-4 lg:w-5 lg:h-5 text-white" aria-hidden="true" />
                                     </span>
                                     <span className="sr-only sm:not-sr-only text-xs sm:text-center lg:text-sm font-semibold leading-tight">
@@ -276,7 +276,7 @@ export default function SolutionTypes() {
                                                 1536px so the text lines don't get too long */}
                                             <div
                                                 aria-hidden="true"
-                                                className={`hidden lg:flex self-stretch min-h-56 rounded-2xl items-center justify-center bg-gradient-to-br ${solution.color}`}
+                                                className={`hidden lg:flex self-stretch min-h-56 rounded-2xl items-center justify-center ${solution.color}`}
                                             >
                                                 <Icon className="w-20 h-20 text-white" />
                                             </div>
@@ -302,7 +302,7 @@ export default function SolutionTypes() {
                         )}
                         <Link
                             href={solutionsCta.href ?? "/contact"}
-                            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 sm:px-8 py-4 rounded-full font-semibold text-white text-sm sm:text-lg text-center bg-gradient-to-r from-[#0f766e] to-[#115e59] transition-all duration-300 hover:scale-105 hover:shadow-xl hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-xl focus-visible:brightness-120"
+                            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 sm:px-8 py-4 rounded-md font-semibold text-white text-sm sm:text-lg text-center bg-[#4b277a] transition-all duration-300 hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-xl focus-visible:brightness-120 rd-cta"
                         >
                             {solutionsCta.label}
                             <ArrowRight className="w-5 h-5 flex-shrink-0" aria-hidden="true" />

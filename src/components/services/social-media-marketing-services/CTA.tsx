@@ -28,7 +28,7 @@ export default function CTA() {
                             className="inline-flex items-center gap-2 px-2.5 sm:px-4 py-2 rounded-full mb-6 border"
                             style={{
                                 background:
-                                    "linear-gradient(90deg, color-mix(in srgb, var(--brand-teal) 8%, transparent), color-mix(in srgb, var(--brand-teal) 8%, transparent))",
+                                    "color-mix(in srgb, var(--brand-teal) 8%, transparent)",
                                 borderColor: "color-mix(in srgb, var(--brand-teal) 20%, transparent)",
                                 color: "var(--accent-teal-text)",
                             }}
@@ -43,7 +43,7 @@ export default function CTA() {
                                 className="bg-clip-text text-transparent"
                                 style={{
                                     background:
-                                        "linear-gradient(90deg, var(--brand-teal), var(--brand-cyan), var(--brand-teal))",
+                                        "var(--brand-teal)",
                                     WebkitBackgroundClip: "text",
                                     color: "transparent",
                                 }}
@@ -61,7 +61,7 @@ export default function CTA() {
                         <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
                             <Link
                                 href="/contact"
-                                className="w-full sm:w-auto block sm:inline-flex text-center items-center justify-center gap-2 px-3 sm:px-6 py-4 rounded-2xl text-sm md:text-base font-semibold bg-gradient-to-r from-[#008ac1] to-[#00b5ca] text-white"
+                                className="w-full sm:w-auto block sm:inline-flex text-center items-center justify-center gap-2 px-3 sm:px-6 py-4 rounded-2xl text-sm md:text-base font-semibold bg-[#4b277a] text-white rd-cta"
                             >
                                 Book Your Free Strategy Session
                                 <ArrowRight className="w-5 h-5 flex-shrink-0 inline align-middle ml-2 sm:ml-0" />
@@ -109,7 +109,7 @@ export default function CTA() {
                             <div
                                 className="text-4xl font-bold mb-2"
                                 style={{
-                                    background: "linear-gradient(90deg, var(--brand-teal), var(--brand-teal))",
+                                    background: "var(--brand-teal)",
                                     WebkitBackgroundClip: "text",
                                     color: "transparent",
                                 }}

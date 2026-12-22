@@ -38,7 +38,7 @@ const solutions: Solution[] = [
             </>
         ),
         features: ["45% mobile conversion uplift", "Google Pay integration", "AR product previews", "1-click checkout"],
-        color: "from-[#16a34a] to-[#15803d]",
+        color: "bg-[#4b277a] ",
     },
     {
         icon: Building2,
@@ -46,7 +46,7 @@ const solutions: Solution[] = [
         href: "/services/mobile-app-development/enterprise-application-development-services",
         description: "Streamline workflows with secure enterprise mobility solutions. We build employee portals, inventory trackers, and CRM apps integrated with your existing ERP.",
         features: ["Employee portals", "Inventory trackers", "CRM integration", "Secure data handling"],
-        color: "from-[#0d9488] to-[#0f766e]",
+        color: "bg-[#4b277a] ",
     },
     {
         icon: Heart,
@@ -62,7 +62,7 @@ const solutions: Solution[] = [
             </>
         ),
         features: ["Telemedicine features", "HIPAA compliance", "Secure health records", "Appointment booking"],
-        color: "from-[#65a30d] to-[#4d7c0f]",
+        color: "bg-[#4b277a] ",
     },
     {
         icon: Wallet,
@@ -77,7 +77,7 @@ const solutions: Solution[] = [
                 Bank-grade security
             </Link>,
         ],
-        color: "from-[#16a34a] to-[#15803d]",
+        color: "bg-[#4b277a] ",
     },
     {
         icon: Gamepad2,
@@ -85,14 +85,14 @@ const solutions: Solution[] = [
         href: "/services/web-design-development/entertainment-media",
         description: "Immersive 2D/3D games built with Unity and native Android NDK. High-performance rendering for lag-free multiplayer experiences.",
         features: ["Unity & Native NDK", "High-performance rendering", "Multiplayer support", "Immersive 3D graphics"],
-        color: "from-[#0d9488] to-[#0f766e]",
+        color: "bg-[#4b277a] ",
     },
     {
         icon: Cpu,
         title: "On-Device AI and Machine Learning",
         description: "Leverage TensorFlow Lite and ML Kit for offline smarts. Features include image recognition, voice assistants, and predictive text without server costs.",
         features: ["TensorFlow Lite", "Offline capabilities", "Image recognition", "Voice assistants"],
-        color: "from-[#65a30d] to-[#4d7c0f]",
+        color: "bg-[#4b277a] ",
     },
 ];
 
@@ -239,11 +239,11 @@ export default function SolutionTypes() {
                                     tabIndex={isActive ? 0 : -1}
                                     onClick={() => select(idx)}
                                     className={`flex items-center justify-center gap-3 ${tabSizeClass} p-1.5 sm:flex-col sm:gap-2 sm:p-3 sm:min-h-[104px] rounded-xl border transition-colors duration-[400ms] ease-in-out motion-reduce:transition-none focus-visible:outline-none ${isActive
-                                        ? "bg-[#047857] border-[#047857] text-white focus-visible:brightness-120"
-                                        : "bg-[var(--card-bg)] border-[var(--border-color)] text-[var(--foreground)] hover:border-[#3DDC84] focus-visible:border-[#3DDC84]"
-                                        }`}
+ ? "bg-(--rd-brand) border-(--rd-brand) text-white focus-visible:brightness-120"
+ : "bg-[var(--card-bg)] border-[var(--border-color)] text-[var(--foreground)] hover:border-(--rd-brand-text) focus-visible:border-[#3DDC84]"
+ }`}
                                 >
-                                    <span className={`w-8 h-8 lg:w-10 lg:h-10 rounded-lg flex items-center justify-center flex-shrink-0 bg-gradient-to-br ${solution.color}`}>
+                                    <span className={`w-8 h-8 lg:w-10 lg:h-10 rounded-lg flex items-center justify-center flex-shrink-0 ${solution.color}`}>
                                         <Icon className="w-4 h-4 lg:w-5 lg:h-5 text-white" aria-hidden="true" />
                                     </span>
                                     <span className="sr-only sm:not-sr-only text-xs sm:text-center lg:text-sm font-semibold leading-tight">
@@ -316,7 +316,7 @@ export default function SolutionTypes() {
                                                 1536px so the text lines don't get too long */}
                                             <div
                                                 aria-hidden="true"
-                                                className={`hidden lg:flex self-stretch min-h-56 rounded-2xl items-center justify-center bg-gradient-to-br ${solution.color}`}
+                                                className={`hidden lg:flex self-stretch min-h-56 rounded-2xl items-center justify-center ${solution.color}`}
                                             >
                                                 <Icon className="w-20 h-20 text-white" />
                                             </div>
@@ -342,7 +342,7 @@ export default function SolutionTypes() {
                         )}
                         <Link
                             href={solutionsCta.href ?? "/contact"}
-                            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 sm:px-8 py-4 rounded-full font-semibold text-white text-sm sm:text-lg text-center bg-gradient-to-r from-[#047857] to-[#065f46] transition-all duration-300 hover:scale-105 hover:shadow-xl hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-xl focus-visible:brightness-120"
+                            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 sm:px-8 py-4 rounded-md font-semibold text-white text-sm sm:text-lg text-center bg-[#4b277a] transition-all duration-300 hover:brightness-120 focus-visible:outline-none focus-visible:scale-105 focus-visible:shadow-xl focus-visible:brightness-120 rd-cta"
                         >
                             {solutionsCta.label}
                             <ArrowRight className="w-5 h-5 flex-shrink-0" aria-hidden="true" />

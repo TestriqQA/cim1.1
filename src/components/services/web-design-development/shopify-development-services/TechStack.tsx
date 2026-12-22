@@ -149,7 +149,7 @@ export default function TechStack() {
                         Powered by{" "}
                         <span
                             style={{
-                                background: "linear-gradient(135deg, #96bf48, #5c8a1e)",
+                                background: "#6b41a3",
                                 WebkitBackgroundClip: "text",
                                 WebkitTextFillColor: "transparent",
                             }}
@@ -180,9 +180,9 @@ export default function TechStack() {
                                 aria-label={category.title}
                                 aria-pressed={isActive}
                                 className={`flex items-center justify-center min-h-11 min-w-11 sm:min-h-0 sm:min-w-0 gap-1.5 sm:gap-2 px-3 sm:px-5 py-2 sm:py-3 rounded-lg sm:rounded-xl font-medium text-xs sm:text-sm border transition duration-[400ms] ease-in-out motion-reduce:transition-none focus-visible:outline-none ${isActive
-                                    ? "bg-[#527c1b] border-[#527c1b] text-white focus-visible:brightness-120"
-                                    : "bg-[var(--card-bg)] border-[var(--border-color)] text-[var(--foreground)] hover:border-[#96bf48]/50 focus-visible:border-[#96bf48]/50"
-                                    }`}
+ ? "bg-(--rd-brand) border-(--rd-brand) text-white focus-visible:brightness-120"
+ : "bg-[var(--card-bg)] border-[var(--border-color)] text-[var(--foreground)] hover:border-(--rd-brand-text)/50 focus-visible:border-[#96bf48]/50"
+ }`}
                             >
                                 <Icon className="w-4 h-4" aria-hidden="true" />
                                 <span className="hidden sm:inline">{category.title}</span>
@@ -222,7 +222,7 @@ export default function TechStack() {
                                 {categories[activeCategory].technologies.map((tech, idx) => (
                                     <div
                                         key={idx}
-                                        className={`flex items-center gap-3 sm:gap-4 p-3 sm:p-4 rounded-lg sm:rounded-xl border border-[var(--border-color)] transition duration-200 ease-out hover:border-[#96bf48]/50 hover:-translate-y-1 motion-reduce:transition-colors motion-reduce:hover:translate-y-0 ${switched ? "tech-card-in" : ""}`}
+                                        className={`flex items-center gap-3 sm:gap-4 p-3 sm:p-4 rounded-lg sm:rounded-xl border border-[var(--border-color)] transition duration-200 ease-out hover:border-(--rd-brand-text)/50 hover:-translate-y-1 motion-reduce:transition-colors motion-reduce:hover:translate-y-0 ${switched ? "tech-card-in" : ""}`}
                                         style={{
                                             backgroundColor: "var(--background)",
                                             animationDelay: switched ? `${idx * 40}ms` : undefined,

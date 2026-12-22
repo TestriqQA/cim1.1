@@ -34,7 +34,7 @@ type Filter = ServiceCategory | "all";
 // one column instead of the sections sprawling while the CTA stays centred.
 const container = "mx-auto w-full max-w-7xl px-4 sm:px-6 md:px-12 xl:px-20";
 const focusRing =
-  "focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#008ac1]";
+  "focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--rd-brand-text)";
 
 export default function PortfolioGrid({ projects }: { projects: ClientProject[] }) {
   const [filter, setFilter] = useState<Filter>("all");
