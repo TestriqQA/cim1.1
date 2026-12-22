@@ -9,7 +9,7 @@ export default function QualityStandards() {
         {
             icon: FileCode2,
             title: "TypeScript by default",
-            body: "Components, props and API responses are typed, so a field that changes shape is flagged in the editor, not reported by a customer. Server data and screen state are kept apart, which keeps screens consistent.",
+            body: <>Components, props and API responses are <InLink href="/services/web-design-development/typescript-development-services">typed</InLink>, so a field that changes shape is flagged in the editor, not reported by a customer. Server data and screen state are kept apart, which keeps screens consistent.</>,
         },
         {
             icon: TestTubes,

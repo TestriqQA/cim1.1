@@ -22,7 +22,7 @@ export default function WhyChooseUs() {
         {
             icon: Terminal,
             title: "Developer-First",
-            description: "Built by developers for developers. TypeScript native, extensible architecture, and excellent DX.",
+            description: <>Built by developers for developers. <Link href="/services/web-design-development/typescript-development-services" className="text-[var(--accent-violet-text)] hover:underline underline underline-offset-2">TypeScript</Link> native, extensible architecture, and excellent DX.</>,
             gradient: "from-purple-500 via-fuchsia-500 to-pink-500",
             iconColor: "var(--color-purple-500, #a855f7)",
         },

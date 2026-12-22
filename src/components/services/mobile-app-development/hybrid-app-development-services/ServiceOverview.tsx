@@ -24,7 +24,15 @@ const rows: OverviewRow[] = [
         title: "Ionic Framework App Development Services",
         description: (
             <>
-                As an expert Ionic framework app development agency, we build lightning-fast apps using Angular, React, or Vue. Our performance optimization ensures your Ionic apps feel as smooth as{" "}
+                As an expert Ionic framework app development agency, we build lightning-fast apps using{" "}
+                <Link href="/services/web-design-development/angular-development-services" className="underline underline-offset-2 hover:underline" style={{ color: "var(--accent-cyan-text)" }}>
+                    Angular
+                </Link>
+                , React, or{" "}
+                <Link href="/services/web-design-development/vuejs-development-services" className="underline underline-offset-2 hover:underline" style={{ color: "var(--accent-cyan-text)" }}>
+                    Vue
+                </Link>
+                . Our performance optimization ensures your Ionic apps feel as smooth as{" "}
                 <Link href="/services/mobile-app-development" className="underline underline-offset-2 hover:underline" style={{ color: "var(--accent-cyan-text)" }}>
                     native apps
                 </Link>
