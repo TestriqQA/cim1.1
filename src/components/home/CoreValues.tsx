@@ -95,7 +95,7 @@ export default function CoreValues() {
   ];
 
   return (
-    <section id="core-values" className={`${SECTION} bg-(--rd-bg)`}>
+    <section id="core-values" className={`${SECTION} bg-(--rd-surface)`}>
       <div className={WRAP}>
         <SectionHead
           label="Our Philosophy"

@@ -17,28 +17,45 @@ export default function Hero() {
         <div className="mt-8 grid gap-x-12 gap-y-12 md:mt-12 lg:grid-cols-12">
           <div className="lg:col-span-5 lg:pb-20">
             <p className="max-w-[52ch] text-base text-(--rd-on-brand-muted) sm:text-lg">
-              We are your full-stack partner for online success, specializing in{" "}
+              We build{" "}
               <Link href="/services/web-design-development" prefetch={false} className="rd-inline">
-                high-converting websites
+                websites
               </Link>
               ,{" "}
-              <Link href="/services/seo-services" prefetch={false} className="rd-inline">
-                strategic SEO
+              <Link href="/services/web-design-development/saas-development-services" prefetch={false} className="rd-inline">
+                web apps
               </Link>
               ,{" "}
-              <Link href="/services/ai-workflows-automations-services" prefetch={false} className="rd-inline">
-                AI-powered automation
-              </Link>
-              , and{" "}
-              <Link href="/services/performance-marketing" prefetch={false} className="rd-inline">
-                performance marketing
+              <Link href="/services/mobile-app-development" prefetch={false} className="rd-inline">
+                mobile apps
               </Link>{" "}
-              to ensure your brand stands out and scales globally.
+              and{" "}
+              <Link href="/services/web-design-development/ecommerce-development-company" prefetch={false} className="rd-inline">
+                online stores
+              </Link>
+              , then help them grow with{" "}
+              <Link href="/services/seo-services" prefetch={false} className="rd-inline">
+                SEO
+              </Link>
+              ,{" "}
+              <Link href="/services/performance-marketing" prefetch={false} className="rd-inline">
+                marketing
+              </Link>{" "}
+              and{" "}
+              <Link href="/services/ai-workflows-automations-services" prefetch={false} className="rd-inline">
+                AI
+              </Link>
+              .
             </p>
-            <Link href="/contact" className="rd-btn mt-8 min-h-14 w-full px-7 text-lg sm:w-auto">
-              Start Your Free Digital Audit
-              <ArrowRight size={21} aria-hidden="true" />
-            </Link>
+            <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+              <Link href="/contact" className="rd-btn min-h-14 px-7 text-lg">
+                Start Your Free Digital Audit
+                <ArrowRight size={21} aria-hidden="true" />
+              </Link>
+              <Link href="/portfolio" prefetch={false} className="rd-btn rd-btn-line min-h-14 px-7 text-lg">
+                See Our Projects
+              </Link>
+            </div>
             <div className="mt-10 grid gap-x-8 gap-y-5 border-t border-(--rd-on-brand-line) pt-6 sm:grid-cols-2">
               <div>
                 <h2 className="rd-small text-lg">Data-first growth</h2>

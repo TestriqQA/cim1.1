@@ -125,7 +125,7 @@ export default function FAQ() {
     },
     {
       q: "What is your web development process and timeline?",
-      a: "Our proven 6-phase Agile methodology: Discovery & Planning (1-2 weeks), Design & Prototyping (2-3 weeks), Development & Coding (4-10 weeks), Testing & QA (1-2 weeks), Deployment & Launch (1 week), and Post-Launch Support (ongoing). Typical corporate website: 8-10 weeks | E-commerce platform: 12-16 weeks | Custom SaaS: 16-24 weeks.",
+      a: "Our proven 6-phase Agile methodology: Discovery & Planning (1-2 weeks), Design & Prototyping (2-3 weeks), Development & Coding (3-16 weeks), Testing & QA (1-2 weeks), Deployment & Launch (1 week), and Post-Launch Support (30 days included, then maintenance plans). Typical corporate website: 8-10 weeks | E-commerce platform: 12-16 weeks | Custom SaaS: 16-24 weeks.",
     },
     {
       q: "Do you work with businesses outside India?",

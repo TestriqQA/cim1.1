@@ -1,296 +1,130 @@
 import React from "react";
 import Link from "next/link";
+import { ArrowRight } from "lucide-react";
 import { SECTION, SectionHead, WRAP } from "@/components/redesign/Section";
-import { ArrowRight, Plus } from "lucide-react";
+import { SERVICE_ART } from "@/components/home/ServiceArt";
 
+const WEB = "/services/web-design-development";
+const APP = "/services/mobile-app-development";
+
+const link = (href: string, text: string) => (
+  <Link href={href} className="rd-inline">
+    {text}
+  </Link>
+);
+
+/** The four development services, in large blocks. Marketing and AI are in Growth.tsx. */
 export default function Services() {
   const services = [
     {
       title: "Web Design & Development",
-      slug: "web-design-development",
+      href: WEB,
+      art: SERVICE_ART.website,
+      block: "bg-(--rd-cta) text-(--rd-cta-ink) rd-on-cta",
+      line: "border-[#111827]/25",
+      button: "rd-btn-brand",
       bullets: [
-        <>
-          <Link
-            href="/services/web-design-development/business-corporate"
-            className="rd-inline"
-          >
-            Business & corporate websites
-          </Link>
-        </>,
-        <>
-          <Link
-            href="/services/web-design-development/saas-development-services"
-            className="rd-inline"
-          >
-            Web applications & SaaS platforms
-          </Link>
-        </>,
-        <>
-          E-commerce ecosystems (
-          <Link
-            href="/services/web-design-development/shopify-development-services"
-            className="rd-inline"
-          >
-            Shopify
-          </Link>
-          ,{" "}
-          <Link
-            href="/services/web-design-development/wordpress-development-services"
-            className="rd-inline"
-          >
-            WooCommerce
-          </Link>
-          )
-        </>,
-        "Key Results: Sub-2s load times, sustained organic growth",
+        link(`${WEB}/business-corporate`, "Business & corporate websites"),
+        link(`${WEB}/landing-pages`, "Landing pages"),
+        link(`${WEB}/headless-traditional-cms`, "CMS & headless websites"),
       ],
+      result: "Key Results: Sub-2s load times, sustained organic growth",
     },
     {
       title: "Mobile App Development",
-      slug: "mobile-app-development",
+      href: APP,
+      art: SERVICE_ART.app,
+      block: "rd-on-brand bg-(--rd-brand) text-white",
+      line: "border-white/30",
+      button: "",
       bullets: [
         <>
-          Native{" "}
-          <Link
-            href="/services/mobile-app-development/ios-app-development-company"
-            className="rd-inline"
-          >
-            iOS
-          </Link>{" "}
-          &{" "}
-          <Link
-            href="/services/mobile-app-development/android-app-development-company"
-            className="rd-inline"
-          >
-            Android app development
-          </Link>
+          Native {link(`${APP}/ios-app-development-company`, "iOS")} &{" "}
+          {link(`${APP}/android-app-development-company`, "Android app development")}
         </>,
         <>
-          Cross-platform (
-          <Link
-            href="/services/mobile-app-development/cross-platform-app-development-company"
-            className="rd-inline"
-          >
-            React Native
-          </Link>
-          ,{" "}
-          <Link
-            href="/services/mobile-app-development/cross-platform-app-development-company"
-            className="rd-inline"
-          >
-            Flutter
-          </Link>
-          )
+          Cross-platform ({link(`${APP}/cross-platform-app-development-company`, "React Native")},{" "}
+          {link(`${APP}/cross-platform-app-development-company`, "Flutter")})
         </>,
-        <>
-          <Link
-            href="/services/mobile-app-development/enterprise-application-development-services"
-            className="rd-inline"
-          >
-            Enterprise mobile applications
-          </Link>
-        </>,
-        "Key Results: Faster time-to-market",
+        link(`${APP}/enterprise-application-development-services`, "Enterprise mobile applications"),
       ],
+      result: "Key Results: Faster time-to-market, 21 events and 5 brands on one codebase",
     },
     {
-      title: "Social Media Marketing",
-      slug: "social-media-marketing-services",
+      title: "E-commerce Development",
+      href: `${WEB}/ecommerce-development-company`,
+      art: SERVICE_ART.store,
+      block: "rd-on-brand bg-[#97288e] text-white",
+      line: "border-white/30",
+      button: "",
       bullets: [
         <>
-          Platform-specific strategies (
-          <Link
-            href="/services/social-media-marketing-services/facebook-marketing-services"
-            className="rd-inline"
-          >
-            Facebook
-          </Link>
-          ,{" "}
-          <Link
-            href="/services/social-media-marketing-services/instagram-marketing-services"
-            className="rd-inline"
-          >
-            Instagram
-          </Link>
-          ,{" "}
-          <Link
-            href="/services/social-media-marketing-services/linkedin-marketing-services"
-            className="rd-inline"
-          >
-            LinkedIn
-          </Link>
-          )
+          {link(`${WEB}/shopify-development-services`, "Shopify")} &{" "}
+          {link(`${WEB}/wordpress-development-services`, "WooCommerce")} stores
         </>,
-        "Paid social media advertising",
-        "Influencer marketing campaigns",
-        "Key Results: Strong ROI on paid campaigns, higher engagement",
+        "Custom online stores, cart & checkout",
+        "Products and orders you manage yourself",
       ],
+      result: "Key Results: Self-serve store management",
     },
     {
-      title: "AI Workflows & Automations",
-      slug: "ai-workflows-automations-services",
+      title: "SaaS & Web Applications",
+      href: `${WEB}/saas-development-services`,
+      art: SERVICE_ART.dashboard,
+      block: "rd-on-brand bg-[#17121f] text-white [[data-theme=dark]_&]:bg-(--rd-tint)",
+      line: "border-white/30",
+      button: "",
       bullets: [
-        "Business process automation (BPA)",
-        "Document processing & OCR",
+        link(`${WEB}/saas-development-services`, "Web applications & SaaS platforms"),
         <>
-          CRM/ERP integrations (
-          <Link
-            href="/services/ai-workflows-automations-services"
-            className="rd-inline"
-          >
-            Salesforce, HubSpot
-          </Link>
-          )
+          {link(`${WEB}/nextjs-development-services`, "Next.js")},{" "}
+          {link(`${WEB}/react-development-services`, "React")} &{" "}
+          {link(`${WEB}/laravel-php`, "Laravel")} builds
         </>,
-        "Key Results: significant hours saved monthly, significant cost reduction",
+        "Admin panels, API development & integrations",
       ],
-    },
-    {
-      title: "AI-Powered Chatbots",
-      slug: "ai-chatbots-services",
-      bullets: [
-        "Custom AI chatbot development",
-        "E-commerce sales & support bots",
-        <>
-          <Link
-            href="/services/ai-chatbots-services"
-            className="rd-inline"
-          >
-            WhatsApp & social media automation
-          </Link>
-        </>,
-        "Key Results: Strong ROI, lower support costs",
-      ],
-    },
-    {
-      title: "Organic Growth & SEO",
-      slug: "seo-services",
-      bullets: [
-        <>
-          <Link
-            href="/services/seo-services/technical-seo-services"
-            className="rd-inline"
-          >
-            Technical SEO
-          </Link>{" "}
-          & site audits
-        </>,
-        <>
-          <Link
-            href="/services/seo-services/on-page-seo-services"
-            className="rd-inline"
-          >
-            On-page
-          </Link>{" "}
-          &{" "}
-          <Link
-            href="/services/seo-services/link-building"
-            className="rd-inline"
-          >
-            off-page optimization
-          </Link>
-        </>,
-        <>
-          <Link
-            href="/services/seo-services/seo-content-writing-services"
-            className="rd-inline"
-          >
-            Content strategy
-          </Link>{" "}
-          & marketing
-        </>,
-        "Key Results: Strong organic traffic growth, top rankings",
-      ],
-    },
-    {
-      title: "Performance Marketing",
-      slug: "performance-marketing",
-      bullets: [
-        <>
-          <Link
-            href="/services/performance-marketing/google-ads"
-            className="rd-inline"
-          >
-            Google Ads
-          </Link>{" "}
-          & PPC management
-        </>,
-        <>
-          Paid social campaigns (
-          <Link
-            href="/services/performance-marketing/meta-ads"
-            className="rd-inline"
-          >
-            Meta
-          </Link>
-          ,{" "}
-          <Link
-            href="/services/performance-marketing/linkedin-ads"
-            className="rd-inline"
-          >
-            LinkedIn
-          </Link>
-          ,{" "}
-          <Link
-            href="/services/performance-marketing/tiktok-ads"
-            className="rd-inline"
-          >
-            TikTok
-          </Link>
-          )
-        </>,
-        "Retargeting & remarketing strategies",
-        "Key Results: Strong ROAS, precision targeting",
-      ],
-    },
-    {
-      title: "Brand Identity Design",
-      slug: "brand-identity-design",
-      bullets: [
-        "Strategic logo design",
-        "Brand style guide development",
-        "Complete visual identity systems",
-        "Key Results: Strong client retention, distinctive designs",
-      ],
+      result: "Key Results: Two live race platforms built in React and Laravel",
     },
   ];
 
-  // Native details with a shared name: one service is open at a time, and all
-  // text stays in the served HTML.
   return (
-    <section className={`${SECTION} bg-(--rd-surface)`}>
+    <section id="what-we-build" className={`${SECTION} scroll-mt-20 bg-(--rd-bg)`}>
       <div className={WRAP}>
         <SectionHead
-          label="Full-Stack Digital Presence Services"
-          title="Comprehensive Web Development Services & Digital Marketing Solutions"
-          intro="From corporate website development to enterprise mobile apps and AI-driven marketing, our professional web development company offers full-spectrum services designed to accelerate your digital transformation."
+          label="What We Build"
+          title="Comprehensive Web Development Services"
+          intro="From corporate websites and online stores to enterprise mobile apps and SaaS platforms, our professional web development company plans, designs, builds and supports it."
         />
-        <div className="border-t border-(--rd-line)">
-          {services.map((service, index) => (
-            <details key={service.title} name="home-services" open={index === 0} className="rd-service rd-block group">
-              <summary className="flex list-none items-center justify-between gap-5 px-3 py-4 sm:px-6 md:py-5 [&::-webkit-details-marker]:hidden">
-                <h3 className="text-[1.5rem] sm:text-[2.25rem] lg:text-[3rem]">{service.title}</h3>
-                <Plus aria-hidden="true" className="size-8 shrink-0 transition-transform duration-200 group-open:rotate-45 sm:size-10" />
-              </summary>
-              <div className="px-3 pb-7 sm:px-6 md:pb-9">
-                <ul className="grid gap-x-8 gap-y-4 border-t border-current/30 pt-5 sm:grid-cols-2 lg:grid-cols-4">
-                  {service.bullets.map((bullet, i) => (
-                    <li key={i} className={i === service.bullets.length - 1 ? "font-semibold" : ""}>{bullet}</li>
+        <div className="grid gap-4 md:gap-6 lg:grid-cols-2">
+          {services.map(({ title, href, art: Art, block, line, button, bullets, result }) => (
+            <div key={title} className={`rd-block flex flex-col overflow-hidden rounded-lg ${block}`}>
+              <div className={`border-b px-4 pt-5 sm:px-8 sm:pt-8 ${line}`}>
+                <Art />
+              </div>
+              <div className="flex grow flex-col p-6 sm:p-9 xl:p-11">
+                <h3 className="text-[1.875rem] sm:text-[2.5rem] xl:text-[3rem]">{title}</h3>
+                <ul className="mt-6 grid gap-3 sm:text-lg">
+                  {bullets.map((bullet, i) => (
+                    <li key={i} className="flex gap-3">
+                      <span aria-hidden="true" className="mt-[0.7em] size-1.5 shrink-0 rounded-full bg-current" />
+                      <span>{bullet}</span>
+                    </li>
                   ))}
                 </ul>
-                <div className="mt-7 flex flex-wrap items-center gap-x-6 gap-y-3">
-                  <Link href={`/services/${service.slug}`} className="rd-btn rd-btn-brand">
+                <p className={`mt-6 border-t pt-5 font-semibold ${line}`}>{result}</p>
+                <div className="mt-auto flex flex-wrap items-center gap-x-6 gap-y-3 pt-7">
+                  <Link href={href} className={`rd-btn ${button}`}>
                     <span>
-                      Learn more<span className="sr-only"> about {service.title}</span>
+                      Learn more<span className="sr-only"> about {title}</span>
                     </span>
                     <ArrowRight size={18} aria-hidden="true" />
                   </Link>
                   <Link href="/contact" className="inline-flex min-h-11 items-center font-semibold underline underline-offset-4">
-                    Get quote <span className="sr-only">for {service.title}</span>
+                    Get quote <span className="sr-only">for {title}</span>
                   </Link>
                 </div>
               </div>
-            </details>
+            </div>
           ))}
         </div>
       </div>

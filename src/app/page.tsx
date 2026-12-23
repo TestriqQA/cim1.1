@@ -10,8 +10,10 @@ import Industries from "@/components/home/Industries";
 import BlogInsights from "@/components/home/BlogInsights";
 import Testimonials from "@/components/home/Testimonials";
 import Services from "@/components/home/Services";
+import Growth from "@/components/home/Growth";
 import FAQ from "@/components/home/FAQ";
 import CTA from "@/components/home/CTA";
+import { buildProcess } from "@/components/home/buildSteps";
 import { getPageMetadata } from "@/lib/metadata";
 import {
   generateGraphSchema,
@@ -49,16 +51,27 @@ export const metadata: Metadata = {
 import { client } from "@/sanity/lib/client";
 import { moreStoriesQuery } from "@/sanity/lib/queries";
 import { mapSanityPostToBlogPost } from "@/sanity/lib/mapper";
+import type { BlogPost } from "@/data/blog";
 
 export const revalidate = 60;
 
+// Two of the three homepage posts are about development, one about marketing
+// or AI, newest first. Any gap is filled with the next newest post.
+const DEVELOPMENT_BLOG = ["web-development", "mobile-app-development", "mobile-apps", "industry-specific-web"];
+
+function pickPosts(posts: BlogPost[]) {
+  const development = posts.filter((post) => DEVELOPMENT_BLOG.includes(post.categorySlug));
+  const other = posts.filter((post) => !development.includes(post));
+  const picked = [...new Set([...development.slice(0, 2), ...other.slice(0, 1), ...posts])].slice(0, 3);
+  return posts.filter((post) => picked.includes(post));
+}
+
 export default async function Home() {
-  // Fetch latest 3 posts
   const sanityPosts = await client.fetch(moreStoriesQuery, {
-    limit: 3,
+    limit: 20,
     skip: "",
   });
-  const latestPosts = sanityPosts.map(mapSanityPostToBlogPost);
+  const latestPosts = pickPosts(sanityPosts.map(mapSanityPostToBlogPost));
 
   // Generate all schemas using utility functions
   const homePageSchema = generateGraphSchema(
@@ -82,7 +95,7 @@ export default async function Home() {
         { question: "What web development services do you offer?", answer: "We offer comprehensive solutions including custom website development (corporate, e-commerce, SaaS), mobile app development (iOS, Android, cross-platform), web applications with modern frameworks (Next.js, React, Laravel), WordPress development, e-commerce development (Shopify, WooCommerce), Progressive Web Apps (PWA), and API development & integrations." },
         { question: "How much does professional website development cost?", answer: "Website development costs vary based on complexity, features, and scope. Our projects typically range from $5,000 for basic corporate websites to $50,000+ for enterprise e-commerce platforms or custom SaaS applications. We provide transparent, fixed-price quotes after understanding your requirements during the free consultation." },
         { question: "Do you provide SEO services with web development?", answer: "Yes! Every website we build includes foundational technical SEO - optimized code structure, mobile responsiveness, fast loading speeds, semantic HTML, and proper schema markup. We also offer comprehensive SEO services as an ongoing engagement, including keyword strategy, content optimization, link building, and performance tracking." },
-        { question: "What is your web development process and timeline?", answer: "Our proven 6-phase Agile methodology: Discovery & Planning (1-2 weeks), Design & Prototyping (2-3 weeks), Development & Coding (4-10 weeks), Testing & QA (1-2 weeks), Deployment & Launch (1 week), and Post-Launch Support (ongoing). Typical corporate website: 8-10 weeks | E-commerce platform: 12-16 weeks | Custom SaaS: 16-24 weeks." },
+        { question: "What is your web development process and timeline?", answer: "Our proven 6-phase Agile methodology: Discovery & Planning (1-2 weeks), Design & Prototyping (2-3 weeks), Development & Coding (3-16 weeks), Testing & QA (1-2 weeks), Deployment & Launch (1 week), and Post-Launch Support (30 days included, then maintenance plans). Typical corporate website: 8-10 weeks | E-commerce platform: 12-16 weeks | Custom SaaS: 16-24 weeks." },
         { question: "Do you work with businesses outside India?", answer: "Absolutely! While we're based in India, 60% of our clients are in the US, EU, UK, and APAC regions. We have extensive experience with global time zones, international compliance requirements (GDPR, ADA, WCAG), and multi-currency/multi-language implementations." },
         { question: "What happens after my website launches?", answer: "We don't believe in 'launch and abandon.' Every web development project includes 30 days of post-launch support. After that, we offer flexible maintenance packages covering security updates, performance monitoring, content updates, and continuous optimization. Many clients transition to our ongoing digital marketing services for sustained growth." },
         { question: "Can you integrate AI and automation into my website?", answer: "Yes! We're pioneers in AI-driven web solutions including AI-powered chatbots for customer support, workflow automation (CRM, email, reporting), personalized user experiences with machine learning, intelligent search and recommendation engines, and predictive analytics dashboards." },
@@ -103,16 +116,12 @@ export default async function Home() {
           url: "/services/mobile-app-development",
         },
         {
-          name: "Social Media Marketing",
-          url: "/services/social-media-marketing-services",
+          name: "E-commerce Development",
+          url: "/services/web-design-development/ecommerce-development-company",
         },
         {
-          name: "AI Workflows & Automations",
-          url: "/services/ai-workflows-automations-services",
-        },
-        {
-          name: "AI-Powered Chatbots",
-          url: "/services/ai-chatbots-services",
+          name: "SaaS & Web Applications",
+          url: "/services/web-design-development/saas-development-services",
         },
         {
           name: "Organic Growth & SEO",
@@ -123,8 +132,20 @@ export default async function Home() {
           url: "/services/performance-marketing",
         },
         {
+          name: "Social Media Marketing",
+          url: "/services/social-media-marketing-services",
+        },
+        {
           name: "Brand Identity Design",
           url: "/services/brand-identity-design",
+        },
+        {
+          name: "AI Workflows & Automations",
+          url: "/services/ai-workflows-automations-services",
+        },
+        {
+          name: "AI-Powered Chatbots",
+          url: "/services/ai-chatbots-services",
         },
         {
           name: "Additional Support Services",
@@ -144,32 +165,13 @@ export default async function Home() {
     }),
 
     generateHowToSchema({
-      name: "Your 4-Step Digital Audit & Growth Roadmap",
-      description:
-        "Every successful project starts with understanding where you are and where you want to go. Our proven 4-step framework has guided 300+ businesses to digital excellence.",
-      totalTime: "PT4W",
-      steps: [
-        {
-          name: "Discovery & Goal Setting",
-          text: "Define your current digital footprint, target audience, and key performance indicators.",
-          url: "https://www.cinuteinfomedia.com/#step-discovery",
-        },
-        {
-          name: "Technical Audit",
-          text: "In-depth analysis of your website, SEO, and performance infrastructure.",
-          url: "https://www.cinuteinfomedia.com/#step-audit",
-        },
-        {
-          name: "Strategy Blueprint",
-          text: "A customized plan outlining immediate wins and long-term growth strategies.",
-          url: "https://www.cinuteinfomedia.com/#step-strategy",
-        },
-        {
-          name: "Execution & Optimization",
-          text: "Implementing the plan with continuous monitoring and data-driven adjustments.",
-          url: "https://www.cinuteinfomedia.com/#step-execution",
-        },
-      ],
+      name: buildProcess.title,
+      description: buildProcess.intro,
+      steps: buildProcess.steps.map((step) => ({
+        name: step.title,
+        text: `${step.time}. ${step.text}`,
+        url: `https://www.cinuteinfomedia.com/#${step.id}`,
+      })),
     }),
 
     generateNavigationSchema([
@@ -229,14 +231,16 @@ export default async function Home() {
       <main>
         <Hero />
         <Stats />
-        <CoreValues />
-        <div className="cv-auto"><Services /></div>
-        <div className="cv-auto"><Products /></div>
-        <div className="cv-auto"><Process /></div>
+        {/* Development first, then marketing and AI. */}
+        <Services />
         <div className="cv-auto"><CaseStudies /></div>
+        <div className="cv-auto"><Process /></div>
+        <div className="cv-auto"><Growth /></div>
+        <div className="cv-auto"><Products /></div>
+        <CoreValues />
         <div className="cv-auto"><Industries /></div>
-        <div className="cv-auto"><BlogInsights posts={latestPosts} /></div>
         <div className="cv-auto"><Testimonials /></div>
+        <div className="cv-auto"><BlogInsights posts={latestPosts} /></div>
         <div className="cv-auto"><FAQ /></div>
         <div className="cv-auto"><CTA /></div>
       </main>
