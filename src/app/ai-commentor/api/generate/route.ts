@@ -19,11 +19,9 @@
  * --------------------------------------------------------------------
  */
 
-// Edge Runtime: streams SSE natively, low cold-start latency, no
-// output-buffering gotchas. If you ever need to switch to Node.js
-// (e.g. for >25 s responses on Vercel Hobby), change to "nodejs"
-// and bump the Vercel function timeout in vercel.json.
-export const runtime = "edge";
+// Node.js runtime: AWS Amplify does not support the edge runtime for routes.
+// SSE chunks are still streamed to the extension as they arrive.
+export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
 
 // CORS for the Chrome extension fetch. For unpacked / development
