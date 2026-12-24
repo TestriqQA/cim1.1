@@ -19,6 +19,11 @@ const nextConfig = {
             },
         ],
     },
+    experimental: {
+        // Source maps make the server bundle about 120 MB larger, and AWS Amplify
+        // refuses a bundle over 250 MB. Kept on in development.
+        turbopackSourceMaps: process.env.NODE_ENV !== "production",
+    },
     async redirects() {
         // The 6 discontinued products (fake catalog entries) and the old /products
         // listing hub all now resolve to the single live product. Every source is

@@ -1,5 +1,5 @@
 /**
- * Cinute AI Commenter — Gemini proxy (Next.js App Router)
+ * Cinute AI Commenter — Gemini proxy (Next.js App Router + Vercel Edge)
  * --------------------------------------------------------------------
  * Drop this file into your Next.js repo at:
  *
@@ -19,6 +19,9 @@
  * --------------------------------------------------------------------
  */
 
+// Node.js runtime: AWS Amplify does not support the edge runtime for routes.
+// SSE chunks are still streamed to the extension as they arrive.
+export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
 
 // CORS for the Chrome extension fetch. For unpacked / development
@@ -76,7 +79,7 @@ export async function POST(req: Request): Promise<Response> {
     }
 
     // ---- 1. Parse + validate input ----
-    // Cap body size so an attacker can't burn compute on parsing.
+    // Cap body size so an attacker can't burn Edge compute on parsing.
     const raw = await req.text();
     if (raw.length > 64 * 1024) {
         return jsonError(413, "Body too large (max 64 KB)");

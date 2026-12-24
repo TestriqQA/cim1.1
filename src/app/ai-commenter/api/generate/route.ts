@@ -29,6 +29,7 @@ import {
 } from "@/lib/cim/quota";
 import { normalizeLicenseKey } from "@/lib/cim/kv";
 
+export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
 
 const FREE_MODELS = new Set(["gemini-2.5-flash-lite"]);
