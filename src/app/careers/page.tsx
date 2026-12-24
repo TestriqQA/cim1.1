@@ -10,7 +10,7 @@ import { jobsQuery } from "@/sanity/lib/queries";
 import { mapSanityJobToJob } from "@/sanity/lib/mapper";
 import { generateBreadcrumbSchema } from "@/lib/schema";
 
-export const revalidate = 60;
+export const revalidate = 3600; // hourly, to save Sanity requests
 
 export const metadata = getPageMetadata({
     title: 'Careers at Cinute InfoMedia | Join Our Growth Team',

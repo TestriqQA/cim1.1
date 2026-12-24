@@ -26,7 +26,7 @@ import { allPostsQuery, categoriesQuery } from "@/sanity/lib/queries";
 import { mapSanityPostToBlogPost, toListPost } from "@/sanity/lib/mapper";
 import { getSidebarData } from "@/sanity/lib/data";
 
-export const revalidate = 60;
+export const revalidate = 3600; // hourly, to save Sanity requests
 
 export default async function BlogCategoriesPage() {
   const [sanityPosts, categories] = await Promise.all([

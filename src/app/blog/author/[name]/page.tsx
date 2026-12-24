@@ -11,7 +11,7 @@ type Props = {
   params: Promise<{ name: string }>;
 };
 
-export const revalidate = 60;
+export const revalidate = 3600; // hourly, to save Sanity requests
 
 export async function generateStaticParams() {
   const authors = await client.fetch(authorsQuery);

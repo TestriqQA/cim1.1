@@ -11,7 +11,7 @@ import { NOINDEX_CATEGORIES } from "@/lib/metadata";
 
 // ISR: regenerate the sitemap periodically so newly-published Sanity blog posts
 // appear without a full redeploy. Uses the public read client (no token).
-export const revalidate = 60; // T2: a new post reaches the sitemap within a minute
+export const revalidate = 3600; // T2: a new post reaches the sitemap within about an hour
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const baseUrl = "https://www.cinuteinfomedia.com";
@@ -130,7 +130,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
   crawlServices(servicesPath, "");
 
-  // Fetch data from Sanity (with error handling for build resilience)
+  // Fetch data from Sanity
   let blogPostRoutes: MetadataRoute.Sitemap = [];
   let blogCategoryRoutes: MetadataRoute.Sitemap = [];
   // I-3: author archives are noindex,follow -> intentionally excluded from sitemap.
@@ -186,10 +186,10 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
     // 5. Author routes intentionally omitted (noindex,follow — see I-3).
   } catch (error) {
-    console.warn(
-      "Warning: Failed to fetch Sanity data for sitemap. Blog routes will be excluded.",
-      error,
-    );
+    // Fail instead of publishing a sitemap without the blog: Next.js then keeps
+    // serving the last good one and tries again on the next request.
+    console.error("Sitemap not refreshed, Sanity did not answer.", error);
+    throw error;
   }
 
   // 6. Product Routes — only products still reachable from the site. The three
