@@ -1,5 +1,5 @@
 /**
- * Cinute AI Commenter — Gemini proxy (Next.js App Router + Vercel Edge)
+ * Cinute AI Commenter — Gemini proxy (Next.js App Router)
  * --------------------------------------------------------------------
  * Drop this file into your Next.js repo at:
  *
@@ -19,11 +19,6 @@
  * --------------------------------------------------------------------
  */
 
-// Edge Runtime: streams SSE natively, low cold-start latency, no
-// output-buffering gotchas. If you ever need to switch to Node.js
-// (e.g. for >25 s responses on Vercel Hobby), change to "nodejs"
-// and bump the Vercel function timeout in vercel.json.
-export const runtime = "edge";
 export const dynamic = "force-dynamic";
 
 // CORS for the Chrome extension fetch. For unpacked / development
@@ -81,7 +76,7 @@ export async function POST(req: Request): Promise<Response> {
     }
 
     // ---- 1. Parse + validate input ----
-    // Cap body size so an attacker can't burn Edge compute on parsing.
+    // Cap body size so an attacker can't burn compute on parsing.
     const raw = await req.text();
     if (raw.length > 64 * 1024) {
         return jsonError(413, "Body too large (max 64 KB)");

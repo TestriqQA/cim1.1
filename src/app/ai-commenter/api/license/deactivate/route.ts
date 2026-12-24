@@ -22,7 +22,6 @@
 import { corsPreflight, jsonError, jsonResponse } from "@/lib/cim/cors";
 import { removeDevice } from "@/lib/cim/license";
 
-export const runtime = "edge";
 export const dynamic = "force-dynamic";
 
 export async function OPTIONS(): Promise<Response> {

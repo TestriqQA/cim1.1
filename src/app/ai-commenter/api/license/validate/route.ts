@@ -23,7 +23,6 @@ import { corsPreflight, jsonError, jsonResponse } from "@/lib/cim/cors";
 import { validateForDevice } from "@/lib/cim/license";
 import { licenseDailyLimit, peekQuota } from "@/lib/cim/quota";
 
-export const runtime = "edge";
 export const dynamic = "force-dynamic";
 
 export async function OPTIONS(): Promise<Response> {
