@@ -60,7 +60,7 @@ const FAQ = dynamic(() => import("@/components/home/FAQ"), {
   loading: () => <div className="py-10 md:py-16" />,
 });
 
-export const revalidate = 60;
+export const revalidate = 3600; // hourly, to save Sanity requests
 
 export default async function Home() {
   // Fetch latest 3 posts

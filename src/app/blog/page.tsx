@@ -37,7 +37,7 @@ export const metadata: Metadata = {
   },
 };
 
-export const revalidate = 60; // Revalidate every minute
+export const revalidate = 3600; // hourly, to save Sanity requests
 
 // T5 follow-up: this page emitted no BreadcrumbList, unlike the rest of the
 // service tree. Added as a standalone block so the schema already on the page

@@ -11,7 +11,9 @@ export const projectId = assertValue(
     'Missing environment variable: NEXT_PUBLIC_SANITY_PROJECT_ID'
 )
 
-export const useCdn = false
+// Sanity's cached API: published content only, with a monthly allowance four
+// times that of the direct API, which ran out on 24 Dec 2026.
+export const useCdn = true
 
 function assertValue<T>(v: T | undefined, errorMessage: string): T {
     if (v === undefined) {
