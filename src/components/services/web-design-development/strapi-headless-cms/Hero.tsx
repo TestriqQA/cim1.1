@@ -265,7 +265,7 @@ export default function Hero() {
                                 Built With Modern Stack
                             </p>
                             <div className="flex flex-wrap gap-2">
-                                {["Strapi v5", <Link key="link-1" href="/services/web-design-development/nodejs-backend" className="hover:text-[var(--accent-indigo-text)] transition-colors">Node.js</Link>, "TypeScript", "PostgreSQL", "GraphQL", "React Admin"].map((tech, idx) => (
+                                {["Strapi v5", <Link key="link-1" href="/services/web-design-development/nodejs-backend" className="hover:text-[var(--accent-indigo-text)] transition-colors">Node.js</Link>, "TypeScript", <Link key="link-2" href="/services/web-design-development/postgresql-development-services" className="hover:text-[var(--accent-indigo-text)] transition-colors">PostgreSQL</Link>, "GraphQL", "React Admin"].map((tech, idx) => (
                                     <span
                                         key={idx}
                                         className="px-3 py-1.5 rounded-full text-xs font-medium border"

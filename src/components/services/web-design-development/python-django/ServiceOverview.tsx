@@ -50,7 +50,7 @@ export default function ServiceOverview() {
         {
             icon: Gauge,
             title: "Performance & Scaling",
-            description: <>Optimize and scale with Celery, Redis, <Link href="/blog/web-performance-optimization-speed" className="text-[var(--brand-blue-text)] underline underline-offset-2 hover:underline">caching strategies</Link>, and database optimization.</>,
+            description: <>Optimize and scale with Celery, Redis, <Link href="/blog/web-performance-optimization-speed" className="text-[var(--brand-blue-text)] underline underline-offset-2 hover:underline">caching strategies</Link>, and <Link href="/services/web-design-development/postgresql-development-services" className="text-[var(--brand-blue-text)] underline underline-offset-2 hover:underline">database optimization</Link>.</>,
             gradient: "from-green-500 to-emerald-400",
             accent: "var(--color-green-500, #22c55e)",
         },

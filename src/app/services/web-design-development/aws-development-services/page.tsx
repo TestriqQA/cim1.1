@@ -87,7 +87,7 @@ const { metadata: pageMetadata, schema } = techSeo({
     },
     faqs: FAQS,
     published: "2026-12-21",
-    updated: "2026-12-21",
+    updated: "2026-12-25",
 });
 
 export const metadata = pageMetadata;
@@ -413,7 +413,7 @@ export default function AwsDevelopmentPage() {
                 }}
                 items={[
                     { icon: Server, title: "Systems to move", body: "Every app, database and scheduled job has to be copied, tested and switched over." },
-                    { icon: Database, title: "Database size and age", body: "Large or old databases take longer to copy, and an old version may need an upgrade on the way." },
+                    { icon: Database, title: "Database size and age", body: <>Large or old databases take longer to copy, and an <InLink href={`${WEB}/postgresql-development-services`}>old version may need an upgrade</InLink> on the way.</> },
                     { icon: BadgeCheck, title: "Pause you can accept", body: "Moving with almost no pause takes more preparation than closing for one evening." },
                     { icon: ServerCog, title: "Servers that are always on", body: "Size and running hours drive the bill. Test servers can be switched off at night." },
                     { icon: Globe, title: "Data sent to visitors", body: "AWS includes 100 GB of transfer to the internet each month. Video and large downloads can go well past that." },

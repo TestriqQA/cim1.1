@@ -35,6 +35,7 @@ const groups: Array<Group & { base: string }> = [
             ["nodejs-backend", "Node.js & Backend Development"],
             ["python-django", "Python & Django Development"],
             ["java-spring-boot", "Java & Spring Boot Development"],
+            ["postgresql-development-services", "PostgreSQL Development Services"],
             ["astro-framework-services", "Astro Framework Development"],
             ["headless-traditional-cms", "Headless & Traditional CMS Development"],
             ["strapi-headless-cms", "Strapi Headless CMS Development"],

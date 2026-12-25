@@ -245,7 +245,7 @@ export default function Hero() {
                                 Technologies We Master
                             </p>
                             <div className="flex flex-wrap gap-2">
-                                {["Node.js", "Express", "NestJS", "Fastify", "PostgreSQL", "MongoDB"].map((tech, idx) => (
+                                {["Node.js", "Express", "NestJS", "Fastify", <Link key="postgresql" href="/services/web-design-development/postgresql-development-services" className="hover:text-[var(--accent-green-text)] transition-colors">PostgreSQL</Link>, "MongoDB"].map((tech, idx) => (
                                     <span
                                         key={idx}
                                         className="px-3 py-1.5 rounded-full text-xs font-medium border"
