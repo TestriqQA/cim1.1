@@ -185,10 +185,10 @@ export default function PostgresqlDevelopmentPage() {
                 />
                 <DataTable
                     caption="PostgreSQL versions and their support dates, checked in December 2026"
-                    head={["Your version", "Status today", "Last update", "What we suggest"]}
+                    head={["Your version", "Status today", "Supported until", "What we suggest"]}
                     rows={[
                         ["PostgreSQL 13 or older", "No longer supported", "13 November 2025 for version 13", "Upgrade as soon as you can"],
-                        ["PostgreSQL 14", "No longer supported since November", "12 November 2026", "Upgrade now to 17 or 18"],
+                        ["PostgreSQL 14", "No longer supported", "12 November 2026", "Upgrade now to 17 or 18"],
                         ["PostgreSQL 15", "Supported, in its last year", "11 November 2027", "Plan the upgrade for 2027"],
                         ["PostgreSQL 16", "Supported", "9 November 2028", "Install the small updates"],
                         ["PostgreSQL 17", "Supported", "8 November 2029", "A good choice for live systems"],
@@ -207,8 +207,8 @@ export default function PostgresqlDevelopmentPage() {
                     head={["Where it runs", "Standard support ends", "What happens next"]}
                     rows={[
                         ["Azure Database for PostgreSQL", "31 January 2027", "Upgrade, or move to Azure's Extended Support"],
-                        ["Google Cloud SQL", "1 February 2027", "Extended support, at an extra charge"],
-                        ["Amazon RDS", "28 February 2027", "Extended Support, at an extra charge"],
+                        ["Google Cloud SQL", "31 January 2027", "Extended Support from 1 February 2027, at an extra charge"],
+                        ["Amazon RDS", "28 February 2027", "Extended Support from 1 March 2027, at an extra charge"],
                         ["Your own server", "Ended on 12 November 2026", "No more fixes from the PostgreSQL project"],
                     ]}
                 />
