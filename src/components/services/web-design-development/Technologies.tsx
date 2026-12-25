@@ -69,6 +69,7 @@ export default function Technologies() {
     {
       name: "PostgreSQL",
       logo: "/images/techstack_logos/postgresql-logo.svg",
+      href: "/services/web-design-development/postgresql-development-services",
     },
     {
       name: "MySQL",

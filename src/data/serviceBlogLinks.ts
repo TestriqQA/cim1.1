@@ -111,6 +111,7 @@ const BY_SERVICE: Record<string, [number, number, number]> = {
     "web-design-development/vuejs-development-services": [2, 32, 20],
     "web-design-development/angular-development-services": [18, 11, 1],
     "web-design-development/aws-development-services": [38, 11, 3],
+    "web-design-development/postgresql-development-services": [38, 37, 31],
     "web-design-development/laravel-php": [1, 11, 2],
     "web-design-development/nodejs-backend": [12, 13, 14],
     "web-design-development/python-django": [15, 16, 17],

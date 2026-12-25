@@ -54,6 +54,7 @@ export default function Footer() {
                 { name: "Node.js", href: "/services/web-design-development/nodejs-backend" },
                 { name: "Python & Django", href: "/services/web-design-development/python-django" },
                 { name: "Java Spring", href: "/services/web-design-development/java-spring-boot" },
+                { name: "PostgreSQL", href: "/services/web-design-development/postgresql-development-services" },
                 { name: "Cloud on AWS", href: "/services/web-design-development/aws-development-services" },
                 { name: "Astro Framework", href: "/services/web-design-development/astro-framework-services" },
                 { name: "Headless CMS", href: "/services/web-design-development/headless-traditional-cms" },
